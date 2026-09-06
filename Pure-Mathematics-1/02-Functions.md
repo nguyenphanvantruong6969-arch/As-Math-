@@ -133,6 +133,15 @@ Cambridge expects you to use the words **translation, reflection, stretch** prec
 
 - If the two transformations act on **different axes** (one is an $x$-direction change, the other a $y$-direction change), they're independent — describe each fully, and either order is correct.
 - If **both** transformations act on the **same axis** (e.g. $f(3x-6)$, two $x$-direction operations), the order you apply them in changes the numbers you must quote. Factor the bracket first — write $bx+c$ as $b\left(x+\frac{c}{b}\right)$ — then either: *(i)* stretch (using $b$) then translate (using $\frac{c}{b}$), or *(ii)* translate (using $c$) then stretch (using $b$). Both are valid *as long as you state which order you used and quote the matching number* — mixing the numbers from one order with the description from the other is the single most common error here.
+- **Reflections count as same-axis operations too.** A reflection in the $y$-axis ($f(-x)$) is an $x$-direction operation, so it's "same axis" as any other $x$-direction change (a translation-in-$x$, or a stretch-in-$x$) — the order-matters warning above applies just as much to a reflection-plus-translation pair as it does to a stretch-plus-translation pair (see Example 9).
+
+### Extension — piecewise-defined functions (not its own syllabus line, but genuinely examined)
+
+A function can be defined by a *different rule on different pieces of the domain*, e.g. $f(x)=3x-2$ for $-1\leq x\leq 1$ and $f(x)=\frac{4}{5-x}$ for $1<x\leq4$. Two adjustments to the methods above:
+- **Range:** find the range of *each piece separately* (using Step 1's method on that piece's own restricted domain), then take the union.
+- **Inverse:** invert *each piece separately*, exactly as in Step 4 — and the domain of each piece of $f^{-1}$ is the **range of that same piece of $f$** (not the whole function's range).
+
+See Example 10 below for this worked in full.
 
 ---
 
@@ -258,6 +267,36 @@ Factor: $3x-6=3(x-2)$.
 
 Both pairs land on exactly the same final graph — but notice the translation is by $2$ in Order A and by $6$ in Order B. **Always state which order you're using**, and make sure the number you quote matches that order.
 
+### Example 9 — Combined transformation with a reflection (same-axis order matters here too)
+
+*Describe fully a sequence of two transformations that maps the graph of $y=f(x)$ onto the graph of $y=f(3-x)$.*
+
+Rewrite the bracket to expose the structure: $3-x = -(x-3)$, so we need $f(-(x-3))$.
+
+**Order A:** start from $f(-x)$ — a **reflection in the $y$-axis**. Then replace $x$ with $x-3$: $f(-(x-3))=f(3-x)$ — a **translation, vector $\binom{3}{0}$** (right 3).
+
+**Order B (equally valid, different number):** start from $f(x+3)$ — a **translation, vector $\binom{-3}{0}$** (left 3). Then replace $x$ with $-x$: $f(-x+3)=f(3-x)$ — a **reflection in the $y$-axis**.
+
+Check Order B directly: $f(-x+3)=f(3-x)$ ✓. Both orders are fully correct, but the translation is "right 3" in Order A and "left 3" in Order B — exactly the same same-axis warning as Example 8, just with a reflection standing in for one of the stretches.
+
+### Example 10 — Range and inverse of a piecewise-defined function
+
+*$f$ is defined for $-1\leq x\leq 4$ by $f(x)=3x-2$ for $-1\leq x\leq 1$, and $f(x)=\dfrac{4}{5-x}$ for $1<x\leq 4$. Find the range of $f$, and find $f^{-1}$.*
+
+**Range, piece by piece:**
+- First piece, $3x-2$ on $[-1,1]$: linear and increasing, so it sweeps from $f(-1)=-5$ to $f(1)=1$. Range: $[-5,1]$.
+- Second piece, $\frac{4}{5-x}$ on $(1,4]$: as $x$ increases, $5-x$ decreases (from $4$ towards $1$), so $\frac{4}{5-x}$ *increases* (from just above $1$ up to $\frac44=4$). Range: $(1,4]$.
+
+Union: the overall range of $f$ is $-5\leq f(x)\leq 4$.
+
+**Inverse, piece by piece:**
+- First piece: $y=3x-2 \implies x=\dfrac{y+2}{3}$. This piece of $f^{-1}$ takes the domain equal to the range of this piece of $f$, i.e. $-5\leq x\leq 1$: $\quad f^{-1}(x)=\dfrac{x+2}{3}$ for $-5\leq x\leq 1$.
+- Second piece: $y=\dfrac{4}{5-x} \implies y(5-x)=4 \implies x=5-\dfrac4y$. Domain of this piece of $f^{-1}$ is the range of this piece of $f$, i.e. $1<x\leq4$: $\quad f^{-1}(x)=5-\dfrac4x$ for $1<x\leq4$.
+
+$$f^{-1}(x)=\begin{cases}\dfrac{x+2}{3} & -5\leq x\leq 1\\[4pt] 5-\dfrac4x & 1<x\leq4\end{cases}$$
+
+*(This is a real, verified Cambridge 9709 Paper 11 Q10, June 2014 — see the Verified real exam-style questions section below.)*
+
 ---
 
 ## Tips & tricks (exam speed)
@@ -341,9 +380,64 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ---
 
+## Verified real exam-style questions
+
+Truong supplied these directly from a real question bank, three with exact Cambridge citations — a level of verification WebFetch couldn't get me to earlier in this file. Included in full, with full solutions, as a stronger supplement to the graded practice set above.
+
+**R1.** $f:x\mapsto 3x-1$ and $g:x\mapsto 5x-x^2$ for $x\in\mathbb{R}$. Express $gf(x)$ in the form $a-b(x-c)^2$.
+
+**R2.** The diagram shows $y=f(x)$, a decreasing curve through roughly $(0,2)$ and $(3,0)$. (a) Sketch $y=-f\left(\frac12x\right)$. (b) Describe fully a sequence of two transformations that maps $y=f(x)$ onto $y=f(3-x)$.
+
+**R3.** A curve has equation $y=x^2+6x+8$. (a) Sketch the curve, showing the coordinates of any axis-crossing points. (b) The curve is translated by the vector $\binom20$, then stretched vertically with stretch factor $3$. Find the equation of the resulting curve, in the form $y=ax^2+bx$.
+
+**R4.** $f:x\mapsto x^2-2$ is defined for the domain $x\geq0$. (a) Find $f^{-1}(x)$ and state the domain of $f^{-1}$. (b) On the same diagram, sketch the graphs of $f$ and $f^{-1}$.
+
+**R5. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q9, November 2015.*** (a) Express $-x^2+6x-5$ in the form $a(x+b)^2+c$. (b) $f:x\mapsto -x^2+6x-5$ is defined for $x\geq m$, where $m$ is a constant. State the smallest possible value of $m$ for which $f$ is one-one. (c) For the case $m=5$, find an expression for $f^{-1}(x)$ and state the domain of $f^{-1}$.
+
+**R6. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q8, June 2012.*** $f:x\mapsto x^2-4x+k$ is defined for the domain $x\geq p$, where $k$ and $p$ are constants. (a) Express $f(x)$ in the form $(x+a)^2+b+k$. (b) State the range of $f$ (of the unrestricted quadratic) in terms of $k$. (c) State the smallest value of $p$ for which $f$ is one-one. (d) For that value of $p$, find an expression for $f^{-1}(x)$ and state the domain of $f^{-1}$, in terms of $k$.
+
+**R7. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q10, June 2014.*** $f$ is defined for $-1\leq x\leq4$ by $f(x)=3x-2$ for $-1\leq x\leq1$, and $f(x)=\dfrac{4}{5-x}$ for $1<x\leq4$. (a) State the range of $f$. (b) Sketch the graph of $y=f^{-1}(x)$. (c) Obtain expressions to define $f^{-1}$, giving also the set of values for which each expression is valid.
+
+**R8.** $f(x)=4x^2-24x+11$ for $x\in\mathbb{R}$. (a) Express $f(x)$ in the form $a(x-b)^2+c$ and hence state the coordinates of the vertex of $y=f(x)$. *(Further parts of this question weren't visible in what you sent — likely continuing with one-one/inverse, the same pattern as R5–R6.)*
+
+<details>
+<summary>Click to reveal full worked solutions</summary>
+
+**Solution R1.** $gf(x)=g(f(x))=g(3x-1)=5(3x-1)-(3x-1)^2=15x-5-(9x^2-6x+1)=-9x^2+21x-6$.
+Complete the square: $-9x^2+21x-6=-9\left(x^2-\frac73x\right)-6=-9\left[\left(x-\frac76\right)^2-\frac{49}{36}\right]-6=\frac{25}{4}-9\left(x-\frac76\right)^2$.
+So $a=\dfrac{25}{4},\ b=9,\ c=\dfrac76$.
+
+**Solution R2.** (a) $y=-f\left(\frac12x\right)$ combines a **stretch, scale factor 2, parallel to the $x$-axis** (from $f\left(\frac12x\right)$) with a **reflection in the $x$-axis** (from the outer $-$). These act on different axes, so they're independent. Tracking the two marked points: $(0,2)\to(0,2)$ [stretch doesn't move $x=0$] $\to(0,-2)$ [reflect]; $(3,0)\to(6,0)\to(6,0)$ [reflecting $y=0$ changes nothing]. The transformed curve passes through $(0,-2)$ and $(6,0)$, same shape, twice as wide, flipped upside down.
+(b) As derived in Example 9: **reflection in the $y$-axis, then translation by vector $\binom30$** (or equivalently, translation by vector $\binom{-3}{0}$ then reflection in the $y$-axis).
+
+**Solution R3.** (a) $x^2+6x+8=(x+2)(x+4)$, so crosses the $x$-axis at $(-4,0)$ and $(-2,0)$; crosses the $y$-axis at $(0,8)$.
+(b) Translate by $\binom20$ (replace $x$ with $x-2$): $(x-2)^2+6(x-2)+8=x^2-4x+4+6x-12+8=x^2+2x$. Then stretch vertically, scale factor 3 (multiply by 3): $y=3x^2+6x$.
+
+**Solution R4.** (a) $y=x^2-2$, $x\geq0 \implies x=\sqrt{y+2}$ (positive root, matching $x\geq0$). So $f^{-1}(x)=\sqrt{x+2}$. Range of $f$: since $x\geq0$, $x^2\geq0$, so $f(x)\geq-2$ — domain of $f^{-1}$ is $x\geq-2$.
+(b) Both graphs meet the line $y=x$; $f^{-1}$ is the reflection of $f$ in $y=x$, starting at $(-2,0)$ (reflecting $f$'s starting point $(0,-2)$).
+
+**Solution R5.** (a) $-x^2+6x-5=-(x^2-6x)-5=-[(x-3)^2-9]-5=4-(x-3)^2$, so $a=-1,\ b=-3,\ c=4$.
+(b) Vertex at $x=3$ is a **maximum** (since $a=-1<0$), so for $x\geq m$ to be one-one the domain must start at or after the vertex: smallest $m=3$.
+(c) With $m=5$: $f(x)=4-(x-3)^2$, domain $x\geq5$. At $x=5$, $f=4-4=0$; decreasing for $x\geq3$ so for $x\geq5$, range is $f(x)\leq0$. Inverse: $y=4-(x-3)^2 \implies (x-3)^2=4-y \implies x-3=\pm\sqrt{4-y}$; since $x\geq5>3$, take the positive root: $x=3+\sqrt{4-y}$. So $f^{-1}(x)=3+\sqrt{4-x}$, domain $x\leq0$. *(Check: $f^{-1}(0)=3+\sqrt4=5$ ✓, matching $f(5)=0$.)*
+
+**Solution R6.** (a) $x^2-4x+k=(x-2)^2-4+k$, so $a=-2,\ b=-4$ (matching the form $(x+a)^2+b+k$).
+(b) Minimum of the unrestricted quadratic is at $x=2$, value $k-4$: range is $f(x)\geq k-4$.
+(c) Vertex (minimum) at $x=2$; for $x\geq p$ to be one-one (increasing), smallest $p=2$.
+(d) With $p=2$: $f(x)=(x-2)^2+k-4$, domain $x\geq2$, range $f(x)\geq k-4$ (matches part (b), since $p=2$ is exactly the vertex). Inverse: $y=(x-2)^2+k-4 \implies (x-2)^2=y-k+4 \implies x-2=\pm\sqrt{y-k+4}$; since $x\geq2$, take the positive root: $x=2+\sqrt{y-k+4}$. So $f^{-1}(x)=2+\sqrt{x-k+4}$, domain $x\geq k-4$. *(Check: $f^{-1}(k-4)=2+\sqrt0=2$ ✓.)*
+
+**Solution R7.** (a) First piece ($3x-2$ on $[-1,1]$, increasing): range $[-5,1]$. Second piece ($\frac{4}{5-x}$ on $(1,4]$, increasing): range $(1,4]$. Union: range of $f$ is $-5\leq f(x)\leq4$.
+(b) Reflect the given graph of $f$ in the line $y=x$.
+(c) $f^{-1}(x)=\dfrac{x+2}{3}$ for $-5\leq x\leq1$, and $f^{-1}(x)=5-\dfrac4x$ for $1<x\leq4$ — full derivation in Example 10 above.
+
+**Solution R8.** (a) $4x^2-24x+11=4(x^2-6x)+11=4[(x-3)^2-9]+11=4(x-3)^2-25$. Vertex: $(3,-25)$.
+
+</details>
+
+---
+
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q4, and Q8 cold (the composite existence-check, the restricted-quadratic inverse, and the same-axis combined transformation — the three question types most likely to reappear embedded inside later topics) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q4, Q8, and R5/R6 cold (the composite existence-check, the restricted-quadratic inverse, the same-axis combined transformation, and the full "complete the square → smallest $m$ for one-one → inverse in terms of a parameter" real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.
 
 ## Further reading / real past-paper practice
 
@@ -353,4 +447,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations if any step above needs a second angle.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document, including the official 2020 specimen Paper 1.
 
-**Note on access:** as with the Quadratics file, WebFetch (direct page browsing) is blocked in this sandboxed environment, so this file was built from targeted web searches rather than direct PapaCambridge/zNotes browsing. Q4's question type ("$f(x)=x^2-4x+7$ for $x<1$, find $f^{-1}$") and Example 7/Q7's transformation phrasing ("describe fully the two single transformations combined") both correspond to real, recurring 9709 Pure 1 question styles confirmed independently across multiple sources, but I could not pin down and verify an exact paper/session code for them the way I could for the three Quadratics examples — treat them as faithful *style* matches rather than exact reproductions, and cross-check against PapaCambridge directly if you have access from your own device.
+**Note on access:** as with the Quadratics file, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and the original practice set (Q1–Q9) were built from targeted web searches rather than direct PapaCambridge/zNotes browsing — Q4 and Example 7/Q7's phrasing are faithful *style* matches to real recurring 9709 question types, but without a verified exact paper/session code. The **Verified real exam-style questions** section above closes that gap: R5, R6, and R7 carry exact, confirmed Cambridge citations (Paper 11, Nov 2015 / June 2012 / June 2014) that Truong supplied directly, and R1–R4 and R8 are real exam-style questions from the same source even where a citation wasn't visible in what was shared.
