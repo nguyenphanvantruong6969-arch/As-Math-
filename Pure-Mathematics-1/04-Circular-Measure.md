@@ -118,6 +118,8 @@ Real questions dress this up as an irregular figure: two sectors sharing a centr
 2. Find each piece's area (or perimeter contribution) **separately**, using Steps 3–7.
 3. **Add or subtract** the pieces to match what the question asks for — read carefully whether it wants the shape made by *combining* pieces or the region *left over* after removing one from another.
 
+**A recurring real-exam construction worth recognising on sight:** a sector $OAB$ (radius $r$, angle $\theta$ at $O$) combined with a right-angled triangle built on one of its radii. If a perpendicular is dropped from $B$ onto the line through $O$ and $A$ (or a line through $O$ perpendicular to $OA$), meeting it at some point $C$, then $OB=r$ becomes the **hypotenuse** of right-angled triangle $OCB$, and whatever angle sits between $OB$ and that line — call it $\varphi$ — instantly gives both legs: $OC=r\cos\varphi$ and $CB=r\sin\varphi$. No extra construction needed once you spot it — see Verified questions R3–R5 below, where this exact pattern appears three times with three different figures.
+
 ---
 
 ## Workflow diagrams
@@ -306,9 +308,62 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ---
 
+## Verified real exam-style questions
+
+Truong supplied these directly — an end-of-chapter-4 review set, four questions carrying exact Cambridge citations. These are noticeably harder than the practice set above (composite figures with tangent arcs, dropped perpendiculars, and the sector-plus-right-triangle pattern flagged in Step 8) — work through them once the practice set above feels solid.
+
+**R1.** The diagram shows an equilateral triangle $PQR$ with side length $5$ cm. $M$ is the midpoint of $QR$. An arc of a circle, centre $P$, touches $QR$ at $M$ and meets $PQ$ at $X$ and $PR$ at $Y$. Find, in terms of $\pi$ and $\sqrt3$: (a) the total perimeter of the shaded region; (b) the total area of the shaded region.
+
+**R2.** $OAB$ is a sector of a circle with centre $O$ and radius $8$ cm. Angle $BOA$ is $\alpha$ radians. $OAC$ is a semicircle with diameter $OA$. The area of the semicircle $OAC$ is twice the area of the sector $OAB$. Find $\alpha$ in terms of $\pi$.
+
+**R3. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q6, June 2014.*** In triangle $ABC$, $AB$ is perpendicular to $BC$. $AB=4$ cm and angle $CAB$ is $\alpha$ radians. The arc $DE$, centre $A$ and radius $2$ cm, meets $AC$ at $D$ and $AB$ at $E$. Find, in terms of $\alpha$: (a) the area of the shaded region; (b) the perimeter of the shaded region.
+
+**R4. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, November 2011.*** The diagram represents a metal plate $OABC$, consisting of a sector $OAB$ of a circle with centre $O$ and radius $r$, together with a triangle $OCB$ which is right-angled at $C$. Angle $AOB=\theta$ radians and $OC$ is perpendicular to $OA$. (a) Find, in terms of $r$ and $\theta$, an expression for the perimeter of the plate. (b) For the case where $r=10$ and $\theta=\frac15\pi$, find the area of the plate.
+
+**R5. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q6, November 2012.*** The diagram shows a sector $OAB$ of a circle with centre $O$ and radius $r$. Angle $AOB$ is $\theta$ radians. The point $C$ on $OA$ is such that $BC$ is perpendicular to $OA$. The point $D$ is on $BC$ and the circular arc $AD$ has centre $C$. (a) Find $AC$ in terms of $r$ and $\theta$. (b) Find the perimeter of the shaded region $ABD$ when $\theta=\frac13\pi$ and $r=4$, giving your answer as an exact value.
+
+**R6. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, June 2015.*** A piece of wire of length $24$ cm is bent to form the perimeter of a sector of a circle of radius $r$ cm. (a) Show that the area of the sector, $A$ cm², is given by $A=12r-r^2$. (b) Express $A$ in the form $a-(r-b)^2$, where $a$ and $b$ are constants. (c) Given that $r$ can vary, state the greatest value of $A$ and find the corresponding angle of the sector.
+
+**R7.** The diagram shows a circle with centre $A$ and radius $r$. Diameters $CAD$ and $BAE$ are perpendicular to each other. A larger circle has centre $B$ and passes through $C$ and $D$. (a) Show that the radius of the larger circle is $r\sqrt2$. *(Further parts of this question weren't visible in what you sent.)*
+
+<details>
+<summary>Click to reveal full worked solutions</summary>
+
+**Solution R1.** Since $PQR$ is equilateral and $M$ is the midpoint of $QR$, $PM$ is also the altitude from $P$ — and since the arc (centre $P$) is *tangent* to $QR$ at $M$, the radius equals this perpendicular distance: $r=PM=\dfrac{\sqrt3}{2}(5)=\dfrac{5\sqrt3}{2}$. The angle at $P$ between $PQ$ and $PR$ is $60°=\dfrac\pi3$ (equilateral triangle), and this is also the angle of the arc $XY$ (with $M$ its midpoint by symmetry).
+
+*(a)* $XQ=YR=5-r=5-\dfrac{5\sqrt3}2$; $QM=MR=\dfrac52$; arc $XM=$ arc $YM=$ half the total arc $=\dfrac12\cdot r\cdot\dfrac\pi3=\dfrac{5\sqrt3\pi}{12}$. Total perimeter (both corner pieces, meeting only at the single point $M$):
+$$2\left(5-\frac{5\sqrt3}2\right)+2\left(\frac52\right)+2\left(\frac{5\sqrt3\pi}{12}\right)=(10-5\sqrt3)+5+\frac{5\sqrt3\pi}{6}=15-5\sqrt3+\frac{5\sqrt3}{6}\pi$$
+*(b)* Area of equilateral triangle: $\dfrac{\sqrt3}{4}(5)^2=\dfrac{25\sqrt3}{4}$. Area of sector $PXY$: $\dfrac12r^2\theta=\dfrac12\left(\dfrac{75}{4}\right)\dfrac\pi3=\dfrac{25\pi}{8}$. Shaded area $=\dfrac{25\sqrt3}{4}-\dfrac{25\pi}{8}=\dfrac{25}{8}(2\sqrt3-\pi)$.
+
+**Solution R2.** Semicircle $OAC$ has diameter $OA=8$, so radius $4$: area $=\dfrac12\pi(4)^2=8\pi$. Sector area $=\dfrac12(8)^2\alpha=32\alpha$. Given $8\pi=2(32\alpha)=64\alpha \implies \alpha=\dfrac{8\pi}{64}=\dfrac{\pi}{8}$.
+
+**Solution R3.** Right angle at $B$: $\tan\alpha=\dfrac{BC}{AB} \implies BC=4\tan\alpha$; $\cos\alpha=\dfrac{AB}{AC} \implies AC=4\sec\alpha$.
+(a) Triangle area $=\dfrac12(4)(4\tan\alpha)=8\tan\alpha$. Sector $ADE$ area $=\dfrac12(2)^2\alpha=2\alpha$. Shaded area $=8\tan\alpha-2\alpha$.
+(b) Perimeter $=EB+BC+CD+\text{arc }DE = (4-2)+4\tan\alpha+(4\sec\alpha-2)+2\alpha = 4\tan\alpha+4\sec\alpha+2\alpha$.
+
+**Solution R4.** Since $OC\perp OA$, angle $AOC=\dfrac\pi2$, so angle $BOC=\dfrac\pi2-\theta$. In right-angled triangle $OCB$ (right angle at $C$, hypotenuse $OB=r$ — this is exactly the Step 8 pattern): $OC=r\cos\left(\dfrac\pi2-\theta\right)=r\sin\theta$, $CB=r\sin\left(\dfrac\pi2-\theta\right)=r\cos\theta$.
+(a) Perimeter $=OA+\text{arc }AB+BC+CO = r+r\theta+r\cos\theta+r\sin\theta = r(1+\theta+\sin\theta+\cos\theta)$.
+(b) $r=10,\ \theta=\dfrac\pi5$: sector area $=\dfrac12(100)\dfrac\pi5=10\pi$. Triangle area $=\dfrac12(r\sin\theta)(r\cos\theta)=\dfrac12r^2\sin\theta\cos\theta=25\sin\left(\dfrac{2\pi}{5}\right)$ (using $\sin\theta\cos\theta=\frac12\sin2\theta$). Total area $=10\pi+25\sin\left(\dfrac{2\pi}5\right)\approx31.42+23.78\approx55.2$ cm².
+
+**Solution R5.** $BC\perp OA$ at $C$ — another instance of the Step 8 pattern, hypotenuse $OB=r$, angle at $O$ is $\theta$: $OC=r\cos\theta$.
+(a) $AC=OA-OC=r-r\cos\theta=r(1-\cos\theta)$.
+(b) $\theta=\dfrac\pi3,\ r=4$: $AC=4\left(1-\dfrac12\right)=2$ (this is also the radius of arc $AD$, centred $C$). $BC=r\sin\theta=4\cdot\dfrac{\sqrt3}2=2\sqrt3$. Since $BC\perp OA$ and $C$ lies between $O$ and $A$, angle $DCA=\dfrac\pi2$ (angles on a straight line with the given right angle). Perimeter of shaded region $ABD$ $=$ arc $AB$ $+$ $BD$ $+$ arc $DA$:
+$$\text{arc }AB=r\theta=4\cdot\frac\pi3=\frac{4\pi}3, \qquad BD=BC-CD=2\sqrt3-2, \qquad \text{arc }DA=CA\cdot\frac\pi2=2\cdot\frac\pi2=\pi$$
+$$\text{Total}=\frac{4\pi}3+(2\sqrt3-2)+\pi=\frac{7\pi}3+2\sqrt3-2$$
+
+**Solution R6.** (a) The wire forms the sector's perimeter: $2r+r\theta=24 \implies \theta=\dfrac{24-2r}{r}$. Area $=\dfrac12r^2\theta=\dfrac12r^2\cdot\dfrac{24-2r}{r}=\dfrac12r(24-2r)=12r-r^2$ ✓.
+(b) $12r-r^2=-(r^2-12r)=-[(r-6)^2-36]=36-(r-6)^2$: $a=36,\ b=6$.
+(c) Greatest $A$ occurs when $(r-6)^2=0$, i.e. $r=6$, giving $A=36$ cm². Then $\theta=\dfrac{24-2(6)}{6}=\dfrac{12}{6}=2$ radians.
+
+**Solution R7.** $C,D$ and $B,E$ are each endpoints of diameters through $A$, so $AB=AC=AD=r$ (all radii of the small circle), and since the two diameters are perpendicular, angle $BAC=\dfrac\pi2$. By Pythagoras in triangle $ABC$: $BC=\sqrt{AB^2+AC^2}=\sqrt{r^2+r^2}=r\sqrt2$. Since the larger circle is centred at $B$ and passes through $C$, its radius is $BC=r\sqrt2$ ✓. *(The same argument applies to $BD$, confirming the circle also passes through $D$ with the same radius.)*
+
+</details>
+
+---
+
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q5, Q7, and Q9 cold (chord/triangle-area, segment area, the simultaneous-equations sector problem, and recognising a non-algebraic equation — the question types most likely to reappear embedded inside Trigonometry) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q5, Q7, Q9, and R4/R5 cold (chord/triangle-area, segment area, the simultaneous-equations sector problem, recognising a non-algebraic equation, and the sector-plus-right-triangle construction — the question types most likely to reappear embedded inside Trigonometry) before moving on.
 
 ## Further reading / real past-paper practice
 
@@ -318,4 +373,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for segment/composite-shape questions.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous three files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so this file was built from targeted web searches rather than direct PapaCambridge/zNotes browsing. The examiner-report mistakes above (degrees-vs-radians, calculator mode, sector-vs-segment perimeter confusion) are confirmed via multiple independent sources; the worked examples and practice set are original, built in the same style as real 9709 questions, but I don't have exact verified paper/session codes for this topic the way Truong's own screenshots let me confirm for the first three files. If you send a real end-of-chapter set for this topic too, I'll fold it in with full citations the same way.
+**Note on access:** as with the previous three files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and original practice set (Q1–Q9) were built from targeted web searches rather than direct PapaCambridge/zNotes browsing. The examiner-report mistakes above (degrees-vs-radians, calculator mode, sector-vs-segment perimeter confusion) are confirmed via multiple independent sources. The **Verified real exam-style questions** section above closes the citation gap: R3, R4, R5, and R6 carry exact, confirmed Cambridge citations (Paper 11: June 2014 Q6, November 2011 Q5, November 2012 Q6, June 2015 Q5) that Truong supplied directly, and R1, R2, R7 are real exam-style questions from the same source even where no citation line was visible in what was shared.
