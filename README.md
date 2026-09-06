@@ -1,2 +1,47 @@
-# As-Math-
-Math 
+# As-Math- — Cambridge 9709 Study Notes
+
+Personal self-study notes for **Cambridge International AS & A Level Mathematics (9709)** — Pure Mathematics 1 and Mechanics (Paper 4). Written as Markdown theory files first; a future pass will convert these to HTML for visual study.
+
+Every topic file follows the same template: syllabus objectives → why it matters/how it connects to other topics → concept breakdown from the simplest step up → Mermaid workflow diagrams for "how do I solve this problem type" → worked examples → tips & tricks → common examiner-reported mistakes → a graded practice set with answer key → a quick-reference cheat sheet. Practice questions are original, written in the style of real past papers (never copied verbatim, since Cambridge Assessment holds copyright), each tagged with the real paper it's modeled on and a pointer to where to find that paper for authentic extra practice (CAIE School Support Hub, PapaCambridge, Physics & Maths Tutor, Save My Exams).
+
+## Study order
+
+### Pure Mathematics 1 (Paper 1)
+
+| # | Topic | File | Status |
+|---|-------|------|--------|
+| 1.1 | Quadratics | [`Pure-Mathematics-1/01-Quadratics.md`](Pure-Mathematics-1/01-Quadratics.md) | ✅ |
+| 1.2 | Functions | `Pure-Mathematics-1/02-Functions.md` | ⏳ |
+| 1.3 | Coordinate geometry | `Pure-Mathematics-1/03-Coordinate-Geometry.md` | ⏳ |
+| 1.4 | Circular measure | `Pure-Mathematics-1/04-Circular-Measure.md` | ⏳ |
+| 1.5 | Trigonometry | `Pure-Mathematics-1/05-Trigonometry.md` | ⏳ |
+| 1.6 | Series | `Pure-Mathematics-1/06-Series.md` | ⏳ |
+| 1.7 | Differentiation | `Pure-Mathematics-1/07-Differentiation.md` | ⏳ |
+| 1.8 | Integration | `Pure-Mathematics-1/08-Integration.md` | ⏳ |
+
+### Mechanics (Paper 4)
+
+| # | Topic | File | Status |
+|---|-------|------|--------|
+| 4.1 | Kinematics of motion in a straight line | `Mechanics-Paper-4/01-Kinematics.md` | ⏳ |
+| 4.2 | Forces and equilibrium | `Mechanics-Paper-4/02-Forces-and-Equilibrium.md` | ⏳ |
+| 4.3 | Newton's laws of motion | `Mechanics-Paper-4/03-Newtons-Laws-of-Motion.md` | ⏳ |
+| 4.4 | Momentum | `Mechanics-Paper-4/04-Momentum.md` | ⏳ |
+| 4.5 | Energy, work and power | `Mechanics-Paper-4/05-Energy-Work-and-Power.md` | ⏳ |
+
+Files are built one at a time, in this order, with a review checkpoint after each.
+
+## How to use this repo
+
+- Each file is fully self-contained — read it top to bottom for that topic, or jump straight to the **quick-reference** box or the **practice set** if you just need to drill.
+- Mermaid diagrams (` ```mermaid ` blocks) render natively on GitHub and in most Markdown viewers; they'll convert directly to interactive diagrams once this is built into HTML.
+- Math is written in LaTeX (`$...$` inline, `$$...$$` for display), which GitHub renders natively and which will feed straight into KaTeX/MathJax for the HTML version.
+- Answer keys are placed in a clearly separated section after each practice set — cover it if you want to attempt questions cold first.
+
+## Primary sources
+
+- [zNotes](https://znotes.org/) — concise CAIE-specific summary notes.
+- [PapaCambridge](https://pastpapers.papacambridge.com/papers/caie/as-and-a-level-mathematics-9709) — real past papers, mark schemes, and examiner reports.
+- [Physics & Maths Tutor](https://www.physicsandmathstutor.com/a-level-maths-papers/cie-paper-1/) — topic-sorted past paper questions.
+- [Save My Exams](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — revision notes cross-checked against zNotes.
+- [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.

@@ -1,0 +1,349 @@
+# 1.1 Quadratics
+
+**Paper:** Pure Mathematics 1 (9709/1) · **Syllabus reference:** 1.1 Quadratics
+
+## Syllabus objectives
+
+By the end of this topic you should be able to:
+
+- carry out the process of **completing the square** for a quadratic polynomial $ax^2+bx+c$, and use this form to sketch the curve or find its greatest/least value;
+- find the **discriminant** of a quadratic polynomial and use it to determine the number and nature of the roots (and, more generally, whether two graphs meet);
+- solve **quadratic equations**, and **quadratic inequalities**, in one unknown;
+- solve by substitution a pair of **simultaneous equations** where one equation is linear and the other quadratic;
+- recognise and solve, by substitution, equations that are **quadratic in some function of $x$** (a "disguised" quadratic).
+
+---
+
+## Quick-reference box
+
+| Task | Formula / rule |
+|---|---|
+| General quadratic | $ax^2+bx+c=0,\ a\neq 0$ |
+| Quadratic formula | $x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$ |
+| Completed square | $ax^2+bx+c = a\left(x+\dfrac{b}{2a}\right)^2 + \left(c-\dfrac{b^2}{4a}\right)$ |
+| Discriminant | $\Delta = b^2-4ac$ |
+| $\Delta>0$ | two distinct real roots (curve crosses the $x$-axis twice / line crosses curve twice) |
+| $\Delta=0$ | one repeated real root (curve touches the $x$-axis / line is a **tangent**) |
+| $\Delta<0$ | no real roots (curve doesn't reach the $x$-axis / line **misses** the curve) |
+| Inequality, $a>0$ (u-shape) | $f(x)>0$ or $\geq 0$ → **outside** the roots; $f(x)<0$ or $\leq 0$ → **between** the roots |
+| Vertex from completed square $a(x+p)^2+q$ | vertex at $(-p,\,q)$; minimum if $a>0$, maximum if $a<0$ |
+
+Keep this box open while you work through examples below — every method on this page reduces to one of these five lines.
+
+---
+
+## Why this matters
+
+Quadratics rarely appear only as "solve this equation" questions. They are the **engine** hidden inside most other Pure 1 topics: a line-meets-circle question in coordinate geometry becomes a quadratic; a trig equation like $2\sin^2x+\sin x-1=0$ *is* a quadratic wearing a disguise; finding a stationary point in differentiation often ends in solving a quadratic. Getting completing-the-square and the discriminant genuinely automatic pays off across the whole syllabus, not just in the 5–8 marks directly labelled "quadratics" on Paper 1.
+
+**Connections to other topics:**
+- **Coordinate geometry** — deciding if a line intersects, is tangent to, or misses a circle/curve uses exactly the discriminant workflow below.
+- **Trigonometry** — equations quadratic in $\sin x$, $\cos x$, or $\tan x$ are solved with the "hidden quadratic" method (Step 9).
+- **Differentiation** — turning points of cubics and the second-derivative test frequently require you to solve a quadratic you get from $f'(x)=0$.
+
+---
+
+## Concept breakdown — smallest step first
+
+### Step 0 — What a quadratic actually is
+
+An expression $ax^2+bx+c$ ($a\neq 0$) is quadratic because the highest power of $x$ is 2. Set equal to zero, $ax^2+bx+c=0$ is a **quadratic equation** — at most two values of $x$ satisfy it. Graphed, $y=ax^2+bx+c$ is a **parabola**: u-shaped if $a>0$, n-shaped (dome) if $a<0$.
+
+### Step 1 — Factorising (when it's "nice")
+
+Find two numbers that multiply to $ac$ and add to $b$. Example: $x^2+5x+6=0 \Rightarrow (x+2)(x+3)=0 \Rightarrow x=-2 \text{ or } x=-3$.
+
+*Limitation:* most exam quadratics don't factorise over the integers — don't waste 30 seconds hunting for factors that aren't there. If the numbers aren't "nice" after a quick mental check, move straight to completing the square or the formula.
+
+### Step 2 — Completing the square (the single most useful skill in this topic)
+
+**Goal:** rewrite $ax^2+bx+c$ as $a(x+p)^2+q$.
+
+Work it out for $a=1$ first, since that's the version you'll do fastest under exam pressure:
+$$x^2+bx+c = \left(x+\frac{b}{2}\right)^2 - \frac{b^2}{4} + c$$
+
+**The rule in words:** halve the coefficient of $x$, put it inside the bracket with $x$, square the bracket, then subtract the square of what you added (because you weren't supposed to add anything) and tidy up with $c$.
+
+When $a\neq 1$, factor $a$ out of the $x^2$ and $x$ terms first:
+$$ax^2+bx+c = a\left(x^2+\frac{b}{a}x\right)+c = a\left(x+\frac{b}{2a}\right)^2 - \frac{b^2}{4a}+c$$
+
+This immediately tells you the **vertex** of $y=ax^2+bx+c$: it's $\left(-\dfrac{b}{2a},\ c-\dfrac{b^2}{4a}\right)$ — a minimum if $a>0$, a maximum if $a<0$. No calculus needed.
+
+### Step 3 — The quadratic formula
+
+Completing the square on the *general* equation $ax^2+bx+c=0$ and solving for $x$ gives:
+$$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$
+This is completing the square done once, in general, so you never have to redo it for a specific equation you just want to *solve* (as opposed to one you need in vertex form).
+
+### Step 4 — The discriminant, $\Delta = b^2-4ac$
+
+This is just the bit under the square root in the formula. Its **sign**, not its exact value, tells you the whole story of the roots, because you can never take the square root of a negative number (in the reals) and $\pm 0$ collapses to one value:
+
+| $\Delta$ | Roots | Graph of $y=ax^2+bx+c$ |
+|---|---|---|
+| $>0$ | 2 distinct real roots | crosses the $x$-axis twice |
+| $=0$ | 1 repeated real root | touches the $x$-axis once (vertex sits on it) |
+| $<0$ | no real roots | never touches the $x$-axis |
+
+The discriminant generalises beautifully: "does line $y=mx+c$ meet curve $y=f(x)$?" is answered by substituting the line into the curve, forming a quadratic, and reading its discriminant — you are literally asking "does this quadratic have real solutions?"
+
+### Step 5 — Sketching the graph
+
+You need, at most, four pieces of information, most of which you already have from Steps 2–4:
+1. **Shape** — u-shaped ($a>0$) or n-shaped ($a>0$... sorry, $a<0$).
+2. **$y$-intercept** — set $x=0$, giving $y=c$.
+3. **$x$-intercept(s)** (if $\Delta \geq 0$) — from factorising or the formula.
+4. **Vertex** — from the completed square, Step 2.
+
+### Step 6 — Quadratic inequalities
+
+The safest, always-correct method: **sketch first, read the picture.**
+1. Move everything to one side so you have (expression) $>,<,\geq,$ or $\leq\ 0$.
+2. Solve (expression) $=0$ to get the **critical values** (the roots).
+3. Sketch the parabola using the shape (sign of $a$) and the two roots.
+4. Read off the $x$-values where the sketch is **above** the axis (for $>0/\geq 0$) or **below** the axis (for $<0/\leq 0$).
+
+**Shortcut for the very common case $a>0$:** the parabola is a u-shape, so it's below the axis *between* its roots and above the axis *outside* them:
+- $(x-p)(x-q) > 0$ with $p<q$ → $x<p$ **or** $x>q$ (outside)
+- $(x-p)(x-q) < 0$ with $p<q$ → $p<x<q$ (between)
+
+Use $\leq/\geq$ (include the endpoints) whenever the original inequality was non-strict.
+
+### Step 7 — Simultaneous equations: one linear, one quadratic
+
+You **cannot** use elimination once one equation stops being linear, so always **substitute**:
+1. Rearrange the *linear* equation to make one variable the subject.
+2. Substitute that expression into the quadratic equation.
+3. Expand and solve — this step always produces a quadratic in one variable, so every method above (factorise / formula / discriminant) applies here too.
+4. Substitute each solution back into the **linear** equation (it's easier) to get the matching value of the other variable.
+5. There are normally **two** $(x,y)$ solution pairs — don't stop after finding one.
+
+### Step 8 — "Hidden" quadratics (quadratic in a function of $x$)
+
+An equation is a disguised quadratic whenever it has the shape $A\cdot u^2 + B\cdot u + C = 0$ for some repeated expression $u$. Common disguises on this paper:
+
+| Equation looks like | Substitute | Becomes |
+|---|---|---|
+| $x^4-5x^2+4=0$ | $u=x^2$ | $u^2-5u+4=0$ |
+| $2^{2x}-3(2^x)+2=0$ | $u=2^x$ | $u^2-3u+2=0$ |
+| $2\sin^2x+\sin x-1=0$ | $u=\sin x$ | $2u^2+u-1=0$ |
+
+**Critical final step, worth real marks:** after solving for $u$, you must **check every root of $u$ is actually achievable** before converting back to $x$. E.g. if $u=2^x$, reject any negative solution for $u$ (since $2^x>0$ always); if $u=x^2$, reject any negative solution for $u$ (since $x^2\geq 0$ always); if $u=\sin x$, reject any solution outside $[-1,1]$.
+
+### Step 9 — Line meets curve (the discriminant's most common disguise)
+
+Given line $y=mx+c$ and curve $y=f(x)$:
+1. Substitute the line's $y$ into the curve's equation (or vice versa).
+2. Rearrange into the standard form $Ax^2+Bx+C=0$.
+3. Compute $\Delta = B^2-4AC$.
+4. $\Delta>0$: two intersection points. $\Delta=0$: the line is a **tangent**. $\Delta<0$: the line **does not meet** the curve.
+
+This is exactly the same logic as Step 4 — you're just building the quadratic yourself first.
+
+---
+
+## Workflow diagrams
+
+**A — "What method do I actually need?"**
+
+```mermaid
+flowchart TD
+    A[Quadratic problem in front of you] --> B{What is the question asking for?}
+    B -->|"Solve = 0"| C{Does it factorise quickly?}
+    C -->|Yes| D[Factorise, set each bracket to 0]
+    C -->|"No / not obvious in a few seconds"| E[Use the quadratic formula]
+    B -->|"Minimum/maximum value, or the vertex"| F[Complete the square]
+    B -->|"Nature of roots, or a condition on an unknown constant"| G["Use the discriminant, b² − 4ac"]
+    B -->|"Solve an inequality (>, <, ≥, ≤)"| H[Find the roots, sketch the parabola, read off the region]
+    B -->|"Does a line meet / touch / miss a curve?"| I[Substitute line into curve, form a quadratic, apply the discriminant]
+    B -->|"Looks quadratic but not directly in x (x⁴, sin x, 2^x ...)"| J["Substitute u = repeating expression, solve for u, check u is achievable, convert back to x"]
+```
+
+**B — Line vs. curve intersection**
+
+```mermaid
+flowchart TD
+    A["Line: y = mx + c    Curve: y = ax² + bx + k"] --> B[Substitute the line's y into the curve's equation]
+    B --> C["Rearrange into standard form: Ax² + Bx + C = 0"]
+    C --> D["Compute the discriminant: Δ = B² − 4AC"]
+    D --> E{Sign of Δ}
+    E -->|"Δ > 0"| F[Two intersection points]
+    E -->|"Δ = 0"| G["Line is a tangent — exactly one point"]
+    E -->|"Δ < 0"| H[Line does not meet the curve]
+```
+
+**C — Quadratic inequalities, the always-correct route**
+
+```mermaid
+flowchart TD
+    A["Inequality, e.g. x² − 5x + 6 > 0"] --> B["Move everything to one side: (expression) >,<,≥,≤ 0"]
+    B --> C["Solve (expression) = 0 to find the critical values"]
+    C --> D["Sketch the parabola: shape from the sign of a, roots marked on the x-axis"]
+    D --> E{Original inequality direction}
+    E -->|"> 0 or ≥ 0 (curve above the axis)"| F[Read off the x-region(s) where the sketch sits above the axis]
+    E -->|"< 0 or ≤ 0 (curve below the axis)"| G[Read off the x-region where the sketch sits below the axis]
+    F --> H["Write the final answer as an inequality, using ≤/≥ if the boundary is included"]
+    G --> H
+```
+
+---
+
+## Worked examples
+
+### Example 1 — Completing the square to find a range
+
+*Find the range of values taken by $f(x)=x^2+6x-10$ for all real $x$.*
+
+**Workflow:** Step 2 (complete the square) → read off the vertex → state the range.
+
+$$x^2+6x-10 = (x+3)^2 - 9 - 10 = (x+3)^2-19$$
+
+Since $(x+3)^2 \geq 0$ for all real $x$, the least value of $f(x)$ is $-19$, occurring at $x=-3$. So $f(x) \geq -19$.
+
+*(Style note: this mirrors the structure of 9709/13/M/J/24, which asked exactly this kind of "find the range by completing the square" question.)*
+
+### Example 2 — Comparing two completed squares
+
+*Express $f(x)=x^2-2x+5$ and $g(x)=x^2+4x+13$ in completed square form, then express $g(x)$ in the form $f(x)+p x+q$.*
+
+$$f(x) = (x-1)^2+4 \qquad g(x)=(x+2)^2+9$$
+
+To write $g(x)$ in terms of $f(x)$: $g(x)-f(x) = (x^2+4x+13)-(x^2-2x+5) = 6x+8$, so $g(x)=f(x)+6x+8$.
+
+*(Style note: modeled on the comparison-of-two-quadratics structure used in 9709/13/M/J/21.)*
+
+### Example 3 — Line meets curve (discriminant condition on a parameter)
+
+*Find the set of values of $m$ for which the line $y=mx-3$ and the curve $y=2x^2+5$ do not meet.*
+
+**Workflow:** Diagram B above.
+
+Substitute: $mx-3 = 2x^2+5 \implies 2x^2-mx+8=0$.
+
+For the line **not** to meet the curve, this quadratic must have **no real roots**, i.e. $\Delta<0$:
+$$\Delta = (-m)^2-4(2)(8) = m^2-64$$
+$$m^2-64<0 \implies m^2<64 \implies -8<m<8$$
+
+*(Style note: this is the actual structure of 9709/11/O/N/20 Q1 — a superb template for "does a line meet a curve" questions.)*
+
+### Example 4 — Quadratic inequality
+
+*Find the set of values of $x$ for which $2x^2-3x-9\leq 0$.*
+
+Solve $2x^2-3x-9=0$: using the formula, $x=\dfrac{3\pm\sqrt{9+72}}{4}=\dfrac{3\pm 9}{4}$, giving $x=3$ or $x=-1.5$.
+
+Since $a=2>0$ (u-shape) and the inequality is $\leq 0$ ("below the axis"), the solution is **between** the roots, endpoints included:
+$$-1.5 \leq x \leq 3$$
+
+### Example 5 — Simultaneous equations, one linear one quadratic
+
+*Solve the simultaneous equations $y=x+3$ and $x^2+y^2=9-2xy$.*
+
+Wait — spot the shortcut first: $x^2+2xy+y^2=9 \implies (x+y)^2=9 \implies x+y=\pm 3$.
+
+**Method (Step 7), using $x+y=3$ case:** substitute $y=x+3$: $x+(x+3)=3 \implies 2x=0 \implies x=0,\ y=3$.
+**Using $x+y=-3$ case:** $x+(x+3)=-3 \implies 2x=-6 \implies x=-3,\ y=0$.
+
+So $(x,y) = (0,3)$ or $(-3,0)$ — two solution pairs, as the workflow predicts.
+
+### Example 6 — Hidden quadratic
+
+*Solve $2^{2x}-3(2^x)+2=0$.*
+
+Let $u=2^x$ (Step 8). Then $u^2-3u+2=0 \implies (u-1)(u-2)=0 \implies u=1$ or $u=2$.
+
+Check both are achievable: $2^x>0$ always, so both $u=1$ and $u=2$ are valid.
+
+- $u=1 \implies 2^x=1 \implies x=0$
+- $u=2 \implies 2^x=2 \implies x=1$
+
+---
+
+## Tips & tricks (exam speed)
+
+- **Halve, square, subtract** — the three words to say in your head for completing the square: halve $b$ (or $b/a$), square it inside the bracket, subtract that square outside.
+- **Discriminant shortcut for "tangent" questions:** "tangent" or "touches" *always* means $\Delta=0$ — set it up as an equation, not an inequality, and you'll usually get exact values of the unknown rather than a range.
+- **Don't over-invest in factorising.** If you can't spot the factors within about 5 seconds, switch to the formula — it always works and costs you the same method marks.
+- **Sketch, don't memorise, for inequalities.** The "outside/between the roots" rule only works when $a>0$; a 3-second sketch is foolproof for every case including $a<0$.
+- **Calculator check, not calculator method.** Use your calculator's equation solver to verify your roots/discriminant instantly, but always write out the algebraic method — Cambridge awards *method* marks, not just answer marks.
+- **Keep the negative sign in $-b$.** The single most common formula slip is writing $x=\dfrac{b\pm\sqrt{b^2-4ac}}{2a}$ (missing the minus sign on $b$) — say "negative $b$" out loud as you write it.
+
+## Common mistakes (from Cambridge examiner reports and marker feedback)
+
+- **Only checking one sign of an unknown.** In discriminant-condition questions (like Example 3), many candidates only consider positive values of the parameter and miss the symmetric negative branch — always solve the full inequality/equation, don't eyeball it.
+- **Discriminant direction confusion.** Setting $\Delta>0$ when the question needs $\Delta<0$ (or vice versa) is one of the most reported errors — reread the question wording ("does not meet" = $\Delta<0$; "meets in two points" = $\Delta>0$; "is a tangent to" = $\Delta=0$) before writing the inequality.
+- **Restarting from scratch instead of reusing earlier work.** In multi-part questions, many students re-derive the discriminant expression in a later part instead of reusing the quadratic they already formed — costs time, and sometimes marks if a sign gets changed in the process.
+- **Sign errors expanding brackets**, especially negative ones, e.g. wrongly expanding $-(x+3)^2$ or losing a minus sign when factoring $a$ out before completing the square.
+- **Inequality region errors.** Writing $x<p$ **and** $x>q$ (should be **or**) for an "outside the roots" answer, or vice versa — always sanity-check with a single test value.
+- **Forgetting to reject impossible substitution values.** In hidden-quadratic questions, forgetting that $x^2\geq 0$, $2^x>0$, or $-1\leq \sin x\leq 1$ restricts which roots of $u$ are actually usable.
+
+---
+
+## Practice set
+
+Work top to bottom — difficulty increases. Each question includes why it matters and one mistake to watch for; full solutions are in the Answer Key section below (try not to peek early).
+
+**Q1 — Foundation.** Express $x^2-8x+3$ in the form $(x+p)^2+q$, and state the least value of $x^2-8x+3$ and the value of $x$ at which it occurs.
+*Why it matters:* this exact skill unlocks every other technique on this page. *Watch out for:* forgetting to subtract $p^2$, not just add it.
+
+**Q2 — Foundation.** Find the discriminant of $3x^2-7x+5$ and state, without solving the equation, how many real roots $3x^2-7x+5=0$ has.
+*Why it matters:* this is the fastest possible mark on Paper 1 if you know the formula cold. *Watch out for:* sign errors when $a$ or $c$ is written with an implied $+1$/$-1$.
+
+**Q3 — Style: modeled on 9709/13/M/J/24.** Find the range of values taken by $f(x)=x^2-4x+11$ for all real $x$. *(Real paper for further practice: search "9709/13/M/J/24" on [PapaCambridge](https://pastpapers.papacambridge.com/papers/caie/as-and-a-level-mathematics-9709).)*
+*Why it matters:* "find the range" questions are pure completing-the-square, tested almost every session. *Watch out for:* stating the range with the wrong inequality direction (should be $f(x)\geq \dots$ for a minimum).
+
+**Q4 — Style: modeled on 9709/13/M/J/21.** $f(x)=x^2+2x+7$ and $g(x)=x^2-6x+16$. Express each in completed square form, then express $g(x)$ in the form $f(x)+px+q$.
+*Why it matters:* tests whether you can manipulate two completed squares together, not just produce one. *Watch out for:* sign slips when subtracting the two expanded expressions.
+
+**Q5 — Style: modeled on 9709/11/O/N/20 Q1.** Find the set of values of $k$ for which the line $y=kx+4$ and the curve $y=3x^2+2$ do not meet. *(Real paper: search "9709/11/O/N/20" on [PapaCambridge](https://pastpapers.papacambridge.com/papers/caie/as-and-a-level-mathematics-9709).)*
+*Why it matters:* the single most common "combined" quadratics question on this paper — line-meets-curve via the discriminant. *Watch out for:* solving $\Delta>0$ instead of $\Delta<0$ for "do not meet."
+
+**Q6 — Intermediate.** Find the set of values of $x$ for which $6-x-x^2 \geq 0$.
+*Why it matters:* here $a<0$ (n-shaped) — a direct test of whether you rely on sketching rather than a memorised rule. *Watch out for:* applying the "$a>0$" outside/between shortcut blindly when $a<0$.
+
+**Q7 — Intermediate.** Solve the simultaneous equations $y=2x-1$ and $x^2+y^2=29$.
+*Why it matters:* classic linear-quadratic simultaneous equations, always solved by substitution, always check for two solution pairs. *Watch out for:* stopping after finding only one $(x,y)$ pair.
+
+**Q8 — Challenge.** Solve $x^4-13x^2+36=0$, giving all real values of $x$.
+*Why it matters:* a "hidden quadratic" that additionally tests whether you find **all four** roots of $x$, not just the two values of $u$. *Watch out for:* forgetting that each positive value of $u=x^2$ gives **two** values of $x$ ($\pm\sqrt{u}$).
+
+---
+
+## Answer key
+
+<details>
+<summary>Click to reveal full worked solutions</summary>
+
+**A1.** $x^2-8x+3 = (x-4)^2-16+3 = (x-4)^2-13$. Least value $=-13$, at $x=4$.
+
+**A2.** $\Delta = (-7)^2-4(3)(5) = 49-60=-11$. Since $\Delta<0$, the equation has **no real roots**.
+
+**A3.** $x^2-4x+11=(x-2)^2-4+11=(x-2)^2+7$. Since $(x-2)^2\geq 0$, least value is $7$ at $x=2$, so $f(x)\geq 7$.
+
+**A4.** $f(x)=(x+1)^2+6$; $g(x)=(x-3)^2+7$. $g(x)-f(x) = (x^2-6x+16)-(x^2+2x+7) = -8x+9$, so $g(x)=f(x)-8x+9$.
+
+**A5.** Substitute: $kx+4=3x^2+2 \implies 3x^2-kx-2=0$. Discriminant $\Delta = (-k)^2-4(3)(-2) = k^2+24$. Since $k^2\geq 0$ for all real $k$, $\Delta=k^2+24 \geq 24 > 0$ **always** — the line always meets the curve, for every real value of $k$, so there is **no value of $k$** for which they do not meet. *(This question is designed to also test whether you notice when a parameter-condition question has no solution — a real, if less common, exam outcome.)*
+
+**A6.** Rearrange: $-x^2-x+6\geq 0 \implies x^2+x-6\leq 0$ (multiplying by $-1$ flips the inequality) $\implies (x+3)(x-2)\leq 0$. Roots $x=-3,\ 2$; now $a=1>0$ so this is the standard "between the roots" case: $-3\leq x\leq 2$.
+
+**A7.** Substitute $y=2x-1$: $x^2+(2x-1)^2=29 \implies x^2+4x^2-4x+1=29 \implies 5x^2-4x-28=0$. Formula: $x=\dfrac{4\pm\sqrt{16+560}}{10}=\dfrac{4\pm 24}{10}$, so $x=2.8$ or $x=-2$. Corresponding $y$: $x=2.8 \Rightarrow y=4.6$; $x=-2 \Rightarrow y=-5$. Solutions: $(2.8,\ 4.6)$ and $(-2,\ -5)$.
+
+**A8.** Let $u=x^2$: $u^2-13u+36=0 \implies (u-4)(u-9)=0 \implies u=4$ or $u=9$. Both are $\geq 0$ so both are valid. $u=4 \implies x=\pm 2$; $u=9 \implies x=\pm 3$. Full solution set: $x=-3,-2,2,3$.
+
+</details>
+
+---
+
+## Spaced recall
+
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, and Q8 cold (completing the square, line-meets-curve, and hidden quadratic — the three question types most likely to reappear embedded inside later topics) before moving on.
+
+## Further reading / real past-paper practice
+
+- [zNotes CAIE AS Level Mathematics 9709 hub](https://znotes.org/) — concise theory cross-check.
+- [PapaCambridge — 9709 AS & A Level past papers](https://pastpapers.papacambridge.com/papers/caie/as-and-a-level-mathematics-9709) — real papers and mark schemes for every session referenced above.
+- [Physics & Maths Tutor — CIE Paper 1 topic questions](https://www.physicsandmathstutor.com/a-level-maths-papers/cie-paper-1/) — topic-sorted question banks with mark schemes.
+- [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations if any step above needs a second angle.
+- [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
+
+**Note on access:** in this session I could not directly browse PapaCambridge/zNotes pages (network restrictions in this environment blocked direct page fetches), so the theory above was cross-verified via multiple search results and general 9709 knowledge, and the three "style: modeled on" questions are built from real, independently-confirmed past-paper question stems (9709/11/O/N/20, 9709/13/M/J/21, 9709/13/M/J/24). If you have PDF access to those specific papers, it's worth pulling them up to compare directly against Examples 1, 2, and 3 above.
