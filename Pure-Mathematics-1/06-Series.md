@@ -80,6 +80,8 @@ The $(r+1)$th term is $\dbinom nra^{n-r}b^r$ — notice the powers of $a$ **coun
 
 **To find one specific term** (e.g. "the term in $x^3$"), don't expand everything — substitute the required value of $r$ directly into $\dbinom nra^{n-r}b^r$.
 
+**Finding a coefficient in a *product* of two expansions:** if asked for the coefficient of $x^k$ in $(1+ax)^m(1+bx)^n$ (or similar), expand each factor only as far as $x^k$, then multiply the two partial expansions and collect every pair of terms whose powers of $x$ **add up to** $k$ — the higher-degree terms from each factor never contribute to $x^k$ or below, so there's no need to find them. See Example 10.
+
 ### Step 4 — Arithmetic progressions (AP): constant *difference*
 
 A sequence where each term is the previous term **plus a constant** $d$ (the common difference): $a,\ a+d,\ a+2d,\ a+3d,\dots$
@@ -202,6 +204,16 @@ Rejecting the trivial $d=0$ (which would make all AP terms equal $5$, technicall
 
 *(Check: terms become $5,\ \frac{20}3,\ \frac{80}9$ — ratio $\frac{20/3}{5}=\frac43$, and $\frac{80/9}{20/3}=\frac{80}9\times\frac3{20}=\frac{240}{180}=\frac43$ ✓ — confirmed a genuine GP.)*
 
+### Example 10 — Coefficient in a product of two expansions
+
+*Find the coefficient of $x^2$ in the expansion of $(1+2x)^5(3-x)^5$.*
+
+Expand each factor only as far as $x^2$ (Step 1/2):
+$$(1+2x)^5=1+10x+40x^2+\cdots \qquad\qquad (3-x)^5=243-405x+270x^2+\cdots$$
+
+The coefficient of $x^2$ in the product comes from every pairing of powers that adds to $2$: $(x^0\times x^2)+(x^1\times x^1)+(x^2\times x^0)$:
+$$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
+
 ---
 
 ## Tips & tricks (exam speed)
@@ -284,9 +296,79 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ---
 
+## Verified real exam-style questions
+
+Truong supplied these directly — an end-of-chapter-6 review set, two questions carrying exact Cambridge citations. R10(b) and R19 are the standout additions here.
+
+**R4.** Find the term independent of $x$ in the expansion of $\left(3x-\dfrac2{5x}\right)^6$.
+
+**R5.** In the expansion of $(2+ax)^7$, where $a$ is a constant, the coefficient of $x$ is $-2240$. Find the coefficient of $x^2$.
+
+**R6.** Find the coefficient of $x^5$ in the expansion of $\left(x^3+\dfrac2{x^2}\right)^5$.
+
+**R10.** (a) Find the first three terms, in ascending powers of $x$, in the expansion of: (i) $(1+2x)^5$; (ii) $(3-x)^5$. (b) Find the coefficient of $x^2$ in the expansion of $[(1+2x)(3-x)]^5$.
+
+**R11.** The first term of an arithmetic progression is $1.75$ and the second term is $1.5$. The sum of the first $n$ terms is $-n$. Find the value of $n$.
+
+**R12.** The second term of a geometric progression is $-1458$ and the fifth term is $432$. Find the common ratio. *(A further part of this question wasn't visible in what you sent.)*
+
+**R13.** An arithmetic progression has first term $a$ and common difference $d$. The sum of the first $100$ terms is $25$ times the sum of the first $20$ terms. (a) Find $d$ in terms of $a$. (b) Write down an expression, in terms of $a$, for the $50$th term.
+
+**R14.** The tenth term of an arithmetic progression is $17$ and the sum of the first five terms is $190$. (a) Find the first term of the progression and the common difference. (b) Given that the $n$th term of the progression is $-19$, find the value of $n$.
+
+**R15.** (a) The fifth term of an arithmetic progression is $18$ and the sum of the first eight terms is $186$. Find the first term and the common difference. (b) The first term of a geometric progression is $32$ and the fourth term is $\dfrac12$. Find the sum to infinity of the progression.
+
+**R16.** (a) The seventh term of an arithmetic progression is $19$ and the sum of the first twelve terms is $224$. Find the fourth term. (b) A geometric progression has first term $3$ and common ratio $r$. A second geometric progression has first term $2$ and common ratio $\dfrac15r$. The two progressions have the same sum to infinity, $S$. Find the value of $r$ and the value of $S$.
+
+**R19. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, June 2012.*** (a) The first two terms of an arithmetic progression are $1$ and $\cos^2x$ respectively. Show that the sum of the first ten terms can be expressed in the form $a-b\sin^2x$, where $a$ and $b$ are constants to be found. (b) The first two terms of a geometric progression are $1$ and $\dfrac13\tan^2\theta$ respectively, where $0<\theta<\dfrac12\pi$. (i) Find the set of values of $\theta$ for which the progression is convergent. (ii) Find the exact value of the sum to infinity when $\theta=\dfrac16\pi$.
+
+**R20. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q8, November 2015.*** The first term of a progression is $4x$ and the second term is $x^2$. (a) For the case where the progression is arithmetic with a common difference of $12$, find the possible values of $x$ and the corresponding values of the third term. (b) For the case where the progression is geometric with a sum to infinity of $8$, find the third term.
+
+*(Questions 1–3, 7–9, 17–18 in what you sent weren't captured in the screenshots — happy to add them if you send them.)*
+
+<details>
+<summary>Click to reveal full worked solutions</summary>
+
+**Solution R4.** General term: $\dbinom6r(3x)^{6-r}\left(-\dfrac{2}{5x}\right)^r=\dbinom6r3^{6-r}\left(-\dfrac25\right)^rx^{6-2r}$. Independent of $x$ needs $6-2r=0\implies r=3$: $\dbinom63(3)^3\left(-\dfrac25\right)^3=20\times27\times\left(-\dfrac8{125}\right)=-\dfrac{4320}{125}=-\dfrac{864}{25}$.
+
+**Solution R5.** Term in $x$ ($r=1$): $\dbinom71(2)^6(ax)=7\times64\times a\,x=448a\,x$. So $448a=-2240\implies a=-5$. Term in $x^2$ ($r=2$): $\dbinom72(2)^5a^2x^2=21\times32\times25\,x^2=16800x^2$. Coefficient $=16800$.
+
+**Solution R6.** General term: $\dbinom5r(x^3)^{5-r}\left(\dfrac2{x^2}\right)^r=\dbinom5r2^rx^{15-3r-2r}=\dbinom5r2^rx^{15-5r}$. Need $15-5r=5\implies r=2$: $\dbinom52(2)^2=10\times4=40$.
+
+**Solution R10.** (a)(i) $(1+2x)^5=1+\dbinom51(2x)+\dbinom52(2x)^2+\cdots=1+10x+40x^2+\cdots$
+(ii) $(3-x)^5=3^5+\dbinom51(3)^4(-x)+\dbinom52(3)^3(-x)^2+\cdots=243-405x+270x^2+\cdots$
+(b) As in Example 10: coefficient of $x^2$ $=(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$.
+
+**Solution R11.** $d=1.5-1.75=-0.25$. $S_n=\dfrac n2[2(1.75)+(n-1)(-0.25)]=-n$. Dividing by $n$ (nonzero): $\dfrac12[3.5-0.25(n-1)]=-1\implies3.5-0.25(n-1)=-2\implies0.25(n-1)=5.5\implies n-1=22\implies n=23$. *(Check: $S_{23}=\frac{23}2[3.5+22(-0.25)]=\frac{23}2(-2)=-23=-n$ ✓.)*
+
+**Solution R12.** $\dfrac{ar^4}{ar}=r^3=\dfrac{432}{-1458}=-\dfrac8{27}\implies r=-\dfrac23$.
+
+**Solution R13.** (a) $S_{100}=50(2a+99d)$; $S_{20}=10(2a+19d)$. $50(2a+99d)=25\times10(2a+19d)=250(2a+19d)\implies2(2a+99d)=10(2a+19d)$ (dividing by $25$) $\implies4a+198d=20a+190d\implies8d=16a\implies d=2a$.
+(b) $50\text{th term}=a+49d=a+49(2a)=99a$.
+
+**Solution R14.** (a) $a+9d=17$; $S_5=\dfrac52(2a+4d)=5(a+2d)=190\implies a+2d=38$. Subtracting: $7d=-21\implies d=-3$; $a=38-2(-3)=44$.
+(b) $44+(n-1)(-3)=-19\implies-3(n-1)=-63\implies n-1=21\implies n=22$.
+
+**Solution R15.** (a) $a+4d=18$; $S_8=4(2a+7d)=186\implies2a+7d=46.5$. Substituting $a=18-4d$: $36-8d+7d=46.5\implies-d=10.5\implies d=-10.5$; $a=18-4(-10.5)=60$.
+(b) $ar^3=32r^3=\dfrac12\implies r^3=\dfrac1{64}\implies r=\dfrac14$. $S_\infty=\dfrac{32}{1-\frac14}=\dfrac{32}{3/4}=\dfrac{128}3$.
+
+**Solution R16.** (a) $a+6d=19$; $S_{12}=6(2a+11d)=224\implies2a+11d=\dfrac{112}3$. Substituting $a=19-6d$: $38-12d+11d=\dfrac{112}3\implies38-d=\dfrac{112}3\implies d=38-\dfrac{112}3=\dfrac23$; $a=19-6\left(\dfrac23\right)=15$. $4\text{th term}=a+3d=15+2=17$.
+(b) $\dfrac{3}{1-r}=\dfrac{2}{1-\frac r5}$. Cross-multiplying: $3\left(1-\dfrac r5\right)=2(1-r)\implies15-3r=10-10r$ (multiplying by $5$) $\implies7r=-5\implies r=-\dfrac57$. $S=\dfrac3{1-(-5/7)}=\dfrac3{12/7}=\dfrac74$. *(Check with the second progression: $\dfrac2{1-(-1/7)}=\dfrac2{8/7}=\dfrac74$ ✓.)*
+
+**Solution R19.** (a) $a=1$, $d=\cos^2x-1=-\sin^2x$ (using $\sin^2x+\cos^2x\equiv1$ — direct reuse of [Trigonometry](05-Trigonometry.md) Step 7). $S_{10}=\dfrac{10}2[2(1)+9(-\sin^2x)]=5(2-9\sin^2x)=10-45\sin^2x$: $a=10,\ b=45$.
+(b)(i) $r=\dfrac13\tan^2\theta\geq0$ always, so convergence ($-1<r<1$) reduces to $r<1$: $\dfrac13\tan^2\theta<1\implies\tan^2\theta<3\implies\tan\theta<\sqrt3$ (since $\tan\theta>0$ on this interval) $\implies\theta<\dfrac\pi3$. So $0<\theta<\dfrac\pi3$.
+(ii) At $\theta=\dfrac\pi6$: $\tan\dfrac\pi6=\dfrac1{\sqrt3}$, so $\tan^2\theta=\dfrac13$, giving $r=\dfrac13\times\dfrac13=\dfrac19$. $S_\infty=\dfrac1{1-\frac19}=\dfrac1{8/9}=\dfrac98$.
+
+**Solution R20.** (a) $d=x^2-4x=12\implies x^2-4x-12=0\implies(x-6)(x+2)=0\implies x=6$ or $x=-2$. Third term $=x^2+12$: for $x=6$, third term $=36+12=48$; for $x=-2$, third term $=4+12=16$.
+(b) $r=\dfrac{x^2}{4x}=\dfrac x4$. $S_\infty=\dfrac{4x}{1-x/4}=8\implies4x=8-2x\implies6x=8\implies x=\dfrac43$. Then $r=\dfrac13$ (valid, $|r|<1$), and third term $=x^2\cdot r=\left(\dfrac43\right)^2\times\dfrac13=\dfrac{16}9\times\dfrac13=\dfrac{16}{27}$.
+
+</details>
+
+---
+
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q7, Q8, and Q9 cold (solving for an unknown binomial coefficient, working backwards from $S_\infty$, the mixed-progression technique including recognising a "no non-zero solution" outcome, and a binomial-coefficient ratio question) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q7, Q8, Q9, and R10(b)/R19 cold (solving for an unknown binomial coefficient, working backwards from $S_\infty$, the mixed-progression technique including recognising a "no non-zero solution" outcome, a binomial-coefficient ratio question, the product-of-two-expansions technique, and an AP/GP question dressed in trig identities) before moving on.
 
 ## Further reading / real past-paper practice
 
@@ -296,4 +378,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for binomial and AP/GP questions.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous five files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so this file was built from the syllabus's own stated notation/formulae plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The worked examples and practice set are original, built in the same style as real 9709 questions, but I don't have exact verified paper/session codes for this topic. If you send a real end-of-chapter set the way you did for the first five files, I'll fold it in with full citations the same way.
+**Note on access:** as with the previous five files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and original practice set were built from the syllabus's own stated notation/formulae plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The **Verified real exam-style questions** section above closes the citation gap: R19 and R20 carry exact, confirmed Cambridge citations (Paper 11: June 2012 Q7, November 2015 Q8) that Truong supplied directly, and R4–R6, R10–R16 are real exam-style questions from the same source even where no citation line was visible in what was shared.
