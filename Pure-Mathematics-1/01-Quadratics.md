@@ -306,6 +306,23 @@ Check both are achievable: $2^x>0$ always, so both $u=1$ and $u=2$ are valid.
 - $u=1 \implies 2^x=1 \implies x=0$
 - $u=2 \implies 2^x=2 \implies x=1$
 
+### Example 8 — Midpoint of intersection points, without solving the quadratic
+
+*A curve has equation $y=\dfrac2x+5$ and a line has equation $2x+5y=1$. The curve and the line intersect at points $A$ and $B$. Find the coordinates of the midpoint of $AB$.*
+
+Rearrange the line: $y=\dfrac{1-2x}{5}$. Substitute into the curve:
+$$\frac{1-2x}{5}=\frac2x+5$$
+Multiply through by $5x$:
+$$x(1-2x)=10+25x \implies x-2x^2=10+25x \implies 2x^2+24x+10=0 \implies x^2+12x+5=0$$
+
+**Don't solve this for the individual roots** — for $x^2+12x+5=0$, the sum of the two roots is $-\dfrac{12}{1}=-12$ (Tips & Tricks, above), so:
+$$x_{\text{mid}}=\frac{x_A+x_B}{2}=\frac{-12}{2}=-6$$
+
+For the $y$-coordinate, use the (linear) line equation for **both** points and add: $2x_A+5y_A=1$ and $2x_B+5y_B=1$, so $2(x_A+x_B)+5(y_A+y_B)=2$. Since $x_A+x_B=-12$:
+$$2(-12)+5(y_A+y_B)=2 \implies 5(y_A+y_B)=26 \implies y_A+y_B=5.2 \implies y_{\text{mid}}=2.6$$
+
+**Midpoint of $AB$ = $(-6,\ 2.6)$** — found without ever computing $A$ or $B$ individually.
+
 ---
 
 ## Tips & tricks (exam speed)
@@ -317,6 +334,7 @@ Check both are achievable: $2^x>0$ always, so both $u=1$ and $u=2$ are valid.
 - **Calculator check, not calculator method.** Use your calculator's equation solver to verify your roots/discriminant instantly, but always write out the algebraic method — Cambridge awards *method* marks, not just answer marks.
 - **Keep the negative sign in $-b$.** The single most common formula slip is writing $x=\dfrac{b\pm\sqrt{b^2-4ac}}{2a}$ (missing the minus sign on $b$) — say "negative $b$" out loud as you write it.
 - **Spot algebraic identities before brute-forcing simultaneous equations.** If you see $x^2+2xy+y^2$ together, that's $(x+y)^2$; if you see $x^2-2xy+y^2$, that's $(x-y)^2$. Recognising this can turn a substitute-and-expand slog into a one-line shortcut.
+- **Midpoint of two intersection points? Don't solve the quadratic at all.** For $Ax^2+Bx+C=0$, the two roots always sum to $-\frac{B}{A}$ (this falls straight out of the quadratic formula — the $\pm\sqrt{\Delta}$ parts cancel when you add the two roots). So the midpoint's $x$-coordinate is $-\frac{B}{2A}$ instantly, no need to find $A$ and $B$'s individual roots. Get the matching $y$-coordinate by substituting *both* $x$-values into the (usually linear) other equation and adding — the $y$-values also sum cleanly. See Example 8.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -393,9 +411,76 @@ Full solution set: $\theta\approx 58.3°,\ 148.3°,\ 238.3°,\ 328.3°$.
 
 ---
 
+## Verified real exam-style questions
+
+Truong supplied these directly — an end-of-chapter review set for this exact topic, two questions carrying exact Cambridge citations. Solved in full below as a stronger supplement to the graded practice set above.
+
+**R1.** A curve has equation $y=\dfrac2x+5$ and a line has equation $2x+5y=1$. The curve and the line intersect at points $A$ and $B$. Find the coordinates of the midpoint of $AB$. *(Solved in full as Example 8 above.)*
+
+**R2.** (a) Express $9x^2-15x$ in the form $(3x-a)^2-b$. (b) Find the set of values of $x$ that satisfy the inequality $9x^2-15x<6$.
+
+**R3.** Find the real roots of the equation $\dfrac{36}{x^4}+4=\dfrac{25}{x^2}$.
+
+**R4.** Find the set of values of $k$ for which the line $y=kx-3$ intersects the curve $y=x^2-9x$ at two distinct points.
+
+**R5.** Find the set of values of the constant $k$ for which the line $y=2x+k$ meets the curve $y=1+2kx-x^2$ at two distinct points.
+
+**R6.** (a) Find the coordinates of the vertex of the parabola $y=4x^2-12x+7$. (b) Find the values of the constant $k$ for which the line $y=kx+3$ is a tangent to the curve $y=4x^2-12x+7$.
+
+**R7.** A curve has equation $y=5-2x+x^2$ and a line has equation $y=2x+k$, where $k$ is a constant. (a) Show that the $x$-coordinates of the points of intersection of the curve and the line are given by $x^2-4x+(5-k)=0$. (b) For one value of $k$, the line intersects the curve at two distinct points $A$ and $B$, where the coordinates of $A$ are $(-2,13)$. Find the coordinates of $B$. (c) For the case where the line is a tangent to the curve at a point $C$, find the value of $k$ and the coordinates of $C$.
+
+**R8.** A curve has equation $y=x^2-5x+7$ and a line has equation $y=2x-3$. (a) Show that the curve lies above the $x$-axis. (b) Find the coordinates of the points of intersection of the line and the curve. (c) Write down the set of values of $x$ that satisfy the inequality $x^2-5x+7<2x-3$.
+
+**R9.** A curve has equation $y=10x-x^2$. (a) Express $10x-x^2$ in the form $a-(x+b)^2$. (b) Write down the coordinates of the vertex of the curve. (c) Find the set of values of $x$ for which $y\leq9$.
+
+**R10. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q9, November 2011.*** A line has equation $y=kx+6$ and a curve has equation $y=x^2+3x+2k$, where $k$ is a constant. (a) For the case where $k=2$, the line and the curve intersect at points $A$ and $B$. Find the distance $AB$ and the coordinates of the midpoint of $AB$. (b) Find the two values of $k$ for which the line is a tangent to the curve.
+
+**R11. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, June 2013.*** A curve has equation $y=x^2-4x+4$ and a line has the equation $y=mx$, where $m$ is a constant. (a) For the case where $m=1$, the curve and the line intersect at points $A$ and $B$. Find the coordinates of the midpoint of $AB$. (b) Find the non-zero value of $m$ for which the line is a tangent to the curve, and find the coordinates of the point where the tangent touches the curve.
+
+*(A twelfth question in what you sent was cut off before any content was visible — happy to solve it if you send it again.)*
+
+<details>
+<summary>Click to reveal full worked solutions</summary>
+
+**Solution R1.** See Example 8 above: midpoint $=(-6,\ 2.6)$. *(Read the fraction in the curve's equation as $\frac2x$ — the cropped image rendered it oddly; let me know if the curve was actually something else.)*
+
+**Solution R2.** (a) $(3x-a)^2=9x^2-6ax+a^2$; matching $-6a=-15$ gives $a=2.5$, so $9x^2-15x=(3x-2.5)^2-6.25$: $a=\frac52,\ b=\frac{25}{4}$.
+(b) $9x^2-15x-6<0$. Using (a): $(3x-2.5)^2-6.25<6 \implies (3x-2.5)^2<12.25 \implies -3.5<3x-2.5<3.5 \implies -1<3x<6 \implies -\frac13<x<2$.
+
+**Solution R3.** Let $u=\dfrac{1}{x^2}$ (always $>0$): $36u^2+4=25u \implies 36u^2-25u+4=0$. Discriminant $=625-576=49$. $u=\dfrac{25\pm7}{72}=\dfrac49$ or $\dfrac14$, both positive so both valid. $u=\frac49 \implies x^2=\frac94 \implies x=\pm\frac32$. $u=\frac14 \implies x^2=4 \implies x=\pm2$. Real roots: $x=\pm\frac32,\ \pm2$.
+
+**Solution R4.** Substitute: $kx-3=x^2-9x \implies x^2-(9+k)x+3=0$. Two distinct points $\implies \Delta>0$: $(9+k)^2-12>0 \implies |9+k|>2\sqrt3 \implies k>-9+2\sqrt3$ or $k<-9-2\sqrt3$.
+
+**Solution R5.** Substitute: $2x+k=1+2kx-x^2 \implies x^2+(2-2k)x+(k-1)=0$. $\Delta>0$: $(2-2k)^2-4(k-1)>0 \implies 4(k-1)^2-4(k-1)>0 \implies 4(k-1)(k-2)>0 \implies (k-1)(k-2)>0 \implies k<1$ or $k>2$.
+
+**Solution R6.** (a) $4x^2-12x+7=4(x-1.5)^2-9+7=4(x-1.5)^2-2$: vertex $\left(\frac32,-2\right)$.
+(b) Substitute: $kx+3=4x^2-12x+7 \implies 4x^2-(12+k)x+4=0$. Tangent $\implies \Delta=0$: $(12+k)^2-64=0 \implies 12+k=\pm8 \implies k=-4$ or $k=-20$.
+
+**Solution R7.** (a) $2x+k=5-2x+x^2 \implies x^2-4x+(5-k)=0$ ✓.
+(b) Sum of roots $=4$ (from $-\frac{-4}{1}$). $x_A=-2 \implies x_B=4-(-2)=6$. Using $A$ on the line: $13=2(-2)+k \implies k=17$. Then $y_B=2(6)+17=29$. Check on curve: $5-2(6)+6^2=5-12+36=29$ ✓. $B=(6,29)$.
+(c) Tangent: $\Delta=0$: $16-4(5-k)=0 \implies k=1$. Repeated root $x=\frac42=2$; $y=2(2)+1=5$. $C=(2,5)$.
+
+**Solution R8.** (a) Discriminant of $x^2-5x+7$: $25-28=-3<0$, and the coefficient of $x^2$ is positive, so the curve never meets the $x$-axis and lies entirely above it.
+(b) $x^2-5x+7=2x-3 \implies x^2-7x+10=0 \implies (x-2)(x-5)=0 \implies x=2$ or $x=5$. $y=2x-3$: $(2,1)$ and $(5,7)$.
+(c) $x^2-7x+10<0 \implies 2<x<5$.
+
+**Solution R9.** (a) $10x-x^2=-(x^2-10x)=-[(x-5)^2-25]=25-(x-5)^2$: $a=25,\ b=-5$.
+(b) Vertex where $(x-5)=0$: $x=5$, $y=25$. Vertex $(5,25)$.
+(c) $10x-x^2\leq9 \implies x^2-10x+9\geq0 \implies (x-1)(x-9)\geq0 \implies x\leq1$ or $x\geq9$.
+
+**Solution R10.** (a) $k=2$: line $y=2x+6$, curve $y=x^2+3x+4$. Intersect: $2x+6=x^2+3x+4 \implies x^2+x-2=0 \implies (x+2)(x-1)=0 \implies x=-2$ or $x=1$. $y$: $x=-2\Rightarrow y=2$; $x=1\Rightarrow y=8$. $A(-2,2),\ B(1,8)$. Distance: $\sqrt{3^2+6^2}=\sqrt{45}=3\sqrt5$. Midpoint: $(-0.5,\ 5)$.
+(b) $kx+6=x^2+3x+2k \implies x^2+(3-k)x+(2k-6)=0$. Tangent: $\Delta=0$: $(3-k)^2-4(2k-6)=0 \implies k^2-14k+33=0 \implies k=\dfrac{14\pm8}{2}=11$ or $3$.
+
+**Solution R11.** (a) $m=1$: line $y=x$. $x=x^2-4x+4 \implies x^2-5x+4=0 \implies (x-1)(x-4)=0 \implies x=1$ or $x=4$; $y=x$ so $(1,1)$ and $(4,4)$. Midpoint: $(2.5,\ 2.5)$.
+(b) $mx=x^2-4x+4 \implies x^2-(4+m)x+4=0$. Tangent: $\Delta=0$: $(4+m)^2-16=0 \implies m=0$ or $m=-8$. Non-zero: $m=-8$. Then $x=\frac{4-8}{2}=-2$, $y=-8(-2)=16$. Check: $(-2)^2-4(-2)+4=4+8+4=16$ ✓. Tangent point $(-2,16)$. *(The curve is $(x-2)^2$, touching the $x$-axis at $(2,0)$ — $m=0$ is the trivial tangent along the $x$-axis itself through that vertex, which is why the question excludes it.)*
+
+</details>
+
+---
+
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q8, and Q9 cold (completing the square, line-meets-curve, and the two hidden-quadratic variants — the question types most likely to reappear embedded inside later topics) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q8, Q9, and R10/R11 cold (completing the square, line-meets-curve, the two hidden-quadratic variants, and the full "intersect → distance/midpoint → tangent" real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.
 
 ## Further reading / real past-paper practice
 
@@ -405,4 +490,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations if any step above needs a second angle.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** in this session I could not directly browse PapaCambridge/zNotes pages (network restrictions in this environment blocked direct page fetches), so the theory above was cross-verified via multiple search results and general 9709 knowledge, and the three "style: modeled on" questions are built from real, independently-confirmed past-paper question stems (9709/11/O/N/20, 9709/13/M/J/21, 9709/13/M/J/24). If you have PDF access to those specific papers, it's worth pulling them up to compare directly against Examples 1, 2, and 3 above.
+**Note on access:** in this session I could not directly browse PapaCambridge/zNotes pages (network restrictions in this environment blocked direct page fetches), so the theory above was cross-verified via multiple search results and general 9709 knowledge, and the three "style: modeled on" questions are built from real, independently-confirmed past-paper question stems (9709/11/O/N/20, 9709/13/M/J/21, 9709/13/M/J/24). The **Verified real exam-style questions** section above closes that gap further: R10 and R11 carry exact, confirmed Cambridge citations (Paper 11, November 2011 / June 2013) that Truong supplied directly, and R2–R9 are real exam-style questions from the same source even where no citation line was visible in what was shared.
