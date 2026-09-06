@@ -1,0 +1,356 @@
+# 1.2 Functions
+
+**Paper:** Pure Mathematics 1 (9709/1) · **Syllabus reference:** 1.2 Functions
+
+## Syllabus objectives
+
+By the end of this topic you should be able to:
+
+- understand the terms **function, domain, range, one-one function, inverse function**, and **composition of functions**;
+- identify the **range** of a given function in simple cases, and find the **composition** of two given functions;
+- determine whether or not a given function is **one-one**, and find the **inverse** of a one-one function in simple cases;
+- illustrate in graphical terms the relation between a **one-one function and its inverse**;
+- understand and use the **transformations** of the graph of $y=f(x)$ given by $y=f(x)+a$, $y=f(x+a)$, $y=af(x)$, $y=f(ax)$, and simple combinations of these.
+
+*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 1.2.)*
+
+### Syllabus checklist → where it's covered in this file
+
+| Your checklist item | Covered in |
+|---|---|
+| Definition of a function | Step 1 |
+| Composite function | Step 3 |
+| Inverse function | Step 4 |
+| The graph of a function and its inverse | Step 5 |
+| Transformation of function | Step 6 |
+| Reflections | Step 6c |
+| Stretches | Step 6b |
+| Combined transformation | Step 7 |
+
+---
+
+## Quick-reference box
+
+| Task | Rule |
+|---|---|
+| Is it a function? | Every input gives **exactly one** output (vertical line test) |
+| Is it one-one? | Every output comes from **only one** input (horizontal line test); many-one fails this |
+| Composite $fg(x)$ | Means $f(g(x))$ — apply the **right-hand** function first |
+| Composite exists when | The **range** of the function applied first is a subset of the **domain** of the function applied second |
+| Finding $f^{-1}$ | Write $y=f(x)$ → swap $x$ and $y$ → rearrange for $y$ |
+| Domain/range swap | $\text{domain of }f^{-1} = \text{range of }f$, and $\text{range of }f^{-1} = \text{domain of }f$ |
+| Graph of $f^{-1}$ | Reflection of $y=f(x)$ in the line $y=x$ |
+| $y=f(x)+a$ | translation, vector $\binom{0}{a}$ (up if $a>0$) |
+| $y=f(x+a)$ | translation, vector $\binom{-a}{0}$ (**left** if $a>0$ — the x-direction goes backwards) |
+| $y=af(x)$ | stretch, scale factor $a$, parallel to the **y-axis** |
+| $y=f(ax)$ | stretch, scale factor $\frac1a$, parallel to the **x-axis** |
+| Reflections | special cases: $y=-f(x)$ reflects in the $x$-axis; $y=f(-x)$ reflects in the $y$-axis |
+
+---
+
+## Why this matters
+
+Functions is the *language* the rest of Pure Mathematics is written in — every topic from here on talks about "a function $f$" with a domain and range, and exam questions routinely bolt a functions question onto trigonometry, exponentials, or calculus. The two skills examiners lean on hardest are (1) never treating domain and range as interchangeable, and (2) tracking exactly what happens to $x$ versus what happens to $y$ under a transformation — get those automatic now and every later topic gets easier.
+
+**Connections to other topics:**
+- **Trigonometry** — the syllabus explicitly allows transformation questions on trig graphs ($y=\sin x \to y=3\sin(x-30°)$, etc.); Step 6 below is directly reused there.
+- **Coordinate geometry / graphs generally** — sketching *any* transformed curve (not just named functions) uses exactly the four building blocks in Step 6.
+- **Differentiation** — later, "is this function one-one" can be answered instantly from the sign of $f'(x)$ (strictly increasing/decreasing ⟹ one-one); until then, use the tests in Step 2.
+
+---
+
+## Concept breakdown — smallest step first
+
+### Step 1 — What a function actually is, and the vocabulary around it
+
+A **function** $f$ takes every element of a set (the **domain**) and maps it to **exactly one** element of another set. If some input could give two different outputs, it is **not a function** — e.g. $x\mapsto \pm\sqrt{x}$ for $x\geq 0$ is not a function, because $x=4$ would map to both $2$ and $-2$.
+
+- **Domain** — the set of allowed inputs (values $x$ is allowed to take).
+- **Range** — the set of actual outputs the function produces (not just "whatever looks plausible" — you must work it out from the domain).
+- **Notation** — $f:x\mapsto x^2+1$ or $f(x)=x^2+1$ both mean the same thing.
+
+**Finding the range, in words:** picture the domain as a strip on the $x$-axis; the range is whatever slice of the $y$-axis the graph covers as $x$ sweeps across that strip. Always check the domain's *endpoints* and any *turning point* that falls inside it — those three things between them fix the range.
+
+### Step 2 — One-one vs. many-one functions
+
+- **One-one (injective):** every output value comes from only **one** input value.
+- **Many-one:** at least one output value comes from **more than one** input (e.g. $f(x)=x^2$ on $\mathbb{R}$, since $f(2)=f(-2)=4$).
+
+**The horizontal line test:** sketch the graph; if **any** horizontal line crosses it more than once, the function is many-one. If every horizontal line crosses at most once, it's one-one.
+
+**Why you should care immediately:** only a one-one function has a genuine inverse *function*. A many-one function's "inverse" would have to send one input to two different outputs — which breaks the definition of a function. This is why questions constantly restrict the domain (e.g. "for $x\geq 0$") — it's specifically done to force a many-one function to become one-one on that smaller domain.
+
+### Step 3 — Composite functions
+
+$fg(x)$ means $f(g(x))$: **apply the right-hand function first**, then feed its output into the left-hand function. ($gf(x)=g(f(x))$ is generally a *different* function — order matters.)
+
+**The existence condition (this is the syllabus's own wording, and it's tested directly):** a composite $fg$ can only be formed when the **range of $g$** (the function applied first) is a subset of the **domain of $f$** (the function applied second). If it isn't, the composite is only defined on the smaller piece of the domain where this does hold — you may need to state a restricted domain for the composite itself.
+
+### Step 4 — Inverse functions
+
+The inverse $f^{-1}$ "undoes" $f$: if $f(a)=b$ then $f^{-1}(b)=a$. It exists **only when $f$ is one-one** on the domain given.
+
+**Method to find $f^{-1}$:**
+1. Write $y=f(x)$.
+2. Swap $x$ and $y$ everywhere: $x=f(y)$.
+3. Rearrange to make $y$ the subject — this is $f^{-1}(x)$.
+4. If a $\pm$ appears (typically from square-rooting), use the **original domain restriction on $f$** to decide which sign is actually valid, and reject the other.
+5. State the domain of $f^{-1}$: it equals the **range of $f$** (not just "wherever the algebra looks defined" — see the worked example below for why this distinction costs marks).
+
+### Step 5 — The graph of a function and its inverse
+
+The graph of $y=f^{-1}(x)$ is the graph of $y=f(x)$ **reflected in the line $y=x$**. If $(a,b)$ lies on $y=f(x)$, then $(b,a)$ lies on $y=f^{-1}(x)$ — swapping coordinates *is* the reflection. Sketches should always show the mirror line $y=x$ explicitly (Cambridge notes this directly).
+
+### Step 6 — The four transformations of $y=f(x)$
+
+**(a) Translations**
+
+| Transformation | Effect | Vector |
+|---|---|---|
+| $y=f(x)+a$ | shift **up** $a$ (if $a>0$) | $\binom{0}{a}$ |
+| $y=f(x+a)$ | shift **left** $a$ (if $a>0$) | $\binom{-a}{0}$ |
+
+The $x$-direction one is the classic trap: $f(x+a)$ moves the graph **left**, not right, when $a$ is positive — replacing $x$ with $x+a$ makes the function reach its old value $a$ units *earlier*.
+
+**(b) Stretches**
+
+| Transformation | Effect |
+|---|---|
+| $y=af(x)$ | stretch scale factor $a$, parallel to the **$y$-axis** (every $y$-value multiplied by $a$) |
+| $y=f(ax)$ | stretch scale factor $\frac1a$, parallel to the **$x$-axis** (every $x$-value divided by $a$ — the graph compresses if $a>1$) |
+
+Same trap as translations: $x$-direction stretches behave "backwards" — $f(2x)$ *compresses* the graph (scale factor $\frac12$), it doesn't stretch it.
+
+**(c) Reflections — a special case of stretching**
+
+A reflection is just a stretch with scale factor $-1$:
+- $y=-f(x)$ reflects the graph in the **$x$-axis**.
+- $y=f(-x)$ reflects the graph in the **$y$-axis**.
+
+Cambridge expects you to use the words **translation, reflection, stretch** precisely — "flip" or "shift" in your working is fine for your own understanding, but final answers should use the exact vocabulary, always naming the axis/direction and the vector or scale factor.
+
+### Step 7 — Combined transformations (where order matters)
+
+- If the two transformations act on **different axes** (one is an $x$-direction change, the other a $y$-direction change), they're independent — describe each fully, and either order is correct.
+- If **both** transformations act on the **same axis** (e.g. $f(3x-6)$, two $x$-direction operations), the order you apply them in changes the numbers you must quote. Factor the bracket first — write $bx+c$ as $b\left(x+\frac{c}{b}\right)$ — then either: *(i)* stretch (using $b$) then translate (using $\frac{c}{b}$), or *(ii)* translate (using $c$) then stretch (using $b$). Both are valid *as long as you state which order you used and quote the matching number* — mixing the numbers from one order with the description from the other is the single most common error here.
+
+---
+
+## Workflow diagrams
+
+**A — "What method do I actually need?"**
+
+```mermaid
+flowchart TD
+    A[Functions problem in front of you] --> B{What is being asked?}
+    B -->|"Find the range"| C[Track how the output moves as x sweeps across the given domain — check both endpoints and any turning point inside it]
+    B -->|"Is it one-one or many-one?"| D["Horizontal line test: does any horizontal line cross the graph more than once?"]
+    B -->|"Find a composite fg or gf"| E["Apply the RIGHT-hand function first, feed its output into the LEFT-hand function; check range of the first ⊆ domain of the second"]
+    B -->|"Find an inverse"| F["Swap x and y, rearrange for y, then set domain of f⁻¹ = range of f"]
+    B -->|"Describe or apply a transformation"| G["Identify which building blocks appear: f(x)+a, f(x+a), af(x), f(ax) — describe each one separately"]
+```
+
+**B — Finding an inverse function**
+
+```mermaid
+flowchart TD
+    A["Start: y = f(x), with its domain given"] --> B[Confirm f is one-one on this domain]
+    B --> C["Swap x and y: x = f(y)"]
+    C --> D[Rearrange to make y the subject]
+    D --> E{"Did a ± appear, e.g. from a square root?"}
+    E -->|Yes| F["Use the ORIGINAL domain restriction on f to pick the correct sign — reject the other"]
+    E -->|No| G[Continue directly]
+    F --> H["State f⁻¹(x); domain of f⁻¹ = range of f (swap domain and range from the original)"]
+    G --> H
+```
+
+**C — Combined transformations, safely**
+
+```mermaid
+flowchart TD
+    A["Given transformation, e.g. y = a·f(x+c) or y = f(bx)+d"] --> B{"Do the two parts act on the SAME axis (both x, or both y)?"}
+    B -->|"No — one x-direction, one y-direction"| C[Describe each fully and independently — order doesn't matter]
+    B -->|"Yes — both x-direction (or both y-direction)"| D["Factor the bracket: write bx+c as b(x + c/b)"]
+    D --> E["Pick ONE order — stretch then translate, or translate then stretch — and quote the number that matches that order"]
+    C --> F[Name the type precisely: translation / reflection / stretch, plus vector, axis, or scale factor]
+    E --> F
+```
+
+---
+
+## Worked examples
+
+### Example 1 — Range of a restricted function (syllabus example)
+
+*Find the range of $f:x\mapsto \dfrac1x$ for $x\geq 1$.*
+
+As $x$ increases from $1$ towards $\infty$, $\frac1x$ decreases from $1$ towards $0$ (never reaching it). So the range is $0 < f(x) \leq 1$.
+
+### Example 2 — Range of a function on all of $\mathbb{R}$ (syllabus example)
+
+*Find the range of $g:x\mapsto x^2+1$ for $x\in\mathbb{R}$.*
+
+$x^2\geq 0$ for all real $x$, with minimum $0$ at $x=0$, so $g(x)\geq 1$.
+
+### Example 3 — Composite functions, and why the existence check matters
+
+*$f:x\mapsto\sqrt{x}$ for $x\geq 0$, and $g:x\mapsto x-3$ for $x\in\mathbb{R}$. Find $fg(x)$ and $gf(x)$, stating any domain restriction needed.*
+
+**$fg(x)=f(g(x))$** — $g$ acts first. Check: range of $g$ is $\mathbb{R}$; domain of $f$ is $[0,\infty)$. Since $\mathbb{R}\not\subseteq[0,\infty)$, $fg$ is **not** defined for every real $x$ — it only works where $g(x)\geq 0$, i.e. $x\geq 3$.
+$$fg(x)=f(x-3)=\sqrt{x-3}, \qquad x\geq 3$$
+
+**$gf(x)=g(f(x))$** — $f$ acts first. Check: range of $f$ is $[0,\infty)$; domain of $g$ is $\mathbb{R}$. Since $[0,\infty)\subseteq\mathbb{R}$ always, $gf$ is defined over $f$'s **whole natural domain**:
+$$gf(x)=g(\sqrt{x})=\sqrt{x}-3, \qquad x\geq 0$$
+
+**Takeaway:** the two composites of the same pair of functions can have completely different valid domains — always check both directions separately, never assume symmetry.
+
+### Example 4 — One-one check and finding an inverse, with a domain-restriction trap (syllabus example)
+
+*$h:x\mapsto (2x+3)^2-4$ for $x<-\frac32$. Show $h$ is one-one, find $h^{-1}(x)$, and state its domain.*
+
+**One-one check:** completing the square, $h(x)=(2x+3)^2-4$ has its vertex (minimum) exactly at $x=-\frac32$. The domain $x<-\frac32$ lies entirely to the *left* of the vertex, where $h$ is strictly **decreasing** — a strictly monotonic function can never repeat an output, so $h$ is one-one on this domain.
+
+**Finding the inverse:** let $y=(2x+3)^2-4$.
+$$y+4=(2x+3)^2 \implies 2x+3=\pm\sqrt{y+4}$$
+Since $x<-\frac32$, we know $2x+3<0$, so we must take the **negative** root:
+$$2x+3=-\sqrt{y+4} \implies x=\frac{-3-\sqrt{y+4}}{2}$$
+$$h^{-1}(x)=\frac{-3-\sqrt{x+4}}{2}$$
+
+**Domain of $h^{-1}$ — the trap:** it's tempting to say "$x>-4$ so the square root is real" and stop there, but the true requirement is $\text{domain of }h^{-1}=\text{range of }h$. Since $h$ is decreasing on $x<-\frac32$, as $x\to-\frac32^-$, $h(x)\to -4$ (not reached), and as $x\to-\infty$, $h(x)\to\infty$. So the range of $h$ is $(-4,\infty)$, giving:
+$$\text{domain of } h^{-1}: \quad x>-4$$
+Here it happens to match the "square root is real" condition exactly, but that will **not** always be true (Practice Q4 shows a case where it isn't) — always derive the domain from the actual range, not just from where the formula looks defined.
+
+### Example 5 — The graph of $f$ and $f^{-1}$
+
+*Using $h$ and $h^{-1}$ from Example 4: state one point on $h^{-1}$'s graph, given that $h(-2)=-3$.*
+
+Since $(a,b)$ on $y=h(x)$ implies $(b,a)$ on $y=h^{-1}(x)$: from $h(-2)=-3$, the point $(-2,-3)$ lies on $y=h(x)$, so the point $(-3,-2)$ lies on $y=h^{-1}(x)$. Both graphs are reflections of each other in the line $y=x$, which should always be drawn on the sketch.
+
+### Example 6 — Single transformations on a trigonometric graph
+
+*Describe, in each case, the single transformation that maps the graph of $y=\cos x$ onto the graph of: (a) $y=\cos x + 2$; (b) $y=\cos(x-90°)$; (c) $y=3\cos x$; (d) $y=\cos(2x)$.*
+
+(a) Translation, vector $\binom{0}{2}$ (up 2 units).
+(b) Translation, vector $\binom{90}{0}$ (right 90°) — note $x-90°$ shifts **right**, the opposite trap to the usual $f(x+a)$ case.
+(c) Stretch, scale factor 3, parallel to the $y$-axis.
+(d) Stretch, scale factor $\frac12$, parallel to the $x$-axis.
+
+*(This kind of trig-graph transformation question is exactly what the syllabus notes flag: "Questions may involve algebraic or trigonometric functions.")*
+
+### Example 7 — Combined transformation, different axes (real past-paper style)
+
+*The graph of $y=f(x)$ is transformed to the graph of $y=3f(x+2)$. Describe fully the two single transformations that have been combined.*
+
+- $x+2$ inside the function: translation, vector $\binom{-2}{0}$ (left 2 units).
+- The factor of $3$ outside: stretch, scale factor 3, parallel to the $y$-axis.
+
+Since one acts on $x$ and the other on $y$, they're independent: "translate left 2, then stretch $y$ by 3" and "stretch $y$ by 3, then translate left 2" are **both** fully correct descriptions with no change of numbers.
+
+### Example 8 — Combined transformation, same axis (why the order genuinely changes the numbers)
+
+*Give two different, fully correct pairs of transformations that each map $y=f(x)$ to $y=f(3x-6)$.*
+
+Factor: $3x-6=3(x-2)$.
+
+**Order A — stretch first, then translate:** start from $f(3x)$ (stretch scale factor $\frac13$, parallel to $x$-axis). Then replace $x$ with $x-2$: $f(3(x-2))=f(3x-6)$ — a translation, vector $\binom{2}{0}$.
+
+**Order B — translate first, then stretch:** start from $f(x-6)$ (translation, vector $\binom{6}{0}$). Then replace $x$ with $3x$: $f(3x-6)$ — a stretch, scale factor $\frac13$, parallel to $x$-axis.
+
+Both pairs land on exactly the same final graph — but notice the translation is by $2$ in Order A and by $6$ in Order B. **Always state which order you're using**, and make sure the number you quote matches that order.
+
+---
+
+## Tips & tricks (exam speed)
+
+- **Domain first, always.** Before finding a range, an inverse, or checking one-one-ness, write the domain down explicitly — most marks lost in this topic come from silently forgetting a domain restriction exists.
+- **"Range of f⁻¹" is a free answer.** The range of $f^{-1}$ is always just the domain of $f$ — if you're ever asked for it, you don't need to touch $f^{-1}$'s formula at all.
+- **Self-check an inverse instantly:** pick any value in the domain, e.g. $x=a$, compute $f(a)=b$, then check $f^{-1}(b)=a$. Thirty seconds of arithmetic catches almost every algebra slip.
+- **For "which function acts first" confusion:** read $fg(x)$ as "$f$ of $g$ of $x$" out loud — the function you say *last* is the one whose *variable* you're substituting into, which is the one that acts first.
+- **For transformations, track two or three key points**, not the whole curve — pick the intercepts or the turning point of the original graph, apply the transformation to just those coordinates, then sketch through them. Far faster and far more accurate than trying to picture the whole curve moving at once.
+- **When both transformations are $x$-direction (or both $y$-direction), factor before you speak.** Never state a translation number for a combined $x$-transformation without first writing $bx+c=b(x+\frac{c}{b})$ — trying to read it off directly is exactly how the order-dependent number gets muddled.
+
+## Common mistakes (from Cambridge examiner reports and marker feedback)
+
+- **Confusing domain with range.** E.g. stating "the domain of $g(x)=x^2$ is $[0,\infty)$" — that's the *range*; the domain (unless restricted) is all of $\mathbb{R}$.
+- **Getting composite order backwards.** Computing $gf(x)$ when the question asked for $fg(x)$ (or vice versa) — always re-read which letter is on which side immediately before substituting.
+- **Forgetting to state the domain of $f^{-1}$.** Even when the formula for $f^{-1}(x)$ is completely correct, omitting its domain routinely loses a mark — it is not optional working, it's part of the answer.
+- **Assuming every function has an inverse.** A many-one function (e.g. $x^2$ on all of $\mathbb{R}$) has no inverse *function* unless the domain is first restricted to make it one-one.
+- **Picking the wrong sign after square-rooting.** When $x=\pm\sqrt{\dots}$ appears while inverting, forgetting to go back to the *original* domain restriction to choose the correct sign (as in Example 4).
+- **Getting $x$-direction transformations backwards.** Believing $f(x+a)$ shifts right, or $f(ax)$ stretches (rather than compresses) for $a>1$ — the golden rule is that $x$-direction operations behave like they're "undoing" what's written, the opposite of $y$-direction operations.
+- **Incorrect transformation vocabulary.** Writing "flip" instead of "reflection," or "shift" instead of "translation," or omitting the axis/vector/scale factor — Cambridge mark schemes require the precise term plus a full description (not just the type).
+
+---
+
+## Practice set
+
+Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.
+
+**Q1 — Foundation.** For each mapping, on the domain given, state whether it is (i) a valid function, and if so (ii) one-one or many-one: (a) $x\mapsto x^2$ for $x\in\mathbb{R}$; (b) $x\mapsto\sqrt{x}$ for $x\geq 0$; (c) $x\mapsto \pm\sqrt{x}$ for $x\geq 0$; (d) $x\mapsto \dfrac1x$ for $x\neq 0$.
+*Why it matters:* this vocabulary underlies every later part of the topic. *Watch out for:* part (d) — it's one-one overall even though it has two separate branches, since no horizontal line ever crosses both branches.
+
+**Q2 — Foundation.** Find the range of $g:x\mapsto \dfrac{1}{x+2}$ for $x\geq 0$.
+*Why it matters:* direct repeat of the syllabus's own range-finding skill with different numbers. *Watch out for:* stating the range with the wrong inequality direction at the excluded endpoint (as $x\to\infty$, the value gets close to $0$ but never reaches it).
+
+**Q3 — Intermediate.** $f:x\mapsto\sqrt{x-1}$ for $x\geq 1$, and $g:x\mapsto x+2$ for $x\in\mathbb{R}$. Find $fg(x)$ and $gf(x)$, stating any domain restriction each one needs.
+*Why it matters:* tests the composite existence-condition check in both directions, like Example 3. *Watch out for:* assuming both composites need the same restriction — they generally don't.
+
+**Q4 — Style: a recurring 9709 question type.** $f(x)=x^2-4x+7$ for $x<1$. Show that $f$ is one-one, find $f^{-1}(x)$, and state the domain of $f^{-1}$.
+*Why it matters:* the classic "restricted quadratic, invert it" question — completing the square, checking monotonicity, then the domain-of-inverse trap all in one. *Watch out for:* stating the domain of $f^{-1}$ as merely "where the square root is real" rather than the true, possibly tighter, range of $f$.
+
+**Q5 — Intermediate.** Using your answer to Q4: given that $f(0)=7$, write down a point that must lie on the graph of $y=f^{-1}(x)$, and state the line about which the graphs of $f$ and $f^{-1}$ are reflections.
+*Why it matters:* the "swap the coordinates" relationship is often tested as a quick standalone mark rather than a full sketch. *Watch out for:* swapping the coordinates the wrong way round.
+
+**Q6 — Intermediate.** Describe fully the single transformation that maps $y=\sin x$ onto each of: (a) $y=\sin x - 1$; (b) $y=\sin(x+45°)$; (c) $y=\frac12\sin x$; (d) $y=\sin(3x)$.
+*Why it matters:* transformation questions on trig graphs are explicitly permitted by the syllabus and appear regularly. *Watch out for:* part (d) — stretch scale factor $\frac13$ parallel to the $x$-axis, not scale factor $3$.
+
+**Q7 — Challenge.** The graph of $y=f(x)$ is transformed to the graph of $y=2f(x-3)$. Describe fully the two single transformations that have been combined.
+*Why it matters:* real past-paper phrasing for a two-axis combined transformation. *Watch out for:* naming the translation direction backwards (it's right 3, not left 3, since it's $x-3$).
+
+**Q8 — Challenge.** Give two different, fully correct pairs of single transformations that each map $y=f(x)$ to $y=f(2x+8)$, stating clearly the order used in each pair.
+*Why it matters:* forces you to factor first ($2x+8=2(x+4)$) and confront the same-axis order-dependence directly, as in Example 8. *Watch out for:* quoting the translation number from one order while describing the transformations in the other order.
+
+**Q9 — Challenge (synthesis).** Using $f$ and $g$ from Q3, and given $gf(x)=\sqrt{x-1}+2$ for $x\geq 1$: find $(gf)^{-1}(x)$ and state its domain.
+*Why it matters:* combines composite functions and inverse functions in a single multi-step question, exactly the kind of synthesis Paper 1 favours in its later questions. *Watch out for:* forgetting that the domain of $(gf)^{-1}$ is the *range* of $gf$, not the domain of $gf$.
+
+---
+
+## Answer key
+
+<details>
+<summary>Click to reveal full worked solutions</summary>
+
+**A1.** (a) Valid function, **many-one** (e.g. $f(2)=f(-2)=4$). (b) Valid function, **one-one**. (c) **Not a valid function** — $x=4$ would give both $2$ and $-2$. (d) Valid function, **one-one** (if $\frac1a=\frac1b$ then $a=b$, for any nonzero $a,b$).
+
+**A2.** As $x$ increases from $0$, $\frac{1}{x+2}$ decreases from $\frac12$ towards $0$ (never reaching it). Range: $0<g(x)\leq\frac12$.
+
+**A3.** $fg(x)=f(g(x))=f(x+2)=\sqrt{x+2-1}=\sqrt{x+1}$; needs $x+2\geq 1 \implies x\geq -1$. $gf(x)=g(f(x))=g(\sqrt{x-1})=\sqrt{x-1}+2$; range of $f$ is $[0,\infty)\subseteq\mathbb{R}=$ domain of $g$, so no extra restriction beyond $f$'s own domain: valid for $x\geq 1$.
+
+**A4.** $f(x)=(x-2)^2+3$, vertex at $x=2$; domain $x<1$ lies entirely left of the vertex, where $f$ is strictly decreasing, so $f$ is one-one. Let $y=(x-2)^2+3 \implies x-2=\pm\sqrt{y-3}$; since $x<1<2$, $x-2<0$, so take the negative root: $x=2-\sqrt{y-3}$, giving $f^{-1}(x)=2-\sqrt{x-3}$. Range of $f$: as $x\to1^-$, $f\to(1-2)^2+3=4$ (not reached); as $x\to-\infty$, $f\to\infty$; since decreasing, range is $f(x)>4$. So domain of $f^{-1}$ is $x>4$ (tighter than the "square root real" condition $x\geq 3$ — exactly the trap flagged above).
+
+**A5.** $f(0)=7$ means $(0,7)$ is on $y=f(x)$, so $(7,0)$ is on $y=f^{-1}(x)$. The graphs are reflections of each other in the line $y=x$.
+
+**A6.** (a) Translation, vector $\binom{0}{-1}$ (down 1). (b) Translation, vector $\binom{-45}{0}$ (left 45°). (c) Stretch, scale factor $\frac12$, parallel to the $y$-axis. (d) Stretch, scale factor $\frac13$, parallel to the $x$-axis.
+
+**A7.** $x-3$: translation, vector $\binom{3}{0}$ (right 3). The factor of 2: stretch, scale factor 2, parallel to the $y$-axis. Different axes, so either order is fully correct with these same numbers.
+
+**A8.** Factor: $2x+8=2(x+4)$. **Order A (stretch then translate):** start from $f(2x)$ (stretch, scale factor $\frac12$, parallel to $x$-axis), then replace $x$ with $x+4$: $f(2(x+4))=f(2x+8)$ — translation, vector $\binom{-4}{0}$. **Order B (translate then stretch):** start from $f(x+8)$ (translation, vector $\binom{-8}{0}$), then replace $x$ with $2x$: $f(2x+8)$ — stretch, scale factor $\frac12$, parallel to $x$-axis. Note the translation is by $4$ in Order A but by $8$ in Order B.
+
+**A9.** Let $y=\sqrt{x-1}+2 \implies y-2=\sqrt{x-1}$. Since $gf(x)\geq 2$ for all $x\geq 1$ (as $\sqrt{x-1}\geq0$), $y-2\geq 0$ always holds in the range, so squaring directly is valid: $(y-2)^2=x-1 \implies x=(y-2)^2+1$. So $(gf)^{-1}(x)=(x-2)^2+1$. Domain of $(gf)^{-1}$ = range of $gf$ = $x\geq 2$.
+
+</details>
+
+---
+
+## Spaced recall
+
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q4, and Q8 cold (the composite existence-check, the restricted-quadratic inverse, and the same-axis combined transformation — the three question types most likely to reappear embedded inside later topics) before moving on.
+
+## Further reading / real past-paper practice
+
+- [zNotes CAIE AS Level Mathematics 9709 hub](https://znotes.org/) — concise theory cross-check.
+- [PapaCambridge — 9709 AS & A Level past papers](https://pastpapers.papacambridge.com/papers/caie/as-and-a-level-mathematics-9709) — real papers and mark schemes to compare against Q4 and Q7's style.
+- [Physics & Maths Tutor — CIE Paper 1 topic questions](https://www.physicsandmathstutor.com/a-level-maths-papers/cie-paper-1/) — topic-sorted question banks with mark schemes.
+- [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations if any step above needs a second angle.
+- [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document, including the official 2020 specimen Paper 1.
+
+**Note on access:** as with the Quadratics file, WebFetch (direct page browsing) is blocked in this sandboxed environment, so this file was built from targeted web searches rather than direct PapaCambridge/zNotes browsing. Q4's question type ("$f(x)=x^2-4x+7$ for $x<1$, find $f^{-1}$") and Example 7/Q7's transformation phrasing ("describe fully the two single transformations combined") both correspond to real, recurring 9709 Pure 1 question styles confirmed independently across multiple sources, but I could not pin down and verify an exact paper/session code for them the way I could for the three Quadratics examples — treat them as faithful *style* matches rather than exact reproductions, and cross-check against PapaCambridge directly if you have access from your own device.
