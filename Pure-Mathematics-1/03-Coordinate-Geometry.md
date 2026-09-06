@@ -231,6 +231,10 @@ Chord length: $\Delta x=2\sqrt5$, $\Delta y=4\sqrt5$. $AB=\sqrt{(2\sqrt5)^2+(4\s
 
 *(Style note: this mirrors the real recurring 9709 question type of "line meets circle, coordinates in surd form, exact chord length" — confirmed via multiple independent sources referencing session 9709/13/O/N/21, though I couldn't pin an exact question number the way Truong's own screenshots let me for earlier files.)*
 
+**Faster alternative, skipping the individual points entirely:** for a quadratic $Ax^2+Bx+C=0$ with roots $x_1,x_2$, squaring the difference of the sum-of-roots and product-of-roots identities gives $(x_2-x_1)^2=(x_1+x_2)^2-4x_1x_2=\left(\frac{B}{A}\right)^2-\frac{4C}{A}=\frac{B^2-4AC}{A^2}=\frac{\Delta}{A^2}$. So $|x_2-x_1|=\dfrac{\sqrt\Delta}{|A|}$ — the discriminant hands you the horizontal spread directly. Combined with the line's gradient $m$ (since $\Delta y = m\,\Delta x$ for any two points on the line), the **whole chord length** follows without ever finding $A$ or $B$ individually:
+$$AB=\sqrt{(\Delta x)^2+(\Delta y)^2}=|\Delta x|\sqrt{1+m^2}=\frac{\sqrt\Delta}{|A|}\sqrt{1+m^2}$$
+Checking against the example above: $A=1$, $\Delta=20$, $m=2 \implies AB=\sqrt{20}\cdot\sqrt5=\sqrt{100}=10$ ✓ — matches, and is faster whenever you're only asked for the length, not the coordinates. *(This only works when the line-into-curve substitution gives a quadratic directly in $x$ — see the Verified real exam-style questions section below for a case involving $\sqrt{x}$ where this shortcut needs an extra step.)*
+
 ### Example 7 — Tangent to a circle at a known point
 
 *The circle $x^2+y^2-4x-2y-20=0$ passes through the point $(6,4)$. Find the equation of the tangent to the circle at $(6,4)$, and hence find the area of the triangle formed by this tangent and the two coordinate axes.*
@@ -267,6 +271,8 @@ $$m=\pm\frac{5}{12}$$
 - **Perpendicular gradient = flip and negate**, always, in one motion — $\frac23 \to -\frac32$, $-4 \to \frac14$, $5 \to -\frac15$.
 - **Diameter vs radius — say it out loud.** If you're given the two *endpoints of a diameter*, the distance between them is the **diameter**; halve it before calling it the radius.
 - **Chord midpoint? Reuse sum-of-roots.** Don't solve the intersection quadratic for its individual roots if you only need the midpoint — see [Quadratics Example 8](01-Quadratics.md) and Example 6/Diagram C above.
+- **Chord length? There's a shortcut for that too.** $|x_2-x_1|=\dfrac{\sqrt\Delta}{|A|}$ from the same intersection quadratic, then $AB=|x_2-x_1|\sqrt{1+m^2}$ using the line's gradient $m$ — see the addendum after Example 6. Skips finding the coordinates entirely when only the length is asked for.
+- **A line can fail to meet ANY curve, not just circles and quadratics.** The discriminant method works for a curve with a $\sqrt{x}$, a fraction, anything — clear any fractions/roots first to get a polynomial, then apply the same $\Delta>0/=0/<0$ logic (see the Verified real exam-style questions section, R1).
 - **Match the tangent method to what you're given.** Point *on* the circle → perpendicular-to-radius (fast). Point *not* on the circle, or point of contact unknown → discriminant $=0$ (Example 8) — trying to use the radius-perpendicular method when you don't yet know the contact point is a dead end.
 - **For "circle through 3 points," pick the two chords that make the arithmetic easiest** — e.g. a pair of points sharing an $x$- or $y$-coordinate gives an instantly horizontal or vertical perpendicular bisector (see Example 5), saving real time.
 
@@ -342,9 +348,75 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ---
 
+## Verified real exam-style questions
+
+Truong supplied these directly — an end-of-chapter-3 review set, three questions carrying exact Cambridge citations. Solved in full below.
+
+**R1.** A line has equation $2x+y=20$ and a curve has equation $y=a+\dfrac{18}{x-3}$, where $a$ is a constant. Find the set of values of $a$ for which the line does not intersect the curve.
+
+**R2. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, June 2012.*** The diagram shows the curve $y=7\sqrt{x}$ and the line $y=6x+k$, where $k$ is a constant. The curve and line intersect at points $A$ and $B$. (a) For $k=2$, find the $x$-coordinates of $A$ and $B$. (b) Find the value of $k$ for which $y=6x+k$ is a tangent to $y=7\sqrt{x}$.
+
+**R3.** $A$ is the point $(a,3)$ and $B$ is the point $(4,b)$. The length of $AB$ is $4\sqrt5$ units and the gradient is $-\dfrac12$. Find the possible values of $a$ and $b$.
+
+**R4.** The curve $y=3\sqrt{x}-2$ and the line $3x-4y+3=0$ intersect at points $P$ and $Q$. Find the length of $PQ$.
+
+**R5.** The line $ax-2y=30$ passes through the points $A(10,10)$ and $B(b,10b)$, where $a$ and $b$ are constants. (a) Find the values of $a$ and $b$. (b) Find the coordinates of the midpoint of $AB$. (c) Find the equation of the perpendicular bisector of $AB$.
+
+**R6. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q6, June 2015.*** The line with gradient $-2$ passing through the point $P(3t,2t)$ intersects the $x$-axis at $A$ and the $y$-axis at $B$. (a) Find the area of triangle $AOB$ in terms of $t$. (b) The line through $P$ perpendicular to $AB$ intersects the $x$-axis at $C$. Show that the midpoint of $PC$ lies on the line $y=x$.
+
+**R7.** The point $P$ is the reflection of the point $(-7,5)$ in the line $5x-3y=18$. Find the coordinates of $P$.
+
+**R8.** The curve $y=x+2-\dfrac4x$ and the line $x-2y+6=0$ intersect at the points $A$ and $B$. (a) Find the coordinates of these two points. (b) Find the perpendicular bisector of the line $AB$.
+
+**R9.** The line $y=mx+1$ intersects the circle $x^2+y^2-19x-51=0$ at the point $P(5,11)$. (a) Find the coordinates of the point $Q$ where the line meets the curve again. (b) Find the equation of the perpendicular bisector of the line $PQ$. (c) Find the $x$-coordinates of the points where this perpendicular bisector intersects the circle, in exact form.
+
+**R11. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, November 2013.*** The point $A$ has coordinates $(-1,6)$ and the point $B$ has coordinates $(7,2)$. (a) Find the equation of the perpendicular bisector of $AB$, giving your answer in the form $y=mx+c$. (b) A point $C$ on the perpendicular bisector has coordinates $(p,q)$. The distance $OC$ is $2$ units, where $O$ is the origin. Write down two equations involving $p$ and $q$, and hence find the coordinates of the possible positions of $C$.
+
+**R12.** The coordinates of $A$ are $(-3,2)$ and the coordinates of $C$ are $(5,6)$. The midpoint of $AC$ is $M$ and the perpendicular bisector of $AC$ cuts the $x$-axis at $B$. (a) Find the equation of $MB$ and the coordinates of $B$. (b) Show that $AB$ is perpendicular to $BC$.
+
+*(A tenth question in what you sent (between R9 and R11) wasn't visible in the screenshots — happy to solve it if you send it.)*
+
+<details>
+<summary>Click to reveal full worked solutions</summary>
+
+**Solution R1.** Substitute $y=20-2x$ into the curve: $20-2x=a+\dfrac{18}{x-3}$. Multiply by $(x-3)$: $(20-2x)(x-3)=a(x-3)+18 \implies -2x^2+26x-60=ax-3a+18$, giving $2x^2+(a-26)x+(78-3a)=0$. *(Check $x=3$ is never a root of this, for any $a$: substituting gives $18+3a-3a=18\neq0$ — so clearing the fraction introduced no spurious solution.)* No intersection $\implies \Delta<0$: $(a-26)^2-8(78-3a)<0 \implies a^2-28a+52<0$. Roots of $a^2-28a+52=0$: $\Delta=784-208=576$, $a=\dfrac{28\pm24}{2}=26$ or $2$. Since the coefficient of $a^2$ is positive, the inequality holds **between** the roots: $2<a<26$.
+
+**Solution R2.** (a) Substitute: $6x+2=7\sqrt{x}$. Let $u=\sqrt{x}$: $6u^2-7u+2=0$. $\Delta=49-48=1$, $u=\dfrac{7\pm1}{12}=\dfrac23$ or $\dfrac12$. Both $\geq0$, valid. $x=u^2$: $x=\dfrac49$ or $x=\dfrac14$.
+(b) $6x+k=7\sqrt{x}$. Let $u=\sqrt{x}$: $6u^2-7u+k=0$. Tangent $\implies\Delta=0$: $49-24k=0 \implies k=\dfrac{49}{24}$.
+
+**Solution R3.** From the gradient: $\dfrac{b-3}{4-a}=-\dfrac12 \implies 2(b-3)=-(4-a) \implies a=2b-2$. From the length: $(4-a)^2+(b-3)^2=80$. Substituting $4-a=6-2b=-2(b-3)$: $4(b-3)^2+(b-3)^2=80 \implies 5(b-3)^2=80 \implies (b-3)^2=16 \implies b=7$ or $b=-1$. Then $a=2b-2$: $b=7\implies a=12$; $b=-1\implies a=-4$. *(Check: gradient $=\frac{7-3}{4-12}=-\frac12$ ✓ and $\frac{-1-3}{4-(-4)}=-\frac12$ ✓ for both.)* Possible pairs: $(a,b)=(12,7)$ or $(-4,-1)$.
+
+**Solution R4.** Line: $y=\dfrac{3x+3}{4}$. Set equal to the curve: $\dfrac{3x+3}{4}=3\sqrt{x}-2 \implies 3x+11=12\sqrt{x}$. Let $u=\sqrt{x}$: $3u^2-12u+11=0$, so $u_1+u_2=4$, $u_1u_2=\dfrac{11}{3}$ (Vieta's — note the *chord-length shortcut from Example 6 doesn't apply directly here*, since the quadratic is in $u=\sqrt{x}$, not $x$ itself). $(u_2-u_1)^2=(u_1+u_2)^2-4u_1u_2=16-\dfrac{44}{3}=\dfrac43$, so $|u_2-u_1|=\dfrac{2\sqrt3}{3}$. Since $x=u^2$: $x_2-x_1=(u_2-u_1)(u_2+u_1)=\dfrac{2\sqrt3}{3}\times4=\dfrac{8\sqrt3}{3}$. Using the *line's* gradient $\frac34$ for $\Delta y$: $y_2-y_1=\dfrac34\times\dfrac{8\sqrt3}{3}=2\sqrt3$. Length: $PQ=\sqrt{\left(\frac{8\sqrt3}{3}\right)^2+(2\sqrt3)^2}=\sqrt{\frac{192}{9}+12}=\sqrt{\frac{300}{9}}=\dfrac{10\sqrt3}{3}$.
+
+**Solution R5.** (a) $A(10,10)$ on the line: $10a-20=30 \implies a=5$. Line: $5x-2y=30$. $B(b,10b)$ on it: $5b-20b=30 \implies -15b=30 \implies b=-2$, so $B=(-2,-20)$.
+(b) Midpoint: $\left(\dfrac{10-2}{2},\dfrac{10-20}{2}\right)=(4,-5)$.
+(c) Gradient $AB=\dfrac{-20-10}{-2-10}=\dfrac52$; perpendicular gradient $=-\dfrac25$. Line through $(4,-5)$: $y+5=-\dfrac25(x-4) \implies 5y+25=-2x+8 \implies 2x+5y+17=0$.
+
+**Solution R6.** (a) Line: $y-2t=-2(x-3t) \implies y=-2x+8t$. $A=(4t,0)$, $B=(0,8t)$. Area $=\dfrac12|4t||8t|=16t^2$.
+(b) Perpendicular gradient $=\dfrac12$. Line through $P$: $y-2t=\dfrac12(x-3t) \implies y=\dfrac12x+\dfrac{t}{2}$. $C$ on $x$-axis ($y=0$): $x=-t$, so $C=(-t,0)$. Midpoint of $P(3t,2t)$ and $C(-t,0)$: $\left(\dfrac{3t-t}{2},\dfrac{2t+0}{2}\right)=(t,t)$ — this satisfies $y=x$ ✓.
+
+**Solution R7.** Perpendicular gradient to the line (gradient $\frac53$) through $(-7,5)$: $-\dfrac35$. Perpendicular line: $y-5=-\dfrac35(x+7) \implies 3x+5y=4$. Solve simultaneously with $5x-3y=18$: multiplying to eliminate $y$ gives $x=3,\ y=-1$ — the foot of the perpendicular, $F=(3,-1)$. Reflection: $P=2F-(-7,5)=(6+7,\ -2-5)=(13,-7)$.
+
+**Solution R8.** (a) Line: $y=\dfrac{x+6}{2}$. Substitute into the curve: $\dfrac{x+6}{2}=x+2-\dfrac4x \implies$ (multiply by $2x$) $x(x+6)=2x(x+2)-8 \implies x^2-2x-8=0 \implies (x-4)(x+2)=0 \implies x=4$ or $x=-2$. Points: $(4,5)$ and $(-2,2)$.
+(b) Midpoint $(1,3.5)$; gradient $AB=\dfrac{2-5}{-2-4}=\dfrac12$; perpendicular gradient $=-2$. Line: $y-3.5=-2(x-1) \implies 4x+2y-11=0$.
+
+**Solution R9.** (a) $P(5,11)$ on the line gives $m=2$ (line $y=2x+1$). Substitute into the circle: $x^2+(2x+1)^2-19x-51=0 \implies 5x^2-15x-50=0 \implies x^2-3x-10=0 \implies (x-5)(x+2)=0$. $x=5$ is $P$; the other root $x=-2$ gives $Q=(-2,-3)$.
+(b) Midpoint $(1.5,4)$; gradient $PQ=\dfrac{-3-11}{-2-5}=2$; perpendicular gradient $=-\dfrac12$. Line: $2x+4y=19$.
+(c) *(This perpendicular bisector passes through the circle's centre — Step 7's symmetry fact — which is a useful self-check.)* Substituting $y=\dfrac{19-2x}{4}$ into the circle and clearing fractions gives $4x^2-76x-91=0$. $\Delta=5776+1456=7232=64\times113$, so $\sqrt\Delta=8\sqrt{113}$. $x=\dfrac{76\pm8\sqrt{113}}{8}=\dfrac{19}{2}\pm\sqrt{113}$.
+
+**Solution R11.** (a) Midpoint $(3,4)$; gradient $AB=\dfrac{2-6}{7-(-1)}=-\dfrac12$; perpendicular gradient $=2$. Line: $y-4=2(x-3) \implies y=2x-2$.
+(b) On the bisector: $q=2p-2$. Distance from $O$: $p^2+q^2=4$. Substituting: $p^2+(2p-2)^2=4 \implies 5p^2-8p=0 \implies p(5p-8)=0 \implies p=0$ or $p=\dfrac85$. $p=0\implies q=-2$; $p=\dfrac85\implies q=\dfrac65$. Possible $C$: $(0,-2)$ or $\left(\dfrac85,\dfrac65\right)$.
+
+**Solution R12.** (a) $M=(1,4)$; gradient $AC=\dfrac12$; perpendicular gradient $=-2$. Line $MB$: $y=-2x+6$. On the $x$-axis: $x=3$, so $B=(3,0)$.
+(b) Gradient $AB=\dfrac{0-2}{3-(-3)}=-\dfrac13$; gradient $BC=\dfrac{6-0}{5-3}=3$. Product $=-1$ ✓, so $AB\perp BC$. *(Bonus insight: since $B$ is on the perpendicular bisector of $AC$, $BA=BC$; combined with the right angle at $B$, this means $AC$ must be a diameter of the circle through $A$, $B$, $C$ — the converse of Step 7's angle-in-a-semicircle fact, even though the question never mentions a circle.)*
+
+</details>
+
+---
+
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, Q8, and Q9 cold (completing the square for a circle, spotting the semicircle-theorem shortcut, tangent-at-a-known-point, and tangent-from-an-external-point — the question types most likely to reappear embedded inside later topics, and the two tangent methods most often confused with each other) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, Q8, Q9, and R1/R4 cold (completing the square for a circle, spotting the semicircle-theorem shortcut, tangent-at-a-known-point, tangent-from-an-external-point, and line-meets-a-general-curve — the question types most likely to reappear embedded inside later topics, and the two tangent methods most often confused with each other) before moving on.
 
 ## Further reading / real past-paper practice
 
@@ -354,4 +426,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations, including a dedicated "bisection of chords" page.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous two files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so this file was built from targeted web searches rather than direct PapaCambridge/zNotes browsing. Examples 6–8 correspond to real, recurring 9709 question types — search results referenced session codes 9709/13/O/N/21 and 9709/11/O/N/21 for the line-circle-chord and tangent-plus-area styles respectively — but without page access I couldn't confirm the exact question numbers the way Truong's own screenshots let me verify for the Quadratics and Functions files. If you send a real end-of-chapter set for this topic the way you did for the first two, I'll fold it in with full citations the same way.
+**Note on access:** as with the previous two files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and original practice set (Q1–Q9) were built from targeted web searches rather than direct PapaCambridge/zNotes browsing. Examples 6–8 correspond to real, recurring 9709 question types — search results referenced session codes 9709/13/O/N/21 and 9709/11/O/N/21 for the line-circle-chord and tangent-plus-area styles respectively — but without page access I couldn't confirm the exact question numbers. The **Verified real exam-style questions** section above closes that gap: R2, R6, and R11 carry exact, confirmed Cambridge citations (Paper 11: June 2012 Q5, June 2015 Q6, November 2013 Q7) that Truong supplied directly, and R1, R3–R5, R7–R9, R12 are real exam-style questions from the same source even where no citation line was visible in what was shared.
