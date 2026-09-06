@@ -12,6 +12,25 @@ By the end of this topic you should be able to:
 - solve by substitution a pair of **simultaneous equations** where one equation is linear and the other quadratic;
 - recognise and solve, by substitution, equations that are **quadratic in some function of $x$** (a "disguised" quadratic).
 
+*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 1.1.)*
+
+### Syllabus checklist → where it's covered in this file
+
+| Cambridge subtopic | Covered in |
+|---|---|
+| Solving a quadratic by factorisation | Step 1 |
+| Completing the square | Step 2 |
+| The quadratic formula | Step 3 |
+| Maximum and minimum values of a quadratic function | Step 2 (vertex from the completed square) |
+| The discriminant / number of roots of a quadratic equation | Step 4 |
+| Sketching the graph | Step 5 |
+| Solving quadratic inequalities | Step 6 |
+| Simultaneous equations (one linear, one quadratic) | Step 7 |
+| Solving more complex ("hidden") quadratic equations | Step 8 |
+| Intersection of a line and a quadratic curve | Step 9 |
+
+Every item on your list — and every item on Cambridge's own grid — is covered below.
+
 ---
 
 ## Quick-reference box
@@ -85,12 +104,14 @@ This is just the bit under the square root in the formula. Its **sign**, not its
 | $=0$ | 1 repeated real root | touches the $x$-axis once (vertex sits on it) |
 | $<0$ | no real roots | never touches the $x$-axis |
 
+> **Vocabulary Cambridge explicitly expects you to know:** when $\Delta=0$, the two solutions from the formula collapse onto the same value because $\pm\sqrt{0}=0$. This single value is called a **repeated root** (also "equal root"). Examiners may ask you to *state* that the equation has a repeated root, not just compute it — don't skip naming it.
+
 The discriminant generalises beautifully: "does line $y=mx+c$ meet curve $y=f(x)$?" is answered by substituting the line into the curve, forming a quadratic, and reading its discriminant — you are literally asking "does this quadratic have real solutions?"
 
 ### Step 5 — Sketching the graph
 
 You need, at most, four pieces of information, most of which you already have from Steps 2–4:
-1. **Shape** — u-shaped ($a>0$) or n-shaped ($a>0$... sorry, $a<0$).
+1. **Shape** — u-shaped ($a>0$) or n-shaped ($a<0$).
 2. **$y$-intercept** — set $x=0$, giving $y=c$.
 3. **$x$-intercept(s)** (if $\Delta \geq 0$) — from factorising or the formula.
 4. **Vertex** — from the completed square, Step 2.
@@ -120,15 +141,22 @@ You **cannot** use elimination once one equation stops being linear, so always *
 
 ### Step 8 — "Hidden" quadratics (quadratic in a function of $x$)
 
-An equation is a disguised quadratic whenever it has the shape $A\cdot u^2 + B\cdot u + C = 0$ for some repeated expression $u$. Common disguises on this paper:
+An equation is a disguised quadratic whenever it has the shape $A\cdot u^2 + B\cdot u + C = 0$ for some repeated expression $u$. These three rows are **Cambridge's own syllabus examples** for this exact objective — if you're comfortable with all three, you're covered:
 
 | Equation looks like | Substitute | Becomes |
 |---|---|---|
 | $x^4-5x^2+4=0$ | $u=x^2$ | $u^2-5u+4=0$ |
+| $6x+\sqrt{x}-1=0$ | $u=\sqrt{x}$ (so $x=u^2$) | $6u^2+u-1=0$ |
+| $\tan^2x=1+\tan x$ | $u=\tan x$ | $u^2-u-1=0$ |
+
+Two more disguises that show up regularly beyond the syllabus's own examples:
+
+| Equation looks like | Substitute | Becomes |
+|---|---|---|
 | $2^{2x}-3(2^x)+2=0$ | $u=2^x$ | $u^2-3u+2=0$ |
 | $2\sin^2x+\sin x-1=0$ | $u=\sin x$ | $2u^2+u-1=0$ |
 
-**Critical final step, worth real marks:** after solving for $u$, you must **check every root of $u$ is actually achievable** before converting back to $x$. E.g. if $u=2^x$, reject any negative solution for $u$ (since $2^x>0$ always); if $u=x^2$, reject any negative solution for $u$ (since $x^2\geq 0$ always); if $u=\sin x$, reject any solution outside $[-1,1]$.
+**Critical final step, worth real marks:** after solving for $u$, you must **check every root of $u$ is actually achievable** before converting back to $x$. If $u=\sqrt{x}$ or $u=2^x$, reject any negative solution for $u$ (square roots and positive-base powers can never be negative); if $u=x^2$, reject any negative solution for $u$; if $u=\sin x$, reject any solution outside $[-1,1]$. $u=\tan x$ has no such restriction — tan can be any real number — so both roots of $u$ are always worth converting back.
 
 ### Step 9 — Line meets curve (the discriminant's most common disguise)
 
@@ -156,7 +184,7 @@ flowchart TD
     B -->|"Nature of roots, or a condition on an unknown constant"| G["Use the discriminant, b² − 4ac"]
     B -->|"Solve an inequality (>, <, ≥, ≤)"| H[Find the roots, sketch the parabola, read off the region]
     B -->|"Does a line meet / touch / miss a curve?"| I[Substitute line into curve, form a quadratic, apply the discriminant]
-    B -->|"Looks quadratic but not directly in x (x⁴, sin x, 2^x ...)"| J["Substitute u = repeating expression, solve for u, check u is achievable, convert back to x"]
+    B -->|"Looks quadratic but not directly in x (x⁴, √x, tan x, sin x, 2^x ...)"| J["Substitute u = repeating expression, solve for u, check u is achievable, convert back to x"]
 ```
 
 **B — Line vs. curve intersection**
@@ -237,16 +265,37 @@ $$-1.5 \leq x \leq 3$$
 
 ### Example 5 — Simultaneous equations, one linear one quadratic
 
-*Solve the simultaneous equations $y=x+3$ and $x^2+y^2=9-2xy$.*
+*Solve the simultaneous equations $x+y+1=0$ and $x^2+y^2=25$.* (This is Cambridge's own syllabus example for this objective.)
 
-Wait — spot the shortcut first: $x^2+2xy+y^2=9 \implies (x+y)^2=9 \implies x+y=\pm 3$.
+**Step 7, standard route:** rearrange the linear equation for $y$: $y=-x-1$.
 
-**Method (Step 7), using $x+y=3$ case:** substitute $y=x+3$: $x+(x+3)=3 \implies 2x=0 \implies x=0,\ y=3$.
-**Using $x+y=-3$ case:** $x+(x+3)=-3 \implies 2x=-6 \implies x=-3,\ y=0$.
+Substitute into the quadratic equation:
+$$x^2+(-x-1)^2=25 \implies x^2+x^2+2x+1=25 \implies 2x^2+2x-24=0 \implies x^2+x-12=0$$
+$$(x+4)(x-3)=0 \implies x=-4 \text{ or } x=3$$
 
-So $(x,y) = (0,3)$ or $(-3,0)$ — two solution pairs, as the workflow predicts.
+Substitute each value back into the **linear** equation $y=-x-1$ (easier than the quadratic one):
+- $x=-4 \implies y=3$
+- $x=3 \implies y=-4$
 
-### Example 6 — Hidden quadratic
+So $(x,y)=(-4,3)$ or $(3,-4)$ — two solution pairs, exactly as the workflow predicts.
+
+*(Shortcut worth knowing: if a quadratic equation ever contains $x^2+2xy+y^2$, that's $(x+y)^2$ in disguise, which can bypass the substitution entirely — see Tips & Tricks.)*
+
+### Example 6 — Hidden quadratic with a square root (why the domain check matters)
+
+*Solve $6x+\sqrt{x}-1=0$.*
+
+Let $u=\sqrt{x}$, so $x=u^2$ (Step 8). Substituting:
+$$6u^2+u-1=0$$
+Formula: $u=\dfrac{-1\pm\sqrt{1+24}}{12}=\dfrac{-1\pm 5}{12}$, giving $u=\dfrac13$ or $u=-\dfrac12$.
+
+**Domain check — the step that actually earns the marks:** $u=\sqrt{x}$ can never be negative, so $u=-\dfrac12$ is **rejected outright**, no further work needed on that branch. Only $u=\dfrac13$ survives.
+
+$$u=\frac13 \implies \sqrt{x}=\frac13 \implies x=\frac19$$
+
+**Check:** $6\left(\frac19\right)+\sqrt{\frac19}-1=\frac23+\frac13-1=0$ ✓. Exactly **one** valid solution, $x=\dfrac19$ — not two, because the rejected branch of $u$ was never real to begin with.
+
+### Example 7 — Hidden quadratic (exponential disguise)
 
 *Solve $2^{2x}-3(2^x)+2=0$.*
 
@@ -267,6 +316,7 @@ Check both are achievable: $2^x>0$ always, so both $u=1$ and $u=2$ are valid.
 - **Sketch, don't memorise, for inequalities.** The "outside/between the roots" rule only works when $a>0$; a 3-second sketch is foolproof for every case including $a<0$.
 - **Calculator check, not calculator method.** Use your calculator's equation solver to verify your roots/discriminant instantly, but always write out the algebraic method — Cambridge awards *method* marks, not just answer marks.
 - **Keep the negative sign in $-b$.** The single most common formula slip is writing $x=\dfrac{b\pm\sqrt{b^2-4ac}}{2a}$ (missing the minus sign on $b$) — say "negative $b$" out loud as you write it.
+- **Spot algebraic identities before brute-forcing simultaneous equations.** If you see $x^2+2xy+y^2$ together, that's $(x+y)^2$; if you see $x^2-2xy+y^2$, that's $(x-y)^2$. Recognising this can turn a substitute-and-expand slog into a one-line shortcut.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -307,6 +357,9 @@ Work top to bottom — difficulty increases. Each question includes why it matte
 **Q8 — Challenge.** Solve $x^4-13x^2+36=0$, giving all real values of $x$.
 *Why it matters:* a "hidden quadratic" that additionally tests whether you find **all four** roots of $x$, not just the two values of $u$. *Watch out for:* forgetting that each positive value of $u=x^2$ gives **two** values of $x$ ($\pm\sqrt{u}$).
 
+**Q9 — Challenge (Cambridge's own syllabus example, extended).** Solve $\tan^2\theta=1+\tan\theta$ for $0^\circ\leq\theta\leq360^\circ$, giving each answer to 1 decimal place.
+*Why it matters:* this is the syllabus's own named example type, extended into a full trig-equation-over-a-range question — exactly the combined-topic style Paper 1 favours. *Watch out for:* tan repeats every $180°$, not $360°$, so each value of $u=\tan\theta$ gives **two** solutions for $\theta$ in the range, not one.
+
 ---
 
 ## Answer key
@@ -330,13 +383,19 @@ Work top to bottom — difficulty increases. Each question includes why it matte
 
 **A8.** Let $u=x^2$: $u^2-13u+36=0 \implies (u-4)(u-9)=0 \implies u=4$ or $u=9$. Both are $\geq 0$ so both are valid. $u=4 \implies x=\pm 2$; $u=9 \implies x=\pm 3$. Full solution set: $x=-3,-2,2,3$.
 
+**A9.** Let $u=\tan\theta$: $u^2-u-1=0 \implies u=\dfrac{1\pm\sqrt5}{2}$, so $u\approx 1.618$ or $u\approx -0.618$ (3 s.f.) — no domain restriction on $u$, so both are valid. Tan repeats every $180°$:
+- $\tan\theta\approx1.618 \implies \theta\approx58.3°$ or $58.3°+180°=238.3°$
+- $\tan\theta\approx-0.618 \implies$ principal value $\approx-31.7°$, so in range: $-31.7°+180°=148.3°$ and $148.3°+180°=328.3°$
+
+Full solution set: $\theta\approx 58.3°,\ 148.3°,\ 238.3°,\ 328.3°$.
+
 </details>
 
 ---
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, and Q8 cold (completing the square, line-meets-curve, and hidden quadratic — the three question types most likely to reappear embedded inside later topics) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q8, and Q9 cold (completing the square, line-meets-curve, and the two hidden-quadratic variants — the question types most likely to reappear embedded inside later topics) before moving on.
 
 ## Further reading / real past-paper practice
 
