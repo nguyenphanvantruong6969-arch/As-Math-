@@ -12,7 +12,7 @@ Every topic file follows the same template: syllabus objectives → why it matte
 |---|-------|------|--------|
 | 1.1 | Quadratics | [`Pure-Mathematics-1/01-Quadratics.md`](Pure-Mathematics-1/01-Quadratics.md) | ✅ |
 | 1.2 | Functions | [`Pure-Mathematics-1/02-Functions.md`](Pure-Mathematics-1/02-Functions.md) | ✅ |
-| 1.3 | Coordinate geometry | `Pure-Mathematics-1/03-Coordinate-Geometry.md` | ⏳ |
+| 1.3 | Coordinate geometry | [`Pure-Mathematics-1/03-Coordinate-Geometry.md`](Pure-Mathematics-1/03-Coordinate-Geometry.md) | ✅ |
 | 1.4 | Circular measure | `Pure-Mathematics-1/04-Circular-Measure.md` | ⏳ |
 | 1.5 | Trigonometry | `Pure-Mathematics-1/05-Trigonometry.md` | ⏳ |
 | 1.6 | Series | `Pure-Mathematics-1/06-Series.md` | ⏳ |
