@@ -345,6 +345,10 @@ The negative sign shows $y$ (the height) is *decreasing* — the top of the ladd
 - **No product or quotient rule at this level.** If a practical problem gives you a quantity as a product of two expressions in $x$ (like $x(20-2x)^2$), expand it into a single polynomial before differentiating — don't try to apply a product rule you haven't been taught yet.
 - **In optimisation problems, always write the constraint down explicitly** before substituting — it's the step that turns a two-variable formula into a one-variable one, and skipping it in your head is where algebra errors creep in.
 - **A valid-looking root can still be the wrong answer in context.** Always reject values that don't make physical sense (negative lengths, a cut-out square bigger than the sheet it's cut from) even if they satisfy $\dfrac{dQ}{dx}=0$ perfectly.
+- **Check whether the question actually requires the max/min verification.** Some exam papers explicitly say *"there is no need to verify..."* — when they do, skip Step 11's step 5 and save the time; when they don't say this, always verify.
+- **When a diagram divides land or material into several identical compartments** (e.g. a grid of sheep pens), count **every internal dividing fence-line separately**: perimeter $=$ (number of horizontal fence-lines)$\times$(their length) $+$ (number of vertical fence-lines)$\times$(their length) — not just the outer boundary.
+- **A connected-rates-of-change question can also require you to build the formula first**, exactly like Step 11's method (define a variable, then express the changing quantity in terms of it from the diagram), **before** applying the chain rule for rates (Step 9/12). The two skills combine rather than replace each other.
+- **When an optimisation question asks you to interpret the stationary result geometrically** (e.g. "show there are no straight sections in the track"), substitute the stationary value back into the **original** variable the question is actually asking about, not just the one you differentiated with respect to.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -356,6 +360,7 @@ The negative sign shows $y$ (the height) is *decreasing* — the top of the ladd
 - **Muddling which rate is given and which is required** in connected-rates-of-change questions, leading to inverting the chain-rule multiplication.
 - **Trying to differentiate a product like $x(20-2x)^2$ directly** using an ad-hoc rule instead of expanding it into a polynomial first — this level's toolkit doesn't include the product rule.
 - **Accepting a mathematically valid root that's physically impossible** in a practical optimisation problem (e.g. a negative length, or a cut that removes more material than exists) without checking it against the problem's context.
+- **Missing an internal fence-line or a shared edge** when constructing the perimeter/area equation for a multi-compartment or composite diagram (sheep pens, L-shapes), giving a constraint equation that looks plausible but doesn't match the real geometry.
 
 ---
 
@@ -521,9 +526,97 @@ Truong supplied these directly — an end-of-chapter-7 review set, three questio
 
 ---
 
+## Verified real exam-style questions — Chapter 8 (practical maximum/minimum & connected rates of change)
+
+Truong's end-of-chapter-8 review set — twelve questions, eight carrying exact Cambridge citations. This set leans heavily on **connected rates of change** and **optimisation from a busy diagram**, and exposed the exam-craft points now folded into the Tips and Common mistakes sections above (reading whether verification is required, counting every internal fence-line in a multi-compartment diagram, building a formula from a diagram before differentiating for a rate, and interpreting a stationary result back in the original variable).
+
+**S1.** The volume of a spherical balloon is increasing at a constant rate of $40\text{ cm}^3$ per second. Find the rate of increase of the radius of the balloon when the radius is $15$ cm. *(Volume of a sphere, radius $r$: $V=\dfrac43\pi r^3$.)*
+
+**S2. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q3, November 2012.*** An oil pipeline under the sea is leaking oil, and a circular patch of oil has formed on the surface of the sea. At midday the radius of the patch of oil is $50$ m and is increasing at a rate of $3$ metres per hour. Find the rate at which the area of the oil patch is increasing at midday.
+
+**S3.** A curve has equation $y=27x-\dfrac{4}{(x+2)^2}$. Show that the curve has a stationary point at $x=-\dfrac83$, and determine its nature.
+
+**S4. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q4, June 2012.*** A watermelon is assumed to be spherical in shape while it is growing. Its mass, $M$ kg, and radius, $r$ cm, are related by the formula $M=kr^3$, where $k$ is a constant. It is also assumed that the radius is increasing at a constant rate of $0.1$ centimetres per day. On a particular day the radius is $10$ cm and the mass is $3.2$ kg. Find the value of $k$, and the rate at which the mass is increasing on this day.
+
+**S5. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q2, June 2015.*** The diagram shows the curve $y=2x^2$ and the points $X(-2,0)$ and $P(p,0)$. The point $Q$ lies on the curve, and $PQ$ is parallel to the $y$-axis.
+(a) Express the area, $A$, of triangle $XPQ$ in terms of $p$.
+(b) The point $P$ moves along the $x$-axis at a constant rate of $0.02$ units per second, and $Q$ moves along the curve so that $PQ$ remains parallel to the $y$-axis. Find the rate at which $A$ is increasing when $p=2$.
+
+**S6. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, June 2016.*** A farmer divides a rectangular piece of land into $8$ equal-sized rectangular sheep pens, each fully enclosed by metal fencing, with each pen measuring $x$ m by $y$ m. The farmer uses $480$ m of fencing.
+(a) Show that the total area of land used for the pens, $A\text{ m}^2$, is given by $A=384x-9.6x^2$.
+(b) Given that $x$ and $y$ can vary, find the dimensions of each sheep pen for which the value of $A$ is a maximum. *(There is no need to verify that this value of $A$ is a maximum.)*
+
+**S7.** The variables $x$, $y$ and $z$ can take only positive values and are such that $z=3x+2y$ and $xy=600$.
+(a) Show that $z=3x+\dfrac{1200}x$.
+*(Truong's screenshot cuts off after this part — happy to solve the remaining parts once you send them.)*
+
+**S8. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, November 2011.*** The diagram shows the dimensions, in metres, of an L-shaped garden. The perimeter of the garden is $48$ m.
+(a) Find an expression for $y$ in terms of $x$.
+(b) Given that the area of the garden is $A\text{ m}^2$, show that $A=48x-8x^2$.
+(c) Given that $x$ can vary, find the maximum area of the garden, showing that this is a maximum value rather than a minimum value.
+
+**S9. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, November 2015.*** A curve has equation $y=\dfrac8x+2x$.
+(a) Find $\dfrac{dy}{dx}$ and $\dfrac{d^2y}{dx^2}$.
+(b) Find the coordinates of the stationary points and state, with a reason, the nature of each stationary point.
+
+**S10. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q8, November 2010.*** The diagram shows a metal plate consisting of a rectangle with sides $x$ cm and $y$ cm and a quarter-circle of radius $x$ cm. The perimeter of the plate is $60$ cm.
+(a) Express $y$ in terms of $x$.
+(b) Show that the area of the plate, $A\text{ cm}^2$, is given by $A=30x-x^2$.
+(c) Given that $x$ can vary, find the value of $x$ at which $A$ is stationary.
+(d) Find this stationary value of $A$, and determine whether it is a maximum or a minimum value.
+
+**S11.** A curve has equation $y=x^3+x^2-5x+7$.
+(a) Find the set of values of $x$ for which the gradient of the curve is less than $3$.
+(b) Find the coordinates of the two stationary points on the curve and determine the nature of each stationary point.
+
+**S12. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q8, November 2013.*** The inside lane of a school running track consists of two straight sections, each of length $x$ metres, and two semicircular sections, each of radius $r$ metres, with the straight sections perpendicular to the diameters of the semicircular sections. The perimeter of the inside lane is $400$ metres.
+(a) Show that the area, $A\text{ m}^2$, of the region enclosed by the inside lane is given by $A=400r-\pi r^2$.
+(b) Given that $x$ and $r$ can vary, show that, when $A$ has a stationary value, there are no straight sections in the track. Determine whether this stationary value is a maximum or a minimum.
+
+<details>
+<summary>Click to reveal full worked solutions</summary>
+
+**Solution S1.** $V=\dfrac43\pi r^3 \implies \dfrac{dV}{dr}=4\pi r^2$. $\dfrac{dV}{dt}=40=4\pi r^2\dfrac{dr}{dt}$. At $r=15$: $4\pi(225)=900\pi$, so $\dfrac{dr}{dt}=\dfrac{40}{900\pi}=\dfrac2{45\pi}\approx0.0141$ cm/s.
+
+**Solution S2.** $A=\pi r^2\implies\dfrac{dA}{dr}=2\pi r$. $\dfrac{dA}{dt}=\dfrac{dA}{dr}\times\dfrac{dr}{dt}=2\pi r\times3=6\pi r$. At $r=50$: $6\pi(50)=300\pi\approx942$ m²/hour.
+
+**Solution S3.** $y=27x-4(x+2)^{-2}\implies\dfrac{dy}{dx}=27+8(x+2)^{-3}$. Setting $=0$: $(x+2)^3=-\dfrac8{27}\implies x+2=-\dfrac23\implies x=-\dfrac83$ ✓. $\dfrac{d^2y}{dx^2}=-24(x+2)^{-4}$. At $x=-\dfrac83$: $x+2=-\dfrac23$, so $(x+2)^4=\dfrac{16}{81}$, giving $\dfrac{d^2y}{dx^2}=-\dfrac{24\times81}{16}=-121.5<0\implies$ **maximum**.
+
+**Solution S4.** $3.2=k(10)^3=1000k\implies k=0.0032$. $\dfrac{dM}{dr}=3kr^2=0.0096r^2$. At $r=10$: $0.0096(100)=0.96$. $\dfrac{dM}{dt}=\dfrac{dM}{dr}\times\dfrac{dr}{dt}=0.96\times0.1=0.096$ kg/day.
+
+**Solution S5.** (a) $Q=(p,2p^2)$ — same $x$-coordinate as $P$, since $PQ$ is parallel to the $y$-axis and $Q$ is on the curve. Base $XP=p-(-2)=p+2$; height $=2p^2$. $A=\frac12(p+2)(2p^2)=p^2(p+2)=p^3+2p^2$.
+(b) $\dfrac{dA}{dp}=3p^2+4p$. At $p=2$: $12+8=20$. $\dfrac{dA}{dt}=\dfrac{dA}{dp}\times\dfrac{dp}{dt}=20\times0.02=0.4$ units²/s.
+
+**Solution S6.** (a) The land is $4$ pens wide by $2$ pens tall, so the fencing consists of $3$ horizontal lines each of length $4x$ and $5$ vertical lines each of length $2y$: $12x+10y=480\implies y=48-1.2x$. $A=8xy=8x(48-1.2x)=384x-9.6x^2$ ✓.
+(b) $\dfrac{dA}{dx}=384-19.2x=0\implies x=20$. $y=48-1.2(20)=24$. Each pen is **$20$ m by $24$ m**.
+
+**Solution S7.** $y=\dfrac{600}x$ (from $xy=600$). $z=3x+2y=3x+2\left(\dfrac{600}x\right)=3x+\dfrac{1200}x$ ✓.
+
+**Solution S8.** (a) The garden decomposes into a base rectangle ($4x$ wide, $y$ tall) with a narrower tower ($x$ wide, $2y$ tall) sitting flush on its right end, leaving an exposed step of width $3x$ along the top of the base. Working round the boundary gives six sides — $4x$ (bottom), $3y$ (the full right edge: base $y$ + tower $2y$, drawn as one straight line), $x$ (top of tower), $2y$ (down the step), $3x$ (top of base), $y$ (left edge) — so the perimeter is $8x+6y=48\implies y=8-\dfrac43x$.
+(b) The area is base $+$ tower: $A=4xy+x(2y)=6xy=6x\left(8-\dfrac43x\right)=48x-8x^2$ ✓.
+(c) $\dfrac{dA}{dx}=48-16x=0\implies x=3$. $\dfrac{d^2A}{dx^2}=-16<0\implies$ **maximum**. $A=48(3)-8(9)=144-72=\mathbf{72\text{ m}^2}$.
+
+**Solution S9.** (a) $y=8x^{-1}+2x\implies\dfrac{dy}{dx}=-8x^{-2}+2=2-\dfrac8{x^2}$; $\dfrac{d^2y}{dx^2}=16x^{-3}=\dfrac{16}{x^3}$.
+(b) Set $\dfrac{dy}{dx}=0$: $x^2=4\implies x=\pm2$. At $x=2$: $y=4+4=8$; $\dfrac{d^2y}{dx^2}=\dfrac{16}8=2>0\implies$ **minimum** at $(2,8)$. At $x=-2$: $y=-4-4=-8$; $\dfrac{d^2y}{dx^2}=\dfrac{16}{-8}=-2<0\implies$ **maximum** at $(-2,-8)$.
+
+**Solution S10.** (a) Perimeter $=x+y+\dfrac{\pi x}2+(x+y)=60$ (left side $x$, top $y$, the quarter-circle arc $\dfrac{\pi x}2$, then the bottom $x+y$ back to the start) $\implies2x+2y+\dfrac{\pi x}2=60\implies y=30-x-\dfrac{\pi x}4$.
+(b) $A=xy+\dfrac14\pi x^2=x\left(30-x-\dfrac{\pi x}4\right)+\dfrac{\pi x^2}4=30x-x^2-\dfrac{\pi x^2}4+\dfrac{\pi x^2}4=30x-x^2$ ✓ (the $\pi$ terms cancel).
+(c) $\dfrac{dA}{dx}=30-2x=0\implies x=15$.
+(d) $A=30(15)-15^2=450-225=225\text{ cm}^2$. $\dfrac{d^2A}{dx^2}=-2<0\implies$ **maximum**.
+
+**Solution S11.** (a) $\dfrac{dy}{dx}=3x^2+2x-5$. Gradient $<3$: $3x^2+2x-8<0\implies(3x-4)(x+2)<0$. The parabola opens upward, so this holds strictly **between** the roots: $-2<x<\dfrac43$.
+(b) $\dfrac{dy}{dx}=0\implies3x^2+2x-5=0\implies(3x+5)(x-1)=0\implies x=1$ or $x=-\dfrac53$. At $x=1$: $y=1+1-5+7=4$; $\dfrac{d^2y}{dx^2}=6x+2=8>0\implies$ **minimum** at $(1,4)$. At $x=-\dfrac53$: $y=-\dfrac{125}{27}+\dfrac{25}9+\dfrac{25}3+7=\dfrac{364}{27}$; $\dfrac{d^2y}{dx^2}=6\left(-\dfrac53\right)+2=-8<0\implies$ **maximum** at $\left(-\dfrac53,\dfrac{364}{27}\right)$.
+
+**Solution S12.** (a) Perimeter: $2x+2\pi r=400\implies x=200-\pi r$. Area $=2rx+\pi r^2=2r(200-\pi r)+\pi r^2=400r-2\pi r^2+\pi r^2=400r-\pi r^2$ ✓.
+(b) $\dfrac{dA}{dr}=400-2\pi r=0\implies r=\dfrac{200}\pi$. Then $x=200-\pi\left(\dfrac{200}\pi\right)=200-200=0$ — **no straight sections**, as required. $\dfrac{d^2A}{dr^2}=-2\pi<0\implies$ this stationary value is a **maximum** (worth $\dfrac{40000}\pi\approx12732\text{ m}^2$).
+
+</details>
+
+---
+
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, Q8, Q10, Q13, and R9/R11 cold (the chain rule, stationary-point classification, connected rates of change, the second-derivative-inconclusive alternative, finding where two tangents meet, the "known root" trick for a normal meeting its curve again, and the practical optimisation/connected-rates methods from your textbook's Chapter 8 — the question types most likely to reappear embedded inside Integration) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, Q8, Q10, Q13, R9/R11, and S3, S6, S8, S10, S12 cold (the chain rule, stationary-point classification, connected rates of change, the second-derivative-inconclusive alternative, finding where two tangents meet, the "known root" trick for a normal meeting its curve again, and — from Chapter 8 — deriving a constraint/area formula from a busy diagram, optimisation with an explicit verification step, and interpreting a stationary result back in the original variable) before moving on.
 
 ## Further reading / real past-paper practice
 
@@ -533,4 +626,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for the chain rule and connected rates.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous six files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and original practice set were built from the syllabus's own stated examples (the $y=x^3$ chord-gradient illustration and the $y=\sqrt{2x^3+5}$ chain-rule example are both reused directly, since they're Cambridge's own public teaching guidance) plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The **Verified real exam-style questions** section above closes the citation gap: R13, R14, and R15 carry exact, confirmed Cambridge citations (Paper 11: June 2010 Q7, November 2010 Q10, November 2012 Q11) that Truong supplied directly, and R1–R11 are real exam-style questions from the same source even where no citation line was visible in what was shared.
+**Note on access:** as with the previous six files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and original practice set were built from the syllabus's own stated examples (the $y=x^3$ chord-gradient illustration and the $y=\sqrt{2x^3+5}$ chain-rule example are both reused directly, since they're Cambridge's own public teaching guidance) plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The **Verified real exam-style questions** sections above close the citation gap: R13, R14, and R15 (Chapter 7 set) carry exact, confirmed Cambridge citations (Paper 11: June 2010 Q7, November 2010 Q10, November 2012 Q11), and S2, S4, S5, S6, S8, S9, S10, and S12 (Chapter 8 set) carry a further eight confirmed citations (Paper 11: November 2012 Q3, June 2012 Q4, June 2015 Q2, June 2016 Q5, November 2011 Q7, November 2015 Q5, November 2010 Q8, November 2013 Q8) — all supplied directly by Truong. The remaining R- and S-questions are real exam-style questions from the same sources even where no citation line was visible in what was shared.
