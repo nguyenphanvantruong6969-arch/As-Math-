@@ -17,7 +17,7 @@ Every topic file follows the same template: syllabus objectives → why it matte
 | 1.5 | Trigonometry | [`Pure-Mathematics-1/05-Trigonometry.md`](Pure-Mathematics-1/05-Trigonometry.md) | ✅ |
 | 1.6 | Series | [`Pure-Mathematics-1/06-Series.md`](Pure-Mathematics-1/06-Series.md) | ✅ |
 | 1.7 | Differentiation | [`Pure-Mathematics-1/07-Differentiation.md`](Pure-Mathematics-1/07-Differentiation.md) | ✅ |
-| 1.8 | Integration | `Pure-Mathematics-1/08-Integration.md` | ⏳ |
+| 1.8 | Integration | [`Pure-Mathematics-1/08-Integration.md`](Pure-Mathematics-1/08-Integration.md) | ✅ |
 
 ### Mechanics (Paper 4)
 
