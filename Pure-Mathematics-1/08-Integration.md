@@ -22,6 +22,16 @@ By the end of this topic you should be able to:
 | Definite integrals, including improper integrals | Steps 5–6 |
 | Area (curve/axis lines, curve/line, curve/curve) | Steps 7–9 |
 | Volume of revolution (including a region not bounded by the axis) | Steps 10–12 |
+| *Your textbook's Chapter 9 — this maps directly onto syllabus section 1.8, one-to-one, unlike Chapter 7/8's split for Differentiation:* | |
+| 9.1 Integration as the reverse of differentiation | Step 1 |
+| 9.2 Finding the constant of integration | Step 4 |
+| 9.3 Integration of expressions of the form $(ax+b)^n$ | Step 3 |
+| 9.4 Further indefinite integration | Steps 2–3 combined |
+| 9.5 Definite integration | Step 5 |
+| 9.6 Area under a curve | Step 7 |
+| 9.7 Area bounded by a curve and a line or by two curves | Step 8 |
+| 9.8 Improper integrals | Step 6 |
+| 9.9 Volumes of revolution | Steps 10–12 |
 
 ---
 
@@ -33,6 +43,7 @@ By the end of this topic you should be able to:
 | $(ax+b)^n$ rule | $\displaystyle\int(ax+b)^n\,dx=\frac{(ax+b)^{n+1}}{a(n+1)}+c \quad (n\neq-1)$ |
 | Constant multiple / sum / difference | integrate term by term, exactly reversing [Differentiation](07-Differentiation.md) Step 4 |
 | Definite integral | $\displaystyle\int_a^b f(x)\,dx=\big[F(x)\big]_a^b=F(b)-F(a)$ — **no** "$+c$" here, it cancels |
+| Swapping the limits | $\displaystyle\int_a^b f(x)\,dx=-\int_b^a f(x)\,dx$ |
 | Area under a curve | $\displaystyle\int_a^b y\,dx$ — split at any $x$-axis crossing and take $\lvert\cdot\rvert$ of each piece |
 | Area between curve and line, or two curves | $\displaystyle\int_a^b(\text{upper}-\text{lower})\,dx$ |
 | Volume of revolution about $x$-axis | $\displaystyle V=\pi\int_a^b y^2\,dx$ |
@@ -92,14 +103,25 @@ $$y=\frac{(2x+1)^{3/2}}3-2-\sqrt3$$
 $$\int_a^b f(x)\,dx=\big[F(x)\big]_a^b=F(b)-F(a)$$
 Find the antiderivative exactly as before, then substitute the top limit, substitute the bottom limit, and subtract — **no constant of integration is needed**, since it would appear in both $F(b)$ and $F(a)$ and cancel out.
 
+**One more definite-integral rule worth knowing:** swapping the limits negates the integral, $\displaystyle\int_a^b f(x)\,dx=-\int_b^a f(x)\,dx$ — this follows immediately from $F(b)-F(a)=-\big[F(a)-F(b)\big]$, and occasionally lets you reuse a value you've already found without recomputing it.
+
 ### Step 6 — Improper integrals (simple cases)
 
-An integral is called "improper" when either the interval is **infinite** (like $\int_1^\infty$) or the function **blows up** at an endpoint of the interval (like $x^{-1/2}$ at $x=0$). At this level, you evaluate them exactly like an ordinary definite integral — find the antiderivative and substitute — the only difference is recognising that a limit of $\infty$ or a value tending to $0$ still gives a sensible, finite final answer in these "simple" cases.
+An integral is called "improper" when either the interval is **infinite**, or the function **blows up (is undefined)** at one of the two endpoints of the interval. There are exactly **four** ways this can happen, and all four are handled the same way — replace the troublesome limit with a letter (say $X$), evaluate the definite integral as normal, then take the limit as $X$ tends to the value you replaced:
 
-**Worked illustrations (syllabus's own examples):**
+| Case | What's improper | Method |
+|---|---|---|
+| 1 | Upper limit is $\infty$: $\displaystyle\int_a^\infty f(x)\,dx$ | replace $\infty$ with $X$, evaluate $\big[F(x)\big]_a^X$, let $X\to\infty$ |
+| 2 | Lower limit is $-\infty$: $\displaystyle\int_{-\infty}^b f(x)\,dx$ | replace $-\infty$ with $X$, evaluate $\big[F(x)\big]_X^b$, let $X\to-\infty$ |
+| 3 | $f(x)$ undefined at the lower limit $a$: $\displaystyle\int_a^b f(x)\,dx$ | replace $a$ with $X$, evaluate $\big[F(x)\big]_X^b$, let $X\to a$ |
+| 4 | $f(x)$ undefined at the upper limit $b$: $\displaystyle\int_a^b f(x)\,dx$ | replace $b$ with $X$, evaluate $\big[F(x)\big]_a^X$, let $X\to b$ |
+
+At this level, all four "simple" cases give a sensible, finite final answer — you're never asked to show *divergence*, only to evaluate a limit that turns out to exist.
+
+**Worked illustrations (syllabus's own examples — case 3, then case 1):**
 $$\int_0^1 x^{-1/2}\,dx=\Big[2x^{1/2}\Big]_0^1=2(1)-2(0)=2$$
 $$\int_1^\infty x^{-2}\,dx=\left[-\frac1x\right]_1^\infty=\left(-\frac1\infty\right)-\left(-\frac11\right)=0-(-1)=1$$
-(In the second, $-\frac1x\to0$ as $x\to\infty$ — that's the only "limit" reasoning needed.)
+(In the second, $-\frac1x\to0$ as $x\to\infty$ — that's the only "limit" reasoning needed.) **Cases 2 and 4** (infinite lower limit; undefined at the upper limit) work identically — see Examples 13 and 14.
 
 ### Step 7 — Area under a curve, and the sign trap
 
@@ -115,7 +137,7 @@ where $a,b$ are the $x$-coordinates where the two graphs intersect (found by set
 
 Sometimes a region's boundary is given by lines like $x=k$ or $y=k$ rather than the axes themselves. Two common adjustments:
 - If the region is bounded by a curve, the $x$-axis, and vertical lines $x=a,\,x=b$ (not necessarily where the curve meets the axis) — just use those as your limits directly in Step 7.
-- If the natural boundary is horizontal (e.g. bounded by a curve, the $y$-axis, and a line $y=k$), it can be easier to **integrate with respect to $y$**: rearrange the curve's equation to $x=g(y)$, then use $\displaystyle\int_c^d x\,dy$.
+- If the natural boundary is horizontal (e.g. bounded by a curve, the $y$-axis, and a line $y=k$), it can be easier to **integrate with respect to $y$**: rearrange the curve's equation to $x=g(y)$, then use $\displaystyle\int_c^d x\,dy$ — see Example 15 for this worked in full.
 
 ### Step 10 — Volume of revolution about the $x$-axis
 
@@ -274,6 +296,32 @@ $$V=\pi\int_{-2}^2\left[25-(x^2+1)^2\right]dx=\pi\int_{-2}^2\left(24-2x^2-x^4\ri
 Antiderivative: $24x-\dfrac{2x^3}3-\dfrac{x^5}5$. At $x=2$: $48-\dfrac{16}3-\dfrac{32}5=\dfrac{720-80-96}{15}=\dfrac{544}{15}$. By symmetry, $F(-2)=-\dfrac{544}{15}$.
 $$V=\pi\left(\frac{544}{15}+\frac{544}{15}\right)=\frac{1088\pi}{15}$$
 
+### Example 13 — Improper integral, infinite *lower* limit (Step 6, case 2)
+
+*Evaluate $\displaystyle\int_{-\infty}^{-1}x^{-2}\,dx$.*
+
+$$\int x^{-2}\,dx=-x^{-1}=-\frac1x$$
+$$\left[-\frac1x\right]_{-\infty}^{-1}=\left(-\frac1{-1}\right)-\lim_{X\to-\infty}\left(-\frac1X\right)=1-0=1$$
+
+(As $X\to-\infty$, $-\frac1X\to0$ — the mirror image of the syllabus's own $\int_1^\infty x^{-2}dx$ example, just approaching from the other end of the number line.)
+
+### Example 14 — Improper integral, undefined at the *upper* limit (Step 6, case 4)
+
+*Evaluate $\displaystyle\int_0^4(4-x)^{-1/2}\,dx$.* (Note $f(x)=(4-x)^{-1/2}$ is undefined at $x=4$, the **upper** limit — the syllabus's own example had the problem at the *lower* limit instead.)
+
+Using the reverse chain rule (Step 3) with $a=-1,\,b=4,\,n=-\frac12$:
+$$\int(4-x)^{-1/2}\,dx=\frac{(4-x)^{1/2}}{-1\times\frac12}+c=-2(4-x)^{1/2}+c=-2\sqrt{4-x}+c$$
+$$\left[-2\sqrt{4-x}\right]_0^X=\left(-2\sqrt{4-X}\right)-\left(-2\sqrt4\right)=4-2\sqrt{4-X}$$
+As $X\to4^-$, $\sqrt{4-X}\to0$, so the integral $\to4-0=4$.
+
+### Example 15 — Area using $\displaystyle\int x\,dy$ (Step 9's horizontal-boundary case)
+
+*Find the area of the region enclosed between the curve $y=x^3$ (for $x\geq0$), the $y$-axis, and the line $y=8$.*
+
+The region's boundary is horizontal ($y=8$), not vertical, so integrate with respect to $y$: rearrange $y=x^3$ to make $x$ the subject, $x=y^{1/3}$.
+$$\text{Area}=\int_0^8x\,dy=\int_0^8y^{1/3}\,dy=\left[\frac34y^{4/3}\right]_0^8=\frac34\left(8^{4/3}\right)-0$$
+Since $8^{4/3}=\left(8^{1/3}\right)^4=2^4=16$: $$\text{Area}=\frac34(16)=12$$
+
 ---
 
 ## Tips & tricks (exam speed)
@@ -285,6 +333,8 @@ $$V=\pi\left(\frac{544}{15}+\frac{544}{15}\right)=\frac{1088\pi}{15}$$
 - **Volume of revolution never needs sign-splitting.** Since you're squaring $y$ (or $x$) before integrating, a curve that dips below the axis causes no trouble at all — a nice change from area questions.
 - **"Region not bounded by the axis" always means outer-squared-minus-inner-squared**, integrated once (not two separate volumes calculated and then subtracted at the end with possible sign confusion) — see Examples 11–12.
 - **Reuse Quadratics for every intersection.** Finding where a curve meets the axis, a line, or another curve is always the Quadratics factorising/formula toolkit — nothing new to learn there.
+- **An improper integral can be improper at *either* end, or because of infinity at *either* end — check both endpoints**, not just a quick glance for an "$\infty$" symbol. $f(x)$ blowing up at the upper limit is just as valid a case as at the lower limit (Step 6).
+- **Swapping a definite integral's limits flips its sign** ($\int_a^b=-\int_b^a$) — a quick way to reuse a value you've already computed instead of re-integrating.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -295,6 +345,8 @@ $$V=\pi\left(\frac{544}{15}+\frac{544}{15}\right)=\frac{1088\pi}{15}$$
 - **Forgetting to rearrange for $x=g(y)$ before integrating with respect to $y$** (Step 9/11) — trying to integrate the original $y=f(x)$ form directly with respect to $y$.
 - **Computing only the outer volume and forgetting to subtract the inner one** in "region not touching the axis" volume questions.
 - **Sign errors evaluating $F(b)-F(a)$**, especially when $a$ is negative — a very easy place to drop a minus sign.
+- **Only ever checking the lower limit for "does this blow up?"**, missing an improper integral where the function is undefined at the *upper* limit instead (Step 6, case 4).
+- **Trying to integrate $y=f(x)$ directly with respect to $y$** without first rearranging to $x=g(y)$, when the region's natural boundary is horizontal (Step 9/Example 15).
 
 ---
 
@@ -329,6 +381,15 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q9 — Challenge (synthesis).** The region between the curve $y=x^2+1$ and the line $y=5$ is rotated fully about the $x$-axis. Find the volume generated. *(Same setup as Example 12 — check your working matches.)*
 *Why it matters:* the hardest question type in this topic — combining intersection-finding, identifying which boundary is "outer," and the outer-minus-inner volume method, all in one question. *Watch out for:* revolving only the line (outer) and forgetting to subtract the curve's (inner) volume.
 
+**Q10 — Challenge (improper integral, infinite lower limit).** Evaluate $\displaystyle\int_{-\infty}^{-2}x^{-2}\,dx$.
+*Why it matters:* direct rehearsal of Example 13's case — the "other half" of the syllabus's own infinite-limit example. *Watch out for:* substituting $X=-\infty$ as if it behaved like $+\infty$ with no sign care; check $-\frac1X\to0$ regardless of the direction $X$ approaches infinity.
+
+**Q11 — Challenge (improper integral, undefined at the upper limit).** Evaluate $\displaystyle\int_0^9(9-x)^{-1/2}\,dx$.
+*Why it matters:* direct rehearsal of Example 14's case — recognising the function is undefined at the *upper* limit, not the lower one. *Watch out for:* automatically assuming the "problem end" is always $x=a$; here it's $x=b=9$.
+
+**Q12 — Challenge (area via $\int x\,dy$).** Find the area of the region enclosed between the curve $y=x^2$ (for $x\geq0$), the $y$-axis, and the line $y=9$.
+*Why it matters:* direct rehearsal of Example 15's technique with different numbers — rearranging to $x=g(y)$ before integrating. *Watch out for:* integrating $y=x^2$ with respect to $y$ without rearranging first, which isn't valid.
+
 ---
 
 ## Answer key
@@ -354,13 +415,19 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A9.** Identical working to Example 12: $V=\dfrac{1088\pi}{15}$.
 
+**A10.** $\left[-\dfrac1x\right]_{-\infty}^{-2}=\left(-\dfrac1{-2}\right)-0=\dfrac12$.
+
+**A11.** $\displaystyle\int(9-x)^{-1/2}dx=-2\sqrt{9-x}+c$. $\left[-2\sqrt{9-x}\right]_0^X=-2\sqrt{9-X}+6$. As $X\to9^-$: $\to6$.
+
+**A12.** $x=y^{1/2}$ (taking $x\geq0$). $\displaystyle\int_0^9y^{1/2}dy=\left[\dfrac23y^{3/2}\right]_0^9=\dfrac23(27)=18$.
+
 </details>
 
 ---
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q6, Q7, and Q9 cold (the constant of integration, an improper integral, the area sign-splitting trap, area between a curve and a line, and the outer-minus-inner volume method — the question types most likely to appear as the hardest questions on the real Paper 1) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q6, Q7, Q9, Q10, Q11, and Q12 cold (the constant of integration, an improper integral at each of the four possible "problem" positions, the area sign-splitting trap, area between a curve and a line, the outer-minus-inner volume method, and area computed via $\int x\,dy$ — the question types most likely to appear as the hardest questions on the real Paper 1) before moving on.
 
 ## Further reading / real past-paper practice
 
@@ -370,7 +437,7 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for area and volume of revolution questions.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous seven files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so this file was built from the syllabus's own stated examples (all four are reused directly, since they're Cambridge's own public teaching guidance: $\int(2x^3-5x+1)dx$, $\int(2x+3)^{-2}dx$, the $\sqrt{2x+1}$ constant-of-integration example, the two improper integrals, and the $y=9-x^2$/$y=5$ volume example) plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The worked examples and practice set are original, built in the same style as real 9709 questions, but I don't have exact verified paper/session codes for this topic. If you send a real end-of-chapter set the way you did for the first seven files, I'll fold it in with full citations the same way.
+**Note on access:** as with the previous seven files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so this file was built from the syllabus's own stated examples (all four are reused directly, since they're Cambridge's own public teaching guidance: $\int(2x^3-5x+1)dx$, $\int(2x+3)^{-2}dx$, the $\sqrt{2x+1}$ constant-of-integration example, the two improper integrals, and the $y=9-x^2$/$y=5$ volume example) plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The worked examples and practice set are original, built in the same style as real 9709 questions, but I don't have exact verified paper/session codes for this topic. Truong then sent the textbook's own "Checklist of learning and understanding" and Chapter 9 Learning Objectives list for this topic (Chapter 9 in the textbook maps directly onto syllabus section 1.8, one-to-one — unlike the Chapter 7/8 split for Differentiation, this is not a mismatch, just a different numbering scheme caused by that earlier split). Cross-checking against it exposed three genuine additions, now folded in: the two improper-integral sub-cases not yet covered (infinite *lower* limit, and undefined at the *upper* limit — Examples 13–14), the definite-integral limit-swap rule ($\int_a^b=-\int_b^a$), and a dedicated worked example for area computed via $\int x\,dy$ (Example 15), which previously was only mentioned in Step 9's text without a full worked case. If you send a real end-of-chapter set the way you did for the first seven files, I'll fold it in with full citations the same way.
 
 ---
 
