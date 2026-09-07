@@ -22,6 +22,12 @@ By the end of this topic you should be able to:
 | Tangents and normals | Step 6 |
 | Second derivatives | Step 8 |
 | (increasing/decreasing, rates of change — syllabus-named, not in the checklist box) | Steps 7, 9–10 |
+| *Your textbook's Chapter 8 (a separate chapter from Chapter 7, though Cambridge's syllabus treats all of it as part of 1.7):* | |
+| 8.1 Increasing and decreasing functions | Step 7 |
+| 8.2 Stationary points | Step 8 |
+| 8.3 Practical maximum and minimum problems | Step 11 |
+| 8.4 Rates of change | Step 9 |
+| 8.5 Practical applications of connected rates of change | Step 12 |
 
 ---
 
@@ -137,6 +143,24 @@ $$\frac{dA}{dt}=\frac{dA}{dr}\times\frac{dr}{dt}$$
 
 Combine everything above into a sketch: find the stationary points and classify them (Step 8), find where the function increases/decreases (Step 7) to know the shape between stationary points, and find intercepts (setting $x=0$ and $y=0$, as in earlier topics) to anchor the sketch to the axes.
 
+### Step 11 — Practical maximum and minimum problems
+
+These word problems dress Steps 7–8 up as a real (if idealised) scenario: a box, a tank, a fenced field. The method is always the same:
+1. **Define a variable** for the quantity you're free to choose (often a length, called $x$).
+2. **Write down the quantity to be optimised** (volume, area, cost, ...) as a formula — usually this initially involves **two** variables.
+3. **Use a given constraint** (a fixed volume, a fixed perimeter, a fixed amount of material) to write the second variable in terms of the first, and **substitute it in**, leaving a function of the one variable $x$ alone.
+4. **Differentiate, set $\dfrac{dQ}{dx}=0$, and solve** — exactly Step 8's method.
+5. **Check the second derivative** (or a sign check) to confirm maximum vs minimum, **and** check the value of $x$ actually makes sense in context (a length can't be negative, or bigger than the sheet you're cutting it from).
+
+**Important scope note:** 9709 Pure 1 does **not** include the product or quotient rule (only the four rules in the Quick-reference box). So if step 2 gives you a *product* of two expressions in $x$ (e.g. $V=x(20-2x)^2$), **expand it into a single polynomial first**, then differentiate term by term (Step 4) — don't try to differentiate the product directly.
+
+### Step 12 — Connected rates of change with a constraint between two variables
+
+The syllabus's own example (Step 9) has one variable as an *explicit* function of the other ($A=\pi r^2$). Sometimes two variables are linked by a constraint that isn't already solved for you (e.g. a right-angled triangle from Pythagoras, $x^2+y^2=\text{constant}$). The safe method, staying entirely within the explicit-function toolkit (implicit differentiation is not expected at this level):
+1. **Rearrange the constraint to make one variable the subject** of the other (e.g. $y=\sqrt{\text{constant}-x^2}$).
+2. **Differentiate to find $\dfrac{dy}{dx}$** using the chain rule (Step 5) as usual.
+3. **Apply the chain rule for rates**: $\dfrac{dy}{dt}=\dfrac{dy}{dx}\times\dfrac{dx}{dt}$, substituting the given rate and the specific value needed — identical in structure to Step 9, just with an extra rearranging step first.
+
 ---
 
 ## Workflow diagrams
@@ -163,6 +187,21 @@ flowchart TD
     C --> D
     D -->|"Yes — composite"| E["Chain rule: let u = inner function, find dy/du and du/dx, multiply"]
     D -->|"No — just powers of x added/subtracted"| F["Differentiate term by term: power rule + scalar multiple + sum/difference rules"]
+```
+
+**C — Practical maximum/minimum problems**
+
+```mermaid
+flowchart TD
+    A["Word problem: maximise/minimise some quantity Q"] --> B["Define a variable x for what you're free to choose"]
+    B --> C["Write Q as a formula — usually in TWO variables at first"]
+    C --> D["Use the given constraint to write the second variable in terms of x, substitute in"]
+    D --> E{"Is Q now a product of two expressions in x?"}
+    E -->|Yes| F["Expand into a single polynomial first — no product rule at this level"]
+    E -->|No| G["Differentiate term by term directly"]
+    F --> G
+    G --> H["Set dQ/dx = 0, solve for x"]
+    H --> I["Check max/min (Step 8) AND check x makes sense in context"]
 ```
 
 ---
@@ -248,6 +287,50 @@ $$\frac{27-5x}2=3-\frac{10}x \implies x(27-5x)=2x\left(3-\frac{10}x\right)=6x-20
 
 $$y=3-\frac{10}{-4/5}=3+\frac{50}4=\frac{31}2 \implies Q=\left(-\frac45,\ \frac{31}2\right)$$
 
+### Example 9 — Practical optimisation: maximising a volume
+
+*An open-topped box is made from a square sheet of card of side $20$ cm, by cutting a square of side $x$ cm from each corner and folding up the sides. Find the value of $x$ that maximises the volume, and find this maximum volume.*
+
+Base side becomes $20-2x$, height $x$: $V=x(20-2x)^2$. **Expand first** (no product rule at this level):
+$$V=x(400-80x+4x^2)=400x-80x^2+4x^3$$
+$$\frac{dV}{dx}=400-160x+12x^2$$
+Set $=0$: $12x^2-160x+400=0 \implies 3x^2-40x+100=0$ (dividing by $4$). Formula: $x=\dfrac{40\pm\sqrt{1600-1200}}{6}=\dfrac{40\pm20}{6}=10$ or $\dfrac{10}3$.
+
+$x=10$ is rejected — it makes the base side $20-2(10)=0$, a degenerate box. So $x=\dfrac{10}3$.
+
+Check: $\dfrac{d^2V}{dx^2}=-160+24x$; at $x=\frac{10}3$: $-160+80=-80<0 \implies$ **maximum**.
+
+$$V=\frac{10}3\left(20-\frac{20}3\right)^2=\frac{10}3\left(\frac{40}3\right)^2=\frac{10}3\times\frac{1600}9=\frac{16000}{27}\approx592.6\text{ cm}^3$$
+
+### Example 10 — Practical optimisation: minimising a surface area
+
+*A closed cylindrical can has volume $54\pi$ cm³. Find the radius that minimises the total surface area, and find that minimum surface area.*
+
+$V=\pi r^2h=54\pi \implies h=\dfrac{54}{r^2}$ (the constraint, used to eliminate $h$).
+
+$S=2\pi r^2+2\pi rh=2\pi r^2+2\pi r\left(\dfrac{54}{r^2}\right)=2\pi r^2+\dfrac{108\pi}{r}$ — already a sum of two power-of-$r$ terms, no expansion needed.
+
+$$\frac{dS}{dr}=4\pi r-\frac{108\pi}{r^2}$$
+Set $=0$: $4\pi r=\dfrac{108\pi}{r^2} \implies 4r^3=108 \implies r^3=27 \implies r=3$.
+
+Check: $\dfrac{d^2S}{dr^2}=4\pi+\dfrac{216\pi}{r^3}$; at $r=3$: $4\pi+8\pi=12\pi>0 \implies$ **minimum**.
+
+$h=\dfrac{54}9=6$. $S=2\pi(9)+\dfrac{108\pi}3=18\pi+36\pi=54\pi$ cm².
+
+### Example 11 — Connected rates with a Pythagorean constraint
+
+*A ladder of length $5$ m leans against a vertical wall, its foot on horizontal ground. The foot is pulled away from the wall at a constant rate of $0.2$ m/s. Find the rate at which the top of the ladder is sliding down the wall at the instant the foot is $3$ m from the wall.*
+
+Let $x=$ distance of foot from wall, $y=$ height of top on wall. Constraint (Pythagoras): $x^2+y^2=25$.
+
+Rearrange to make $y$ the subject (Step 12): $y=\sqrt{25-x^2}=(25-x^2)^{1/2}$.
+$$\frac{dy}{dx}=\frac12(25-x^2)^{-1/2}(-2x)=\frac{-x}{\sqrt{25-x^2}}=-\frac{x}{y}$$
+At $x=3$: $y=\sqrt{25-9}=4$, so $\dfrac{dy}{dx}=-\dfrac34$.
+
+$$\frac{dy}{dt}=\frac{dy}{dx}\times\frac{dx}{dt}=\left(-\frac34\right)(0.2)=-0.15\text{ m/s}$$
+
+The negative sign shows $y$ (the height) is *decreasing* — the top of the ladder slides down at $0.15$ m/s.
+
 ---
 
 ## Tips & tricks (exam speed)
@@ -259,6 +342,9 @@ $$y=3-\frac{10}{-4/5}=3+\frac{50}4=\frac{31}2 \implies Q=\left(-\frac45,\ \frac{
 - **For "show the function is always increasing/decreasing"** (rather than "find where"), show the discriminant of $\dfrac{dy}{dx}$ (if it's a quadratic) is negative, combined with the correct sign of the leading coefficient — this is a direct [Quadratics](01-Quadratics.md) argument, not a new technique.
 - **In rates-of-change questions, write down all three rates/derivatives you have or need before doing any algebra** ($\dfrac{dA}{dt}$, $\dfrac{dA}{dr}$, $\dfrac{dr}{dt}$, say) — this makes it obvious which one the chain rule is solving for.
 - **Second derivative $=0$ is not an error — it's information.** It tells you the test is inconclusive, not that you've made a mistake; switch immediately to the sign-check method rather than getting stuck.
+- **No product or quotient rule at this level.** If a practical problem gives you a quantity as a product of two expressions in $x$ (like $x(20-2x)^2$), expand it into a single polynomial before differentiating — don't try to apply a product rule you haven't been taught yet.
+- **In optimisation problems, always write the constraint down explicitly** before substituting — it's the step that turns a two-variable formula into a one-variable one, and skipping it in your head is where algebra errors creep in.
+- **A valid-looking root can still be the wrong answer in context.** Always reject values that don't make physical sense (negative lengths, a cut-out square bigger than the sheet it's cut from) even if they satisfy $\dfrac{dQ}{dx}=0$ perfectly.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -268,6 +354,8 @@ $$y=3-\frac{10}{-4/5}=3+\frac{50}4=\frac{31}2 \implies Q=\left(-\frac45,\ \frac{
 - **Misreading the second-derivative sign convention** — mixing up which sign means maximum and which means minimum.
 - **Stopping at "$\dfrac{d^2y}{dx^2}=0$, so no conclusion" as a final answer** instead of following up with the sign-check alternative.
 - **Muddling which rate is given and which is required** in connected-rates-of-change questions, leading to inverting the chain-rule multiplication.
+- **Trying to differentiate a product like $x(20-2x)^2$ directly** using an ad-hoc rule instead of expanding it into a polynomial first — this level's toolkit doesn't include the product rule.
+- **Accepting a mathematically valid root that's physically impossible** in a practical optimisation problem (e.g. a negative length, or a cut that removes more material than exists) without checking it against the problem's context.
 
 ---
 
@@ -302,6 +390,18 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q9 — Challenge (synthesis).** Find the coordinates of the point on the curve $y=x^2-6x+10$ where the tangent is parallel to the line $y=4x-1$.
 *Why it matters:* combines "parallel lines have equal gradients" ([Coordinate Geometry](03-Coordinate-Geometry.md) Step 4) with differentiation to locate a specific point. *Watch out for:* solving for the line's gradient instead of setting the curve's gradient equal to it.
 
+**Q10 — Challenge (practical optimisation).** An open-topped box is made from a square sheet of card of side $12$ cm, by cutting a square of side $x$ cm from each corner and folding up the sides. Find the value of $x$ that maximises the volume, and find this maximum volume.
+*Why it matters:* the classic box-optimisation problem, direct rehearsal of Example 9's method with different numbers. *Watch out for:* forgetting to expand $x(12-2x)^2$ into a polynomial before differentiating.
+
+**Q11 — Challenge (practical rates of change).** A spherical balloon is inflated so that its volume increases at a constant rate of $200$ cm³/s. Find the rate of increase of its radius when the radius is $5$ cm.
+*Why it matters:* a direct rehearsal of Example 6's connected-rates method with a different shape formula. *Watch out for:* differentiating $V$ with respect to $t$ instead of $r$ at the wrong stage of the chain rule.
+
+**Q12 — Challenge (practical optimisation).** An open rectangular tank with a square base of side $x$ cm and no lid is to have a volume of $500$ cm³. Show that the total surface area is $A=x^2+\dfrac{2000}x$ cm², and find the value of $x$ that minimises $A$, together with the minimum surface area.
+*Why it matters:* a "show that" optimisation question — you must derive the given formula yourself using the volume constraint before you can even begin optimising. *Watch out for:* forgetting the tank is open (no lid), so the surface area has only **one** square face, not two.
+
+**Q13 — Challenge (connected rates, Pythagorean constraint).** A ladder of length $10$ m leans against a vertical wall, its foot on horizontal ground. The foot is pulled away from the wall at a constant rate of $0.5$ m/s. Find the rate at which the top of the ladder is sliding down the wall at the instant the foot is $6$ m from the wall.
+*Why it matters:* direct rehearsal of Example 11's technique — rearrange the constraint explicitly, then chain-rule for rates. *Watch out for:* forgetting the negative sign, which is what shows the ladder's top is *falling*, not rising.
+
 ---
 
 ## Answer key
@@ -326,6 +426,14 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **A8.** $\dfrac{dy}{dx}=12x^3=0\implies x=0$; $y=8$, point $(0,8)$. $\dfrac{d^2y}{dx^2}=36x^2=0$ at $x=0$ — inconclusive. Sign check: at $x=-1$, $\dfrac{dy}{dx}=-12<0$; at $x=1$, $\dfrac{dy}{dx}=12>0$. Negative $\to$ positive: **minimum** at $(0,8)$.
 
 **A9.** Line gradient $=4$. $\dfrac{dy}{dx}=2x-6=4 \implies x=5$. $y=25-30+10=5$. Point $(5,5)$.
+
+**A10.** $V=x(12-2x)^2=x(144-48x+4x^2)=144x-48x^2+4x^3 \implies \dfrac{dV}{dx}=144-96x+12x^2=12(x^2-8x+12)=12(x-2)(x-6)$. $x=6$ rejected (degenerate box); $x=2$ valid. $\dfrac{d^2V}{dx^2}=-96+24x$; at $x=2$: $-48<0\implies$ maximum. $V=2(12-4)^2=2(64)=128$ cm³.
+
+**A11.** $V=\dfrac43\pi r^3 \implies \dfrac{dV}{dr}=4\pi r^2$. $\dfrac{dV}{dt}=200=4\pi r^2\dfrac{dr}{dt}$. At $r=5$: $4\pi(25)=100\pi$, so $\dfrac{dr}{dt}=\dfrac{200}{100\pi}=\dfrac2\pi$ cm/s.
+
+**A12.** Volume: $x^2h=500 \implies h=\dfrac{500}{x^2}$. Surface area (base $+$ 4 sides, no lid): $A=x^2+4xh=x^2+4x\left(\dfrac{500}{x^2}\right)=x^2+\dfrac{2000}x$ ✓. $\dfrac{dA}{dx}=2x-\dfrac{2000}{x^2}$. Set $=0$: $2x^3=2000 \implies x^3=1000 \implies x=10$. $\dfrac{d^2A}{dx^2}=2+\dfrac{4000}{x^3}$; at $x=10$: $2+4=6>0\implies$ minimum. $A=100+\dfrac{2000}{10}=100+200=300$ cm².
+
+**A13.** $x^2+y^2=100 \implies y=\sqrt{100-x^2}$, $\dfrac{dy}{dx}=\dfrac{-x}{\sqrt{100-x^2}}=-\dfrac xy$. At $x=6$: $y=\sqrt{100-36}=8$, so $\dfrac{dy}{dx}=-\dfrac68=-\dfrac34$. $\dfrac{dy}{dt}=\left(-\dfrac34\right)(0.5)=-\dfrac38=-0.375$ m/s — the top slides down at $0.375$ m/s.
 
 </details>
 
@@ -415,7 +523,7 @@ Truong supplied these directly — an end-of-chapter-7 review set, three questio
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, Q8, and R9/R11 cold (the chain rule, stationary-point classification, connected rates of change, the second-derivative-inconclusive alternative, finding where two tangents meet, and the "known root" trick for a normal meeting its curve again — the question types most likely to reappear embedded inside Integration) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, Q8, Q10, Q13, and R9/R11 cold (the chain rule, stationary-point classification, connected rates of change, the second-derivative-inconclusive alternative, finding where two tangents meet, the "known root" trick for a normal meeting its curve again, and the practical optimisation/connected-rates methods from your textbook's Chapter 8 — the question types most likely to reappear embedded inside Integration) before moving on.
 
 ## Further reading / real past-paper practice
 
