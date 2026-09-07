@@ -284,7 +284,7 @@ $$V=\pi\int_0^4x^2\,dy=\pi\int_0^4y\,dy=\pi\left[\frac{y^2}2\right]_0^4=\pi(8-0)
 Intersections: $9-x^2=5 \implies x^2=4 \implies x=\pm2$. On $[-2,2]$, $y=9-x^2$ is the **outer** boundary (it's above $y=5$ throughout — check $x=0$: $9>5$), and $y=5$ is the **inner** boundary. Neither touches the $x$-axis, so use Step 12:
 $$V=\pi\int_{-2}^2\left[(9-x^2)^2-5^2\right]dx=\pi\int_{-2}^2\left(x^4-18x^2+56\right)dx$$
 (expanding $(9-x^2)^2=81-18x^2+x^4$ and subtracting $25$). Antiderivative: $\dfrac{x^5}5-6x^3+56x$.
-$$F(2)=\frac{32}5-48+112=\frac{32}5+64=\frac{352}5 \qquad F(-2)=-\frac{352}5 \text{ (odd function contributions cancel the even part's sign)}$$
+$$F(2)=\frac{32}5-48+112=\frac{32}5+64=\frac{352}5 \qquad F(-2)=-\frac{352}5 \text{ (every term of }F\text{ is an odd power of }x\text{, so }F(-x)=-F(x)\text{)}$$
 $$V=\pi\left[F(2)-F(-2)\right]=\pi\left(\frac{352}5+\frac{352}5\right)=\pi\cdot\frac{704}5=\frac{704\pi}5$$
 
 ### Example 12 — Volume of revolution, region not touching the axis (curve below a line)
@@ -333,7 +333,7 @@ Since $8^{4/3}=\left(8^{1/3}\right)^4=2^4=16$: $$\text{Area}=\frac34(16)=12$$
 - **Volume of revolution never needs sign-splitting.** Since you're squaring $y$ (or $x$) before integrating, a curve that dips below the axis causes no trouble at all — a nice change from area questions.
 - **"Region not bounded by the axis" always means outer-squared-minus-inner-squared**, integrated once (not two separate volumes calculated and then subtracted at the end with possible sign confusion) — see Examples 11–12.
 - **Reuse Quadratics for every intersection.** Finding where a curve meets the axis, a line, or another curve is always the Quadratics factorising/formula toolkit — nothing new to learn there.
-- **An improper integral can be improper at *either* end, or because of infinity at *either* end — check both endpoints**, not just a quick glance for an "$\infty$" symbol. $f(x)$ blowing up at the upper limit is just as valid a case as at the lower limit (Step 6).
+- **An improper integral can be improper at *either* end, and for either reason** (the limit itself is infinite, or $f(x)$ is simply undefined there) — **check both endpoints**, not just a quick glance for an "$\infty$" symbol. $f(x)$ blowing up at the upper limit is just as valid a case as at the lower limit (Step 6).
 - **Swapping a definite integral's limits flips its sign** ($\int_a^b=-\int_b^a$) — a quick way to reuse a value you've already computed instead of re-integrating.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
