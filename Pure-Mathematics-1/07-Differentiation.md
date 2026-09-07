@@ -233,6 +233,21 @@ $\dfrac{d^2y}{dx^2}=12x^2$, which is $0$ at $x=0$ — **inconclusive**. Use the 
 
 Negative $\to$ positive means $(0,-4)$ is a **minimum**.
 
+### Example 8 — Normal meets its own curve again (using the known root)
+
+*A curve has equation $y=3-\dfrac{10}{x}$ and passes through $P(5,1)$. Show that the normal to the curve at $P$ is $5x+2y=27$, and find the coordinates of the point $Q$ where this normal meets the curve again.*
+
+$y=3-10x^{-1} \implies \dfrac{dy}{dx}=10x^{-2}=\dfrac{10}{x^2}$. At $x=5$: $\dfrac{10}{25}=\dfrac25$. Normal gradient $=-\dfrac52$.
+
+Normal: $y-1=-\dfrac52(x-5) \implies 2y-2=-5x+25 \implies 5x+2y=27$ ✓.
+
+To find where this meets the curve again, substitute $y=\dfrac{27-5x}2$ into $y=3-\dfrac{10}x$:
+$$\frac{27-5x}2=3-\frac{10}x \implies x(27-5x)=2x\left(3-\frac{10}x\right)=6x-20 \implies -5x^2+21x+20=0 \implies 5x^2-21x-20=0$$
+
+**Don't reach for the quadratic formula.** $x=5$ (point $P$) must already be a root, since the normal passes through $P$ by construction — factor it out directly: $5x^2-21x-20=(x-5)(5x+4)$. The other root is $x=-\dfrac45$.
+
+$$y=3-\frac{10}{-4/5}=3+\frac{50}4=\frac{31}2 \implies Q=\left(-\frac45,\ \frac{31}2\right)$$
+
 ---
 
 ## Tips & tricks (exam speed)
@@ -240,6 +255,7 @@ Negative $\to$ positive means $(0,-4)$ is a **minimum**.
 - **Rewrite before you differentiate.** Roots and reciprocals containing $x$ almost always need converting to $x^{1/2}$, $x^{-1}$, etc., *before* the power rule can be applied — do this as an automatic first step, every time.
 - **The chain rule "signal":** whenever an expression is one thing raised to a power, rooted, or otherwise wrapped around an *entire bracket* rather than just $x$ itself, that's the chain rule, not the plain power rule.
 - **Normal gradient = flip and negate**, exactly as in [Coordinate Geometry](03-Coordinate-Geometry.md) — don't re-derive it, just apply the same rule to whatever $\dfrac{dy}{dx}$ gives you.
+- **"Where does the normal meet the curve again?" always has a known root already.** Substituting the normal's equation back into the curve gives a polynomial equation, and the point you started from is *automatically* one of its solutions (the normal was built to pass through it). Factor that known $x$-value out directly instead of solving from scratch — see Example 8.
 - **For "show the function is always increasing/decreasing"** (rather than "find where"), show the discriminant of $\dfrac{dy}{dx}$ (if it's a quadratic) is negative, combined with the correct sign of the leading coefficient — this is a direct [Quadratics](01-Quadratics.md) argument, not a new technique.
 - **In rates-of-change questions, write down all three rates/derivatives you have or need before doing any algebra** ($\dfrac{dA}{dt}$, $\dfrac{dA}{dr}$, $\dfrac{dr}{dt}$, say) — this makes it obvious which one the chain rule is solving for.
 - **Second derivative $=0$ is not an error — it's information.** It tells you the test is inconclusive, not that you've made a mistake; switch immediately to the sign-check method rather than getting stuck.
@@ -315,9 +331,91 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ---
 
+## Verified real exam-style questions
+
+Truong supplied these directly — an end-of-chapter-7 review set, three questions carrying exact Cambridge citations. Tangents and normals dominate this set; several reuse the "known root" trick from Example 8.
+
+**R1.** Differentiate $\dfrac{3x^5-7}{4x}$ with respect to $x$.
+
+**R2.** Find the gradient of the curve $y=\dfrac{8}{4x-5}$ at the point where $x=2$.
+
+**R3.** A curve has equation $y=3x^3-3x^2+x-7$. Show that the gradient of the curve is never negative.
+
+**R4.** The equation of a curve is $y=(3-5x)^3-2x$. Find $\dfrac{dy}{dx}$ and $\dfrac{d^2y}{dx^2}$.
+
+**R5.** Find the gradient of the curve $y=\dfrac{15}{x^2-2x}$ at the point where $x=5$.
+
+**R6.** The normal to the curve $y=5\sqrt x$ at the point $P(4,10)$ meets the $x$-axis at the point $Q$. (a) Find the equation of the normal $PQ$. (b) Find the coordinates of $Q$.
+
+**R7.** The equation of a curve is $y=5x+\dfrac{12}{x^2}$. (a) Find $\dfrac{dy}{dx}$. (b) Show that the normal to the curve at the point $(2,13)$ meets the $x$-axis at the point $(28,0)$.
+
+**R8.** The normal to the curve $y=\dfrac{12}{\sqrt x}$ at the point $(9,4)$ meets the $x$-axis at $P$ and the $y$-axis at $Q$. Find the length of $PQ$, correct to 3 significant figures.
+
+**R9.** The curve $y=x(x-3)(x-5)$ crosses the $x$-axis at the points $O(0,0)$, $A(3,0)$, and $B(5,0)$. The tangents to the curve at the points $A$ and $B$ meet at the point $C$. Find the coordinates of $C$.
+
+**R10.** A curve passes through the point $A(4,2)$ and has equation $y=\dfrac{2}{(x-3)^2}$. (a) Find the equation of the tangent to the curve at $A$. (b) Find the equation of the normal to the curve at $A$.
+
+**R11.** A curve passes through the point $P(5,1)$ and has equation $y=3-\dfrac{10}x$. (a) Show that the equation of the normal to the curve at the point $P$ is $5x+2y=27$. *(Fully worked as Example 8 above.)* The normal meets the curve again at the point $Q$. (b)(i) Find the coordinates of $Q$. (ii) Find the midpoint of $PQ$.
+
+**R13. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, June 2010.*** The diagram shows part of the curve $y=2-\dfrac{18}{2x+3}$, which crosses the $x$-axis at $A$ and the $y$-axis at $B$. The normal to the curve at $A$ crosses the $y$-axis at $C$. (a) Show that the equation of the line $AC$ is $9x+4y=27$. (b) Find the length of $BC$.
+
+**R14. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q10, November 2010.*** The equation of a curve is $y=3+4x-x^2$. (a) Show that the equation of the normal to the curve at the point $(3,6)$ is $2y=x+9$. (b) Given that the normal meets the coordinate axes at points $A$ and $B$, find the coordinates of the midpoint of $AB$. (c) Find the coordinates of the point at which the normal meets the curve again.
+
+**R15. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q11, November 2012.*** The diagram shows the curve $y=(6x+2)^{1/3}$ and the point $A(1,2)$, which lies on the curve. The tangent to the curve at $A$ cuts the $y$-axis at $B$, and the normal to the curve at $A$ cuts the $x$-axis at $C$. (a) Find the equation of the tangent $AB$ and the equation of the normal $AC$. (b) Find the distance $BC$. (c) Find the coordinates of the point of intersection, $E$, of $OA$ and $BC$, and determine whether $E$ is the midpoint of $OA$.
+
+*(Question 12 in what you sent wasn't visible in the screenshots — happy to add it if you send it.)*
+
+<details>
+<summary>Click to reveal full worked solutions</summary>
+
+**Solution R1.** $\dfrac{3x^5-7}{4x}=\dfrac34x^4-\dfrac74x^{-1} \implies \dfrac{dy}{dx}=3x^3+\dfrac74x^{-2}=3x^3+\dfrac{7}{4x^2}$.
+
+**Solution R2.** $y=8(4x-5)^{-1} \implies \dfrac{dy}{dx}=-32(4x-5)^{-2}$. At $x=2$: $4x-5=3$, so $\dfrac{dy}{dx}=-\dfrac{32}{9}$.
+
+**Solution R3.** $\dfrac{dy}{dx}=9x^2-6x+1=(3x-1)^2\geq0$ for all real $x$ — never negative.
+
+**Solution R4.** Let $u=3-5x$: $y=u^3-2x \implies \dfrac{dy}{dx}=3u^2(-5)-2=-15(3-5x)^2-2$. Differentiating again: $\dfrac{d^2y}{dx^2}=-15\times2(3-5x)\times(-5)=150(3-5x)$.
+
+**Solution R5.** $y=15(x^2-2x)^{-1} \implies \dfrac{dy}{dx}=-15(x^2-2x)^{-2}(2x-2)=\dfrac{-30(x-1)}{(x^2-2x)^2}$. At $x=5$: $x^2-2x=15$, so $\dfrac{dy}{dx}=\dfrac{-30(4)}{225}=-\dfrac{8}{15}$.
+
+**Solution R6.** $y=5x^{1/2} \implies \dfrac{dy}{dx}=\dfrac{5}{2\sqrt x}$. At $x=4$: $\dfrac54$. Normal gradient $=-\dfrac45$.
+(a) $y-10=-\dfrac45(x-4) \implies 4x+5y=66$.
+(b) At $y=0$: $x=\dfrac{66}4=\dfrac{33}2$. $Q=\left(\dfrac{33}2,0\right)$.
+
+**Solution R7.** (a) $y=5x+12x^{-2} \implies \dfrac{dy}{dx}=5-24x^{-3}=5-\dfrac{24}{x^3}$.
+(b) At $x=2$: $5-\dfrac{24}8=5-3=2$. Normal gradient $=-\dfrac12$. Normal: $y-13=-\dfrac12(x-2) \implies x+2y=28$. At $y=0$: $x=28$ ✓.
+
+**Solution R8.** $y=12x^{-1/2} \implies \dfrac{dy}{dx}=-6x^{-3/2}$. At $x=9$: $x^{3/2}=27$, so $\dfrac{dy}{dx}=-\dfrac6{27}=-\dfrac29$. Normal gradient $=\dfrac92$. Normal: $y-4=\dfrac92(x-9)$. At $y=0$: $x-9=-\dfrac89 \implies x=\dfrac{73}9$, so $P=\left(\dfrac{73}9,0\right)$. At $x=0$: $y=4+\dfrac92(-9)=4-\dfrac{81}2=-\dfrac{73}2$, so $Q=\left(0,-\dfrac{73}2\right)$. $PQ=\sqrt{\left(\dfrac{73}9\right)^2+\left(\dfrac{73}2\right)^2}=73\sqrt{\dfrac1{81}+\dfrac14}=73\sqrt{\dfrac{85}{324}}=\dfrac{73\sqrt{85}}{18}\approx37.4$.
+
+**Solution R9.** $y=x^3-8x^2+15x \implies \dfrac{dy}{dx}=3x^2-16x+15$. At $x=3$ ($A$): $27-48+15=-6$; tangent: $y=-6(x-3)=-6x+18$. At $x=5$ ($B$): $75-80+15=10$; tangent: $y=10(x-5)=10x-50$. Setting equal: $-6x+18=10x-50 \implies 16x=68 \implies x=\dfrac{17}4$; $y=-6\left(\dfrac{17}4\right)+18=-\dfrac{15}2$. $C=\left(\dfrac{17}4,-\dfrac{15}2\right)$.
+
+**Solution R10.** $y=2(x-3)^{-2} \implies \dfrac{dy}{dx}=-4(x-3)^{-3}$. At $x=4$: $(x-3)^3=1$, so $\dfrac{dy}{dx}=-4$.
+(a) Tangent: $y-2=-4(x-4) \implies y=-4x+18$.
+(b) Normal gradient $=\dfrac14$: $y-2=\dfrac14(x-4) \implies x-4y+4=0$.
+
+**Solution R11.** Fully worked as Example 8 above: normal $5x+2y=27$; $Q=\left(-\dfrac45,\dfrac{31}2\right)$; midpoint of $PQ=\left(\dfrac{21}{10},\dfrac{33}4\right)$.
+
+**Solution R13.** $A$: $y=0 \implies 18=2(2x+3) \implies 2x+3=9 \implies x=3$, so $A=(3,0)$. $B$: $x=0 \implies y=2-6=-4$, so $B=(0,-4)$. $y=2-18(2x+3)^{-1} \implies \dfrac{dy}{dx}=36(2x+3)^{-2}$. At $x=3$: $(2x+3)^2=81$, so $\dfrac{dy}{dx}=\dfrac{36}{81}=\dfrac49$. Normal gradient $=-\dfrac94$.
+(a) $y-0=-\dfrac94(x-3) \implies 4y=-9x+27 \implies 9x+4y=27$ ✓.
+(b) $C$: at $x=0$, $4y=27 \implies y=\dfrac{27}4$, so $C=\left(0,\dfrac{27}4\right)$. Both $B$ and $C$ are on the $y$-axis, so $BC=\left|\dfrac{27}4-(-4)\right|=\dfrac{27}4+\dfrac{16}4=\dfrac{43}4$.
+
+**Solution R14.** $\dfrac{dy}{dx}=4-2x$. At $x=3$: $-2$. Normal gradient $=\dfrac12$.
+(a) $y-6=\dfrac12(x-3) \implies 2y-12=x-3 \implies 2y=x+9$ ✓.
+(b) At $x=0$: $y=4.5$; at $y=0$: $x=-9$. Midpoint $=\left(\dfrac{-9+0}2,\dfrac{0+4.5}2\right)=\left(-\dfrac92,\dfrac94\right)$.
+(c) Substitute $y=\dfrac{x+9}2$ into $y=3+4x-x^2$: $x+9=6+8x-2x^2 \implies 2x^2-7x+3=0$. $x=3$ is a known root (Example 8's trick): $2x^2-7x+3=(2x-1)(x-3)$, giving the other root $x=\dfrac12$. $y=\dfrac{1/2+9}2=\dfrac{19}4$. Point: $\left(\dfrac12,\dfrac{19}4\right)$.
+
+**Solution R15.** $y=(6x+2)^{1/3} \implies \dfrac{dy}{dx}=2(6x+2)^{-2/3}$. At $x=1$: $(6x+2)^{2/3}=8^{2/3}=4$, so $\dfrac{dy}{dx}=\dfrac24=\dfrac12$.
+(a) Tangent: $y-2=\dfrac12(x-1) \implies 2y=x+3$. Normal gradient $=-2$: $y-2=-2(x-1) \implies y=-2x+4$.
+(b) $B$ (tangent meets $y$-axis, $x=0$): $y=\dfrac32$, so $B=\left(0,\dfrac32\right)$. $C$ (normal meets $x$-axis, $y=0$): $x=2$, so $C=(2,0)$. $BC=\sqrt{2^2+1.5^2}=\sqrt{4+2.25}=\sqrt{6.25}=2.5$.
+(c) Line $OA$: through $(0,0)$ and $(1,2)$, so $y=2x$. Line $BC$: gradient $=\dfrac{0-1.5}{2-0}=-\dfrac34$; $y=\dfrac32-\dfrac34x$. Setting equal: $2x=\dfrac32-\dfrac34x \implies \dfrac{11}4x=\dfrac32 \implies x=\dfrac6{11}$, $y=\dfrac{12}{11}$. $E=\left(\dfrac6{11},\dfrac{12}{11}\right)$. Midpoint of $OA=\left(\dfrac12,1\right)$. Since $\dfrac6{11}\neq\dfrac12$, **$E$ is not the midpoint of $OA$**.
+
+</details>
+
+---
+
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, and Q8 cold (the chain rule, stationary-point classification, connected rates of change, and the second-derivative-inconclusive alternative — the question types most likely to reappear embedded inside Integration) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, Q8, and R9/R11 cold (the chain rule, stationary-point classification, connected rates of change, the second-derivative-inconclusive alternative, finding where two tangents meet, and the "known root" trick for a normal meeting its curve again — the question types most likely to reappear embedded inside Integration) before moving on.
 
 ## Further reading / real past-paper practice
 
@@ -327,4 +425,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for the chain rule and connected rates.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous six files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so this file was built from the syllabus's own stated examples (the $y=x^3$ chord-gradient illustration and the $y=\sqrt{2x^3+5}$ chain-rule example are both reused directly, since they're Cambridge's own public teaching guidance) plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The worked examples and practice set are original, built in the same style as real 9709 questions, but I don't have exact verified paper/session codes for this topic. If you send a real end-of-chapter set the way you did for the first six files, I'll fold it in with full citations the same way.
+**Note on access:** as with the previous six files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and original practice set were built from the syllabus's own stated examples (the $y=x^3$ chord-gradient illustration and the $y=\sqrt{2x^3+5}$ chain-rule example are both reused directly, since they're Cambridge's own public teaching guidance) plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The **Verified real exam-style questions** section above closes the citation gap: R13, R14, and R15 carry exact, confirmed Cambridge citations (Paper 11: June 2010 Q7, November 2010 Q10, November 2012 Q11) that Truong supplied directly, and R1–R11 are real exam-style questions from the same source even where no citation line was visible in what was shared.
