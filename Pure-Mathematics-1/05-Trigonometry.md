@@ -12,7 +12,7 @@ By the end of this topic you should be able to:
 - use the **identities** $\dfrac{\sin\theta}{\cos\theta}\equiv\tan\theta$ and $\sin^2\theta+\cos^2\theta\equiv1$;
 - find **all solutions** of simple trigonometric equations lying in a specified interval (general forms of solution are not required).
 
-*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 1.5.)*
+*(The objectives above are quoted directly from the official Cambridge 9709 syllabus grid for section 1.5.)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -109,7 +109,7 @@ $\sin$ and $\cos$ are the *same* curve, shifted by $90°$ relative to each other
 | $y=a+\sin x$ | translation, vector $\binom0a$ |
 | $y=\sin(x+a)$ | translation, vector $\binom{-a}{0}$ (a **phase shift**) |
 
-Combined transformations follow exactly the same same-axis-order-matters rules as in Functions — $y=1-\cos2x$, for instance, combines a $x$-direction stretch (period $\to180°$), a reflection in the $x$-axis, and a $y$-translation (see Example 4).
+Combined transformations follow exactly the same axis-order-matters rules as in Functions — $y=1-\cos2x$, for instance, combines an $x$-direction stretch (period $\to180°$), a reflection in the $x$-axis, and a $y$-translation (see Example 4).
 
 ### Step 6 — Inverse trigonometric functions (direct reuse of [Functions](02-Functions.md) Step 4)
 
@@ -143,7 +143,7 @@ Identities are used to **simplify expressions** (replace $\tan\theta\cos\theta$ 
 3. Find the **principal value** $u_0$ using $\sin^{-1}k$, $\cos^{-1}k$, or $\tan^{-1}k$.
 4. Find the **second family** of solutions within one period, using symmetry:
    - $\sin$: the other solution is $180°-u_0$ (or $\pi-u_0$).
-   - $\cos$: the other solution is $-u_0$ (equivalently $360°-u_0$, or $-u_0$/$2\pi-u_0$ in radians).
+   - $\cos$: the other solution is $-u_0$, equivalently $360°-u_0$ — or, in radians, $-u_0$ or $2\pi-u_0$.
    - $\tan$: there is no second family — $\tan$ is one-one over each $180°$ ($\pi$) stretch, so only $u_0$ itself repeats.
 5. **Generate the full family** by adding/subtracting whole periods ($360°$/$2\pi$ for sin & cos; $180°$/$\pi$ for tan) to each base solution from step 4, until you've covered the transformed $u$-interval from step 2.
 6. **Convert back** from $u$ to $x$, and double-check every value actually lies in the *original* interval given in the question.
@@ -279,13 +279,13 @@ $$\theta\approx70.53° \text{ or } 289.47°$$
 
 - **Know the exact-values table cold, both directions** — given the angle, state the ratio, *and* given the ratio, recognise the angle. Half of this topic's marks are free once this is automatic.
 - **Draw the CAST diagram every time you need a general angle**, even mentally — trying to remember signs without it is where errors creep in.
-- **A quick self-check for the second family of solutions:** the two base solutions from Step 8.4 should always sum to $180°$ (sin case) or to $0°/360°$ (cos case) — if they don't, something's gone wrong.
+- **A quick self-check for the second family of solutions:** the two base solutions from Step 8.4 should always sum to $180°$ (sin case) or to $0°/360°$ (cos case) — this is a formula check only (it holds by construction, even starting from a wrong principal value), so it catches an arithmetic slip in the "subtract from $180°$" step itself, but it can't catch an incorrect principal value in the first place.
 - **Substitute for compound arguments *before* finding solutions, not after.** Trying to solve $\sin(2x)=k$ directly in terms of $x$ skips the crucial step of doubling the interval — always convert to $u$ first (Example 7).
 - **For "further" equations, check which function appears squared** — that's the one to eliminate using the identity, converting to a quadratic in the *other* function.
 - **$\tan$ only ever has one family of solutions per period** — don't go looking for a "second angle" the way you would for sin or cos; just add/subtract $180°$ ($\pi$).
-- **$\cos^{-1}(y)=0$ or $\pi$, and $\sin^{-1}(y)=\pm\dfrac\pi2$, are boundary shortcuts.** If an equation says $\cos^{-1}(\text{expression})=\pi$, that means the expression itself must equal $\cos\pi=-1$ — no need to think about inverse functions further, just solve expression $=-1$ directly (see Verified Q4).
-- **Clear any trig fractions *before* reaching for $\sin^2+\cos^2=1$.** If $\sin\theta$ or $\cos\theta$ sits in a denominator, multiply through first to get a polynomial equation in $\sin\theta$/$\cos\theta$ — only then substitute the identity (see Verified Q6, Q11, Q15, Q16).
-- **A "hence" part can *narrow* the interval, not just widen it.** Example 7 widened the search interval (compound argument $2x$ needs double the range). But a "hence solve for $\frac\theta2$" question does the opposite: reuse the wider equation's full solution set, then keep only the ones that fall inside the *narrower* transformed interval (see Verified Q10).
+- **$\cos^{-1}(y)=0$ or $\pi$, and $\sin^{-1}(y)=\pm\dfrac\pi2$, are boundary shortcuts.** If an equation says $\cos^{-1}(\text{expression})=\pi$, that means the expression itself must equal $\cos\pi=-1$ — no need to think about inverse functions further, just solve expression $=-1$ directly (see Verified R4).
+- **Clear any trig fractions *before* reaching for $\sin^2+\cos^2=1$.** If $\sin\theta$ or $\cos\theta$ sits in a denominator, multiply through first to get a polynomial equation in $\sin\theta$/$\cos\theta$ — only then substitute the identity (see Verified R6, R11, R15, R16).
+- **A "hence" part can *narrow* the interval, not just widen it.** Example 7 widened the search interval (compound argument $2x$ needs double the range). But a "hence solve for $\frac\theta2$" question does the opposite: reuse the wider equation's full solution set, then keep only the ones that fall inside the *narrower* transformed interval (see Verified R10).
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -382,15 +382,15 @@ Truong supplied these directly — an end-of-chapter-5 review set, eight questio
 
 **R10. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q4, November 2013.*** (a) Solve the equation $4\sin^2x+8\cos x-7=0$ for $0°\leq x\leq360°$. (b) Hence find the solution of the equation $4\sin^2\left(\dfrac12\theta\right)+8\cos\left(\dfrac12\theta\right)-7=0$ for $0°\leq\theta\leq360°$.
 
-**R11.** (a) Prove the identity $\dfrac{\sin x\tan x}{1-\cos x}\equiv1+\dfrac{1}{\cos x}$. *(Further parts of this question weren't visible in what you sent.)*
+**R11.** (a) Prove the identity $\dfrac{\sin x\tan x}{1-\cos x}\equiv1+\dfrac{1}{\cos x}$. *(Further parts of this question were not visible in the source material and are not included here.)*
 
 **R14. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, November 2012.*** (a) Solve the equation $2\cos^2\theta=3\sin\theta$, for $0°\leq\theta\leq360°$. (b) The smallest positive solution of the equation $2\cos^2(n\theta)=3\sin(n\theta)$, where $n$ is a positive integer, is $10°$. State the value of $n$ and hence find the largest solution of this equation in the interval $0°\leq\theta\leq360°$.
 
 **R15. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, June 2013.*** (a) Show that $\dfrac{\sin\theta}{\sin\theta+\cos\theta}+\dfrac{\cos\theta}{\sin\theta-\cos\theta}\equiv\dfrac{1}{\sin^2\theta-\cos^2\theta}$. (b) Hence solve the equation $\dfrac{\sin\theta}{\sin\theta+\cos\theta}+\dfrac{\cos\theta}{\sin\theta-\cos\theta}=3$, for $0°\leq\theta<360°$.
 
-**R16.** Show that the equation $\dfrac{4\cos\theta}{\tan\theta}+15=0$ can be expressed as $4\sin^2\theta-15\sin\theta-4=0$. *(Further parts of this question weren't visible in what you sent.)*
+**R16.** Show that the equation $\dfrac{4\cos\theta}{\tan\theta}+15=0$ can be expressed as $4\sin^2\theta-15\sin\theta-4=0$. *(Further parts of this question were not visible in the source material and are not included here.)*
 
-*(Questions 12 and 13 in what you sent weren't captured in the screenshots — happy to add them if you send them.)*
+*(Questions 12 and 13 in the source material were not captured and are not included here.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>

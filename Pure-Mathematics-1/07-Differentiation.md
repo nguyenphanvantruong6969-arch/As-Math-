@@ -11,7 +11,7 @@ By the end of this topic you should be able to:
 - apply differentiation to gradients, tangents and normals, increasing and decreasing functions, and rates of change (including connected rates of change);
 - locate stationary points and determine their nature, and use information about stationary points in sketching graphs (including use of the second derivative — knowledge of points of inflexion is **not** included).
 
-*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 1.7.)*
+*(The objectives above are quoted directly from the official Cambridge 9709 syllabus grid for section 1.7.)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -21,7 +21,7 @@ By the end of this topic you should be able to:
 | The four rules of differentiation | Steps 3–5 |
 | Tangents and normals | Step 6 |
 | Second derivatives | Step 8 |
-| (increasing/decreasing, rates of change — syllabus-named, not in the checklist box) | Steps 7, 9–10 |
+| (increasing/decreasing, rates of change — syllabus-named, not in the checklist box) | Steps 7, 9 |
 | *Your textbook's Chapter 8 (a separate chapter from Chapter 7, though Cambridge's syllabus treats all of it as part of 1.7):* | |
 | 8.1 Increasing and decreasing functions | Step 7 |
 | 8.2 Stationary points | Step 8 |
@@ -116,6 +116,8 @@ Once you have $\dfrac{dy}{dx}$ at a specific point $(x_1,y_1)$, call that value 
 ### Step 7 — Increasing and decreasing functions
 
 A function is **increasing** on an interval where $\dfrac{dy}{dx}>0$ throughout, and **decreasing** where $\dfrac{dy}{dx}<0$ throughout. For a cubic (or higher), $\dfrac{dy}{dx}$ is itself a quadratic (or higher) — so "find where $y$ is increasing" becomes "solve a [Quadratics](01-Quadratics.md)-style inequality," using exactly the sketch-the-parabola method from that file.
+
+**Connection back to [Functions](02-Functions.md) Step 2:** a function that is strictly increasing (or strictly decreasing) across its *entire* domain is automatically **one-one** — it can never repeat an output, since it never turns around. This gives an instant one-one test wherever $\dfrac{dy}{dx}$ doesn't change sign, without needing Functions' horizontal-line-test reasoning from scratch.
 
 ### Step 8 — Stationary points and their nature
 
@@ -339,14 +341,14 @@ The negative sign shows $y$ (the height) is *decreasing* — the top of the ladd
 - **The chain rule "signal":** whenever an expression is one thing raised to a power, rooted, or otherwise wrapped around an *entire bracket* rather than just $x$ itself, that's the chain rule, not the plain power rule.
 - **Normal gradient = flip and negate**, exactly as in [Coordinate Geometry](03-Coordinate-Geometry.md) — don't re-derive it, just apply the same rule to whatever $\dfrac{dy}{dx}$ gives you.
 - **"Where does the normal meet the curve again?" always has a known root already.** Substituting the normal's equation back into the curve gives a polynomial equation, and the point you started from is *automatically* one of its solutions (the normal was built to pass through it). Factor that known $x$-value out directly instead of solving from scratch — see Example 8.
-- **For "show the function is always increasing/decreasing"** (rather than "find where"), show the discriminant of $\dfrac{dy}{dx}$ (if it's a quadratic) is negative, combined with the correct sign of the leading coefficient — this is a direct [Quadratics](01-Quadratics.md) argument, not a new technique.
+- **For "show the function is always increasing/decreasing" (strictly),** show the discriminant of $\dfrac{dy}{dx}$ (if it's a quadratic) is **negative**, combined with the correct sign of the leading coefficient. For the weaker "never negative/never positive" claim (allowing $\dfrac{dy}{dx}=0$ at isolated points, as in R3), a discriminant of **zero** — a repeated root, i.e. a perfect square — proves it just as well. Either way, this is a direct [Quadratics](01-Quadratics.md) argument, not a new technique.
 - **In rates-of-change questions, write down all three rates/derivatives you have or need before doing any algebra** ($\dfrac{dA}{dt}$, $\dfrac{dA}{dr}$, $\dfrac{dr}{dt}$, say) — this makes it obvious which one the chain rule is solving for.
 - **Second derivative $=0$ is not an error — it's information.** It tells you the test is inconclusive, not that you've made a mistake; switch immediately to the sign-check method rather than getting stuck.
 - **No product or quotient rule at this level.** If a practical problem gives you a quantity as a product of two expressions in $x$ (like $x(20-2x)^2$), expand it into a single polynomial before differentiating — don't try to apply a product rule you haven't been taught yet.
 - **In optimisation problems, always write the constraint down explicitly** before substituting — it's the step that turns a two-variable formula into a one-variable one, and skipping it in your head is where algebra errors creep in.
 - **A valid-looking root can still be the wrong answer in context.** Always reject values that don't make physical sense (negative lengths, a cut-out square bigger than the sheet it's cut from) even if they satisfy $\dfrac{dQ}{dx}=0$ perfectly.
 - **Check whether the question actually requires the max/min verification.** Some exam papers explicitly say *"there is no need to verify..."* — when they do, skip Step 11's step 5 and save the time; when they don't say this, always verify.
-- **When a diagram divides land or material into several identical compartments** (e.g. a grid of sheep pens), count **every internal dividing fence-line separately**: perimeter $=$ (number of horizontal fence-lines)$\times$(their length) $+$ (number of vertical fence-lines)$\times$(their length) — not just the outer boundary.
+- **When a diagram divides land or material into several identical compartments** (e.g. a grid of sheep pens), the fencing needed is **not** the shape's perimeter — count **every internal dividing fence-line separately** too: total fencing $=$ (number of horizontal fence-lines)$\times$(their length) $+$ (number of vertical fence-lines)$\times$(their length), which is more than just the outer boundary.
 - **A connected-rates-of-change question can also require you to build the formula first**, exactly like Step 11's method (define a variable, then express the changing quantity in terms of it from the diagram), **before** applying the chain rule for rates (Step 9/12). The two skills combine rather than replace each other.
 - **When an optimisation question asks you to interpret the stationary result geometrically** (e.g. "show there are no straight sections in the track"), substitute the stationary value back into the **original** variable the question is actually asking about, not just the one you differentiated with respect to.
 
@@ -446,7 +448,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ## Verified real exam-style questions
 
-Truong supplied these directly — an end-of-chapter-7 review set, three questions carrying exact Cambridge citations. Tangents and normals dominate this set; several reuse the "known root" trick from Example 8.
+Truong supplied these directly — an end-of-chapter-7 review set, three questions carrying exact Cambridge citations. Tangents and normals dominate this set; R11 and R14(c) reuse the "known root" trick from Example 8, while the rest are single tangent/normal-plus-intercept questions.
 
 **R1.** Differentiate $\dfrac{3x^5-7}{4x}$ with respect to $x$.
 
@@ -476,7 +478,7 @@ Truong supplied these directly — an end-of-chapter-7 review set, three questio
 
 **R15. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q11, November 2012.*** The diagram shows the curve $y=(6x+2)^{1/3}$ and the point $A(1,2)$, which lies on the curve. The tangent to the curve at $A$ cuts the $y$-axis at $B$, and the normal to the curve at $A$ cuts the $x$-axis at $C$. (a) Find the equation of the tangent $AB$ and the equation of the normal $AC$. (b) Find the distance $BC$. (c) Find the coordinates of the point of intersection, $E$, of $OA$ and $BC$, and determine whether $E$ is the midpoint of $OA$.
 
-*(Question 12 in what you sent wasn't visible in the screenshots — happy to add it if you send it.)*
+*(Question 12 in the source material was not visible and is not included here.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>
@@ -548,7 +550,7 @@ Truong's end-of-chapter-8 review set — twelve questions, eight carrying exact 
 
 **S7.** The variables $x$, $y$ and $z$ can take only positive values and are such that $z=3x+2y$ and $xy=600$.
 (a) Show that $z=3x+\dfrac{1200}x$.
-*(Truong's screenshot cuts off after this part — happy to solve the remaining parts once you send them.)*
+*(The remaining parts of this question were not visible in the source material and are not included here.)*
 
 **S8. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, November 2011.*** The diagram shows the dimensions, in metres, of an L-shaped garden. The perimeter of the garden is $48$ m.
 (a) Find an expression for $y$ in terms of $x$.

@@ -11,7 +11,7 @@ By the end of this topic you should be able to:
 - evaluate **definite integrals**, including simple cases of "improper" integrals such as $\displaystyle\int_0^1 x^{-1/2}\,dx$ and $\displaystyle\int_1^\infty x^{-2}\,dx$;
 - use definite integration to find: the **area** of a region bounded by a curve and lines parallel to the axes, or between a curve and a line, or between two curves; and a **volume of revolution** about one of the axes (which may involve a region not bounded by the axis of rotation).
 
-*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 1.8 — the final Pure Mathematics 1 topic.)*
+*(The objectives above are quoted directly from the official Cambridge 9709 syllabus grid for section 1.8 — the final Pure Mathematics 1 topic.)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -126,7 +126,7 @@ $$\int_1^\infty x^{-2}\,dx=\left[-\frac1x\right]_1^\infty=\left(-\frac1\infty\ri
 ### Step 7 — Area under a curve, and the sign trap
 
 $$\text{Area}=\int_a^b y\,dx$$
-This works directly when the curve stays on **one side** of the $x$-axis throughout $[a,b]$. **If the curve crosses the $x$-axis inside the interval**, a single integral straight across will let positive and negative regions **cancel**, silently under- (or even zero-)reporting the true area. The fix: find where the curve crosses zero, **split the integral there**, and take the **absolute value** of each piece before adding.
+This works directly when the curve stays on **one side** of the $x$-axis throughout $[a,b]$. **If the curve crosses the $x$-axis inside the interval**, a single integral straight across will let positive and negative regions **cancel**, silently reporting too small a value for the true area — in the worst case, exactly $0$. The fix: find where the curve crosses zero, **split the integral there**, and take the **absolute value** of each piece before adding.
 
 ### Step 8 — Area between a curve and a line, or between two curves
 
@@ -342,11 +342,10 @@ Since $8^{4/3}=\left(8^{1/3}\right)^4=2^4=16$: $$\text{Area}=\frac34(16)=12$$
 - **Adding "$+c$" to a definite integral**, or forgetting it on an indefinite one.
 - **Integrating straight across an $x$-axis crossing without splitting**, silently cancelling positive and negative area.
 - **Subtracting curve expressions in the wrong order** for area-between-curves questions, producing (and sometimes just reporting) a negative area.
-- **Forgetting to rearrange for $x=g(y)$ before integrating with respect to $y$** (Step 9/11) — trying to integrate the original $y=f(x)$ form directly with respect to $y$.
+- **Forgetting to rearrange for $x=g(y)$ before integrating with respect to $y$** (Step 9/11/Example 15) — trying to integrate the original $y=f(x)$ form directly with respect to $y$, which isn't valid.
 - **Computing only the outer volume and forgetting to subtract the inner one** in "region not touching the axis" volume questions.
 - **Sign errors evaluating $F(b)-F(a)$**, especially when $a$ is negative — a very easy place to drop a minus sign.
 - **Only ever checking the lower limit for "does this blow up?"**, missing an improper integral where the function is undefined at the *upper* limit instead (Step 6, case 4).
-- **Trying to integrate $y=f(x)$ directly with respect to $y$** without first rearranging to $x=g(y)$, when the region's natural boundary is horizontal (Step 9/Example 15).
 
 ---
 
@@ -367,7 +366,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* the most direct possible definite-integral question. *Watch out for:* substituting the limits in the wrong order ($F(a)-F(b)$ instead of $F(b)-F(a)$).
 
 **Q5 — Intermediate.** Evaluate $\displaystyle\int_1^\infty x^{-3}\,dx$, stating whether it converges.
-*Why it matters:* a second improper-integral case beyond the syllabus's own two examples, testing whether you generalise the method. *Watch out for:* not recognising that $x^{-2}\to0$ as $x\to\infty$, so the "infinite" limit still gives a finite number.
+*Why it matters:* a second improper-integral case beyond the syllabus's own two examples, testing whether you generalise the method. *Watch out for:* the antiderivative of $x^{-3}$ is $-\frac12x^{-2}$ — recognise that this $x^{-2}$ term $\to0$ as $x\to\infty$, so the "infinite" limit still gives a finite number.
 
 **Q6 — Intermediate.** Find the total area enclosed between the curve $y=x^3-x$ and the $x$-axis, for $-1\leq x\leq1$. *(Compare your answer with Example 6 — same curve.)*
 *Why it matters:* direct rehearsal of the sign-splitting technique. *Watch out for:* reporting $0$ (the un-split integral's value) as the area.

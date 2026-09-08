@@ -11,7 +11,7 @@ By the end of this topic you should be able to:
 - use the formulae for the $n$th term and for the sum of the first $n$ terms to solve problems involving arithmetic or geometric progressions, including knowing that $a,b,c$ are **in arithmetic progression** if $2b=a+c$, and **in geometric progression** if $b^2=ac$ (questions may involve more than one progression);
 - use the condition for the **convergence** of a geometric progression, and the formula for the **sum to infinity** of a convergent geometric progression.
 
-*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 1.6.)*
+*(The objectives above are quoted directly from the official Cambridge 9709 syllabus grid for section 1.6.)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -44,6 +44,8 @@ By the end of this topic you should be able to:
 | GP convergence condition | $-1<r<1$ |
 | GP sum to infinity | $S_\infty=\dfrac{a}{1-r}$ (only when $-1<r<1$) |
 
+**Note the letter $r$ means two unrelated things in this table** — in the binomial rows it's the term-index you're choosing ($\dbinom nr$), while in the GP rows it's the common ratio. Same symbol, no other connection — don't let a quick scan blur the two.
+
 ---
 
 ## Why this matters
@@ -52,7 +54,7 @@ By the end of this topic you should be able to:
 
 **Connections to other topics:**
 - **Quadratics** — the AP/GP conditions frequently produce a quadratic to solve (see Example 9), and binomial coefficient equations sometimes do too.
-- **Differentiation & Integration (later)** — the binomial expansion is the algebraic seed of the general power rule you'll meet formally there.
+- **Differentiation & Integration (later)** — those topics don't revisit the binomial expansion directly, but the same "expand a bracket into separate power-of-$x$ terms" instinct you build here is exactly what you'll need before differentiating or integrating any product, such as $x(20-2x)^2$.
 
 ---
 
@@ -104,7 +106,7 @@ Three numbers $a,b,c$ are in GP exactly when $b^2=ac$ — the middle term is the
 
 ### Step 8 — Sum to infinity of a convergent GP
 
-As $n\to\infty$, $r^n\to0$ **only if** $-1<r<1$ (otherwise $r^n$ either blows up or oscillates without settling) — this is the **convergence condition**. When it holds:
+As $n\to\infty$, $r^n\to0$ **only if** $-1<r<1$ (outside this range $r^n$ blows up in size, stays fixed at $1$ when $r=1$, or oscillates without settling when $r\leq-1$ — none of which is $0$) — this is the **convergence condition**. When it holds:
 $$S_\infty=\frac{a}{1-r}$$
 **Always check $-1<r<1$ before using this formula** — if $|r|\geq1$, the series has no sum to infinity at all, and stating one is a conceptual error, not just an arithmetic slip.
 
@@ -222,7 +224,7 @@ $$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
 - **For three given terms, jump straight to $2b=a+c$ or $b^2=ac$** — there's no need to introduce $d$ or $r$ explicitly if you're only given three specific expressions and asked to find an unknown.
 - **Always sanity-check $S_\infty$ with the convergence condition first.** If a question gives $r=1.5$ or $r=-2$ and still asks for a "sum to infinity," something in your working (or reading of the question) has gone wrong — re-check before computing.
 - **When finding one binomial term, substitute $r$ directly** — don't write out the whole expansion and then pick out the term you need; it wastes time and invites arithmetic slips.
-- **"Possible values" in an AP/GP or binomial-coefficient question is a strong hint you're heading for a quadratic** (from squaring in the GP condition, or from $a^2$-type coefficient equations) — expect (and look for) two roots, not one.
+- **"Possible values" in an AP/GP or binomial-coefficient question is a strong hint you're heading for a quadratic** (from squaring in the GP condition, or from $a^2$-type coefficient equations) — but don't assume the quadratic's two roots both survive: Example 9 rejects one as trivial, and Q8 rejects both, so always check each root against the question's conditions before reporting it.
 - **Double-check which sum formula variant avoids a negative or awkward denominator.** $S_n=\dfrac{a(1-r^n)}{1-r}$ and $\dfrac{a(r^n-1)}{r-1}$ are identical — pick whichever keeps your numbers positive.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
@@ -230,7 +232,7 @@ $$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
 - **Confusing the term number with $r$.** The $(r+1)$th term uses $\dbinom nr$, not $\dbinom n{(r+1)}$ — an easy off-by-one slip when asked for, say, "the 4th term" (that's $r=3$).
 - **Using $S_\infty=\dfrac{a}{1-r}$ without checking $-1<r<1$** — the formula gives a numerical answer even when it's mathematically meaningless for a divergent series.
 - **Sign errors in the AP/GP three-term conditions**, especially $2b=a+c$ written or rearranged incorrectly.
-- **Only reporting one root when a quadratic from an AP/GP or binomial condition has two** (as in Examples 3, 7, 9).
+- **Only reporting one root when a quadratic from an AP/GP or binomial condition has two genuinely valid values** (as in Examples 3 and 7) — and the reverse mistake, keeping a root that should be rejected as trivial or invalid (Example 9 rejects $d=0$; Q8 rejects both roots outright).
 - **Factorial/coefficient arithmetic slips** — miscomputing $n!$ or $\dbinom nr$ by hand under time pressure; a quick Pascal's-triangle cross-check catches most of these for small $n$.
 - **Mixing up $a^{n-r}b^r$ the wrong way round** in $(a+b)^n$ — the power of $a$ decreases as $r$ increases, not the reverse.
 
@@ -310,7 +312,7 @@ Truong supplied these directly — an end-of-chapter-6 review set, two questions
 
 **R11.** The first term of an arithmetic progression is $1.75$ and the second term is $1.5$. The sum of the first $n$ terms is $-n$. Find the value of $n$.
 
-**R12.** The second term of a geometric progression is $-1458$ and the fifth term is $432$. Find the common ratio. *(A further part of this question wasn't visible in what you sent.)*
+**R12.** The second term of a geometric progression is $-1458$ and the fifth term is $432$. Find the common ratio. *(A further part of this question was not visible in the source material and is not included here.)*
 
 **R13.** An arithmetic progression has first term $a$ and common difference $d$. The sum of the first $100$ terms is $25$ times the sum of the first $20$ terms. (a) Find $d$ in terms of $a$. (b) Write down an expression, in terms of $a$, for the $50$th term.
 
@@ -324,7 +326,7 @@ Truong supplied these directly — an end-of-chapter-6 review set, two questions
 
 **R20. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q8, November 2015.*** The first term of a progression is $4x$ and the second term is $x^2$. (a) For the case where the progression is arithmetic with a common difference of $12$, find the possible values of $x$ and the corresponding values of the third term. (b) For the case where the progression is geometric with a sum to infinity of $8$, find the third term.
 
-*(Questions 1–3, 7–9, 17–18 in what you sent weren't captured in the screenshots — happy to add them if you send them.)*
+*(Questions 1–3, 7–9, 17–18 in the source material were not captured and are not included here.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>

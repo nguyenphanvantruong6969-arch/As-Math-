@@ -12,7 +12,7 @@ By the end of this topic you should be able to:
 - use algebraic methods to solve problems involving lines and circles, including elementary geometrical properties of circles (tangent perpendicular to radius, angle in a semicircle, symmetry) — **implicit differentiation is not included**;
 - understand the relationship between a graph and its associated algebraic equation, and use the relationship between points of intersection of graphs and solutions of equations (e.g. finding the set of values of $k$ for which a line intersects, touches, or does not meet a curve).
 
-*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 1.3.)*
+*(The objectives above are quoted directly from the official Cambridge 9709 syllabus grid for section 1.3.)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -72,11 +72,11 @@ $$M=\left(\frac{x_1+x_2}{2},\ \frac{y_1+y_2}{2}\right)$$
 ### Step 3 — Gradient of a line segment
 
 $$m=\frac{y_2-y_1}{x_2-x_1}$$
-Be consistent with the order of subtraction — $y_2-y_1$ over $x_2-x_1$, not $y_1-y_2$ over $x_2-x_1$ (mixing the order is the single most common sign slip in this whole topic).
+Be consistent with the order of subtraction — $y_2-y_1$ over $x_2-x_1$, not $y_1-y_2$ over $x_2-x_1$ (mixing the order is a very easy sign slip to make).
 
 ### Step 4 — Parallel and perpendicular lines
 
-- **Parallel:** $m_1=m_2$ — same steepness, never meet.
+- **Parallel:** $m_1=m_2$ — same steepness, never meet **unless the two equations describe the same line (coincident lines)**, in which case they meet everywhere.
 - **Perpendicular:** $m_1\times m_2=-1$ — equivalently, $m_2=-\dfrac{1}{m_1}$: to get a perpendicular gradient, **flip the fraction and change the sign**.
 
 ### Step 5 — Equations of a straight line
@@ -100,7 +100,7 @@ Three interchangeable forms:
 
 **Expanded form:** $x^2+y^2+2gx+2fy+c=0$. To get back to centre-radius form, complete the square **twice** — once for the $x$-terms, once for the $y$-terms (exactly the [Quadratics](01-Quadratics.md) Step 2 method, just done twice in one line):
 $$x^2+2gx+y^2+2fy+c=0 \implies (x+g)^2-g^2+(y+f)^2-f^2+c=0 \implies (x+g)^2+(y+f)^2=g^2+f^2-c$$
-So centre $=(-g,-f)$ (note the **negative** sign — this is the single most common trap in the whole topic) and radius $=\sqrt{g^2+f^2-c}$.
+So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact mistake named in Common mistakes below) and radius $=\sqrt{g^2+f^2-c}$.
 
 ### Step 7 — Elementary circle geometry facts (your tools for Step 8–9)
 
@@ -119,7 +119,7 @@ So centre $=(-g,-f)$ (note the **negative** sign — this is the single most com
 1. Substitute the line's equation into the circle's (or curve's) equation.
 2. Rearrange into a single quadratic equation (usually in $x$, occasionally cleaner in $y$).
 3. Compute the discriminant $\Delta$: $\Delta>0$ → two intersection points; $\Delta=0$ → the line is a **tangent**; $\Delta<0$ → the line **does not meet** the circle/curve.
-4. For a **chord's midpoint**, don't solve the quadratic — use the sum-of-roots shortcut from [Quadratics Example 8](01-Quadratics.md): sum of roots $=-\frac{B}{A}$, giving the midpoint's $x$-coordinate directly, then use the (linear) line equation for both points to get the midpoint's $y$-coordinate the same way.
+4. For a **chord's midpoint**, don't solve the quadratic — use the sum-of-roots shortcut from [Quadratics Example 8](01-Quadratics.md): sum of roots $=x_1+x_2=-\dfrac{B}{A}$, so the midpoint's $x$-coordinate is **half** that, $x_{mid}=-\dfrac{B}{2A}$ (don't skip the halving step) — then substitute into the (linear) line equation to get the midpoint's $y$-coordinate directly.
 
 **Two different tangent techniques — don't mix them up:**
 - **Tangent at a known point on the circle:** use Step 7's perpendicular-to-radius fact directly — fast, no discriminant needed.
@@ -162,7 +162,7 @@ flowchart TD
     E -->|"Δ > 0"| F[Two intersection points]
     E -->|"Δ = 0"| G["Line is a tangent - exactly one point"]
     E -->|"Δ < 0"| H[Line does not meet the circle/curve]
-    F --> I["Need the midpoint of the chord? Use sum of roots = -B/A directly - don't solve for the individual points"]
+    F --> I["Need the midpoint of the chord? x_mid = (sum of roots)/2 = -B/(2A) - don't solve for the individual points, and don't forget to halve the sum"]
 ```
 
 ---
@@ -229,7 +229,7 @@ $$A=(-2+\sqrt5,\ 1+2\sqrt5), \qquad B=(-2-\sqrt5,\ 1-2\sqrt5)$$
 
 Chord length: $\Delta x=2\sqrt5$, $\Delta y=4\sqrt5$. $AB=\sqrt{(2\sqrt5)^2+(4\sqrt5)^2}=\sqrt{20+80}=\sqrt{100}=10$.
 
-*(Style note: this mirrors the real recurring 9709 question type of "line meets circle, coordinates in surd form, exact chord length" — confirmed via multiple independent sources referencing session 9709/13/O/N/21, though I couldn't pin an exact question number the way Truong's own screenshots let me for earlier files.)*
+*(Style note: this mirrors the real recurring 9709 question type of "line meets circle, coordinates in surd form, exact chord length" — confirmed via multiple independent sources referencing session 9709/13/O/N/21, though without an exact question number.)*
 
 **Faster alternative, skipping the individual points entirely:** for a quadratic $Ax^2+Bx+C=0$ with roots $x_1,x_2$, squaring the difference of the sum-of-roots and product-of-roots identities gives $(x_2-x_1)^2=(x_1+x_2)^2-4x_1x_2=\left(\frac{B}{A}\right)^2-\frac{4C}{A}=\frac{B^2-4AC}{A^2}=\frac{\Delta}{A^2}$. So $|x_2-x_1|=\dfrac{\sqrt\Delta}{|A|}$ — the discriminant hands you the horizontal spread directly. Combined with the line's gradient $m$ (since $\Delta y = m\,\Delta x$ for any two points on the line), the **whole chord length** follows without ever finding $A$ or $B$ individually:
 $$AB=\sqrt{(\Delta x)^2+(\Delta y)^2}=|\Delta x|\sqrt{1+m^2}=\frac{\sqrt\Delta}{|A|}\sqrt{1+m^2}$$
@@ -316,7 +316,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q8 — Challenge (style: recurring 9709 pattern).** The circle $x^2+y^2-4x-2y-20=0$ passes through the point $(6,4)$. Find the equation of the tangent to the circle at $(6,4)$, and the area of the triangle formed by this tangent and the two coordinate axes. *(Same setup as Example 7 — check your working matches.)*
 *Why it matters:* tangent-at-a-known-point plus intercept/area synthesis is a very common combined question. *Watch out for:* using the gradient of the radius itself as the tangent gradient (forgetting to take the negative reciprocal).
 
-**Q9 — Challenge.** Find the two values of $m$ for which the line through $(13,0)$ with gradient $m$ is a tangent to the circle $x^2+y^2=25$.
+**Q9 — Challenge.** Find the two values of $m$ for which the line through $(17,0)$ with gradient $m$ is a tangent to the circle $x^2+y^2=64$. *(Same technique as Example 8, different numbers — don't just recall Example 8's answer.)*
 *Why it matters:* the "tangent from an external point" technique — discriminant $=0$, not the perpendicular-radius method — appears regularly and is easy to approach with the wrong method. *Watch out for:* trying to use Step 7's radius trick here, which doesn't work since the point of contact is unknown.
 
 ---
@@ -342,7 +342,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A8.** Identical setup to Example 7: tangent $4x+3y=36$; area $=54$.
 
-**A9.** Line: $y=m(x-13)$. Substitute: $x^2+m^2(x-13)^2=25 \implies (1+m^2)x^2-26m^2x+(169m^2-25)=0$. $\Delta=0$: $676m^4-4(1+m^2)(169m^2-25)=0 \implies 676m^4-4(169m^4+144m^2-25)=0 \implies -576m^2+100=0 \implies m^2=\dfrac{25}{144} \implies m=\pm\dfrac{5}{12}$.
+**A9.** Line: $y=m(x-17)$. Substitute: $x^2+m^2(x-17)^2=64 \implies (1+m^2)x^2-34m^2x+(289m^2-64)=0$. $\Delta=0$: $1156m^4-4(1+m^2)(289m^2-64)=0 \implies 1156m^4-4(289m^4+225m^2-64)=0 \implies -900m^2+256=0 \implies m^2=\dfrac{256}{900}=\dfrac{64}{225} \implies m=\pm\dfrac{8}{15}$.
 
 </details>
 
@@ -374,7 +374,7 @@ Truong supplied these directly — an end-of-chapter-3 review set, three questio
 
 **R12.** The coordinates of $A$ are $(-3,2)$ and the coordinates of $C$ are $(5,6)$. The midpoint of $AC$ is $M$ and the perpendicular bisector of $AC$ cuts the $x$-axis at $B$. (a) Find the equation of $MB$ and the coordinates of $B$. (b) Show that $AB$ is perpendicular to $BC$.
 
-*(A tenth question in what you sent (between R9 and R11) wasn't visible in the screenshots — happy to solve it if you send it.)*
+*(A tenth question — between R9 and R11 in the source material — was not visible and is not included here.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>

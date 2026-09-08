@@ -12,7 +12,7 @@ By the end of this topic you should be able to:
 - solve by substitution a pair of **simultaneous equations** where one equation is linear and the other quadratic;
 - recognise and solve, by substitution, equations that are **quadratic in some function of $x$** (a "disguised" quadratic).
 
-*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 1.1.)*
+*(The objectives above are quoted directly from the official Cambridge 9709 syllabus grid for section 1.1.)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -44,10 +44,10 @@ Every item on your list — and every item on Cambridge's own grid — is covere
 | $\Delta>0$ | two distinct real roots (curve crosses the $x$-axis twice / line crosses curve twice) |
 | $\Delta=0$ | one repeated real root (curve touches the $x$-axis / line is a **tangent**) |
 | $\Delta<0$ | no real roots (curve doesn't reach the $x$-axis / line **misses** the curve) |
-| Inequality, $a>0$ (u-shape) | $f(x)>0$ or $\geq 0$ → **outside** the roots; $f(x)<0$ or $\leq 0$ → **between** the roots |
+| Inequality, $a>0$ (u-shape), **assuming $\Delta>0$ so real roots exist** | $f(x)>0$ or $\geq 0$ → **outside** the roots; $f(x)<0$ or $\leq 0$ → **between** the roots (see Step 6 for what to do when $\Delta\leq0$ instead) |
 | Vertex from completed square $a(x+p)^2+q$ | vertex at $(-p,\,q)$; minimum if $a>0$, maximum if $a<0$ |
 
-Keep this box open while you work through examples below — every method on this page reduces to one of these five lines.
+Keep this box open while you work through examples below — every method on this page reduces to one of these rows.
 
 ---
 
@@ -129,6 +129,8 @@ The safest, always-correct method: **sketch first, read the picture.**
 - $(x-p)(x-q) < 0$ with $p<q$ → $p<x<q$ (between)
 
 Use $\leq/\geq$ (include the endpoints) whenever the original inequality was non-strict.
+
+**If the discriminant of (expression)$=0$ is $\leq0$, there are no two real critical values to sketch between** — the whole parabola lies on one side of the $x$-axis (just touching it once, at the vertex, if $\Delta=0$). In that case the inequality is either true for **every** real $x$ or true for **none**: check with a single test value (e.g. $x=0$), or read the sign directly from $a$ and the vertex.
 
 ### Step 7 — Simultaneous equations: one linear, one quadratic
 
@@ -310,6 +312,8 @@ Check both are achievable: $2^x>0$ always, so both $u=1$ and $u=2$ are valid.
 
 *A curve has equation $y=\dfrac2x+5$ and a line has equation $2x+5y=1$. The curve and the line intersect at points $A$ and $B$. Find the coordinates of the midpoint of $AB$.*
 
+*(The curve's fraction was read as $\frac2x$ from a cropped source image; everything below follows from that reading.)*
+
 Rearrange the line: $y=\dfrac{1-2x}{5}$. Substitute into the curve:
 $$\frac{1-2x}{5}=\frac2x+5$$
 Multiply through by $5x$:
@@ -437,12 +441,12 @@ Truong supplied these directly — an end-of-chapter review set for this exact t
 
 **R11. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, June 2013.*** A curve has equation $y=x^2-4x+4$ and a line has the equation $y=mx$, where $m$ is a constant. (a) For the case where $m=1$, the curve and the line intersect at points $A$ and $B$. Find the coordinates of the midpoint of $AB$. (b) Find the non-zero value of $m$ for which the line is a tangent to the curve, and find the coordinates of the point where the tangent touches the curve.
 
-*(A twelfth question in what you sent was cut off before any content was visible — happy to solve it if you send it again.)*
+*(A twelfth question in the source material was cut off before any content was visible and is not included here.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>
 
-**Solution R1.** See Example 8 above: midpoint $=(-6,\ 2.6)$. *(Read the fraction in the curve's equation as $\frac2x$ — the cropped image rendered it oddly; let me know if the curve was actually something else.)*
+**Solution R1.** See Example 8 above: midpoint $=(-6,\ 2.6)$.
 
 **Solution R2.** (a) $(3x-a)^2=9x^2-6ax+a^2$; matching $-6a=-15$ gives $a=2.5$, so $9x^2-15x=(3x-2.5)^2-6.25$: $a=\frac52,\ b=\frac{25}{4}$.
 (b) $9x^2-15x-6<0$. Using (a): $(3x-2.5)^2-6.25<6 \implies (3x-2.5)^2<12.25 \implies -3.5<3x-2.5<3.5 \implies -1<3x<6 \implies -\frac13<x<2$.

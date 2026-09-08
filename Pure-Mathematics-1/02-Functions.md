@@ -12,7 +12,7 @@ By the end of this topic you should be able to:
 - illustrate in graphical terms the relation between a **one-one function and its inverse**;
 - understand and use the **transformations** of the graph of $y=f(x)$ given by $y=f(x)+a$, $y=f(x+a)$, $y=af(x)$, $y=f(ax)$, and simple combinations of these.
 
-*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 1.2.)*
+*(The objectives above are quoted directly from the official Cambridge 9709 syllabus grid for section 1.2.)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -227,7 +227,7 @@ $$h^{-1}(x)=\frac{-3-\sqrt{x+4}}{2}$$
 
 **Domain of $h^{-1}$ — the trap:** it's tempting to say "$x>-4$ so the square root is real" and stop there, but the true requirement is $\text{domain of }h^{-1}=\text{range of }h$. Since $h$ is decreasing on $x<-\frac32$, as $x\to-\frac32^-$, $h(x)\to -4$ (not reached), and as $x\to-\infty$, $h(x)\to\infty$. So the range of $h$ is $(-4,\infty)$, giving:
 $$\text{domain of } h^{-1}: \quad x>-4$$
-Here it happens to match the "square root is real" condition exactly, but that will **not** always be true (Practice Q4 shows a case where it isn't) — always derive the domain from the actual range, not just from where the formula looks defined.
+Here it happens to *nearly* match the "square root is real" condition ($x\geq-4$) — but not quite: the true domain is the **strict** inequality $x>-4$, since $h$ approaches $-4$ but never reaches it, so $x=-4$ is excluded even though $\sqrt{x+4}$ is perfectly well-defined there. The gap between "looks defined" and "is actually in the range" can be this subtle, and it is sometimes far larger (Practice Q4 shows a case where it is) — always derive the domain from the actual range, not just from where the formula looks defined.
 
 ### Example 5 — The graph of $f$ and $f^{-1}$
 
@@ -382,7 +382,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ## Verified real exam-style questions
 
-Truong supplied these directly from a real question bank, three with exact Cambridge citations — a level of verification WebFetch couldn't get me to earlier in this file. Included in full, with full solutions, as a stronger supplement to the graded practice set above.
+Truong supplied these directly from a real question bank, three with exact Cambridge citations — a stronger level of verification than the original practice set above (Q1–Q9) could reach. Included in full, with full solutions, as a supplement to that set.
 
 **R1.** $f:x\mapsto 3x-1$ and $g:x\mapsto 5x-x^2$ for $x\in\mathbb{R}$. Express $gf(x)$ in the form $a-b(x-c)^2$.
 
@@ -396,9 +396,9 @@ Truong supplied these directly from a real question bank, three with exact Cambr
 
 **R6. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q8, June 2012.*** $f:x\mapsto x^2-4x+k$ is defined for the domain $x\geq p$, where $k$ and $p$ are constants. (a) Express $f(x)$ in the form $(x+a)^2+b+k$. (b) State the range of $f$ (of the unrestricted quadratic) in terms of $k$. (c) State the smallest value of $p$ for which $f$ is one-one. (d) For that value of $p$, find an expression for $f^{-1}(x)$ and state the domain of $f^{-1}$, in terms of $k$.
 
-**R7. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q10, June 2014.*** $f$ is defined for $-1\leq x\leq4$ by $f(x)=3x-2$ for $-1\leq x\leq1$, and $f(x)=\dfrac{4}{5-x}$ for $1<x\leq4$. (a) State the range of $f$. (b) Sketch the graph of $y=f^{-1}(x)$. (c) Obtain expressions to define $f^{-1}$, giving also the set of values for which each expression is valid.
+**R7. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q10, June 2014.*** $f$ is defined for $-1\leq x\leq4$ by $f(x)=3x-2$ for $-1\leq x\leq1$, and $f(x)=\dfrac{4}{5-x}$ for $1<x\leq4$. (a) State the range of $f$. (b) Sketch the graph of $y=f^{-1}(x)$. (c) Obtain expressions to define $f^{-1}$, giving also the set of values for which each expression is valid. *(Same function as Example 10 above, which carries the full worked solution — this citation confirms it's a real past-paper question rather than an invented one.)*
 
-**R8.** $f(x)=4x^2-24x+11$ for $x\in\mathbb{R}$. (a) Express $f(x)$ in the form $a(x-b)^2+c$ and hence state the coordinates of the vertex of $y=f(x)$. *(Further parts of this question weren't visible in what you sent — likely continuing with one-one/inverse, the same pattern as R5–R6.)*
+**R8.** $f(x)=4x^2-24x+11$ for $x\in\mathbb{R}$. (a) Express $f(x)$ in the form $a(x-b)^2+c$ and hence state the coordinates of the vertex of $y=f(x)$. *(Further parts of this question were not visible in the source material and are not included here.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>

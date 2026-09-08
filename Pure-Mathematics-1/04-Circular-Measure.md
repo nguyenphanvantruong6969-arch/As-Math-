@@ -9,7 +9,7 @@ By the end of this topic you should be able to:
 - understand the definition of a **radian**, and use the relationship between radians and degrees;
 - use the formulae $s=r\theta$ and $A=\dfrac12r^2\theta$ in solving problems concerning the arc length and sector area of a circle, including calculations of lengths and angles in triangles and areas of triangles.
 
-*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 1.4.)*
+*(The objectives above are quoted directly from the official Cambridge 9709 syllabus grid for section 1.4.)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -49,7 +49,7 @@ By the end of this topic you should be able to:
 This is a short topic — really just two formulas — but it's the one place in Pure 1 where circle geometry, radian measure, and basic triangle trigonometry (area $=\frac12ab\sin C$, the cosine rule) all meet in the same question. Real exam questions almost never test $s=r\theta$ or $A=\frac12r^2\theta$ in isolation — they build a composite shape (a segment, a kite made of two sectors, a triangle with a bite taken out) and expect you to break it into pieces you already know how to handle.
 
 **Connections to other topics:**
-- **Trigonometry (next topic)** — the cosine rule and $\frac12ab\sin C$ triangle-area formula are used here for chords and segments; you'll meet them formally very soon, but circular measure needs them right away for composite shapes.
+- **Trigonometry (next topic)** — Trigonometry itself does **not** re-derive the cosine rule or the $\frac12ab\sin C$ area formula; both are assumed prior knowledge (from IGCSE). Circular measure is where you'll actually *use* them, for chords and segments — make sure they're solid now.
 - **Quadratics** — occasionally a segment or composite-area question ends in an equation you solve exactly like a quadratic (e.g. solving for $r$ or $\theta$).
 
 ---
@@ -96,10 +96,10 @@ Forgetting the two straight radii (and giving just the arc length) is the most c
 
 Sector $OAB$ contains the **triangle** $OAB$: two sides are radii ($OA=OB=r$), with included angle $\theta$ at the centre.
 
-**Area of triangle $OAB$** — this is the $\frac12ab\sin C$ formula (properly introduced in Trigonometry, borrowed here early) with $a=b=r$:
+**Area of triangle $OAB$** — this is the $\frac12ab\sin C$ formula (assumed prior knowledge from IGCSE — Trigonometry doesn't cover it again) with $a=b=r$:
 $$\text{Area of } \triangle OAB = \frac12 r^2\sin\theta$$
 
-**Length of chord $AB$** — by the cosine rule (also formally met in Trigonometry) on $\triangle OAB$:
+**Length of chord $AB$** — by the cosine rule (also assumed prior knowledge, not covered again in Trigonometry) on $\triangle OAB$:
 $$AB^2 = r^2+r^2-2r^2\cos\theta = 2r^2(1-\cos\theta) \implies AB=r\sqrt{2(1-\cos\theta)}$$
 Equivalently, splitting the isosceles triangle down the middle into two right-angled triangles gives the tidier form $AB=2r\sin\left(\dfrac\theta2\right)$ (both give the same value — the second is usually faster to compute).
 
@@ -118,7 +118,7 @@ Real questions dress this up as an irregular figure: two sectors sharing a centr
 2. Find each piece's area (or perimeter contribution) **separately**, using Steps 3–7.
 3. **Add or subtract** the pieces to match what the question asks for — read carefully whether it wants the shape made by *combining* pieces or the region *left over* after removing one from another.
 
-**A recurring real-exam construction worth recognising on sight:** a sector $OAB$ (radius $r$, angle $\theta$ at $O$) combined with a right-angled triangle built on one of its radii. If a perpendicular is dropped from $B$ onto the line through $O$ and $A$ (or a line through $O$ perpendicular to $OA$), meeting it at some point $C$, then $OB=r$ becomes the **hypotenuse** of right-angled triangle $OCB$, and whatever angle sits between $OB$ and that line — call it $\varphi$ — instantly gives both legs: $OC=r\cos\varphi$ and $CB=r\sin\varphi$. No extra construction needed once you spot it — see Verified questions R3–R5 below, where this exact pattern appears three times with three different figures.
+**A recurring real-exam construction worth recognising on sight:** a sector $OAB$ (radius $r$, angle $\theta$ at $O$) combined with a right-angled triangle built on one of its radii. If a perpendicular is dropped from $B$ onto the line through $O$ and $A$ (or a line through $O$ perpendicular to $OA$), meeting it at some point $C$, then $OB=r$ becomes the **hypotenuse** of right-angled triangle $OCB$, and whatever angle sits between $OB$ and that line — call it $\varphi$ — instantly gives both legs: $OC=r\cos\varphi$ and $CB=r\sin\varphi$. No extra construction needed once you spot it — see Verified questions R4–R5 below, where this exact pattern appears twice with two different figures.
 
 ---
 
@@ -230,12 +230,10 @@ Total area $\approx40+23.97=63.97$ cm² $\approx64.0$ cm².
 
 ## Tips & tricks (exam speed)
 
-- **Radians, always.** Before touching $s=r\theta$ or $A=\frac12r^2\theta$, glance at the angle: if it has a "$°$" symbol, convert first. This single check prevents the most common error in the whole topic.
-- **Calculator mode matters just as much as the formula.** If you need $\sin\theta$ or $\cos\theta$ with $\theta$ in radians (chords, segment areas), your calculator must be in **radian mode** — mixing modes silently gives a wrong-but-plausible-looking number.
-- **"Perimeter of a sector" needs the two radii; "perimeter of a segment" doesn't.** A sector's boundary is $2r+r\theta$; a segment's boundary is $r\theta+\text{chord}$ — mixing these up is the second most common error.
 - **Recognise the shortcut angle values** ($\frac\pi6,\frac\pi4,\frac\pi3,\frac\pi2,\pi$, etc.) instantly, and know their exact sine/cosine values, so exact-form answers don't require a calculator at all.
-- **Show working, not just a calculator answer.** Cambridge awards method marks for each formula-substitution step; a bare final number with no working shown can lose most of the marks even if it's correct.
 - **For composite shapes, sketch and label every piece before calculating anything.** Identifying whether the question wants pieces added or one subtracted from another is where marks are actually lost, not the arithmetic itself.
+- **"Greatest/least area" questions (see R6) are a direct rerun of Quadratics' completed-square vertex-finding** — write the area as $a-(r-b)^2$ and read off the maximum directly, no calculus needed.
+- **Spot the sector-plus-right-triangle construction (Step 8) on sight.** Recognising the hypotenuse-radius pattern immediately, rather than re-deriving it from scratch each time, is what separates a fast solution from a slow one on R4/R5-style questions.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -256,7 +254,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* every later question in this topic depends on comfortable, error-free conversion. *Watch out for:* leaving an answer in degrees when radians were needed, or vice versa.
 
 **Q2 — Foundation.** A sector has radius $12$ cm and angle $0.9$ radians. Find its arc length and area.
-*Why it matters:* direct substitution into both core formulas — the fastest possible marks in this topic. *Watch out for:* squaring $r$ for the area formula but forgetting to for the arc length (or vice versa).
+*Why it matters:* direct substitution into both core formulas — the fastest possible marks in this topic. *Watch out for:* forgetting to square $r$ in the **area** formula — an easy slip right after using the un-squared $r$ in the arc-length formula moments before.
 
 **Q3 — Intermediate.** An arc of length $22$ cm is cut off from a circle of radius $11$ cm. Find the angle subtended (in radians) and the corresponding sector's perimeter.
 *Why it matters:* rearranging $s=r\theta$ for $\theta$ is tested as often as using it directly. *Watch out for:* forgetting to add the two radii when finding the perimeter.
@@ -302,7 +300,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A8.** Sector area $=\dfrac12\times36\times1.0=18$ cm². Triangle area $=\dfrac12\times36\times\sin(0.6)\approx18\times0.5646\approx10.16$ cm². Total $\approx18+10.16=28.16$ cm².
 
-**A9.** $\dfrac12(5)^2(\theta-\sin\theta)=6 \implies \theta-\sin\theta=0.48$. This equation cannot be rearranged algebraically for $\theta$ (it mixes a polynomial term with a trig term), so solve numerically. Trying values (calculator in radian mode): $\theta=1.47 \implies 1.47-\sin(1.47)\approx1.47-0.9949=-0.0049$ (too small); $\theta=1.48 \implies 1.48-\sin(1.48)\approx1.48-0.9959=0.0041$ (too big). The root lies between, closer to $1.48$: $\theta\approx1.48$ radians (2 d.p.).
+**A9.** $\dfrac12(5)^2(\theta-\sin\theta)=6 \implies \theta-\sin\theta=0.48$. This equation cannot be rearranged algebraically for $\theta$ (it mixes a polynomial term with a trig term), so solve numerically. Trying values (calculator in radian mode): $\theta=1.47 \implies 1.47-\sin(1.47)\approx1.47-0.9949=0.4751$ (target is $0.48$, so this is too small); $\theta=1.48 \implies 1.48-\sin(1.48)\approx1.48-0.9959=0.4841$ (too big). The root lies between $1.47$ and $1.48$, much closer to $1.48$ (interpolating: $\theta\approx1.47+0.01\times\frac{0.48-0.4751}{0.4841-0.4751}\approx1.475$). So $\theta\approx1.48$ radians (2 d.p.).
 
 </details>
 
@@ -324,7 +322,7 @@ Truong supplied these directly — an end-of-chapter-4 review set, four question
 
 **R6. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, June 2015.*** A piece of wire of length $24$ cm is bent to form the perimeter of a sector of a circle of radius $r$ cm. (a) Show that the area of the sector, $A$ cm², is given by $A=12r-r^2$. (b) Express $A$ in the form $a-(r-b)^2$, where $a$ and $b$ are constants. (c) Given that $r$ can vary, state the greatest value of $A$ and find the corresponding angle of the sector.
 
-**R7.** The diagram shows a circle with centre $A$ and radius $r$. Diameters $CAD$ and $BAE$ are perpendicular to each other. A larger circle has centre $B$ and passes through $C$ and $D$. (a) Show that the radius of the larger circle is $r\sqrt2$. *(Further parts of this question weren't visible in what you sent.)*
+**R7.** The diagram shows a circle with centre $A$ and radius $r$. Diameters $CAD$ and $BAE$ are perpendicular to each other. A larger circle has centre $B$ and passes through $C$ and $D$. (a) Show that the radius of the larger circle is $r\sqrt2$. *(Further parts of this question were not visible in the source material and are not included here.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>
