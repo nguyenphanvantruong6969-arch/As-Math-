@@ -335,6 +335,9 @@ Since $8^{4/3}=\left(8^{1/3}\right)^4=2^4=16$: $$\text{Area}=\frac34(16)=12$$
 - **Reuse Quadratics for every intersection.** Finding where a curve meets the axis, a line, or another curve is always the Quadratics factorising/formula toolkit — nothing new to learn there.
 - **An improper integral can be improper at *either* end, and for either reason** (the limit itself is infinite, or $f(x)$ is simply undefined there) — **check both endpoints**, not just a quick glance for an "$\infty$" symbol. $f(x)$ blowing up at the upper limit is just as valid a case as at the lower limit (Step 6).
 - **Swapping a definite integral's limits flips its sign** ($\int_a^b=-\int_b^a$) — a quick way to reuse a value you've already computed instead of re-integrating.
+- **"Show two areas are equal" questions often split cleanly via a straight-edged region you can compute without integration.** If one boundary is a chord, tangent, or normal (a straight line), find the trapezium/triangle area under it with the elementary area formula, then subtract the curved area (found by integration) — the two pieces you want are often exactly (whole straight-edged shape) $=$ (area under curve) $+$ (area between curve and line), so proving the split areas equal reduces to one integration and one subtraction (see R13).
+- **When finding the area between a curve and its own tangent (or normal) line, (curve $-$ line) always has a *repeated* root at the point of tangency** — factor it out directly (it must be a perfect-square factor) instead of solving the resulting cubic/quartic from scratch (see R14).
+- **Fractional powers like $x^{2/3}$ are technically defined for negative $x$ too**, via the real cube root — if a question doesn't explicitly restrict to $x>0$, a stationary-point or root-finding equation in $x^{1/3}$ can produce a mirror-image solution at $-x$ as well as $x$ (see R12).
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -424,9 +427,88 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ---
 
+## Verified real exam-style questions
+
+Truong's end-of-chapter-9 review set — fifteen questions, seven carrying exact Cambridge citations. Solved in full below.
+
+**R1.** The function $f$ is such that $f'(x)=12x^2+10x$ and $f(-1)=1$. Find $f(x)$.
+
+**R2.** Find $\displaystyle\int\left(5x-\dfrac2x\right)^2dx$.
+
+**R3.** A curve is such that $\dfrac{dy}{dx}=\dfrac6{x^2}-6x$ and the point $(3,5.5)$ lies on the curve. Find the equation of the curve. *(The $y$-coordinate was read as $5.5$ from the source image.)*
+
+**R4.** A curve has equation $y=f(x)$. It is given that $f'(x)=\dfrac3{\sqrt{x+2}}-\dfrac8{x^3}$ and that $f(2)=3$. Find $f(x)$.
+
+**R5.** The diagram shows part of the curve $x=\dfrac6{y^2}+1$. The shaded region is bounded by the curve, the $y$-axis, and the lines $y=1$ and $y=3$. Find the volume, in terms of $\pi$, when this shaded region is rotated through $360°$ about the $y$-axis. *(The curve was read from its diagram label as $x=6/y^2+1$ — an equation in $y$, needed directly for this rotation — rather than $y=6/x^2+1$, since the latter would require log integration, outside this syllabus.)*
+
+**R6.** A function is defined for $x\in\mathbb R$ and is such that $f'(x)=6x-6$. The range of the function is given by $f(x)\geq5$. (a) State the value of $x$ for which $f(x)$ has a stationary value. *(Further parts of this question were not visible in the source material and are not included here.)*
+
+**R7. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q4, June 2010.*** The diagram shows the curve $y=6x-x^2$ and the line $y=5$. Find the area of the shaded region.
+
+**R8.** (a) Sketch the curve $y=(x-3)^2+2$. (b) The region enclosed by the curve, the $x$-axis, the $y$-axis, and the line $x=3$ is rotated through $360°$ about the $x$-axis. Find the volume obtained, giving your answer in terms of $\pi$.
+
+**R9. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q8, November 2012.*** The diagram shows the curve $y^2=2x-1$ and the straight line $3y=2x-1$. The curve and straight line intersect at $x=\frac12$ and $x=a$, where $a$ is a constant. (a) Show that $a=5$. (b) Find, showing all necessary working, the area of the shaded region.
+
+**R10. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q10, November 2011.*** The diagram shows the curve $y=\sqrt{1+2x}$ meeting the $x$-axis at $A$ and the $y$-axis at $B$. The $y$-coordinate of the point $C$ on the curve is $3$. (a) Find the coordinates of $B$ and $C$. (b) Find the equation of the normal to the curve at $C$. (c) Find the volume obtained when the shaded region is rotated through $360°$ about the $y$-axis.
+
+**R11. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q11, June 2012.*** The diagram shows the line $y=1$ and part of the curve $y=\dfrac2{\sqrt{x+1}}$. (a) Show that the equation $y=\dfrac2{\sqrt{x+1}}$ can be written in the form $x=\dfrac4{y^2}-1$. (b) Find $\displaystyle\int_1^2\left(\dfrac4{y^2}-1\right)dy$. Hence find the area of the shaded region.
+
+**R12. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q9, June 2013.*** A curve has equation $y=f(x)$ and is such that $f'(x)=3x^{2/3}+3x^{-2/3}-10$. (a) By using the substitution $u=x^{1/3}$, or otherwise, find the values of $x$ for which the curve $y=f(x)$ has stationary points. (b) Find $f''(x)$ and hence, or otherwise, determine the nature of each stationary point. (c) It is given that the curve $y=f(x)$ passes through the point $(4,-7)$. Find $f(x)$. *(The point in part (c) was read as $(4,-7)$ from the source image.)*
+
+**R13. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q10, June 2015.*** The diagram shows part of the curve $y=\dfrac8{\sqrt{3x+4}}$. The curve intersects the $y$-axis at $A(0,4)$. The normal to the curve at $A$ intersects the line $x=4$ at the point $B$. (a) Find the coordinates of $B$. (b) Show, with all necessary working, that the areas of the regions $P$ and $Q$ are equal.
+
+**R14. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q10, November 2013.*** The diagram shows the curve $y=(3-2x)^3$ and the tangent to the curve at the point $\left(\frac12,8\right)$. (a) Find the equation of this tangent, giving your answer in the form $y=mx+c$. (b) Find the area of the shaded region.
+
+**R15.** The diagram shows parts of the curves $y=(4x+1)^{1/3}$ and $y=\frac12x^2+1$ intersecting at points $P(0,1)$ and $Q(2,3)$. The angle between the tangents to the curves at $Q$ is $\alpha$. (a) Find $\alpha$, giving your answer in degrees correct to 3 significant figures.
+
+<details>
+<summary>Click to reveal full worked solutions</summary>
+
+**Solution R1.** $f(x)=\displaystyle\int(12x^2+10x)\,dx=4x^3+5x^2+c$. At $x=-1$: $4(-1)+5(1)+c=1+c=1\implies c=0$. $f(x)=4x^3+5x^2$.
+
+**Solution R2.** $\left(5x-\dfrac2x\right)^2=25x^2-20+\dfrac4{x^2}=25x^2-20+4x^{-2}$. $\displaystyle\int(25x^2-20+4x^{-2})dx=\dfrac{25x^3}3-20x-\dfrac4x+c$.
+
+**Solution R3.** $y=\displaystyle\int(6x^{-2}-6x)dx=-\dfrac6x-3x^2+c$. At $(3,5.5)$: $5.5=-2-27+c=-29+c\implies c=34.5$. $y=-\dfrac6x-3x^2+34.5$.
+
+**Solution R4.** $f(x)=\displaystyle\int\left[3(x+2)^{-1/2}-8x^{-3}\right]dx=6(x+2)^{1/2}+4x^{-2}+c=6\sqrt{x+2}+\dfrac4{x^2}+c$. At $x=2$: $6\sqrt4+\dfrac44+c=12+1+c=13+c=3\implies c=-10$. $f(x)=6\sqrt{x+2}+\dfrac4{x^2}-10$.
+
+**Solution R5.** $x^2=\left(\dfrac6{y^2}+1\right)^2=36y^{-4}+12y^{-2}+1$. $\displaystyle\int x^2\,dy=-12y^{-3}-12y^{-1}+y+c$. At $y=3$: $-\dfrac{12}{27}-\dfrac{12}3+3=-\dfrac49-4+3=-\dfrac{13}9$. At $y=1$: $-12-12+1=-23$. $V=\pi\left[-\dfrac{13}9-(-23)\right]=\pi\cdot\dfrac{194}9=\dfrac{194\pi}9$.
+
+**Solution R6.** $f'(x)=0\implies6x-6=0\implies x=1$.
+
+**Solution R7.** Intersections: $6x-x^2=5\implies x^2-6x+5=0\implies(x-1)(x-5)=0\implies x=1,5$. Curve above line here (check $x=3$: curve $=9>5$). $\displaystyle\int_1^5\left[(6x-x^2)-5\right]dx=\left[3x^2-\dfrac{x^3}3-5x\right]_1^5$. At $x=5$: $75-\dfrac{125}3-25=50-\dfrac{125}3=\dfrac{25}3$. At $x=1$: $3-\dfrac13-5=-\dfrac73$. Area $=\dfrac{25}3-\left(-\dfrac73\right)=\dfrac{32}3$.
+
+**Solution R8.** (a) A translated $y=x^2$ parabola, vertex $(3,2)$, $y$-intercept $x=0\implies y=11$. (b) $\left[(x-3)^2+2\right]^2=(x-3)^4+4(x-3)^2+4$. $\displaystyle\int\left[(x-3)^4+4(x-3)^2+4\right]dx=\dfrac{(x-3)^5}5+\dfrac{4(x-3)^3}3+4x+c$. At $x=3$: $0+0+12=12$. At $x=0$: $\dfrac{(-3)^5}5+\dfrac{4(-3)^3}3+0=-\dfrac{243}5-36=-\dfrac{423}5$. $V=\pi\left[12-\left(-\dfrac{423}5\right)\right]=\pi\cdot\dfrac{483}5=\dfrac{483\pi}5$.
+
+**Solution R9.** (a) At an intersection, $y^2=3y\implies y(y-3)=0\implies y=0$ or $y=3$. $y=0\implies2x-1=0\implies x=\frac12$ ✓ (given). $y=3\implies2x-1=9\implies x=5$, so $a=5$ ✓.
+(b) Both equations give $x$ directly in terms of $y$: line $x=\dfrac{3y+1}2$, curve $x=\dfrac{y^2+1}2$. Line is to the right of the curve for $0<y<3$ (check $y=1$: line $x=2>$ curve $x=1$). Area $=\displaystyle\int_0^3\left(\dfrac{3y+1}2-\dfrac{y^2+1}2\right)dy=\dfrac12\int_0^3(3y-y^2)dy=\dfrac12\left[\dfrac{3y^2}2-\dfrac{y^3}3\right]_0^3=\dfrac12(13.5-9)=\dfrac12(4.5)=\dfrac94$.
+
+**Solution R10.** (a) $B$: $x=0\implies y=\sqrt1=1$, so $B=(0,1)$. $C$: $y=3\implies9=1+2x\implies x=4$, so $C=(4,3)$.
+(b) $\dfrac{dy}{dx}=(1+2x)^{-1/2}$. At $x=4$: $\dfrac1{\sqrt9}=\dfrac13$. Normal gradient $=-3$. Normal: $y-3=-3(x-4)\implies y=-3x+15$, i.e. $3x+y=15$.
+(c) Rearranged: $x=\dfrac{y^2-1}2$. $x^2=\dfrac{(y^2-1)^2}4=\dfrac{y^4-2y^2+1}4$. $\displaystyle\int x^2\,dy=\dfrac14\left(\dfrac{y^5}5-\dfrac{2y^3}3+y\right)$. At $y=3$: $\dfrac{243}5-18+3=\dfrac{168}5$. At $y=1$: $\dfrac15-\dfrac23+1=\dfrac8{15}$. $F(3)-F(1)=\dfrac{168}5-\dfrac8{15}=\dfrac{504-8}{15}=\dfrac{496}{15}$. $V=\dfrac\pi4\cdot\dfrac{496}{15}=\dfrac{124\pi}{15}$.
+
+**Solution R11.** (a) $y=\dfrac2{\sqrt{x+1}}\implies\sqrt{x+1}=\dfrac2y\implies x+1=\dfrac4{y^2}\implies x=\dfrac4{y^2}-1$ ✓.
+(b) $\displaystyle\int(4y^{-2}-1)dy=-\dfrac4y-y+c$. At $y=2$: $-2-2=-4$. At $y=1$: $-4-1=-5$. $\displaystyle\int_1^2=-4-(-5)=1$. Since $x=4/y^2-1\geq0$ throughout $[1,2]$, this integral **is** the area between the curve and the $y$-axis (Step 9): area $=1$.
+
+**Solution R12.** (a) Let $u=x^{1/3}$, so $x^{2/3}=u^2$, $x^{-2/3}=u^{-2}$. $3u^2+3u^{-2}-10=0\implies3u^4-10u^2+3=0\implies(3u^2-1)(u^2-3)=0\implies u^2=\dfrac13$ or $u^2=3$. Taking $x>0$ (the standard domain for this curve type): $u=\dfrac1{\sqrt3}\implies x=u^3=\dfrac1{3\sqrt3}=\dfrac{\sqrt3}9$; $u=\sqrt3\implies x=u^3=3\sqrt3$. *(For completeness: since $x^{1/3}$ is also defined for negative $x$ via the real cube root, $u=-\sqrt3$ and $u=-\frac1{\sqrt3}$ are also solutions of the quartic, giving two further stationary points at $x=-3\sqrt3$ and $x=-\frac{\sqrt3}9$ by symmetry — included here as the mathematically complete picture, though a question restricting to $x>0$ would only expect the first two.)*
+(b) $f''(x)=2x^{-1/3}-2x^{-5/3}$. At $x=3\sqrt3$: $x^{1/3}=\sqrt3\implies f''=2\left(\dfrac1{\sqrt3}\right)-2\left(\dfrac1{9\sqrt3}\right)>0\implies$ **minimum**. At $x=\dfrac{\sqrt3}9$: $x^{1/3}=\dfrac1{\sqrt3}\implies f''=2\sqrt3-2(9\sqrt3)=-16\sqrt3<0\implies$ **maximum**. *(By the same symmetry, $x=-3\sqrt3$ is a maximum and $x=-\frac{\sqrt3}9$ is a minimum.)*
+(c) $f(x)=\displaystyle\int(3x^{2/3}+3x^{-2/3}-10)dx=\dfrac95x^{5/3}+9x^{1/3}-10x+c$. At $(4,-7)$ *(as read from the source)*: $4^{1/3}=\sqrt[3]4$, $4^{5/3}=4\cdot4^{2/3}=8\sqrt[3]2$. $\dfrac95(8\sqrt[3]2)+9\sqrt[3]4-40+c=-7\implies c=33-\dfrac{72\sqrt[3]2}5-9\sqrt[3]4\approx0.571$. $f(x)=\dfrac95x^{5/3}+9x^{1/3}-10x+33-\dfrac{72\sqrt[3]2}5-9\sqrt[3]4$.
+
+**Solution R13.** (a) $\dfrac{dy}{dx}=-12(3x+4)^{-3/2}$. At $x=0$: $-12(4)^{-3/2}=-\dfrac{12}8=-\dfrac32$. Normal gradient $=\dfrac23$. Normal: $y-4=\dfrac23x\implies y=\dfrac23x+4$. At $x=4$: $y=\dfrac83+4=\dfrac{20}3$. $B=\left(4,\dfrac{20}3\right)$.
+(b) Area $P$ (under the curve, $x=0$ to $4$): $\displaystyle\int_0^48(3x+4)^{-1/2}dx=\left[\dfrac{16}3(3x+4)^{1/2}\right]_0^4=\dfrac{16}3(4)-\dfrac{16}3(2)=\dfrac{64}3-\dfrac{32}3=\dfrac{32}3$. Area under the normal (trapezium, parallel sides $4$ and $\frac{20}3$, width $4$) $=\dfrac12\left(4+\dfrac{20}3\right)(4)=\dfrac12\cdot\dfrac{32}3\cdot4=\dfrac{64}3$. Since the normal lies above the curve throughout $[0,4]$, Area $Q$ (between curve and normal) $=\dfrac{64}3-\dfrac{32}3=\dfrac{32}3$. As Area $P=$ Area $Q=\dfrac{32}3$, the two areas are equal, as required.
+
+**Solution R14.** (a) $\dfrac{dy}{dx}=-6(3-2x)^2$. At $x=\frac12$: $3-2x=2\implies\dfrac{dy}{dx}=-6(4)=-24$. Tangent: $y-8=-24\left(x-\dfrac12\right)\implies y=-24x+20$.
+(b) Curve $-$ line $=(3-2x)^3-(-24x+20)=7-30x+36x^2-8x^3$, which has a **repeated root at $x=\frac12$** (the point of tangency) — factorising confirms $7-30x+36x^2-8x^3=-8(x-\frac12)^2(x-3.5)$. Taking the shaded region as $0\leq x\leq\frac12$: $\displaystyle\int_0^{1/2}(7-30x+36x^2-8x^3)dx=\left[7x-15x^2+12x^3-2x^4\right]_0^{1/2}=\dfrac72-\dfrac{15}4+\dfrac32-\dfrac18=\dfrac98$.
+
+**Solution R15.** Curve 1: $\dfrac{dy}{dx}=\dfrac43(4x+1)^{-2/3}$. At $x=2$: $4x+1=9$, so $\dfrac{dy}{dx}=\dfrac43\cdot9^{-2/3}=\dfrac43\cdot3^{-4/3}\approx0.3082$. Curve 2: $\dfrac{dy}{dx}=x$, at $x=2$: $2$. $\tan\alpha=\left|\dfrac{0.3082-2}{1+0.3082(2)}\right|=\left|\dfrac{-1.6918}{1.6163}\right|\approx1.0467\implies\alpha\approx46.3°$ (3 s.f.).
+
+</details>
+
+---
+
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q6, Q7, Q9, Q10, Q11, and Q12 cold (the constant of integration, an improper integral at each of the four possible "problem" positions, the area sign-splitting trap, area between a curve and a line, the outer-minus-inner volume method, and area computed via $\int x\,dy$ — the question types most likely to appear as the hardest questions on the real Paper 1) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q6, Q7, Q9, Q10, Q11, Q12, and R9, R12, R13, R14 cold (the constant of integration, an improper integral at each of the four possible "problem" positions, the area sign-splitting trap, area between a curve and a line, the outer-minus-inner volume method, area computed via $\int x\,dy$ for a curve with two branches, a hidden-quadratic stationary-point problem embedded in integration, and the trapezium-decomposition trick for "show equal areas" — the question types most likely to appear as the hardest questions on the real Paper 1) before moving on.
 
 ## Further reading / real past-paper practice
 
@@ -436,7 +518,7 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for area and volume of revolution questions.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous seven files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so this file was built from the syllabus's own stated examples (all four are reused directly, since they're Cambridge's own public teaching guidance: $\int(2x^3-5x+1)dx$, $\int(2x+3)^{-2}dx$, the $\sqrt{2x+1}$ constant-of-integration example, the two improper integrals, and the $y=9-x^2$/$y=5$ volume example) plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The worked examples and practice set are original, built in the same style as real 9709 questions, but I don't have exact verified paper/session codes for this topic. Truong then sent the textbook's own "Checklist of learning and understanding" and Chapter 9 Learning Objectives list for this topic (Chapter 9 in the textbook maps directly onto syllabus section 1.8, one-to-one — unlike the Chapter 7/8 split for Differentiation, this is not a mismatch, just a different numbering scheme caused by that earlier split). Cross-checking against it exposed three genuine additions, now folded in: the two improper-integral sub-cases not yet covered (infinite *lower* limit, and undefined at the *upper* limit — Examples 13–14), the definite-integral limit-swap rule ($\int_a^b=-\int_b^a$), and a dedicated worked example for area computed via $\int x\,dy$ (Example 15), which previously was only mentioned in Step 9's text without a full worked case. If you send a real end-of-chapter set the way you did for the first seven files, I'll fold it in with full citations the same way.
+**Note on access:** as with the previous seven files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so this file was built from the syllabus's own stated examples (all four are reused directly, since they're Cambridge's own public teaching guidance: $\int(2x^3-5x+1)dx$, $\int(2x+3)^{-2}dx$, the $\sqrt{2x+1}$ constant-of-integration example, the two improper integrals, and the $y=9-x^2$/$y=5$ volume example) plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The worked examples and practice set are original, built in the same style as real 9709 questions, but I don't have exact verified paper/session codes for this topic. Truong then sent the textbook's own "Checklist of learning and understanding" and Chapter 9 Learning Objectives list for this topic (Chapter 9 in the textbook maps directly onto syllabus section 1.8, one-to-one — unlike the Chapter 7/8 split for Differentiation, this is not a mismatch, just a different numbering scheme caused by that earlier split). Cross-checking against it exposed three genuine additions, now folded in: the two improper-integral sub-cases not yet covered (infinite *lower* limit, and undefined at the *upper* limit — Examples 13–14), the definite-integral limit-swap rule ($\int_a^b=-\int_b^a$), and a dedicated worked example for area computed via $\int x\,dy$ (Example 15), which previously was only mentioned in Step 9's text without a full worked case. Truong then supplied a real end-of-chapter-9 review set (fifteen questions), closing the citation gap the same way as the first seven files: R7, R9, R10, R11, R12, R13, and R14 carry exact, confirmed Cambridge citations (Paper 11: June 2010 Q4, November 2012 Q8, November 2011 Q10, June 2012 Q11, June 2013 Q9, June 2015 Q10, November 2013 Q10), and R1–R6, R8, R15 are real exam-style questions from the same source even where no citation line was visible. That set also exposed two genuinely new techniques, now folded into Tips: the trapezium-decomposition trick for "show two areas are equal" (R13), and the repeated-root shortcut for finding the area between a curve and its own tangent/normal line (R14).
 
 ---
 
