@@ -1,6 +1,18 @@
 # As-Math- — Cambridge 9709 Study Notes
 
-Personal self-study notes for **Cambridge International AS & A Level Mathematics (9709)** — Pure Mathematics 1 and Mechanics (Paper 4). Written as Markdown theory files first; a future pass will convert these to HTML for visual study.
+Personal self-study notes for **Cambridge International AS & A Level Mathematics (9709)** — Pure Mathematics 1 and Mechanics (Paper 4). Written as Markdown theory files first, with a single-page HTML study reference generated from them for visual study (see below).
+
+## HTML study reference
+
+All eight Pure Mathematics 1 topics, converted from the Markdown files below into one navigable page — sidebar chapter navigation, LaTeX rendered with MathJax, native Mermaid diagrams, and collapsible answer keys.
+
+Regenerate it after editing any `Pure-Mathematics-1/*.md` file:
+```
+pip install -r scripts/requirements.txt
+python3 scripts/convert_to_html.py
+python3 scripts/assemble_html.py
+```
+This writes `html/pure-math-1.html`. It's meant to be published as a Claude Artifact, which renders Mermaid diagrams natively; opened directly in a plain browser instead, the math (MathJax, loaded from a CDN) and fonts still render, but the workflow-diagram blocks show as raw text since no Mermaid library is loaded.
 
 Every topic file follows the same template: syllabus objectives → a quick-reference cheat sheet → why it matters/how it connects to other topics → concept breakdown from the simplest step up → Mermaid workflow diagrams for "how do I solve this problem type" → worked examples → tips & tricks → common examiner-reported mistakes → a graded practice set with answer key → (where a real end-of-chapter set has been verified) additional citation-backed exam-style questions. Practice questions are original, written in the style of real past papers (never copied verbatim, since Cambridge Assessment holds copyright), each tagged with the real paper it's modeled on and a pointer to where to find that paper for authentic extra practice (CAIE School Support Hub, PapaCambridge, Physics & Maths Tutor, Save My Exams).
 
