@@ -349,12 +349,63 @@ aside.callout{ padding:14px 18px 2px; }
   background:var(--surface); border:1px solid var(--rule-soft); color:var(--ink-soft);
 }
 
-/* mermaid */
-.chapter-body pre.mermaid, .chapter-body .mermaid-diagram{
+/* workflow diagrams: vertical step / decision / answer flows */
+.chapter-body pre.mermaid{
   background:var(--surface-2); border:1px solid var(--rule); border-radius:12px;
   padding:18px; margin:12px 0 28px; overflow-x:auto;
 }
-.blk--workflow > p > strong:only-child{ font-family:"Spectral", Georgia, serif; font-size:1.08rem; }
+.flow{
+  margin:0 0 32px; padding:20px 22px 24px; border:1px solid var(--rule); border-radius:14px;
+  background:var(--surface-2); font-size:15.5px; line-height:1.55;
+}
+.flow figcaption{
+  display:flex; align-items:baseline; gap:10px; margin:0 0 18px;
+  font-family:"Spectral", Georgia, serif; font-weight:600; font-size:1.1rem; color:var(--ink);
+}
+.flow-letter{
+  flex:0 0 auto; font:600 12px "IBM Plex Mono", monospace; letter-spacing:.05em;
+  padding:2px 8px; border-radius:6px; background:var(--board-tint); color:var(--board-strong);
+}
+.flow-body{ display:flex; flex-direction:column; gap:22px; }
+.flow-body > *, .flow-branch > *{ position:relative; }
+/* connector: a short line and arrowhead above every item after the first */
+.flow-body > * + *::before, .flow-branch > * + *::before{
+  content:""; position:absolute; left:22px; top:-22px; height:16px; width:2px; background:var(--rule);
+}
+.flow-body > * + *::after, .flow-branch > * + *::after{
+  content:""; position:absolute; left:18px; top:-8px;
+  border:5px solid transparent; border-top:6px solid var(--rule); border-bottom:0;
+}
+.flow-branch > * + *::before{ left:14px; top:-14px; height:9px; }
+.flow-branch > * + *::after{ left:10px; top:-6px; }
+.flow-start{
+  align-self:flex-start; padding:8px 14px; border-radius:999px;
+  background:var(--surface); border:1px solid var(--rule); font-weight:600;
+}
+.flow-step, .flow-decision{
+  display:flex; align-items:flex-start; gap:12px; padding:12px 16px;
+  border-radius:10px; border:1px solid var(--board-line); background:var(--board-tint);
+}
+.flow-decision{ border-color:var(--citation-line); background:var(--citation-tint); font-weight:600; }
+.flow-n, .flow-q{
+  flex:0 0 24px; height:24px; border-radius:50%; display:grid; place-items:center;
+  font:600 12.5px "IBM Plex Mono", monospace; color:var(--paper); background:var(--board); margin-top:1px;
+}
+.flow-q{ background:var(--citation); }
+.flow-branches{ display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:12px; }
+.flow-branch{
+  display:flex; flex-direction:column; gap:14px; padding:12px 14px 14px;
+  border:1px solid var(--rule); border-radius:10px; background:var(--paper);
+}
+.flow-branch .flow-branches{ grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:8px; }
+.flow-branch .flow-decision{ padding:10px 12px; }
+.flow-chip{
+  align-self:flex-start; font:600 12.5px "IBM Plex Mono", monospace; line-height:1.4;
+  padding:3px 9px; border-radius:6px; background:var(--citation-tint); color:var(--citation);
+  border:1px solid var(--citation-line);
+}
+.flow-out{ color:var(--ink); }
+.flow-cont{ color:var(--ink-faint); font-style:italic; font-size:14.5px; }
 
 /* question cards */
 .q-card{
@@ -451,6 +502,7 @@ p.ans{ padding-left:0; }
   .blk > h2{ font-size:1.4rem; }
   .blk--quickref{ padding:20px 16px 6px; margin-inline:-4px; }
   .blk--examiner{ padding:20px 14px 6px; margin-inline:-4px; }
+  .flow{ padding:16px 14px 18px; margin-inline:-4px; }
   .card--example{ padding:18px 16px 6px; }
   .q-card{ padding:14px 16px 12px; }
   .q-meta{ grid-template-columns:1fr; }
@@ -1011,36 +1063,9 @@ For example, the roots of $x^2+12x+5=0$ add up to $-12$ and multiply to $5$, wit
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-1-workflow-diagrams" aria-labelledby="topic-1-1-workflow-diagrams-h"><h2 id="topic-1-1-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — &quot;What method do I actually need?&quot;</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A[Quadratic problem in front of you] --&gt; B{What is the question asking for?}
-    B --&gt;|"Solve = 0"| C{Does it factorise quickly?}
-    C --&gt;|Yes| D[Factorise, set each bracket to 0]
-    C --&gt;|"No / not obvious in a few seconds"| E[Use the quadratic formula]
-    B --&gt;|"Minimum/maximum value, or the vertex"| F[Complete the square]
-    B --&gt;|"Nature of roots, or a condition on an unknown constant"| G["Use the discriminant, b² − 4ac"]
-    B --&gt;|"Solve an inequality (&gt;, &lt;, ≥, ≤)"| H[Find the roots, sketch the parabola, read off the region]
-    B --&gt;|"Does a line meet / touch / miss a curve?"| I[Substitute line into curve, form a quadratic, apply the discriminant]
-    B --&gt;|"Looks quadratic but not directly in x (x⁴, √x, tan x, sin x, 2^x ...)"| J["Substitute u = repeating expression, solve for u, check u is achievable, convert back to x"]</pre></p>
-<p><strong>B — Line vs. curve intersection</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Line: y = mx + c    Curve: y = ax² + bx + k"] --&gt; B[Substitute the line's y into the curve's equation]
-    B --&gt; C["Rearrange into standard form: Ax² + Bx + C = 0"]
-    C --&gt; D["Compute the discriminant: Δ = B² − 4AC"]
-    D --&gt; E{Sign of Δ}
-    E --&gt;|"Δ &gt; 0"| F[Two intersection points]
-    E --&gt;|"Δ = 0"| G["Line is a tangent — exactly one point"]
-    E --&gt;|"Δ &lt; 0"| H[Line does not meet the curve]</pre></p>
-<p><strong>C — Quadratic inequalities, the always-correct route</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Inequality, e.g. x² − 5x + 6 &gt; 0"] --&gt; B["Move everything to one side: (expression) &gt;,&lt;,≥,≤ 0"]
-    B --&gt; C["Solve (expression) = 0 to find the critical values"]
-    C --&gt; D["Sketch the parabola: shape from the sign of a, roots marked on the x-axis"]
-    D --&gt; E{Original inequality direction}
-    E --&gt;|"&gt; 0 or ≥ 0 (curve above the axis)"| F[Read off the x-region(s) where the sketch sits above the axis]
-    E --&gt;|"&lt; 0 or ≤ 0 (curve below the axis)"| G[Read off the x-region where the sketch sits below the axis]
-    F --&gt; H["Write the final answer as an inequality, using ≤/≥ if the boundary is included"]
-    G --&gt; H</pre></p>
+<figure class="flow" id="topic-1-1-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Quadratic problem in front of you</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What is the question asking for?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Solve = 0</span><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Does it factorise quickly?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Factorise, set each bracket to 0</div></div><div class="flow-branch"><span class="flow-chip">No / not obvious in a few seconds</span><div class="flow-out">Use the quadratic formula</div></div></div></div><div class="flow-branch"><span class="flow-chip">Minimum/maximum value, or the vertex</span><div class="flow-out">Complete the square</div></div><div class="flow-branch"><span class="flow-chip">Nature of roots, or a condition on an unknown constant</span><div class="flow-out">Use the discriminant, b² − 4ac</div></div><div class="flow-branch"><span class="flow-chip">Solve an inequality (&gt;, &lt;, ≥, ≤)</span><div class="flow-out">Find the roots, sketch the parabola, read off the region</div></div><div class="flow-branch"><span class="flow-chip">Does a line meet / touch / miss a curve?</span><div class="flow-out">Substitute line into curve, form a quadratic, apply the discriminant</div></div><div class="flow-branch"><span class="flow-chip">Looks quadratic but not directly in x (x⁴, √x, tan x, sin x, 2^x ...)</span><div class="flow-out">Substitute u = repeating expression, solve for u, check u is achievable, convert back to x</div></div></div></div></figure>
+<figure class="flow" id="topic-1-1-diagram-b" role="group" aria-label="Diagram B: Line vs. curve intersection"><figcaption><span class="flow-letter">B</span><span>Line vs. curve intersection</span></figcaption><div class="flow-body"><div class="flow-start">Line: y = mx + c    Curve: y = ax² + bx + k</div><div class="flow-step"><span class="flow-n">1</span><div>Substitute the line's y into the curve's equation</div></div><div class="flow-step"><span class="flow-n">2</span><div>Rearrange into standard form: Ax² + Bx + C = 0</div></div><div class="flow-step"><span class="flow-n">3</span><div>Compute the discriminant: Δ = B² − 4AC</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Sign of Δ</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Δ &gt; 0</span><div class="flow-out">Two intersection points</div></div><div class="flow-branch"><span class="flow-chip">Δ = 0</span><div class="flow-out">Line is a tangent — exactly one point</div></div><div class="flow-branch"><span class="flow-chip">Δ &lt; 0</span><div class="flow-out">Line does not meet the curve</div></div></div></div></figure>
+<figure class="flow" id="topic-1-1-diagram-c" role="group" aria-label="Diagram C: Quadratic inequalities, the always-correct route"><figcaption><span class="flow-letter">C</span><span>Quadratic inequalities, the always-correct route</span></figcaption><div class="flow-body"><div class="flow-start">Inequality, e.g. x² − 5x + 6 &gt; 0</div><div class="flow-step"><span class="flow-n">1</span><div>Move everything to one side: (expression) &gt;,&lt;,≥,≤ 0</div></div><div class="flow-step"><span class="flow-n">2</span><div>Solve (expression) = 0 to find the critical values</div></div><div class="flow-step"><span class="flow-n">3</span><div>Sketch the parabola: shape from the sign of a, roots marked on the x-axis</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Original inequality direction</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">&gt; 0 or ≥ 0 (curve above the axis)</span><div class="flow-out">Read off the x-region(s) where the sketch sits above the axis</div></div><div class="flow-branch"><span class="flow-chip">&lt; 0 or ≤ 0 (curve below the axis)</span><div class="flow-out">Read off the x-region where the sketch sits below the axis</div></div></div><div class="flow-step"><span class="flow-n">4</span><div>Write the final answer as an inequality, using ≤/≥ if the boundary is included</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-1-worked-examples" aria-labelledby="topic-1-1-worked-examples-h"><h2 id="topic-1-1-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-1-example-1--completing-the-square-to-find-a-range"><header class="card-head"><span class="badge">Example 1</span><h3>Completing the square to find a range</h3></header><div class="card-body">
@@ -1545,32 +1570,9 @@ $$\begin{aligned}2(-12)+5(y_A+y_B)=2 &amp;\implies 5(y_A+y_B)=26 \\ &amp;\implie
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-2-workflow-diagrams" aria-labelledby="topic-1-2-workflow-diagrams-h"><h2 id="topic-1-2-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — &quot;What method do I actually need?&quot;</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A[Functions problem in front of you] --&gt; B{What is being asked?}
-    B --&gt;|"Find the range"| C[Track how the output moves as x sweeps across the given domain — check both endpoints and any turning point inside it]
-    B --&gt;|"Is it one-one or many-one?"| D["Horizontal line test: does any horizontal line cross the graph more than once?"]
-    B --&gt;|"Find a composite fg or gf"| E["Apply the RIGHT-hand function first, feed its output into the LEFT-hand function; check range of the first ⊆ domain of the second"]
-    B --&gt;|"Find an inverse"| F["Swap x and y, rearrange for y, then set domain of f⁻¹ = range of f"]
-    B --&gt;|"Describe or apply a transformation"| G["Identify which building blocks appear: f(x)+a, f(x+a), af(x), f(ax) — describe each one separately"]</pre></p>
-<p><strong>B — Finding an inverse function</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Start: y = f(x), with its domain given"] --&gt; B[Confirm f is one-one on this domain]
-    B --&gt; C["Swap x and y: x = f(y)"]
-    C --&gt; D[Rearrange to make y the subject]
-    D --&gt; E{"Did a ± appear, e.g. from a square root?"}
-    E --&gt;|Yes| F["Use the ORIGINAL domain restriction on f to pick the correct sign — reject the other"]
-    E --&gt;|No| G[Continue directly]
-    F --&gt; H["State f⁻¹(x); domain of f⁻¹ = range of f (swap domain and range from the original)"]
-    G --&gt; H</pre></p>
-<p><strong>C — Combined transformations, safely</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Given transformation, e.g. y = a·f(x+c) or y = f(bx)+d"] --&gt; B{"Do the two parts act on the SAME axis (both x, or both y)?"}
-    B --&gt;|"No — one x-direction, one y-direction"| C[Describe each fully and independently — order doesn't matter]
-    B --&gt;|"Yes — both x-direction (or both y-direction)"| D["Factor the bracket: write bx+c as b(x + c/b)"]
-    D --&gt; E["Pick ONE order — stretch then translate, or translate then stretch — and quote the number that matches that order"]
-    C --&gt; F[Name the type precisely: translation / reflection / stretch, plus vector, axis, or scale factor]
-    E --&gt; F</pre></p>
+<figure class="flow" id="topic-1-2-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Functions problem in front of you</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What is being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Find the range</span><div class="flow-out">Track how the output moves as x sweeps across the given domain — check both endpoints and any turning point inside it</div></div><div class="flow-branch"><span class="flow-chip">Is it one-one or many-one?</span><div class="flow-out">Horizontal line test: does any horizontal line cross the graph more than once?</div></div><div class="flow-branch"><span class="flow-chip">Find a composite fg or gf</span><div class="flow-out">Apply the RIGHT-hand function first, feed its output into the LEFT-hand function; check range of the first ⊆ domain of the second</div></div><div class="flow-branch"><span class="flow-chip">Find an inverse</span><div class="flow-out">Swap x and y, rearrange for y, then set domain of f⁻¹ = range of f</div></div><div class="flow-branch"><span class="flow-chip">Describe or apply a transformation</span><div class="flow-out">Identify which building blocks appear: f(x)+a, f(x+a), af(x), f(ax) — describe each one separately</div></div></div></div></figure>
+<figure class="flow" id="topic-1-2-diagram-b" role="group" aria-label="Diagram B: Finding an inverse function"><figcaption><span class="flow-letter">B</span><span>Finding an inverse function</span></figcaption><div class="flow-body"><div class="flow-start">Start: y = f(x), with its domain given</div><div class="flow-step"><span class="flow-n">1</span><div>Confirm f is one-one on this domain</div></div><div class="flow-step"><span class="flow-n">2</span><div>Swap x and y: x = f(y)</div></div><div class="flow-step"><span class="flow-n">3</span><div>Rearrange to make y the subject</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Did a ± appear, e.g. from a square root?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Use the ORIGINAL domain restriction on f to pick the correct sign — reject the other</div></div><div class="flow-branch"><span class="flow-chip">No</span><div class="flow-out">Continue directly</div></div></div><div class="flow-step"><span class="flow-n">4</span><div>State f⁻¹(x); domain of f⁻¹ = range of f (swap domain and range from the original)</div></div></div></figure>
+<figure class="flow" id="topic-1-2-diagram-c" role="group" aria-label="Diagram C: Combined transformations, safely"><figcaption><span class="flow-letter">C</span><span>Combined transformations, safely</span></figcaption><div class="flow-body"><div class="flow-start">Given transformation, e.g. y = a·f(x+c) or y = f(bx)+d</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Do the two parts act on the SAME axis (both x, or both y)?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">No — one x-direction, one y-direction</span><div class="flow-out">Describe each fully and independently — order doesn't matter</div></div><div class="flow-branch"><span class="flow-chip">Yes — both x-direction (or both y-direction)</span><div class="flow-out">Factor the bracket: write bx+c as b(x + c/b)</div><div class="flow-out">Pick ONE order — stretch then translate, or translate then stretch — and quote the number that matches that order</div></div></div><div class="flow-step"><span class="flow-n">1</span><div>Name the type precisely: translation / reflection / stretch, plus vector, axis, or scale factor</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-2-worked-examples" aria-labelledby="topic-1-2-worked-examples-h"><h2 id="topic-1-2-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-2-example-1--range-of-a-restricted-function-syllabus-example"><header class="card-head"><span class="badge">Example 1</span><h3>Range of a restricted function (syllabus example)</h3></header><div class="card-body">
@@ -1981,30 +1983,9 @@ So centre $=(-g,-f)$ (note the <strong>negative</strong> sign — easy to miss, 
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-3-workflow-diagrams" aria-labelledby="topic-1-3-workflow-diagrams-h"><h2 id="topic-1-3-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — &quot;What method do I actually need?&quot;</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A[Coordinate geometry problem] --&gt; B{What's given, and what's asked?}
-    B --&gt;|"Two points, want distance/midpoint/gradient"| C[Apply the Step 1-3 formulas directly]
-    B --&gt;|"Want the equation of a line"| D["Find the gradient (given, or from 2 points, or from parallel/perpendicular condition), then y-y1=m(x-x1)"]
-    B --&gt;|"Want the equation of a circle"| E[See Diagram B]
-    B --&gt;|"Want to know if/where a line meets a circle or curve"| F[See Diagram C]</pre></p>
-<p><strong>B — Finding the equation of a circle</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A[Need a circle's equation] --&gt; B{What information do you have?}
-    B --&gt;|"Centre and radius directly"| C["Write (x-a)² + (y-b)² = r²"]
-    B --&gt;|"Endpoints of a diameter"| D["Centre = midpoint of the two points; radius = half the distance between them"]
-    B --&gt;|"Three points on the circumference"| E["Find perpendicular bisectors of two chords (Steps 2-5), solve simultaneously for the centre, then radius = distance to any one point"]
-    B --&gt;|"Expanded form x² + y² + 2gx + 2fy + c = 0"| F["Complete the square twice: centre = (-g,-f), radius = √(g²+f²-c)"]</pre></p>
-<p><strong>C — Line meets circle or curve (identical to the Quadratics discriminant workflow)</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Line equation and circle/curve equation"] --&gt; B[Substitute the line into the circle/curve equation]
-    B --&gt; C["Rearrange into standard quadratic form: Ax² + Bx + C = 0"]
-    C --&gt; D["Compute the discriminant: Δ = B² - 4AC"]
-    D --&gt; E{Sign of Δ}
-    E --&gt;|"Δ &gt; 0"| F[Two intersection points]
-    E --&gt;|"Δ = 0"| G["Line is a tangent - exactly one point"]
-    E --&gt;|"Δ &lt; 0"| H[Line does not meet the circle/curve]
-    F --&gt; I["Need the midpoint of the chord? x_mid = (sum of roots)/2 = -B/(2A) - don't solve for the individual points, and don't forget to halve the sum"]</pre></p>
+<figure class="flow" id="topic-1-3-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Coordinate geometry problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's given, and what's asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Two points, want distance/midpoint/gradient</span><div class="flow-out">Apply the Step 1-3 formulas directly</div></div><div class="flow-branch"><span class="flow-chip">Want the equation of a line</span><div class="flow-out">Find the gradient (given, or from 2 points, or from parallel/perpendicular condition), then y-y1=m(x-x1)</div></div><div class="flow-branch"><span class="flow-chip">Want the equation of a circle</span><div class="flow-out">See <a href="#topic-1-3-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Want to know if/where a line meets a circle or curve</span><div class="flow-out">See <a href="#topic-1-3-diagram-c">Diagram C</a></div></div></div></div></figure>
+<figure class="flow" id="topic-1-3-diagram-b" role="group" aria-label="Diagram B: Finding the equation of a circle"><figcaption><span class="flow-letter">B</span><span>Finding the equation of a circle</span></figcaption><div class="flow-body"><div class="flow-start">Need a circle's equation</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What information do you have?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Centre and radius directly</span><div class="flow-out">Write (x-a)² + (y-b)² = r²</div></div><div class="flow-branch"><span class="flow-chip">Endpoints of a diameter</span><div class="flow-out">Centre = midpoint of the two points; radius = half the distance between them</div></div><div class="flow-branch"><span class="flow-chip">Three points on the circumference</span><div class="flow-out">Find perpendicular bisectors of two chords (Steps 2-5), solve simultaneously for the centre, then radius = distance to any one point</div></div><div class="flow-branch"><span class="flow-chip">Expanded form x² + y² + 2gx + 2fy + c = 0</span><div class="flow-out">Complete the square twice: centre = (-g,-f), radius = √(g²+f²-c)</div></div></div></div></figure>
+<figure class="flow" id="topic-1-3-diagram-c" role="group" aria-label="Diagram C: Line meets circle or curve (identical to the Quadratics discriminant workflow)"><figcaption><span class="flow-letter">C</span><span>Line meets circle or curve (identical to the Quadratics discriminant workflow)</span></figcaption><div class="flow-body"><div class="flow-start">Line equation and circle/curve equation</div><div class="flow-step"><span class="flow-n">1</span><div>Substitute the line into the circle/curve equation</div></div><div class="flow-step"><span class="flow-n">2</span><div>Rearrange into standard quadratic form: Ax² + Bx + C = 0</div></div><div class="flow-step"><span class="flow-n">3</span><div>Compute the discriminant: Δ = B² - 4AC</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Sign of Δ</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Δ &gt; 0</span><div class="flow-out">Two intersection points</div><div class="flow-out">Need the midpoint of the chord? x_mid = (sum of roots)/2 = -B/(2A) - don't solve for the individual points, and don't forget to halve the sum</div></div><div class="flow-branch"><span class="flow-chip">Δ = 0</span><div class="flow-out">Line is a tangent - exactly one point</div></div><div class="flow-branch"><span class="flow-chip">Δ &lt; 0</span><div class="flow-out">Line does not meet the circle/curve</div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-3-worked-examples" aria-labelledby="topic-1-3-worked-examples-h"><h2 id="topic-1-3-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-3-example-1--distance-midpoint-gradient"><header class="card-head"><span class="badge">Example 1</span><h3>Distance, midpoint, gradient</h3></header><div class="card-body">
@@ -2371,28 +2352,8 @@ $$\text{Perimeter of segment} = r\theta + 2r\sin\left(\frac\theta2\right)$$</p>
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-4-workflow-diagrams" aria-labelledby="topic-1-4-workflow-diagrams-h"><h2 id="topic-1-4-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — &quot;What method do I actually need?&quot;</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A[Circular measure problem] --&gt; B{Angle given in degrees?}
-    B --&gt;|Yes| C["Convert to radians first: × π/180"]
-    B --&gt;|No, already radians| D{What's being asked?}
-    C --&gt; D
-    D --&gt;|"Arc length"| E["s = rθ"]
-    D --&gt;|"Sector area"| F["A = ½r²θ"]
-    D --&gt;|"Perimeter of a sector"| G["2r + rθ"]
-    D --&gt;|"Chord length or triangle area"| H["Chord: 2r sin(θ/2). Triangle OAB area: ½r²sinθ"]
-    D --&gt;|"Segment area or perimeter"| I["See Diagram B"]
-    D --&gt;|"Composite/compound shape"| J["Break into separate sectors/triangles/segments, solve each, then add or subtract"]</pre></p>
-<p><strong>B — Segment area and perimeter</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Segment = region between a chord and its arc"] --&gt; B["Area of sector: ½r²θ"]
-    A --&gt; C["Area of triangle OAB: ½r²sinθ"]
-    B --&gt; D["Segment area = ½r²θ − ½r²sinθ = ½r²(θ − sinθ)"]
-    C --&gt; D
-    A --&gt; E["Arc length: rθ"]
-    A --&gt; F["Chord length: 2r sin(θ/2)"]
-    E --&gt; G["Segment perimeter = rθ + 2r sin(θ/2)"]
-    F --&gt; G</pre></p>
+<figure class="flow" id="topic-1-4-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Circular measure problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Angle given in degrees?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Convert to radians first: × π/180</div></div><div class="flow-branch"><span class="flow-chip">No, already radians</span><div class="flow-cont">Continue below</div></div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Arc length</span><div class="flow-out">s = rθ</div></div><div class="flow-branch"><span class="flow-chip">Sector area</span><div class="flow-out">A = ½r²θ</div></div><div class="flow-branch"><span class="flow-chip">Perimeter of a sector</span><div class="flow-out">2r + rθ</div></div><div class="flow-branch"><span class="flow-chip">Chord length or triangle area</span><div class="flow-out">Chord: 2r sin(θ/2). Triangle OAB area: ½r²sinθ</div></div><div class="flow-branch"><span class="flow-chip">Segment area or perimeter</span><div class="flow-out">See <a href="#topic-1-4-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Composite/compound shape</span><div class="flow-out">Break into separate sectors/triangles/segments, solve each, then add or subtract</div></div></div></div></figure>
+<figure class="flow" id="topic-1-4-diagram-b" role="group" aria-label="Diagram B: Segment area and perimeter"><figcaption><span class="flow-letter">B</span><span>Segment area and perimeter</span></figcaption><div class="flow-body"><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Segment = region between a chord and its arc</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">then</span><div class="flow-out">Area of sector: ½r²θ</div><div class="flow-out">Segment area = ½r²θ − ½r²sinθ = ½r²(θ − sinθ)</div></div><div class="flow-branch"><span class="flow-chip">then</span><div class="flow-out">Area of triangle OAB: ½r²sinθ</div><div class="flow-out">Segment area = ½r²θ − ½r²sinθ = ½r²(θ − sinθ)</div></div><div class="flow-branch"><span class="flow-chip">then</span><div class="flow-out">Arc length: rθ</div><div class="flow-out">Segment perimeter = rθ + 2r sin(θ/2)</div></div><div class="flow-branch"><span class="flow-chip">then</span><div class="flow-out">Chord length: 2r sin(θ/2)</div><div class="flow-out">Segment perimeter = rθ + 2r sin(θ/2)</div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-4-worked-examples" aria-labelledby="topic-1-4-worked-examples-h"><h2 id="topic-1-4-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-4-example-1--converting-between-degrees-and-radians"><header class="card-head"><span class="badge">Example 1</span><h3>Converting between degrees and radians</h3></header><div class="card-body">
@@ -2847,27 +2808,8 @@ $$\begin{aligned}\sin^2\theta &amp;=1-\cos^2\theta \qquad \qquad \cos^2\theta \\
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-5-workflow-diagrams" aria-labelledby="topic-1-5-workflow-diagrams-h"><h2 id="topic-1-5-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — &quot;What method do I actually need?&quot;</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A[Trigonometry problem] --&gt; B{What's being asked?}
-    B --&gt;|"Exact value of a 'nice' angle"| C["Use the 30/45/60 table directly, or CAST + reference angle if outside 0-90"]
-    B --&gt;|"Sketch or transform a graph"| D["Same 4 building blocks as Functions: a sinx, sin(ax), a+sinx, sin(x+a)"]
-    B --&gt;|"Evaluate an inverse trig value"| E["Apply the restricted domain/range table (Step 6) — check the answer lands in the correct range"]
-    B --&gt;|"Prove an identity"| F["Rewrite everything in sin and cos, then use sin²+cos²=1"]
-    B --&gt;|"Solve an equation, one trig function, linear-looking"| G[See Diagram B]
-    B --&gt;|"Solve an equation mixing sin² and cos (or similar)"| H["Hidden quadratic — see Quadratics Step 8, applied via Trigonometry Step 9"]</pre></p>
-<p><strong>B — Solving $f(\text{argument})=k$ for all solutions in an interval</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["e.g. sin(2x) = k, for x in a given interval"] --&gt; B["Substitute u = argument (e.g. u=2x); transform the x-interval into a u-interval"]
-    B --&gt; C["Find the principal value u0 = sin⁻¹k / cos⁻¹k / tan⁻¹k"]
-    C --&gt; D{"Which function?"}
-    D --&gt;|sin| E["Second family: 180° − u0 (or π − u0)"]
-    D --&gt;|cos| F["Second family: −u0 (equivalently 360° − u0)"]
-    D --&gt;|tan| G["No second family — only u0 itself repeats each period"]
-    E --&gt; H["Add/subtract whole periods to each base solution until the u-interval is covered"]
-    F --&gt; H
-    G --&gt; H
-    H --&gt; I["Convert back from u to x; check every value lies in the ORIGINAL interval"]</pre></p>
+<figure class="flow" id="topic-1-5-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Trigonometry problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Exact value of a 'nice' angle</span><div class="flow-out">Use the 30/45/60 table directly, or CAST + reference angle if outside 0-90</div></div><div class="flow-branch"><span class="flow-chip">Sketch or transform a graph</span><div class="flow-out">Same 4 building blocks as Functions: a sinx, sin(ax), a+sinx, sin(x+a)</div></div><div class="flow-branch"><span class="flow-chip">Evaluate an inverse trig value</span><div class="flow-out">Apply the restricted domain/range table (Step 6) — check the answer lands in the correct range</div></div><div class="flow-branch"><span class="flow-chip">Prove an identity</span><div class="flow-out">Rewrite everything in sin and cos, then use sin²+cos²=1</div></div><div class="flow-branch"><span class="flow-chip">Solve an equation, one trig function, linear-looking</span><div class="flow-out">See <a href="#topic-1-5-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Solve an equation mixing sin² and cos (or similar)</span><div class="flow-out">Hidden quadratic — see Quadratics Step 8, applied via Trigonometry Step 9</div></div></div></div></figure>
+<figure class="flow" id="topic-1-5-diagram-b" role="group" aria-label="Diagram B: Solving $f(\text{argument})=k$ for all solutions in an interval"><figcaption><span class="flow-letter">B</span><span>Solving $f(\text{argument})=k$ for all solutions in an interval</span></figcaption><div class="flow-body"><div class="flow-start">e.g. sin(2x) = k, for x in a given interval</div><div class="flow-step"><span class="flow-n">1</span><div>Substitute u = argument (e.g. u=2x); transform the x-interval into a u-interval</div></div><div class="flow-step"><span class="flow-n">2</span><div>Find the principal value u0 = sin⁻¹k / cos⁻¹k / tan⁻¹k</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Which function?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">sin</span><div class="flow-out">Second family: 180° − u0 (or π − u0)</div></div><div class="flow-branch"><span class="flow-chip">cos</span><div class="flow-out">Second family: −u0 (equivalently 360° − u0)</div></div><div class="flow-branch"><span class="flow-chip">tan</span><div class="flow-out">No second family — only u0 itself repeats each period</div></div></div><div class="flow-step"><span class="flow-n">3</span><div>Add/subtract whole periods to each base solution until the u-interval is covered</div></div><div class="flow-step"><span class="flow-n">4</span><div>Convert back from u to x; check every value lies in the ORIGINAL interval</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-5-worked-examples" aria-labelledby="topic-1-5-worked-examples-h"><h2 id="topic-1-5-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-5-example-1--exact-values-via-cast-and-reference-angle-syllabus-examples"><header class="card-head"><span class="badge">Example 1</span><h3>Exact values via CAST and reference angle (syllabus examples)</h3></header><div class="card-body">
@@ -3209,19 +3151,8 @@ $$S_\infty=\frac{a}{1-r}$$
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-6-workflow-diagrams" aria-labelledby="topic-1-6-workflow-diagrams-h"><h2 id="topic-1-6-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — &quot;What method do I actually need?&quot;</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A[Series problem] --&gt; B{What's being asked?}
-    B --&gt;|"Expand or find a term of (a+b)^n"| C["See Diagram B"]
-    B --&gt;|"Given a sequence with constant DIFFERENCE"| D["Arithmetic progression — Steps 4-5"]
-    B --&gt;|"Given a sequence with constant RATIO"| E["Geometric progression — Steps 6-7"]
-    B --&gt;|"Sum to infinity requested"| F["Check -1 &lt; r &lt; 1 first, then S∞ = a/(1-r)"]
-    B --&gt;|"Three terms given, asked if AP or GP, or to find an unknown"| G["Set up 2b=a+c (AP) or b²=ac (GP) directly — often becomes a quadratic"]</pre></p>
-<p><strong>B — Binomial expansion / finding one term</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["(a+b)^n, need the whole expansion or one term"] --&gt; B{Whole expansion, or just one term?}
-    B --&gt;|Whole expansion| C["Write out (r+1)th term = C(n,r) a^(n-r) b^r for r = 0,1,...,n"]
-    B --&gt;|"One specific term (e.g. term in x^3)"| D["Identify r from the power needed, substitute directly into C(n,r) a^(n-r) b^r — don't expand everything"]</pre></p>
+<figure class="flow" id="topic-1-6-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Series problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Expand or find a term of (a+b)^n</span><div class="flow-out">See <a href="#topic-1-6-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Given a sequence with constant DIFFERENCE</span><div class="flow-out">Arithmetic progression — Steps 4-5</div></div><div class="flow-branch"><span class="flow-chip">Given a sequence with constant RATIO</span><div class="flow-out">Geometric progression — Steps 6-7</div></div><div class="flow-branch"><span class="flow-chip">Sum to infinity requested</span><div class="flow-out">Check -1 &lt; r &lt; 1 first, then S∞ = a/(1-r)</div></div><div class="flow-branch"><span class="flow-chip">Three terms given, asked if AP or GP, or to find an unknown</span><div class="flow-out">Set up 2b=a+c (AP) or b²=ac (GP) directly — often becomes a quadratic</div></div></div></div></figure>
+<figure class="flow" id="topic-1-6-diagram-b" role="group" aria-label="Diagram B: Binomial expansion / finding one term"><figcaption><span class="flow-letter">B</span><span>Binomial expansion / finding one term</span></figcaption><div class="flow-body"><div class="flow-start">(a+b)^n, need the whole expansion or one term</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Whole expansion, or just one term?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Whole expansion</span><div class="flow-out">Write out (r+1)th term = C(n,r) a^(n-r) b^r for r = 0,1,...,n</div></div><div class="flow-branch"><span class="flow-chip">One specific term (e.g. term in x^3)</span><div class="flow-out">Identify r from the power needed, substitute directly into C(n,r) a^(n-r) b^r — don't expand everything</div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-6-worked-examples" aria-labelledby="topic-1-6-worked-examples-h"><h2 id="topic-1-6-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-6-example-1--expanding"><header class="card-head"><span class="badge">Example 1</span><h3>Expanding $(1+x)^n$</h3></header><div class="card-body">
@@ -3658,33 +3589,9 @@ $$\frac{dA}{dt}=\frac{dA}{dr}\times\frac{dr}{dt}$$
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-7-workflow-diagrams" aria-labelledby="topic-1-7-workflow-diagrams-h"><h2 id="topic-1-7-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — &quot;What method do I actually need?&quot;</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A[Differentiation problem] --&gt; B{What's being asked?}
-    B --&gt;|"Just differentiate an expression"| C["See Diagram B"]
-    B --&gt;|"Tangent or normal at a point"| D["Find dy/dx at that point = m, then y - y1 = m(x-x1) [tangent] or y - y1 = -(1/m)(x-x1) [normal]"]
-    B --&gt;|"Where is the function increasing/decreasing?"| E["Solve dy/dx &gt; 0 or &lt; 0 as a Quadratics-style inequality"]
-    B --&gt;|"Find and classify stationary points"| F["Solve dy/dx = 0, then check sign of d²y/dx² at each (Step 8)"]
-    B --&gt;|"Rate of change problem, two variables linked"| G["dA/dt = dA/dr × dr/dt — substitute given rate and value"]</pre></p>
-<p><strong>B — How to differentiate any expression</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Expression to differentiate"] --&gt; B{"Any roots, reciprocals, or fractions with x in them?"}
-    B --&gt;|Yes| C["Rewrite as powers of x first: √x → x^(1/2), 1/x² → x^-2, etc."]
-    B --&gt;|No| D{"Is it a composite function — a bracket/root/fraction raised as a whole to some operation?"}
-    C --&gt; D
-    D --&gt;|"Yes — composite"| E["Chain rule: let u = inner function, find dy/du and du/dx, multiply"]
-    D --&gt;|"No — just powers of x added/subtracted"| F["Differentiate term by term: power rule + scalar multiple + sum/difference rules"]</pre></p>
-<p><strong>C — Practical maximum/minimum problems</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Word problem: maximise/minimise some quantity Q"] --&gt; B["Define a variable x for what you're free to choose"]
-    B --&gt; C["Write Q as a formula — usually in TWO variables at first"]
-    C --&gt; D["Use the given constraint to write the second variable in terms of x, substitute in"]
-    D --&gt; E{"Is Q now a product of two expressions in x?"}
-    E --&gt;|Yes| F["Expand into a single polynomial first — no product rule at this level"]
-    E --&gt;|No| G["Differentiate term by term directly"]
-    F --&gt; G
-    G --&gt; H["Set dQ/dx = 0, solve for x"]
-    H --&gt; I["Check max/min (Step 8) AND check x makes sense in context"]</pre></p>
+<figure class="flow" id="topic-1-7-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Differentiation problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Just differentiate an expression</span><div class="flow-out">See <a href="#topic-1-7-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Tangent or normal at a point</span><div class="flow-out">Find dy/dx at that point = m, then y - y1 = m(x-x1) [tangent] or y - y1 = -(1/m)(x-x1) [normal]</div></div><div class="flow-branch"><span class="flow-chip">Where is the function increasing/decreasing?</span><div class="flow-out">Solve dy/dx &gt; 0 or &lt; 0 as a Quadratics-style inequality</div></div><div class="flow-branch"><span class="flow-chip">Find and classify stationary points</span><div class="flow-out">Solve dy/dx = 0, then check sign of d²y/dx² at each (Step 8)</div></div><div class="flow-branch"><span class="flow-chip">Rate of change problem, two variables linked</span><div class="flow-out">dA/dt = dA/dr × dr/dt — substitute given rate and value</div></div></div></div></figure>
+<figure class="flow" id="topic-1-7-diagram-b" role="group" aria-label="Diagram B: How to differentiate any expression"><figcaption><span class="flow-letter">B</span><span>How to differentiate any expression</span></figcaption><div class="flow-body"><div class="flow-start">Expression to differentiate</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Any roots, reciprocals, or fractions with x in them?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Rewrite as powers of x first: √x → x^(1/2), 1/x² → x^-2, etc.</div></div><div class="flow-branch"><span class="flow-chip">No</span><div class="flow-cont">Continue below</div></div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Is it a composite function — a bracket/root/fraction raised as a whole to some operation?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes — composite</span><div class="flow-out">Chain rule: let u = inner function, find dy/du and du/dx, multiply</div></div><div class="flow-branch"><span class="flow-chip">No — just powers of x added/subtracted</span><div class="flow-out">Differentiate term by term: power rule + scalar multiple + sum/difference rules</div></div></div></div></figure>
+<figure class="flow" id="topic-1-7-diagram-c" role="group" aria-label="Diagram C: Practical maximum/minimum problems"><figcaption><span class="flow-letter">C</span><span>Practical maximum/minimum problems</span></figcaption><div class="flow-body"><div class="flow-start">Word problem: maximise/minimise some quantity Q</div><div class="flow-step"><span class="flow-n">1</span><div>Define a variable x for what you're free to choose</div></div><div class="flow-step"><span class="flow-n">2</span><div>Write Q as a formula — usually in TWO variables at first</div></div><div class="flow-step"><span class="flow-n">3</span><div>Use the given constraint to write the second variable in terms of x, substitute in</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Is Q now a product of two expressions in x?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Expand into a single polynomial first — no product rule at this level</div></div><div class="flow-branch"><span class="flow-chip">No</span><div class="flow-cont">Continue below</div></div></div><div class="flow-step"><span class="flow-n">4</span><div>Differentiate term by term directly</div></div><div class="flow-step"><span class="flow-n">5</span><div>Set dQ/dx = 0, solve for x</div></div><div class="flow-step"><span class="flow-n">6</span><div>Check max/min (Step 8) AND check x makes sense in context</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-7-worked-examples" aria-labelledby="topic-1-7-worked-examples-h"><h2 id="topic-1-7-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-7-example-1--power-rule-including-negative-and-fractional-indices"><header class="card-head"><span class="badge">Example 1</span><h3>Power rule, including negative and fractional indices</h3></header><div class="card-body">
@@ -4228,31 +4135,9 @@ $$\begin{aligned}V &amp;=\pi\int_a^b(\text{outer})^2\,dx-\pi\int_a^b(\text{inner
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-8-workflow-diagrams" aria-labelledby="topic-1-8-workflow-diagrams-h"><h2 id="topic-1-8-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — &quot;What method do I actually need?&quot;</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A[Integration problem] --&gt; B{What's being asked?}
-    B --&gt;|"Just integrate an expression"| C["Reverse power rule term by term (Step 2), or reverse chain rule for (ax+b)^n (Step 3)"]
-    B --&gt;|"Find the equation of a curve from dy/dx"| D["Integrate, then substitute a known point to find c (Step 4)"]
-    B --&gt;|"Evaluate a definite or improper integral"| E["Find the antiderivative, substitute limits, subtract — no +c needed"]
-    B --&gt;|"Find an area"| F["See Diagram B"]
-    B --&gt;|"Find a volume of revolution"| G["See Diagram C"]</pre></p>
-<p><strong>B — Finding an area</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Area problem"] --&gt; B{"What bounds the region?"}
-    B --&gt;|"Curve and the x-axis"| C{"Does the curve cross the x-axis inside the interval?"}
-    C --&gt;|Yes| D["Split at each crossing point, integrate each piece separately, take |value| of each, add"]
-    C --&gt;|No| E["Integrate straight across: ∫y dx"]
-    B --&gt;|"Curve and a line, or two curves"| F["Find intersection x-values (solve upper = lower), then ∫(upper − lower) dx between them"]
-    B --&gt;|"Lines parallel to the axes (not the axes themselves)"| G["Use those lines as your limits directly, or integrate with respect to y if that's more natural (Step 9)"]</pre></p>
-<p><strong>C — Finding a volume of revolution</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Volume of revolution problem"] --&gt; B{"Rotating about which axis?"}
-    B --&gt;|"x-axis"| C["V = π∫y² dx"]
-    B --&gt;|"y-axis"| D["Rearrange to x = g(y) first, then V = π∫x² dy"]
-    C --&gt; E{"Is the region bounded by the axis of rotation itself, or trapped between two curves/lines?"}
-    D --&gt; E
-    E --&gt;|"Bounded by the axis"| F[Use the formula directly with the given limits]
-    E --&gt;|"Trapped between two curves, not touching the axis"| G["V = π∫(outer)² dx − π∫(inner)² dx, same limits, same axis (Step 12)"]</pre></p>
+<figure class="flow" id="topic-1-8-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Integration problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Just integrate an expression</span><div class="flow-out">Reverse power rule term by term (Step 2), or reverse chain rule for (ax+b)^n (Step 3)</div></div><div class="flow-branch"><span class="flow-chip">Find the equation of a curve from dy/dx</span><div class="flow-out">Integrate, then substitute a known point to find c (Step 4)</div></div><div class="flow-branch"><span class="flow-chip">Evaluate a definite or improper integral</span><div class="flow-out">Find the antiderivative, substitute limits, subtract — no +c needed</div></div><div class="flow-branch"><span class="flow-chip">Find an area</span><div class="flow-out">See <a href="#topic-1-8-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Find a volume of revolution</span><div class="flow-out">See <a href="#topic-1-8-diagram-c">Diagram C</a></div></div></div></div></figure>
+<figure class="flow" id="topic-1-8-diagram-b" role="group" aria-label="Diagram B: Finding an area"><figcaption><span class="flow-letter">B</span><span>Finding an area</span></figcaption><div class="flow-body"><div class="flow-start">Area problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What bounds the region?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Curve and the x-axis</span><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Does the curve cross the x-axis inside the interval?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Split at each crossing point, integrate each piece separately, take |value| of each, add</div></div><div class="flow-branch"><span class="flow-chip">No</span><div class="flow-out">Integrate straight across: ∫y dx</div></div></div></div><div class="flow-branch"><span class="flow-chip">Curve and a line, or two curves</span><div class="flow-out">Find intersection x-values (solve upper = lower), then ∫(upper − lower) dx between them</div></div><div class="flow-branch"><span class="flow-chip">Lines parallel to the axes (not the axes themselves)</span><div class="flow-out">Use those lines as your limits directly, or integrate with respect to y if that's more natural (Step 9)</div></div></div></div></figure>
+<figure class="flow" id="topic-1-8-diagram-c" role="group" aria-label="Diagram C: Finding a volume of revolution"><figcaption><span class="flow-letter">C</span><span>Finding a volume of revolution</span></figcaption><div class="flow-body"><div class="flow-start">Volume of revolution problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Rotating about which axis?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">x-axis</span><div class="flow-out">V = π∫y² dx</div></div><div class="flow-branch"><span class="flow-chip">y-axis</span><div class="flow-out">Rearrange to x = g(y) first, then V = π∫x² dy</div></div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Is the region bounded by the axis of rotation itself, or trapped between two curves/lines?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Bounded by the axis</span><div class="flow-out">Use the formula directly with the given limits</div></div><div class="flow-branch"><span class="flow-chip">Trapped between two curves, not touching the axis</span><div class="flow-out">V = π∫(outer)² dx − π∫(inner)² dx, same limits, same axis (Step 12)</div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-8-worked-examples" aria-labelledby="topic-1-8-worked-examples-h"><h2 id="topic-1-8-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-8-example-1--basic-integration-syllabus-example"><header class="card-head"><span class="badge">Example 1</span><h3>Basic integration (syllabus example)</h3></header><div class="card-body">

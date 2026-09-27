@@ -440,12 +440,63 @@ aside.callout{ padding:14px 18px 2px; }
   background:var(--surface); border:1px solid var(--rule-soft); color:var(--ink-soft);
 }
 
-/* mermaid */
-.chapter-body pre.mermaid, .chapter-body .mermaid-diagram{
+/* workflow diagrams: vertical step / decision / answer flows */
+.chapter-body pre.mermaid{
   background:var(--surface-2); border:1px solid var(--rule); border-radius:12px;
   padding:18px; margin:12px 0 28px; overflow-x:auto;
 }
-.blk--workflow > p > strong:only-child{ font-family:"Spectral", Georgia, serif; font-size:1.08rem; }
+.flow{
+  margin:0 0 32px; padding:20px 22px 24px; border:1px solid var(--rule); border-radius:14px;
+  background:var(--surface-2); font-size:15.5px; line-height:1.55;
+}
+.flow figcaption{
+  display:flex; align-items:baseline; gap:10px; margin:0 0 18px;
+  font-family:"Spectral", Georgia, serif; font-weight:600; font-size:1.1rem; color:var(--ink);
+}
+.flow-letter{
+  flex:0 0 auto; font:600 12px "IBM Plex Mono", monospace; letter-spacing:.05em;
+  padding:2px 8px; border-radius:6px; background:var(--board-tint); color:var(--board-strong);
+}
+.flow-body{ display:flex; flex-direction:column; gap:22px; }
+.flow-body > *, .flow-branch > *{ position:relative; }
+/* connector: a short line and arrowhead above every item after the first */
+.flow-body > * + *::before, .flow-branch > * + *::before{
+  content:""; position:absolute; left:22px; top:-22px; height:16px; width:2px; background:var(--rule);
+}
+.flow-body > * + *::after, .flow-branch > * + *::after{
+  content:""; position:absolute; left:18px; top:-8px;
+  border:5px solid transparent; border-top:6px solid var(--rule); border-bottom:0;
+}
+.flow-branch > * + *::before{ left:14px; top:-14px; height:9px; }
+.flow-branch > * + *::after{ left:10px; top:-6px; }
+.flow-start{
+  align-self:flex-start; padding:8px 14px; border-radius:999px;
+  background:var(--surface); border:1px solid var(--rule); font-weight:600;
+}
+.flow-step, .flow-decision{
+  display:flex; align-items:flex-start; gap:12px; padding:12px 16px;
+  border-radius:10px; border:1px solid var(--board-line); background:var(--board-tint);
+}
+.flow-decision{ border-color:var(--citation-line); background:var(--citation-tint); font-weight:600; }
+.flow-n, .flow-q{
+  flex:0 0 24px; height:24px; border-radius:50%; display:grid; place-items:center;
+  font:600 12.5px "IBM Plex Mono", monospace; color:var(--paper); background:var(--board); margin-top:1px;
+}
+.flow-q{ background:var(--citation); }
+.flow-branches{ display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:12px; }
+.flow-branch{
+  display:flex; flex-direction:column; gap:14px; padding:12px 14px 14px;
+  border:1px solid var(--rule); border-radius:10px; background:var(--paper);
+}
+.flow-branch .flow-branches{ grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:8px; }
+.flow-branch .flow-decision{ padding:10px 12px; }
+.flow-chip{
+  align-self:flex-start; font:600 12.5px "IBM Plex Mono", monospace; line-height:1.4;
+  padding:3px 9px; border-radius:6px; background:var(--citation-tint); color:var(--citation);
+  border:1px solid var(--citation-line);
+}
+.flow-out{ color:var(--ink); }
+.flow-cont{ color:var(--ink-faint); font-style:italic; font-size:14.5px; }
 
 /* question cards */
 .q-card{
@@ -542,6 +593,7 @@ p.ans{ padding-left:0; }
   .blk > h2{ font-size:1.4rem; }
   .blk--quickref{ padding:20px 16px 6px; margin-inline:-4px; }
   .blk--examiner{ padding:20px 14px 6px; margin-inline:-4px; }
+  .flow{ padding:16px 14px 18px; margin-inline:-4px; }
   .card--example{ padding:18px 16px 6px; }
   .q-card{ padding:14px 16px 12px; }
   .q-meta{ grid-template-columns:1fr; }
