@@ -1,6 +1,6 @@
 # As-Math- — Cambridge 9709 Study Notes
 
-Personal self-study notes for **Cambridge International AS & A Level Mathematics (9709)**. Written as Markdown theory files first; a future pass will convert these to HTML for visual study.
+Personal self-study notes for **Cambridge International AS & A Level Mathematics (9709)**. Written as Markdown theory files first, then built into a single-page HTML study reference.
 
 Every topic file follows the same template: syllabus objectives → why it matters/how it connects to other topics → concept breakdown from the simplest step up → Mermaid workflow diagrams for "how do I solve this problem type" → worked examples → tips & tricks → common examiner-reported mistakes → a graded practice set with answer key → a quick-reference cheat sheet. Practice questions are original, written in the style of real past papers (never copied verbatim, since Cambridge Assessment holds copyright), each tagged with the real paper it's modeled on and a pointer to where to find that paper for authentic extra practice (CAIE School Support Hub, PapaCambridge, Physics & Maths Tutor, Save My Exams).
 
@@ -40,6 +40,18 @@ Organised by **chapter**, following the chapter breakdown of the *Cambridge Inte
 | 4.5 Energy, work and power | Ch. 8 (Work and energy) + Ch. 9 (The work–energy principle and power) |
 
 Files are built one at a time, in chapter order, with a review checkpoint after each.
+
+Each Mechanics chapter file also carries the coursebook's own **Checklist of learning and understanding** (transcribed verbatim, with a knowledge summary) and the full **Sample questions** bank from the chapter-end exercise — 128 questions in total, each with a step-by-step workflow and a collapsible worked solution.
+
+### Mechanics HTML study reference
+
+[`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all nine chapters on one page with sidebar navigation, rendered maths (MathJax) and diagrams (Mermaid), in light and dark themes. Rebuild it after editing any chapter file:
+
+```bash
+pip install -r scripts/requirements.txt
+python3 scripts/convert_mechanics_html.py
+python3 scripts/assemble_mechanics_html.py
+```
 
 ## How to use this repo
 
