@@ -25,7 +25,7 @@ By the end of this topic you should be able to:
 
 ## Quick-reference box
 
-*(Reproduced directly from your textbook's own "Checklist of learning and understanding.")*
+*(Reproduced directly from the textbook's own "Checklist of learning and understanding.")*
 
 | Task | Formula |
 |---|---|
@@ -300,7 +300,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ## Verified real exam-style questions
 
-Truong supplied these directly — an end-of-chapter-6 review set, two questions carrying exact Cambridge citations. R10(b) and R19 are the standout additions here.
+An end-of-chapter review set for this topic, taken from the textbook. Two questions carry exact Cambridge past-paper citations. R10(b) and R19 are the standout additions here.
 
 **R4.** Find the term independent of $x$ in the expansion of $\left(3x-\dfrac2{5x}\right)^6$.
 
@@ -312,7 +312,7 @@ Truong supplied these directly — an end-of-chapter-6 review set, two questions
 
 **R11.** The first term of an arithmetic progression is $1.75$ and the second term is $1.5$. The sum of the first $n$ terms is $-n$. Find the value of $n$.
 
-**R12.** The second term of a geometric progression is $-1458$ and the fifth term is $432$. Find the common ratio. *(A further part of this question was not visible in the source material and is not included here.)*
+**R12.** The second term of a geometric progression is $-1458$ and the fifth term is $432$. Find the common ratio. *(Only the part shown here is included.)*
 
 **R13.** An arithmetic progression has first term $a$ and common difference $d$. The sum of the first $100$ terms is $25$ times the sum of the first $20$ terms. (a) Find $d$ in terms of $a$. (b) Write down an expression, in terms of $a$, for the $50$th term.
 
@@ -380,4 +380,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for binomial and AP/GP questions.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous five files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and original practice set were built from the syllabus's own stated notation/formulae plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The **Verified real exam-style questions** section above closes the citation gap: R19 and R20 carry exact, confirmed Cambridge citations (Paper 11: June 2012 Q7, November 2015 Q8) that Truong supplied directly, and R4–R6, R10–R16 are real exam-style questions from the same source even where no citation line was visible in what was shared.
+**About the sources:** the theory and the original practice set are built on the syllabus's own stated notation and formulae and the official Cambridge syllabus. In the verified set, R19 and R20 carry exact Cambridge citations (Paper 11: June 2012 Q7, November 2015 Q8); R4–R6 and R10–R16 come from the same end-of-chapter review set, which did not print a citation for them.

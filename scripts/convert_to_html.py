@@ -252,7 +252,7 @@ def cardify_h3(section_html):
 
 def questionify(section_html):
     """Turn '**Q1 — Level.** text *Why it matters:* … *Watch out for:* …'
-    and '**R3.** text' paragraphs into question cards."""
+    and '**R3.** text' / '**S3.** text' paragraphs into question cards."""
     def sub(m):
         num, rest_label, body = m.group(1).rstrip("."), m.group(2), m.group(3)
         tag = re.sub(r"^\.?\s*—\s*", "", rest_label).strip().rstrip(".").strip()
@@ -268,17 +268,17 @@ def questionify(section_html):
                 "</dl>"
             )
         tag_html = f'<span class="q-tag">{tag}</span>' if tag else ""
-        cls = "q-card q-card--exam" if num.startswith("R") else "q-card"
+        cls = "q-card q-card--exam" if num[0] in "RS" else "q-card"
         return (
             f'<div class="{cls}"><div class="q-head"><span class="q-num">{num}</span>{tag_html}</div>'
             f'<div class="q-body"><p>{body.strip()}</p></div>{meta}</div>'
         )
-    return re.sub(r"<p><strong>((?:Q|R)\d+\.?)(.*?)</strong>(.*?)</p>", sub, section_html, flags=re.DOTALL)
+    return re.sub(r"<p><strong>((?:Q|R|S)\d+\.?)(.*?)</strong>(.*?)</p>", sub, section_html, flags=re.DOTALL)
 
 
 def label_answers(section_html):
     return re.sub(
-        r"<p><strong>((?:A\d+|Solution R\d+))\.</strong>\s*",
+        r"<p><strong>((?:A\d+|Solution [RS]\d+))\.</strong>\s*",
         lambda m: f'<p class="ans"><span class="a-label">{m.group(1).replace("Solution ", "")}</span> ',
         section_html,
     )

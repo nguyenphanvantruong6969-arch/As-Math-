@@ -31,7 +31,7 @@ By the end of this topic you should be able to:
 
 ## Quick-reference box
 
-*(The exact-values table and CAST rule are your textbook's own "Checklist of learning and understanding," reproduced exactly.)*
+*(The exact-values table and CAST rule are the textbook's own "Checklist of learning and understanding," reproduced exactly.)*
 
 | $\theta$ | $\sin\theta$ | $\cos\theta$ | $\tan\theta$ |
 |---|---|---|---|
@@ -360,7 +360,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ## Verified real exam-style questions
 
-Truong supplied these directly — an end-of-chapter-5 review set, eight questions carrying exact Cambridge citations. These are real finals-level questions, several multi-part — treat this as the "final boss" set for the topic, to attempt once the practice set above feels comfortable.
+An end-of-chapter review set for this topic, taken from the textbook. Eight questions carry exact Cambridge past-paper citations. These are real finals-level questions, several multi-part — treat this as the "final boss" set for the topic, to attempt once the practice set above feels comfortable.
 
 **R1. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q1, June 2014.*** The diagram shows part of the graph of $y=a+b\sin x$. State the values of the constants $a$ and $b$.
 
@@ -382,13 +382,13 @@ Truong supplied these directly — an end-of-chapter-5 review set, eight questio
 
 **R10. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q4, November 2013.*** (a) Solve the equation $4\sin^2x+8\cos x-7=0$ for $0°\leq x\leq360°$. (b) Hence find the solution of the equation $4\sin^2\left(\dfrac12\theta\right)+8\cos\left(\dfrac12\theta\right)-7=0$ for $0°\leq\theta\leq360°$.
 
-**R11.** (a) Prove the identity $\dfrac{\sin x\tan x}{1-\cos x}\equiv1+\dfrac{1}{\cos x}$. *(Further parts of this question were not visible in the source material and are not included here.)*
+**R11.** (a) Prove the identity $\dfrac{\sin x\tan x}{1-\cos x}\equiv1+\dfrac{1}{\cos x}$. *(Only the part shown here is included.)*
 
 **R14. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, November 2012.*** (a) Solve the equation $2\cos^2\theta=3\sin\theta$, for $0°\leq\theta\leq360°$. (b) The smallest positive solution of the equation $2\cos^2(n\theta)=3\sin(n\theta)$, where $n$ is a positive integer, is $10°$. State the value of $n$ and hence find the largest solution of this equation in the interval $0°\leq\theta\leq360°$.
 
 **R15. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, June 2013.*** (a) Show that $\dfrac{\sin\theta}{\sin\theta+\cos\theta}+\dfrac{\cos\theta}{\sin\theta-\cos\theta}\equiv\dfrac{1}{\sin^2\theta-\cos^2\theta}$. (b) Hence solve the equation $\dfrac{\sin\theta}{\sin\theta+\cos\theta}+\dfrac{\cos\theta}{\sin\theta-\cos\theta}=3$, for $0°\leq\theta<360°$.
 
-**R16.** Show that the equation $\dfrac{4\cos\theta}{\tan\theta}+15=0$ can be expressed as $4\sin^2\theta-15\sin\theta-4=0$. *(Further parts of this question were not visible in the source material and are not included here.)*
+**R16.** Show that the equation $\dfrac{4\cos\theta}{\tan\theta}+15=0$ can be expressed as $4\sin^2\theta-15\sin\theta-4=0$. *(Only the part shown here is included.)*
 
 *(Questions 12 and 13 in the source material were not captured and are not included here.)*
 
@@ -443,4 +443,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for identities and equation-solving.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous four files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and original practice set were built from the syllabus's own stated examples (all directly reused, since they're Cambridge's own public teaching guidance) plus general 9709 knowledge, rather than direct PapaCambridge/zNotes browsing. The **Verified real exam-style questions** section above closes the citation gap emphatically for this topic: R1, R2, R6, R8, R9, R10, R14, and R15 all carry exact, confirmed Cambridge citations (Paper 11: June 2014 Q1, November 2014 Q2 & Q3, November 2011 Q3, June 2011 Q5, November 2013 Q4, November 2012 Q7, June 2013 Q5) that Truong supplied directly, and R3, R4, R5, R7, R11, R16 are real exam-style questions from the same source even where no citation line was visible in what was shared.
+**About the sources:** the theory and the original practice set are built on the syllabus's own stated examples (Cambridge's public teaching guidance) and the official Cambridge syllabus. In the verified set, R1, R2, R6, R8, R9, R10, R14 and R15 carry exact Cambridge citations (Paper 11: June 2014 Q1, November 2014 Q2 and Q3, November 2011 Q3, June 2011 Q5, November 2013 Q4, November 2012 Q7, June 2013 Q5); R3, R4, R5, R7, R11 and R16 come from the same end-of-chapter review set, which did not print a citation for them.

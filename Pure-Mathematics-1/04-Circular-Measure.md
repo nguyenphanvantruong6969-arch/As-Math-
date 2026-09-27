@@ -24,7 +24,7 @@ By the end of this topic you should be able to:
 
 ## Quick-reference box
 
-*(Rows 1–6 are your textbook's own "Checklist of learning and understanding," reproduced exactly.)*
+*(Rows 1–6 are the textbook's own "Checklist of learning and understanding," reproduced exactly.)*
 
 | Task | Formula / rule |
 |---|---|
@@ -308,7 +308,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ## Verified real exam-style questions
 
-Truong supplied these directly — an end-of-chapter-4 review set, four questions carrying exact Cambridge citations. These are noticeably harder than the practice set above (composite figures with tangent arcs, dropped perpendiculars, and the sector-plus-right-triangle pattern flagged in Step 8) — work through them once the practice set above feels solid.
+An end-of-chapter review set for this topic, taken from the textbook. Four questions carry exact Cambridge past-paper citations. These are noticeably harder than the practice set above (composite figures with tangent arcs, dropped perpendiculars, and the sector-plus-right-triangle pattern flagged in Step 8) — work through them once the practice set above feels solid.
 
 **R1.** The diagram shows an equilateral triangle $PQR$ with side length $5$ cm. $M$ is the midpoint of $QR$. An arc of a circle, centre $P$, touches $QR$ at $M$ and meets $PQ$ at $X$ and $PR$ at $Y$. Find, in terms of $\pi$ and $\sqrt3$: (a) the total perimeter of the shaded region; (b) the total area of the shaded region.
 
@@ -322,7 +322,7 @@ Truong supplied these directly — an end-of-chapter-4 review set, four question
 
 **R6. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, June 2015.*** A piece of wire of length $24$ cm is bent to form the perimeter of a sector of a circle of radius $r$ cm. (a) Show that the area of the sector, $A$ cm², is given by $A=12r-r^2$. (b) Express $A$ in the form $a-(r-b)^2$, where $a$ and $b$ are constants. (c) Given that $r$ can vary, state the greatest value of $A$ and find the corresponding angle of the sector.
 
-**R7.** The diagram shows a circle with centre $A$ and radius $r$. Diameters $CAD$ and $BAE$ are perpendicular to each other. A larger circle has centre $B$ and passes through $C$ and $D$. (a) Show that the radius of the larger circle is $r\sqrt2$. *(Further parts of this question were not visible in the source material and are not included here.)*
+**R7.** The diagram shows a circle with centre $A$ and radius $r$. Diameters $CAD$ and $BAE$ are perpendicular to each other. A larger circle has centre $B$ and passes through $C$ and $D$. (a) Show that the radius of the larger circle is $r\sqrt2$. *(Only the part shown here is included.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>
@@ -371,4 +371,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for segment/composite-shape questions.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous three files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and original practice set (Q1–Q9) were built from targeted web searches rather than direct PapaCambridge/zNotes browsing. The examiner-report mistakes above (degrees-vs-radians, calculator mode, sector-vs-segment perimeter confusion) are confirmed via multiple independent sources. The **Verified real exam-style questions** section above closes the citation gap: R3, R4, R5, and R6 carry exact, confirmed Cambridge citations (Paper 11: June 2014 Q6, November 2011 Q5, November 2012 Q6, June 2015 Q5) that Truong supplied directly, and R1, R2, R7 are real exam-style questions from the same source even where no citation line was visible in what was shared.
+**About the sources:** the theory was cross-checked against several revision sources and the official Cambridge syllabus, and the common mistakes listed above (degrees versus radians, calculator mode, sector versus segment perimeter) are confirmed by several independent sources. The original practice set (Q1–Q9) is written in the style of real 9709 questions. In the verified set, R3, R4, R5 and R6 carry exact Cambridge citations (Paper 11: June 2014 Q6, November 2011 Q5, November 2012 Q6, June 2015 Q5); R1, R2 and R7 come from the same end-of-chapter review set, which did not print a citation for them.

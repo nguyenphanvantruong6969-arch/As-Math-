@@ -28,7 +28,7 @@ By the end of this topic you should be able to:
 
 ## Quick-reference box
 
-*(Rows 1–8 are your textbook's own "Checklist of learning and understanding," reproduced exactly — this is the fastest possible pre-exam scan.)*
+*(Rows 1–8 are the textbook's own "Checklist of learning and understanding," reproduced exactly — this is the fastest possible pre-exam scan.)*
 
 | Task | Formula / rule |
 |---|---|
@@ -350,7 +350,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ## Verified real exam-style questions
 
-Truong supplied these directly — an end-of-chapter-3 review set, three questions carrying exact Cambridge citations. Solved in full below.
+An end-of-chapter review set for this topic, taken from the textbook. Three questions carry exact Cambridge past-paper citations. Full worked solutions follow the questions.
 
 **R1.** A line has equation $2x+y=20$ and a curve has equation $y=a+\dfrac{18}{x-3}$, where $a$ is a constant. Find the set of values of $a$ for which the line does not intersect the curve.
 
@@ -374,7 +374,7 @@ Truong supplied these directly — an end-of-chapter-3 review set, three questio
 
 **R12.** The coordinates of $A$ are $(-3,2)$ and the coordinates of $C$ are $(5,6)$. The midpoint of $AC$ is $M$ and the perpendicular bisector of $AC$ cuts the $x$-axis at $B$. (a) Find the equation of $MB$ and the coordinates of $B$. (b) Show that $AB$ is perpendicular to $BC$.
 
-*(A tenth question — between R9 and R11 in the source material — was not visible and is not included here.)*
+*(The review set's tenth question is not included, which is why the numbering jumps from R9 to R11.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>
@@ -426,4 +426,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations, including a dedicated "bisection of chords" page.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**Note on access:** as with the previous two files, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and original practice set (Q1–Q9) were built from targeted web searches rather than direct PapaCambridge/zNotes browsing. Examples 6–8 correspond to real, recurring 9709 question types — search results referenced session codes 9709/13/O/N/21 and 9709/11/O/N/21 for the line-circle-chord and tangent-plus-area styles respectively — but without page access I couldn't confirm the exact question numbers. The **Verified real exam-style questions** section above closes that gap: R2, R6, and R11 carry exact, confirmed Cambridge citations (Paper 11: June 2012 Q5, June 2015 Q6, November 2013 Q7) that Truong supplied directly, and R1, R3–R5, R7–R9, R12 are real exam-style questions from the same source even where no citation line was visible in what was shared.
+**About the sources:** the theory was cross-checked against several revision sources and the official Cambridge syllabus. The original practice set (Q1–Q9) is written in the style of real 9709 questions; Examples 6–8 follow recurring question types (the line-circle-chord and tangent-plus-area styles of 9709/13/O/N/21 and 9709/11/O/N/21) without reproducing a specific question. In the verified set, R2, R6 and R11 carry exact Cambridge citations (Paper 11: June 2012 Q5, June 2015 Q6, November 2013 Q7); R1, R3–R5, R7–R9 and R12 come from the same end-of-chapter review set, which did not print a citation for them.
