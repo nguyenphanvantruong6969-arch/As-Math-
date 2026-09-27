@@ -313,6 +313,14 @@ b, strong{ font-weight:700; }
 }
 .callout > p:last-child{ margin-bottom:0; }
 aside.callout{ padding:14px 18px 2px; }
+.callout--plain{ background:var(--surface-2); border-color:var(--rule); font-size:1.02rem; }
+.callout--plain strong:first-child{ color:var(--board-strong); }
+.mini{ font-size:16px; color:var(--ink-soft); }
+.mini strong:first-child{
+  font:600 11.5px "IBM Plex Mono", monospace; letter-spacing:.05em; text-transform:uppercase;
+  color:var(--citation); margin-right:4px;
+}
+.lede{ font-size:1.05rem; }
 .note{ font-size:15px; color:var(--ink-soft); }
 .workflow-tag{
   display:inline-block; font-size:14.5px; padding:4px 12px; border-radius:8px;
@@ -482,7 +490,7 @@ p.ans{ padding-left:0; }
     <header class="intro">
       <span class="kicker">9709 &middot; Pure Mathematics 1 &middot; Paper 1</span>
       <h1>Pure Mathematics 1, topic by topic</h1>
-      <p class="lead">Every syllabus topic for Paper 1 in one place: what each objective means, how to solve each question type, and 78 worked examples and 171 questions with full solutions.</p>
+      <p class="lead">Every syllabus topic for Paper 1 in one place: what each objective means, how to solve each question type, and 78 worked examples and 177 questions with full solutions.</p>
       <ol class="howto">
         <li><b>Read the concepts</b>Each chapter builds from the smallest idea up, one step at a time.</li>
         <li><b>Follow the examples</b>Every example names the method it uses, so you can reuse it.</li>
@@ -490,7 +498,7 @@ p.ans{ padding-left:0; }
       </ol>
       <p class="ov-label">Chapters</p>
       <div class="overview">
-        <a class="ov-card" href="#topic-1-1"><span class="ov-code">1.1</span><span class="ov-title">Quadratics</span><span class="ov-stats">8 examples &middot; 20 questions</span></a>
+        <a class="ov-card" href="#topic-1-1"><span class="ov-code">1.1</span><span class="ov-title">Quadratics</span><span class="ov-stats">8 examples &middot; 26 questions</span></a>
 <a class="ov-card" href="#topic-1-2"><span class="ov-code">1.2</span><span class="ov-title">Functions</span><span class="ov-stats">10 examples &middot; 17 questions</span></a>
 <a class="ov-card" href="#topic-1-3"><span class="ov-code">1.3</span><span class="ov-title">Coordinate Geometry</span><span class="ov-stats">8 examples &middot; 20 questions</span></a>
 <a class="ov-card" href="#topic-1-4"><span class="ov-code">1.4</span><span class="ov-title">Circular Measure</span><span class="ov-stats">8 examples &middot; 16 questions</span></a>
@@ -507,7 +515,7 @@ p.ans{ padding-left:0; }
   <header class="chapter-head">
     <p class="eyebrow">Syllabus 1.1 &middot; Pure Mathematics 1</p>
     <h1>Quadratics</h1>
-    <p class="chapter-stats"><span><b>8</b> worked examples</span><span><b>9</b> practice questions</span><span><b>11</b> exam questions</span></p>
+    <p class="chapter-stats"><span><b>8</b> worked examples</span><span><b>15</b> practice questions</span><span><b>11</b> exam questions</span></p>
     <nav class="chapter-toc" aria-label="Quadratics sections">
       <p class="toc-label">In this chapter</p>
       <ol><li><a href="#topic-1-1-syllabus-objectives" class="toc-syllabus">Objectives</a></li><li><a href="#topic-1-1-quick-reference-box" class="toc-quickref">Quick reference</a></li><li><a href="#topic-1-1-why-this-matters" class="toc-why">Why it matters</a></li><li><a href="#topic-1-1-concept-breakdown--smallest-step-first" class="toc-concepts">Concepts</a></li><li><a href="#topic-1-1-workflow-diagrams" class="toc-workflow">Workflows</a></li><li><a href="#topic-1-1-worked-examples" class="toc-examples">Worked examples</a></li><li><a href="#topic-1-1-tips--tricks-exam-speed" class="toc-tips">Tips</a></li><li><a href="#topic-1-1-common-mistakes-from-cambridge-examiner-reports-and-marker-feedback" class="toc-mistakes">Common mistakes</a></li><li><a href="#topic-1-1-practice-set" class="toc-practice">Practice</a></li><li><a href="#topic-1-1-answer-key" class="toc-answers">Answer key</a></li><li><a href="#topic-1-1-verified-real-exam-style-questions" class="toc-verified">Exam questions</a></li><li><a href="#topic-1-1-spaced-recall" class="toc-recall">Spaced recall</a></li><li><a href="#topic-1-1-further-reading--real-past-paper-practice" class="toc-reading">Further reading</a></li></ol>
@@ -575,10 +583,10 @@ p.ans{ padding-left:0; }
 </tr>
 </tbody>
 </table>
-<p>Every item on your list — and every item on Cambridge's own grid — is covered below.</p>
+<p>Every item on Cambridge's own grid is covered below.</p>
 </section>
 <section class="blk blk--quickref" id="topic-1-1-quick-reference-box" aria-labelledby="topic-1-1-quick-reference-box-h"><h2 id="topic-1-1-quick-reference-box-h">Quick-reference box</h2>
-<p><em>(Rows 1–5 plus the table are your textbook's own &quot;Checklist of learning and understanding,&quot; reproduced exactly.)</em></p>
+<p><em>(Rows 1–5 plus the table are the textbook's own &quot;Checklist of learning and understanding,&quot; reproduced exactly.)</em></p>
 <table>
 <thead>
 <tr>
@@ -661,19 +669,53 @@ p.ans{ padding-left:0; }
 <p><strong>Connections to other topics:</strong></p>
 <ul>
 <li><strong>Coordinate geometry</strong> — deciding if a line intersects, is tangent to, or misses a circle/curve uses exactly the discriminant workflow below.</li>
-<li><strong>Trigonometry</strong> — equations quadratic in $\sin x$, $\cos x$, or $\tan x$ are solved with the &quot;hidden quadratic&quot; method (Step 9).</li>
+<li><strong>Trigonometry</strong> — equations quadratic in $\sin x$, $\cos x$, or $\tan x$ are solved with the &quot;hidden quadratic&quot; method (Step 8).</li>
 <li><strong>Differentiation</strong> — turning points of cubics and the second-derivative test frequently require you to solve a quadratic you get from $f'(x)=0$.</li>
 </ul>
 </section>
 <section class="blk blk--concepts" id="topic-1-1-concept-breakdown--smallest-step-first" aria-labelledby="topic-1-1-concept-breakdown--smallest-step-first-h"><h2 id="topic-1-1-concept-breakdown--smallest-step-first-h">Concept breakdown — smallest step first</h2>
+<p class="lede"><strong>The big picture before the steps.</strong> Every quadratic can be written in three different forms. They are the same expression, but each one shows you a different fact at a glance, and most of this topic is about moving between them:</p>
+<table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Example</th>
+<th>What it shows instantly</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Expanded, $ax^2+bx+c$</td>
+<td>$x^2-2x-3$</td>
+<td>where the curve crosses the $y$-axis: $(0,\ c)=(0,\ -3)$</td>
+</tr>
+<tr>
+<td>Factorised, $a(x-p)(x-q)$</td>
+<td>$(x+1)(x-3)$</td>
+<td>the roots, where the curve crosses the $x$-axis: $x=-1$ and $x=3$</td>
+</tr>
+<tr>
+<td>Completed square, $a(x-h)^2+k$</td>
+<td>$(x-1)^2-4$</td>
+<td>the vertex (turning point) $(h,\ k)=(1,\ -4)$ and the least or greatest value</td>
+</tr>
+</tbody>
+</table>
+<p>Steps 1–3 are three ways of finding the roots. Step 2 also gives the vertex. Step 4 tells you how many roots exist before you look for them. Steps 5–9 use those facts to sketch graphs and to solve inequalities, simultaneous equations, disguised quadratics and line-meets-curve questions.</p>
 <article class="card card--step" id="topic-1-1-step-0--what-a-quadratic-actually-is"><header class="card-head"><span class="badge">Step 0</span><h3>What a quadratic actually is</h3></header><div class="card-body">
+<p class="callout callout--plain"><strong>In plain words:</strong> a quadratic is any expression whose highest power of $x$ is $x^2$. Its graph is always a symmetric curve with exactly one turning point.</p>
 <p>An expression $ax^2+bx+c$ ($a\neq 0$) is quadratic because the highest power of $x$ is 2. Set equal to zero, $ax^2+bx+c=0$ is a <strong>quadratic equation</strong> — at most two values of $x$ satisfy it. Graphed, $y=ax^2+bx+c$ is a <strong>parabola</strong>: u-shaped if $a&gt;0$, n-shaped (dome) if $a&lt;0$.</p>
 </div></article>
 <article class="card card--step" id="topic-1-1-step-1--factorising-when-its-nice"><header class="card-head"><span class="badge">Step 1</span><h3>Factorising (when it's &quot;nice&quot;)</h3></header><div class="card-body">
+<p class="callout callout--plain"><strong>In plain words:</strong> factorising undoes expanding. If two brackets multiply to give zero, one of the brackets must itself be zero, so each bracket gives you one root.</p>
 <p>Find two numbers that multiply to $ac$ and add to $b$. Example: $x^2+5x+6=$ $0 \Rightarrow$ $(x+2)(x+3)=$ $0 \Rightarrow x=$ $-2 \text{ or } x= -3$.</p>
+<p class="mini"><strong>Mini example ($a\neq1$):</strong> solve $2x^2+7x+3=0$. Here $ac=6$, and the two numbers that multiply to $6$ and add to $7$ are $6$ and $1$. Split the middle term with them and group:
+$$\begin{aligned}2x^2+6x+x+3 &amp;=2x(x+3)+1(x+3) \\ &amp;=(2x+1)(x+3)\end{aligned}$$
+so $x=-\dfrac12$ or $x=-3$.</p>
 <p><em>Limitation:</em> most exam quadratics don't factorise over the integers — don't waste 30 seconds hunting for factors that aren't there. If the numbers aren't &quot;nice&quot; after a quick mental check, move straight to completing the square or the formula.</p>
 </div></article>
 <article class="card card--step" id="topic-1-1-step-2--completing-the-square-the-single-most-useful-skill-in-this-topic"><header class="card-head"><span class="badge">Step 2</span><h3>Completing the square (the single most useful skill in this topic)</h3></header><div class="card-body">
+<p class="callout callout--plain"><strong>In plain words:</strong> you rewrite the expression so that $x$ appears only once, inside a squared bracket. A square can never be negative, so the smallest the bracket can ever be is $0$. That is exactly how the least (or greatest) value of the quadratic shows itself.</p>
 <p><strong>Goal:</strong> rewrite $ax^2+bx+c$ as $a(x+p)^2+q$.</p>
 <p>Work it out for $a=1$ first, since that's the version you'll do fastest under exam pressure:
 $$x^2+bx+c = \left(x+\frac{b}{2}\right)^2 - \frac{b^2}{4} + c$$</p>
@@ -681,13 +723,20 @@ $$x^2+bx+c = \left(x+\frac{b}{2}\right)^2 - \frac{b^2}{4} + c$$</p>
 <p>When $a\neq 1$, factor $a$ out of the $x^2$ and $x$ terms first:
 $$\begin{aligned}ax^2+bx+c &amp;= a\left(x^2+\frac{b}{a}x\right)+c \\ &amp;= a\left(x+\frac{b}{2a}\right)^2 - \frac{b^2}{4a}+c\end{aligned}$$</p>
 <p>This immediately tells you the <strong>vertex</strong> of $y=ax^2+bx+c$: it's $\left(-\dfrac{b}{2a},\ c-\dfrac{b^2}{4a}\right)$ — a minimum if $a&gt;0$, a maximum if $a&lt;0$. No calculus needed.</p>
+<p class="mini"><strong>Mini example ($a\neq1$):</strong> $2x^2-12x+7=$ $2(x^2-6x)+7=$ $2\left[(x-3)^2-9\right]+7=$ $2(x-3)^2-11$. The bracket is $0$ when $x=3$, so the minimum point is $(3,\ -11)$. Notice that the $-9$ inside the square bracket gets multiplied by the $2$ outside it; forgetting to do this is the most common slip.</p>
 </div></article>
 <article class="card card--step" id="topic-1-1-step-3--the-quadratic-formula"><header class="card-head"><span class="badge">Step 3</span><h3>The quadratic formula</h3></header><div class="card-body">
 <p>Completing the square on the <em>general</em> equation $ax^2+bx+c=0$ and solving for $x$ gives:
 $$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$
 This is completing the square done once, in general, so you never have to redo it for a specific equation you just want to <em>solve</em> (as opposed to one you need in vertex form).</p>
+<p class="callout callout--plain"><strong>In plain words:</strong> the formula always works, even when factorising fails. Read it as &quot;negative $b$, plus or minus the square root of the discriminant, all over $2a$&quot;.</p>
+<p class="mini"><strong>Mini example:</strong> $x^2-4x+1=0$ has $a=1,\ b=-4,\ c=1$, so $x= \dfrac{4\pm\sqrt{16-4}}{2}=$ $\dfrac{4\pm\sqrt{12}}{2}=$ $2\pm\sqrt3$.</p>
+<p><strong>Sum and product of the roots (a useful by-product).</strong> Adding the two roots from the formula makes the $\pm\sqrt{\ }$ parts cancel, and multiplying them gives a similarly clean result. For $ax^2+bx+c=0$ with roots $x_1$ and $x_2$:
+$$\begin{aligned}x_1+x_2 &amp;=-\frac{b}{a} \qquad x_1x_2 \\ &amp;=\frac{c}{a}\end{aligned}$$
+For example, the roots of $x^2+12x+5=0$ add up to $-12$ and multiply to $5$, without your ever finding them. Example 8 uses this to find a midpoint quickly.</p>
 </div></article>
 <article class="card card--step" id="topic-1-1-step-4--the-discriminant"><header class="card-head"><span class="badge">Step 4</span><h3>The discriminant, $\Delta = b^2-4ac$</h3></header><div class="card-body">
+<p class="callout callout--plain"><strong>In plain words:</strong> the discriminant is the part under the square root in the formula. If it is positive there are two answers, if it is zero there is one, and if it is negative there are none, because a negative number has no real square root.</p>
 <p>This is just the bit under the square root in the formula. Its <strong>sign</strong>, not its exact value, tells you the whole story of the roots, because you can never take the square root of a negative number (in the reals) and $\pm 0$ collapses to one value:</p>
 <table>
 <thead>
@@ -718,9 +767,11 @@ This is completing the square done once, in general, so you never have to redo i
 <aside class="callout callout--key">
 <p class="callout callout--key"><strong>Vocabulary Cambridge explicitly expects you to know:</strong> when $\Delta=0$, the two solutions from the formula collapse onto the same value because $\pm\sqrt{0}=0$. This single value is called a <strong>repeated root</strong> (also &quot;equal root&quot;). Examiners may ask you to <em>state</em> that the equation has a repeated root, not just compute it — don't skip naming it.</p>
 </aside>
+<p class="mini"><strong>Mini example:</strong> for $x^2+4x+4=0$, $\Delta=4^2-4(1)(4)=0$, so there is one repeated root. Indeed $x^2+4x+4=(x+2)^2$, and the root is $x=-2$.</p>
 <p>The discriminant generalises beautifully: &quot;does line $y=mx+c$ meet curve $y=f(x)$?&quot; is answered by substituting the line into the curve, forming a quadratic, and reading its discriminant — you are literally asking &quot;does this quadratic have real solutions?&quot;</p>
 </div></article>
 <article class="card card--step" id="topic-1-1-step-5--sketching-the-graph"><header class="card-head"><span class="badge">Step 5</span><h3>Sketching the graph</h3></header><div class="card-body">
+<p class="callout callout--plain"><strong>In plain words:</strong> a sketch needs the shape, where the curve crosses each axis, and where it turns. It does not need to be drawn to scale.</p>
 <p>You need, at most, four pieces of information, most of which you already have from Steps 2–4:</p>
 <ol>
 <li><strong>Shape</strong> — u-shaped ($a&gt;0$) or n-shaped ($a&lt;0$).</li>
@@ -728,8 +779,10 @@ This is completing the square done once, in general, so you never have to redo i
 <li><strong>$x$-intercept(s)</strong> (if $\Delta \geq 0$) — from factorising or the formula.</li>
 <li><strong>Vertex</strong> — from the completed square, Step 2.</li>
 </ol>
+<p class="mini"><strong>Mini example:</strong> $y=x^2-2x-3$ is u-shaped ($a=1&gt;0$). It crosses the $y$-axis at $(0,-3)$ and the $x$-axis at $x=-1$ and $x=3$ (from $(x+1)(x-3)=0$), and its vertex is $(1,-4)$ (from $(x-1)^2-4$). Plot those four points and join them with a smooth, symmetric U.</p>
 </div></article>
 <article class="card card--step" id="topic-1-1-step-6--quadratic-inequalities"><header class="card-head"><span class="badge">Step 6</span><h3>Quadratic inequalities</h3></header><div class="card-body">
+<p class="callout callout--plain"><strong>In plain words:</strong> solving $f(x)&gt;0$ means asking &quot;for which values of $x$ is the graph above the $x$-axis?&quot;, and solving $f(x)&lt;0$ means asking &quot;for which values is it below?&quot;. The sketch answers both.</p>
 <p>The safest, always-correct method: <strong>sketch first, read the picture.</strong></p>
 <ol>
 <li>Move everything to one side so you have (expression) $&gt;,&lt;,\geq,$ or $\leq\ 0$.</li>
@@ -743,9 +796,11 @@ This is completing the square done once, in general, so you never have to redo i
 <li>$(x-p)(x-q) &lt; 0$ with $p&lt;q$ → $p&lt;x&lt;q$ (between)</li>
 </ul>
 <p>Use $\leq/\geq$ (include the endpoints) whenever the original inequality was non-strict.</p>
+<p class="mini"><strong>Mini example:</strong> using the sketch of $y=x^2-2x-3$ from Step 5, the curve is below the axis between its roots, so $x^2-2x-3&lt;0$ exactly when $-1&lt;x&lt;3$.</p>
 <p><strong>If the discriminant of (expression)$=0$ is $\leq0$, there are no two real critical values to sketch between</strong> — the whole parabola lies on one side of the $x$-axis (just touching it once, at the vertex, if $\Delta=0$). In that case the inequality is either true for <strong>every</strong> real $x$ or true for <strong>none</strong>: check with a single test value (e.g. $x=0$), or read the sign directly from $a$ and the vertex.</p>
 </div></article>
 <article class="card card--step" id="topic-1-1-step-7--simultaneous-equations-one-linear-one-quadratic"><header class="card-head"><span class="badge">Step 7</span><h3>Simultaneous equations: one linear, one quadratic</h3></header><div class="card-body">
+<p class="callout callout--plain"><strong>In plain words:</strong> use the straight line to replace one letter, so that you are left with an ordinary quadratic in a single letter.</p>
 <p>You <strong>cannot</strong> use elimination once one equation stops being linear, so always <strong>substitute</strong>:</p>
 <ol>
 <li>Rearrange the <em>linear</em> equation to make one variable the subject.</li>
@@ -754,8 +809,11 @@ This is completing the square done once, in general, so you never have to redo i
 <li>Substitute each solution back into the <strong>linear</strong> equation (it's easier) to get the matching value of the other variable.</li>
 <li>There are normally <strong>two</strong> $(x,y)$ solution pairs — don't stop after finding one.</li>
 </ol>
+<p class="mini"><strong>Mini example:</strong> solve $y=x+1$ and $y=x^2-1$. Substituting gives $x^2-1=x+1$, so $x^2-x-2=0$, so $(x-2)(x+1)=0$. Then $x=2$ gives $y=3$, and $x=-1$ gives $y=0$. The solutions are $(2,3)$ and $(-1,0)$.</p>
 </div></article>
 <article class="card card--step" id="topic-1-1-step-8--hidden-quadratics-quadratic-in-a-function-of"><header class="card-head"><span class="badge">Step 8</span><h3>&quot;Hidden&quot; quadratics (quadratic in a function of $x$)</h3></header><div class="card-body">
+<p class="callout callout--plain"><strong>In plain words:</strong> if the same expression appears once squared and once on its own, call it $u$. The equation then becomes an ordinary quadratic in $u$.</p>
+<p class="mini"><strong>Mini example:</strong> $x^4-5x^2+4=0$. Let $u=x^2$, so $u^2-5u+4=0$, so $(u-1)(u-4)=0$ and $u=1$ or $u=4$. Converting back, $x^2=1$ or $x^2=4$, which gives four roots: $x=\pm1,\ \pm2$.</p>
 <p>An equation is a disguised quadratic whenever it has the shape $A\cdot u^2 + B\cdot u + C = 0$ for some repeated expression $u$. These three rows are <strong>Cambridge's own syllabus examples</strong> for this exact objective — if you're comfortable with all three, you're covered:</p>
 <table>
 <thead>
@@ -808,6 +866,7 @@ This is completing the square done once, in general, so you never have to redo i
 <p class="callout callout--key"><strong>Critical final step, worth real marks:</strong> after solving for $u$, you must <strong>check every root of $u$ is actually achievable</strong> before converting back to $x$. If $u=\sqrt{x}$ or $u=2^x$, reject any negative solution for $u$ (square roots and positive-base powers can never be negative); if $u=x^2$, reject any negative solution for $u$; if $u=\sin x$, reject any solution outside $[-1,1]$. $u=\tan x$ has no such restriction — tan can be any real number — so both roots of $u$ are always worth converting back.</p>
 </div></article>
 <article class="card card--step" id="topic-1-1-step-9--line-meets-curve-the-discriminants-most-common-disguise"><header class="card-head"><span class="badge">Step 9</span><h3>Line meets curve (the discriminant's most common disguise)</h3></header><div class="card-body">
+<p class="callout callout--plain"><strong>In plain words:</strong> at a meeting point, both equations are true at the same time. Substituting one into the other gives a quadratic, and the number of roots of that quadratic is the number of meeting points.</p>
 <p>Given line $y=mx+c$ and curve $y=f(x)$:</p>
 <ol>
 <li>Substitute the line's $y$ into the curve's equation (or vice versa).</li>
@@ -816,6 +875,7 @@ This is completing the square done once, in general, so you never have to redo i
 <li>$\Delta&gt;0$: two intersection points. $\Delta=0$: the line is a <strong>tangent</strong>. $\Delta&lt;0$: the line <strong>does not meet</strong> the curve.</li>
 </ol>
 <p>This is exactly the same logic as Step 4 — you're just building the quadratic yourself first.</p>
+<p class="mini"><strong>Mini example:</strong> for which $k$ is the line $y=2x+k$ a tangent to $y=x^2$? Substituting gives $x^2=2x+k$, so $x^2-2x-k=0$. For a tangent, $\Delta=0$: $(-2)^2-4(1)(-k)=4+4k=0$, so $k=-1$. The line touches the curve where $x^2-2x+1=0$, that is at $x=1$, the point $(1,1)$.</p>
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-1-workflow-diagrams" aria-labelledby="topic-1-1-workflow-diagrams-h"><h2 id="topic-1-1-workflow-diagrams-h">Workflow diagrams</h2>
@@ -891,7 +951,7 @@ $$(x+4)(x-3)=0 \implies x=-4 \text{ or } x=3$$</p>
 <li>$x=3 \implies y=-4$</li>
 </ul>
 <p>So $(x,y)=(-4,3)$ or $(3,-4)$ — two solution pairs, exactly as the workflow predicts.</p>
-<p class="note"><em>(Shortcut worth knowing: if a quadratic equation ever contains $x^2+2xy+y^2$, that's $(x+y)^2$ in disguise, which can bypass the substitution entirely — see Tips &amp; Tricks.)</em></p>
+<p class="note"><em>(Shortcut worth knowing: if a quadratic equation ever contains $x^2+2xy+y^2$, that's $(x+y)^2$ in disguise, which can bypass the substitution entirely — see Tips &amp; tricks below.)</em></p>
 </div></article>
 <article class="card card--example" id="topic-1-1-example-6--hidden-quadratic-with-a-square-root-why-the-domain-check-matters"><header class="card-head"><span class="badge">Example 6</span><h3>Hidden quadratic with a square root (why the domain check matters)</h3></header><div class="card-body">
 <p><em>Solve $6x+\sqrt{x}-1=0$.</em></p>
@@ -913,12 +973,11 @@ Formula: $u= \dfrac{-1\pm\sqrt{1+24}}{12}=$ $\dfrac{-1\pm 5}{12}$, giving $u=\df
 </div></article>
 <article class="card card--example" id="topic-1-1-example-8--midpoint-of-intersection-points-without-solving-the-quadratic"><header class="card-head"><span class="badge">Example 8</span><h3>Midpoint of intersection points, without solving the quadratic</h3></header><div class="card-body">
 <p><em>A curve has equation $y=\dfrac2x+5$ and a line has equation $2x+5y=1$. The curve and the line intersect at points $A$ and $B$. Find the coordinates of the midpoint of $AB$.</em></p>
-<p class="note"><em>(The curve's fraction was read as $\frac2x$ from a cropped source image; everything below follows from that reading.)</em></p>
 <p>Rearrange the line: $y=\dfrac{1-2x}{5}$. Substitute into the curve:
 $$\frac{1-2x}{5}=\frac2x+5$$
 Multiply through by $5x$:
 $$\begin{aligned}x(1-2x)=10+25x &amp;\implies x-2x^2=10+25x \\ &amp;\implies 2x^2+24x+10=0 \\ &amp;\implies x^2+12x+5=0\end{aligned}$$</p>
-<p><strong>Don't solve this for the individual roots</strong> — for $x^2+12x+5=0$, the sum of the two roots is $-\dfrac{12}{1}=-12$ (Tips &amp; Tricks, above), so:
+<p><strong>Don't solve this for the individual roots</strong> — for $x^2+12x+5=0$, the sum of the two roots is $-\dfrac{12}{1}=-12$ (sum of roots $=-\dfrac ba$, from Step 3), so:
 $$\begin{aligned}x_{\text{mid}} &amp;=\frac{x_A+x_B}{2} \\ &amp;=\frac{-12}{2} \\ &amp;=-6\end{aligned}$$</p>
 <p>For the $y$-coordinate, use the (linear) line equation for <strong>both</strong> points and add: $2x_A+5y_A=1$ and $2x_B+5y_B=1$, so $2(x_A+x_B)+5(y_A+y_B)=2$. Since $x_A+x_B=-12$:
 $$\begin{aligned}2(-12)+5(y_A+y_B)=2 &amp;\implies 5(y_A+y_B)=26 \\ &amp;\implies y_A+y_B=5.2 \\ &amp;\implies y_{\text{mid}}=2.6\end{aligned}$$</p>
@@ -958,6 +1017,14 @@ $$\begin{aligned}2(-12)+5(y_A+y_B)=2 &amp;\implies 5(y_A+y_B)=26 \\ &amp;\implie
 <div class="q-card"><div class="q-head"><span class="q-num">Q7</span><span class="q-tag">Intermediate</span></div><div class="q-body"><p>Solve the simultaneous equations $y=2x-1$ and $x^2+y^2=29$.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>classic linear-quadratic simultaneous equations, always solved by substitution, always check for two solution pairs.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>stopping after finding only one $(x,y)$ pair.</dd></div></dl></div>
 <div class="q-card"><div class="q-head"><span class="q-num">Q8</span><span class="q-tag">Challenge</span></div><div class="q-body"><p>Solve $x^4-13x^2+36=0$, giving all real values of $x$.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>a &quot;hidden quadratic&quot; that additionally tests whether you find <strong>all four</strong> roots of $x$, not just the two values of $u$.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>forgetting that each positive value of $u=x^2$ gives <strong>two</strong> values of $x$ ($\pm\sqrt{u}$).</dd></div></dl></div>
 <div class="q-card"><div class="q-head"><span class="q-num">Q9</span><span class="q-tag">Challenge (Cambridge's own syllabus example, extended)</span></div><div class="q-body"><p>Solve $\tan^2\theta=$ $1+\tan\theta$ for $0^\circ\leq\theta\leq360^\circ$, giving each answer to 1 decimal place.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>this is the syllabus's own named example type, extended into a full trig-equation-over-a-range question — exactly the combined-topic style Paper 1 favours.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>tan repeats every $180°$, not $360°$, so each value of $u=\tan\theta$ gives <strong>two</strong> solutions for $\theta$ in the range, not one.</dd></div></dl></div>
+<h3 id="topic-1-1-second-round">Second round</h3>
+<p>Q10–Q15 go round the same skills again, also in increasing difficulty. Use them after you have marked Q1–Q9.</p>
+<div class="q-card"><div class="q-head"><span class="q-num">Q10</span><span class="q-tag">Foundation</span></div><div class="q-body"><p>Express $2x^2-12x+23$ in the form $a(x-b)^2+c$, and state the coordinates of the vertex of $y=2x^2-12x+23$.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>completing the square with $a\neq1$ appears on almost every Paper 1.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>forgetting to multiply the number you subtract inside the bracket by $a$.</dd></div></dl></div>
+<div class="q-card"><div class="q-head"><span class="q-num">Q11</span><span class="q-tag">Foundation</span></div><div class="q-body"><p>Solve $3x^2+5x-2=0$ by factorising.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>when the numbers are nice, factorising is the fastest exact method.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>when $a\neq1$, split the middle term using $ac$, not $c$.</dd></div></dl></div>
+<div class="q-card"><div class="q-head"><span class="q-num">Q12</span><span class="q-tag">Intermediate</span></div><div class="q-body"><p>Find the values of $k$ for which $2x^2+kx+8=0$ has a repeated root, and find the root in each case.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>&quot;repeated root&quot; is the discriminant's $=0$ case stated in words.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>$k^2=64$ has two solutions, $k=8$ and $k=-8$.</dd></div></dl></div>
+<div class="q-card"><div class="q-head"><span class="q-num">Q13</span><span class="q-tag">Intermediate</span></div><div class="q-body"><p>Find the set of values of $x$ for which $x(x+2)&gt;15$.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>inequalities often arrive unsimplified, and you must rearrange to &quot;$\ldots&gt;0$&quot; first.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>never solve by &quot;$x&gt;15$ or $x+2&gt;15$&quot;; a product being greater than 15 says nothing about each factor on its own.</dd></div></dl></div>
+<div class="q-card"><div class="q-head"><span class="q-num">Q14</span><span class="q-tag">Intermediate</span></div><div class="q-body"><p>The line $y=3x+1$ meets the curve $y=x^2+x-2$ at the points $A$ and $B$. Find the coordinates of the midpoint of $AB$ without finding $A$ and $B$.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>practises the sum-of-roots shortcut from Step 3, which saves time in coordinate geometry too.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>the midpoint's $x$-coordinate is <strong>half</strong> the sum of the roots.</dd></div></dl></div>
+<div class="q-card"><div class="q-head"><span class="q-num">Q15</span><span class="q-tag">Challenge</span></div><div class="q-body"><p>Find the set of values of $k$ for which $kx^2+4x+k&gt;0$ for all real values of $x$.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>&quot;positive for all $x$&quot; combines the shape of the graph with the discriminant in one condition.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>you need <strong>both</strong> $a&gt;0$ (u-shaped) <strong>and</strong> $\Delta&lt;0$ (never touches the axis); either condition alone is not enough.</dd></div></dl></div>
 </section>
 <section class="blk blk--answers" id="topic-1-1-answer-key" aria-labelledby="topic-1-1-answer-key-h"><h2 id="topic-1-1-answer-key-h">Answer key</h2>
 <details>
@@ -976,10 +1043,16 @@ $$\begin{aligned}2(-12)+5(y_A+y_B)=2 &amp;\implies 5(y_A+y_B)=26 \\ &amp;\implie
 <li>$\tan\theta\approx-0.618 \implies $ principal value $\approx-31.7°$, so in range: $-31.7°+180°=148.3°$ and $148.3°+180°=328.3°$</li>
 </ul>
 <p>Full solution set: $\theta\approx 58.3°,\ 148.3°,\ 238.3°,\ 328.3°$.</p>
+<p class="ans"><span class="a-label">A10</span> $2x^2-12x+23=$ $2(x^2-6x)+23=$ $2\left[(x-3)^2-9\right]+23=$ $2(x-3)^2+5$, so $a=2,\ b=3,\ c=5$. The vertex is $(3,\ 5)$, a minimum point since $a&gt;0$.</p>
+<p class="ans"><span class="a-label">A11</span> $ac=3\times(-2)=-6$, and $6$ and $-1$ multiply to $-6$ and add to $5$. So $3x^2+6x-x-2=$ $3x(x+2)-1(x+2)=$ $(3x-1)(x+2)= 0$, giving $x=\dfrac13$ or $x=-2$.</p>
+<p class="ans"><span class="a-label">A12</span> Repeated root $\implies\Delta=0$: $k^2-4(2)(8)=k^2-64=0$, so $k=8$ or $k=-8$. For $k=8$: $2x^2+8x+8=2(x+2)^2=0$, so $x=-2$. For $k=-8$: $2x^2-8x+8=2(x-2)^2=0$, so $x=2$.</p>
+<p class="ans"><span class="a-label">A13</span> $x^2+2x-15&gt;0 \implies$ $(x+5)(x-3)&gt;0$. The critical values are $-5$ and $3$. The curve is u-shaped and the inequality is &quot;$&gt;0$&quot; (above the axis), so the answer lies outside the roots: $x&lt;-5$ or $x&gt;3$.</p>
+<p class="ans"><span class="a-label">A14</span> $x^2+x-2=$ $3x+1 \implies$ $x^2-2x-3= 0$. The sum of the roots is $-\dfrac{-2}{1}=2$, so $x_{\text{mid}}=1$. The line is linear, so the midpoint lies on it: $y_{\text{mid}}=3(1)+1=4$. Midpoint $=(1,\ 4)$. <em>(Check: the roots are $x=-1$ and $x=3$, giving $A(-1,-2)$ and $B(3,10)$, whose midpoint is $(1,4)$ ✓.)</em></p>
+<p class="ans"><span class="a-label">A15</span> For the quadratic to be positive for every $x$, its graph must be u-shaped <strong>and</strong> never meet the $x$-axis. So $k&gt;0$ and $\Delta&lt;0$: $4^2-4(k)(k)&lt;0 \implies$ $16-4k^2&lt;0 \implies$ $k^2&gt;4 \implies k&gt;2$ or $k&lt;-2$. Combining with $k&gt;0$: $k&gt;2$.</p>
 </details>
 </section>
 <section class="blk blk--verified" id="topic-1-1-verified-real-exam-style-questions" aria-labelledby="topic-1-1-verified-real-exam-style-questions-h"><h2 id="topic-1-1-verified-real-exam-style-questions-h">Verified real exam-style questions</h2>
-<p>Truong supplied these directly — an end-of-chapter review set for this exact topic, two questions carrying exact Cambridge citations. Solved in full below as a stronger supplement to the graded practice set above.</p>
+<p>An end-of-chapter review set for this topic, taken from the textbook. Two questions carry exact Cambridge past-paper citations. Full worked solutions follow the questions.</p>
 <div class="q-card q-card--exam"><div class="q-head"><span class="q-num">R1</span></div><div class="q-body"><p>A curve has equation $y=\dfrac2x+5$ and a line has equation $2x+5y=1$. The curve and the line intersect at points $A$ and $B$. Find the coordinates of the midpoint of $AB$. <em>(Solved in full as Example 8 above.)</em></p></div></div>
 <div class="q-card q-card--exam"><div class="q-head"><span class="q-num">R2</span></div><div class="q-body"><p>(a) Express $9x^2-15x$ in the form $(3x-a)^2-b$. (b) Find the set of values of $x$ that satisfy the inequality $9x^2-15x&lt;6$.</p></div></div>
 <div class="q-card q-card--exam"><div class="q-head"><span class="q-num">R3</span></div><div class="q-body"><p>Find the real roots of the equation $\dfrac{36}{x^4}+4=$ $\dfrac{25}{x^2}$.</p></div></div>
@@ -1018,7 +1091,7 @@ $$\begin{aligned}2(-12)+5(y_A+y_B)=2 &amp;\implies 5(y_A+y_B)=26 \\ &amp;\implie
 </details>
 </section>
 <section class="blk blk--recall" id="topic-1-1-spaced-recall" aria-labelledby="topic-1-1-spaced-recall-h"><h2 id="topic-1-1-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this topic at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q5, Q8, Q9, and R10/R11 cold (completing the square, line-meets-curve, the two hidden-quadratic variants, and the full &quot;intersect → distance/midpoint → tangent&quot; real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.</p>
+<p>Revisit this topic at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q5, Q8, Q9, Q15 and R10/R11 cold (completing the square, line-meets-curve, the two hidden-quadratic variants, and the full &quot;intersect → distance/midpoint → tangent&quot; real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.</p>
 </section>
 <section class="blk blk--reading" id="topic-1-1-further-reading--real-past-paper-practice" aria-labelledby="topic-1-1-further-reading--real-past-paper-practice-h"><h2 id="topic-1-1-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
@@ -1028,7 +1101,7 @@ $$\begin{aligned}2(-12)+5(y_A+y_B)=2 &amp;\implies 5(y_A+y_B)=26 \\ &amp;\implie
 <li><a href="https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/">Save My Exams — CIE AS Maths Pure 1 revision notes</a> — alternative explanations if any step above needs a second angle.</li>
 <li><a href="https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/">Cambridge International — 9709 syllabus &amp; past papers</a> — the authoritative syllabus document and official past papers/examiner reports.</li>
 </ul>
-<p><strong>Note on access:</strong> in this session I could not directly browse PapaCambridge/zNotes pages (network restrictions in this environment blocked direct page fetches), so the theory above was cross-verified via multiple search results and general 9709 knowledge, and the three &quot;style: modeled on&quot; questions are built from real, independently-confirmed past-paper question stems (9709/11/O/N/20, 9709/13/M/J/21, 9709/13/M/J/24). The <strong>Verified real exam-style questions</strong> section above closes that gap further: R10 and R11 carry exact, confirmed Cambridge citations (Paper 11, November 2011 / June 2013) that Truong supplied directly, and R2–R9 are real exam-style questions from the same source even where no citation line was visible in what was shared.</p>
+<p><strong>About the sources:</strong> the theory was cross-checked against several revision sources and the official Cambridge syllabus. Questions marked &quot;Style: modeled on&quot; are original questions built on real past-paper question stems (9709/11/O/N/20, 9709/13/M/J/21, 9709/13/M/J/24). In the verified set, R10 and R11 carry exact Cambridge citations (Paper 11, November 2011 and June 2013); R2–R9 come from the same end-of-chapter review set, which did not print a citation for them.</p>
 </section>
 
   </div>

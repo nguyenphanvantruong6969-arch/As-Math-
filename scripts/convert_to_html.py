@@ -298,6 +298,9 @@ def enhance(body_html, chid):
         r'<p class="callout callout--key"><strong>\1',
         body_html,
     )
+    body_html = body_html.replace("<p><strong>In plain words:</strong>", '<p class="callout callout--plain"><strong>In plain words:</strong>')
+    body_html = re.sub(r"<p><strong>(Mini example[^<]*)</strong>", r'<p class="mini"><strong>\1</strong>', body_html)
+    body_html = re.sub(r"<p><strong>(The big picture[^<]*)</strong>", r'<p class="lede"><strong>\1</strong>', body_html)
     body_html = re.sub(r"<p><em>\((Style note|Shortcut worth knowing|The curve's)", r'<p class="note"><em>(\1', body_html)
     body_html = re.sub(r"<p><strong>Workflow:</strong>", '<p class="workflow-tag"><strong>Workflow:</strong>', body_html)
     body_html = body_html.replace(

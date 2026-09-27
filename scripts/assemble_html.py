@@ -397,6 +397,14 @@ b, strong{ font-weight:700; }
 }
 .callout > p:last-child{ margin-bottom:0; }
 aside.callout{ padding:14px 18px 2px; }
+.callout--plain{ background:var(--surface-2); border-color:var(--rule); font-size:1.02rem; }
+.callout--plain strong:first-child{ color:var(--board-strong); }
+.mini{ font-size:16px; color:var(--ink-soft); }
+.mini strong:first-child{
+  font:600 11.5px "IBM Plex Mono", monospace; letter-spacing:.05em; text-transform:uppercase;
+  color:var(--citation); margin-right:4px;
+}
+.lede{ font-size:1.05rem; }
 .note{ font-size:15px; color:var(--ink-soft); }
 .workflow-tag{
   display:inline-block; font-size:14.5px; padding:4px 12px; border-radius:8px;
