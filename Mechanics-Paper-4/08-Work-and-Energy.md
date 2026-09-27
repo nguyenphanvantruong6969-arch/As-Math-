@@ -172,12 +172,22 @@ $$\text{gain in KE}=68.4-24=44.4\,\text{J}=\tfrac12(5)v^2=2.5v^2 \implies v^2=17
 
 ## Checklist of learning and understanding
 
-- The work done by a constant force $F$, when its point of application moves through a displacement $d$ at angle $\theta$ to the force, is $W=Fd\cos\theta$.
-- A force perpendicular to the motion ($\theta=90°$) always does zero work, however large it is and however long it acts.
-- The kinetic energy of a particle of mass $m$ moving at speed $v$ is $\tfrac12mv^2$; its gravitational potential energy at height $h$ above a chosen reference level is $mgh$.
-- The work done by the resultant force acting on a particle is equal to its change in kinetic energy.
-- If no work is done against a resistive force, the total mechanical energy ($\text{KE}+\text{GPE}$) of a particle is conserved — this holds even along a curved path, since only the overall change in height and speed matter.
-- If a resistance does act, initial mechanical energy $=$ final mechanical energy $+$ work done against the resistance.
+*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+
+- The work done, in joules, by a force of magnitude $F\,\text{N}$ in moving a body a distance $d\,\text{m}$ in the direction of the force is: $W=Fd$
+- The work done, in joules, by a force of magnitude $F\,\text{N}$ in moving a body a distance $d\,\text{m}$ at an angle $\theta$ to the direction of the force is: $W=Fd\cos\theta$
+- The kinetic energy, in joules, of a body of mass $m\,\text{kg}$ moving with speed $v\,\text{m}\,\text{s}^{-1}$ is: $\text{KE}=\tfrac12mv^2$
+- The gravitational potential energy, in joules, of a body of mass $m\,\text{kg}$ at height $h\,\text{m}$ above the base level is: $\text{GPE}=mgh$
+
+### Knowledge summary
+
+| Checklist point | What you must be able to do | Where in this file |
+|---|---|---|
+| $W=Fd$ | Work by a constant force along the motion; work *against* a resistance $=$ resistance $\times$ distance | Sample Q3, Q8, Q10 |
+| $W=Fd\cos\theta$ | Only the component of the force along the displacement does work; a perpendicular force does none | Sample Q1 |
+| $\text{KE}=\tfrac12mv^2$ | Change in KE uses $\tfrac12m(v^2-u^2)$ — never $\tfrac12m(v-u)^2$ | Sample Q2, Q6 |
+| $\text{GPE}=mgh$ | $h$ is **vertical** height: on a slope, $h=d\sin\theta$ | Sample Q5, Q9, Q11 |
+| *(Implied)* Energy accounting | Work by driving force $=\Delta\text{KE}+\Delta\text{GPE}+$ work against resistance (developed fully in [Chapter 9](09-The-Work-Energy-Principle-and-Power.md)) | Sample Q3, Q5, Q7 |
 
 ---
 
@@ -232,6 +242,302 @@ $$64=10d+5d=15d \implies d=\frac{64}{15}\approx4.27\,\text{m}$$
 
 ---
 
+## Sample questions (coursebook end-of-chapter set)
+
+Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+
+```mermaid
+flowchart TD
+    A[List the energy stores at start and end] --> B[KE = 1/2 m v^2 at each end]
+    A --> C[GPE = m g h, h vertical; slope: h = d sin theta]
+    A --> D[Work terms: driving force x d, resistance x d, F d cos theta]
+    B --> E[Energy equation: WD by driving + KE start + GPE start = KE end + GPE end + WD against resistance]
+    C --> E
+    D --> E
+    E --> F[Solve for the unknown: force, distance, speed or angle]
+```
+
+### Sample Q1 — Rope at an angle (9709/43/M/J/11 Q1)
+
+A block is pulled for a distance of $50\,\text{m}$ along a horizontal floor, by a rope that is inclined at an angle of $\alpha^\circ$ to the floor. The tension in the rope is $180\,\text{N}$ and the work done by the tension is $8200\,\text{J}$. Find the value of $\alpha$. **[3]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 43 Q1 June 2011*
+
+**Workflow** — $W=Fd\cos\alpha$; solve for $\alpha$.
+
+<details>
+<summary>Worked solution</summary>
+
+$180(50)\cos\alpha=8200 \Rightarrow \cos\alpha=0.9111 \Rightarrow \alpha\approx24.3$.
+
+</details>
+
+### Sample Q2 — Ball thrown upwards
+
+A ball of mass $30\,\text{g}$ is thrown vertically upwards with an initial speed of $4\,\text{m}\,\text{s}^{-1}$. Air resistance can be ignored. The ball reaches a maximum height of $80\,\text{cm}$. Find:
+
+**a.** the decrease in kinetic energy **[2]**
+
+**b.** the increase in potential energy. **[2]**
+
+**Workflow** — convert $30\,\text{g}\to0.03\,\text{kg}$, $80\,\text{cm}\to0.8\,\text{m}$; KE at start (zero at top); $mgh$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $\tfrac12(0.03)(16)=0.24\,\text{J}$. **b.** $0.03(10)(0.8)=0.24\,\text{J}$ — equal, as expected with no resistance.
+
+</details>
+
+### Sample Q3 — Car: work by the driving force
+
+A car of mass $1600\,\text{kg}$ is driven $200\,\text{m}$ along a straight horizontal road. The car starts with a speed of $3\,\text{m}\,\text{s}^{-1}$ and finishes with a speed of $20\,\text{m}\,\text{s}^{-1}$. A constant resistance of $40\,\text{N}$ acts.
+
+**a.** Find the acceleration of the car. **[2]**
+
+**b.** Find the work done by the driving force. **[2]**
+
+**Workflow**
+1. $v^2=u^2+2as$.
+2. WD by driving force $=\Delta\text{KE}+$ WD against resistance.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $400=9+400a \Rightarrow a=0.9775\,\text{m}\,\text{s}^{-2}$.
+
+**b.** $\tfrac12(1600)(400-9)+40(200)=312\,800+8000=320\,800\,\text{J}$.
+
+</details>
+
+### Sample Q4 — Box pushed up a slope *(Proof, Modelling)*
+
+A box of mass $20\,\text{kg}$ is pushed $3\,\text{m}$ up a slope inclined at an angle $\alpha$ to the horizontal. The work done by the push force is $900\,\text{J}$ and non-gravitational resistance (friction and air resistance) is $40\,\text{N}$.
+
+**a.** Work out the push force. **[1]**
+
+**b.** Show that the acceleration of the box up the slope, $a\,\text{m}\,\text{s}^{-2}$, is given by $a=13-10\sin\alpha$. **[3]**
+
+**c.** What assumptions have you made? **[1]**
+
+**Workflow**
+1. $P=W/d$ (push parallel to the slope).
+2. $P-40-mg\sin\alpha=ma$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $P=\dfrac{900}3=300\,\text{N}$.
+
+**b.** $300-40-200\sin\alpha=20a \Rightarrow a=13-10\sin\alpha$. ✓
+
+**c.** The push acts parallel to the slope and is constant; the resistance is constant; the box is a particle.
+
+</details>
+
+### Sample Q5 — Down then up a path (9709/42/M/J/13 Q2)
+
+$A$ and $B$ are two points $50$ metres apart on a straight path inclined at an angle $\theta$ to the horizontal, where $\sin\theta=0.05$, with $A$ above the level of $B$. A block of mass $16\,\text{kg}$ is pulled down the path from $A$ to $B$. The block starts from rest at $A$ and reaches $B$ with a speed of $10\,\text{m}\,\text{s}^{-1}$. The work done by the pulling force acting on the block is $1150\,\text{J}$.
+
+**a.** Find the work done against the resistance to motion. **[3]**
+
+**b.** The block is now pulled up the path from $B$ to $A$. The work done by the pulling force and the work done against the resistance to motion are the same as in the case of the downward motion. Show that the speed of the block when it reaches $A$ is the same as its speed when it started at $B$. **[2]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 42 Q2 June 2013*
+
+**Workflow**
+1. Height drop $=50(0.05)=2.5\,\text{m}$ → GPE loss.
+2. Pull WD $+$ GPE loss $=$ KE gain $+$ WD against resistance.
+3. (b) Pull WD $-$ resistance WD $-$ GPE gain $=\Delta$KE.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** GPE loss $=16(10)(2.5)=400\,\text{J}$; KE gain $=800\,\text{J}$. WD against resistance $=1150+400-800=750\,\text{J}$.
+
+**b.** $\Delta\text{KE}=1150-750-400=0$, so the speed is unchanged. ✓
+
+</details>
+
+### Sample Q6 — Basketball *(Modelling)*
+
+A basketball of mass $0.625\,\text{kg}$ is thrown from a height of $2\,\text{m}$ with a speed of $6\,\text{m}\,\text{s}^{-1}$. It passes through the hoop at a height of $3\,\text{m}$ with speed $4\,\text{m}\,\text{s}^{-1}$.
+
+**a.** Find the change in the kinetic energy of the ball, stating whether this is an increase or a decrease. **[3]**
+
+**b.** Find the change in the potential energy of the ball, stating whether this is an increase or a decrease. **[3]**
+
+**c.** What difference does changing the ball's angle of projection make? **[1]**
+
+**Workflow** — $\tfrac12m(v^2-u^2)$; $mg\Delta h$; think about what energy depends on.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $\tfrac12(0.625)(16-36)=-6.25$: a decrease of $6.25\,\text{J}$.
+
+**b.** $0.625(10)(1)=6.25\,\text{J}$ increase.
+
+**c.** None to these energy changes: they depend only on speeds and heights, not direction. (Without air resistance the speed at the hoop is $4\,\text{m}\,\text{s}^{-1}$ whatever the angle, provided the ball still reaches the hoop.)
+
+</details>
+
+### Sample Q7 — Lorry on a hill (9709/43/M/J/12 Q5)
+
+A lorry of mass $16\,000\,\text{kg}$ moves on a straight hill inclined at angle $\alpha^\circ$ to the horizontal. The length of the hill is $500\,\text{m}$.
+
+**a.** While the lorry moves from the bottom to the top of the hill at constant speed, the resisting force acting on the lorry is $800\,\text{N}$ and the work done by the driving force is $2800\,\text{kJ}$. Find the value of $\alpha$. **[4]**
+
+**b.** On the return journey the speed of the lorry is $20\,\text{m}\,\text{s}^{-1}$ at the top of the hill. While the lorry travels down the hill, the work done by the driving force is $2400\,\text{kJ}$ and the work done against the resistance to motion is $800\,\text{kJ}$. Find the speed of the lorry at the bottom of the hill. **[4]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 43 Q5 June 2012*
+
+**Workflow**
+1. Constant speed ⇒ $\Delta\text{KE}=0$: driving WD $=$ resistance WD $+$ GPE gain.
+2. Down: KE bottom $=$ KE top $+$ driving WD $+$ GPE loss $-$ resistance WD.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $2\,800\,000=800(500)+16\,000(10)(500\sin\alpha) \Rightarrow \sin\alpha=0.03 \Rightarrow \alpha\approx1.72$.
+
+**b.** GPE loss $=16\,000(10)(15)=2400\,\text{kJ}$. KE bottom $=3200+2400+2400-800=7200\,\text{kJ}$ ⇒ $v^2=\dfrac{2(7\,200\,000)}{16\,000}=900 \Rightarrow v=30\,\text{m}\,\text{s}^{-1}$.
+
+</details>
+
+### Sample Q8 — Box sliding to rest
+
+A box of mass $20\,\text{kg}$ moves across a horizontal floor. The coefficient of friction between the box and the floor is $0.2$, and friction is the only resistance force. The box has initial speed $3\,\text{m}\,\text{s}^{-1}$ and moves until it comes to rest.
+
+**a.** Find the retardation (negative acceleration) of the box. **[3]**
+
+**b.** Find the distance that the box travels. **[3]**
+
+**c.** Find the work done against friction. **[3]**
+
+**Workflow** — $F=\mu mg$, $a=F/m$; $v^2=u^2+2as$; WD $=Fd$ (check: equals the initial KE).
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $F=40\,\text{N}$, retardation $2\,\text{m}\,\text{s}^{-2}$. **b.** $s=\dfrac9{4}=2.25\,\text{m}$. **c.** $40(2.25)=90\,\text{J}$ $\left(=\tfrac12(20)(9)\right)$.
+
+</details>
+
+### Sample Q9 — Skateboarder descending a hill
+
+Sam and his skateboard have a combined mass of $100\,\text{kg}$. He accelerates from $0\,\text{m}\,\text{s}^{-1}$ to $20\,\text{m}\,\text{s}^{-1}$ while descending a hill. The hill is modelled as a slope at an angle of $\sin^{-1}0.2$ to the horizontal. The non-gravitational resistance is $200\,\text{N}$. The bottom of the hill is $10\,\text{m}$ below the top of the hill. Find:
+
+**a.** the increase in the kinetic energy of Sam and his skateboard **[3]**
+
+**b.** the decrease in the potential energy of Sam and his skateboard **[2]**
+
+**c.** the distance that the skateboard travels **[3]**
+
+**d.** the work done against resistance. **[2]**
+
+**Workflow** — $\tfrac12mv^2$; $mgh$; $d=h/\sin\theta$; $200d$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $\tfrac12(100)(400)=20\,000\,\text{J}$. **b.** $100(10)(10)=10\,000\,\text{J}$. **c.** $d=\dfrac{10}{0.2}=50\,\text{m}$. **d.** $200(50)=10\,000\,\text{J}$.
+*(Energy check: the $20\,000\,\text{J}$ KE gain plus $10\,000\,\text{J}$ against resistance exceeds the $10\,000\,\text{J}$ GPE loss, so Sam himself must supply $20\,000\,\text{J}$ — he is pushing along.)*
+
+</details>
+
+### Sample Q10 — Kiera on a slide
+
+Kiera climbs up a ladder to sit at the top of a slide $2\,\text{m}$ above the ground. Her potential energy increases by $1280\,\text{J}$.
+
+**a.** Find Kiera's weight. **[1]**
+
+**b.** Kiera then slides down the slide, starting from rest. The slide is modelled as a slope at an angle $\theta$ to the horizontal. The resistance force is a constant $20\,\text{N}$. The work done against resistance by Kiera when she is sliding is $80\,\text{J}$. Find the length of the slide. **[2]**
+
+**c.** Find the value of $\theta$. **[3]**
+
+**d.** Find Kiera's speed when she reaches the bottom of the slide. **[4]**
+
+**Workflow** — $mg=\text{GPE}/h$; length $=$ WD$/F$; $\sin\theta=h/L$; KE $=$ GPE $-$ WD against resistance.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $640\,\text{N}$. **b.** $\dfrac{80}{20}=4\,\text{m}$. **c.** $\sin\theta=\tfrac24 \Rightarrow \theta=30^\circ$.
+**d.** KE $=1280-80=1200\,\text{J}$; $m=64\,\text{kg}$; $v^2=\dfrac{2400}{64}=37.5 \Rightarrow v\approx6.12\,\text{m}\,\text{s}^{-1}$.
+
+</details>
+
+### Sample Q11 — Box projected up a ramp *(Proof)*
+
+A ramp is inclined at an angle $\sin^{-1}0.1$ to the horizontal. A box of mass $40\,\text{kg}$ is projected up the ramp with initial speed $5\,\text{m}\,\text{s}^{-1}$. The coefficient of friction between the ramp and the box is $0.05$, and no other resistance forces act.
+
+**a.** Find the acceleration of the box, stating its direction. **[4]**
+
+**b.** The box comes to rest when it reaches the top of the ramp. Find the length of the ramp. **[3]**
+
+**c.** Find the gain in the potential energy of the box. **[3]**
+
+**d.** The total mechanical energy is the sum of the kinetic energy and the potential energy. Show that the overall loss in the mechanical energy of the box is $166\,\text{J}$. **[3]**
+
+**Workflow**
+1. $\cos\theta=\sqrt{0.99}$; friction and weight component both act down the slope.
+2. $s=u^2/(2|a|)$; GPE $=mgs\sin\theta$.
+3. Loss $=$ initial KE $-$ final GPE (equals WD against friction).
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $a=-10(0.1+0.05\sqrt{0.99})=-1.50\,\text{m}\,\text{s}^{-2}$, i.e. $1.50\,\text{m}\,\text{s}^{-2}$ down the ramp.
+
+**b.** $s=\dfrac{25}{2(1.4975)}\approx8.35\,\text{m}$.
+
+**c.** $40(10)(8.347)(0.1)\approx334\,\text{J}$.
+
+**d.** $500-333.9=166.1\approx166\,\text{J}$. ✓ (Check: friction $\times$ distance $=19.90\times8.347=166\,\text{J}$.)
+
+</details>
+
+### Sample Q12 — Human cannonball *(Problem solving, Modelling)*
+
+Jack has mass $70\,\text{kg}$. He works as a 'human cannon ball'. Jack is projected with speed $12\,\text{m}\,\text{s}^{-1}$ at an angle of $45^\circ$ above the horizontal. He lands on a trampoline when the angle between his flight and the horizontal is $50^\circ$. Model Jack as a particle with no air resistance.
+
+**a.** Explain why the horizontal component of Jack's velocity is constant. **[2]**
+
+**b.** Find Jack's speed when he hits the trampoline. **[4]**
+
+**c.** Find the kinetic energy gained during the flight. **[3]**
+
+**d.** The gain in Jack's kinetic energy equals the loss in his gravitational potential energy. Find the difference in height between the mouth of the cannon and the trampoline. **[3]**
+
+**e.** By changing the angle of projection, Jack can change the angle between his flight and the horizontal when he lands. Suppose that Jack lands on the trampoline at an angle $\alpha$ to the horizontal. What could happen if $\alpha$ is very small? **[1]**
+
+**f.** What could happen if $\alpha$ is close to $90^\circ$? **[1]**
+
+**Workflow**
+1. Only force is weight (vertical) ⇒ no horizontal acceleration.
+2. Landing speed $=\dfrac{\text{horizontal component}}{\cos50^\circ}$.
+3. $\Delta\text{KE}$, then $h=\Delta\text{KE}/(mg)$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** With no air resistance the only force is his weight, which is vertical, so there is no horizontal force and no horizontal acceleration.
+
+**b.** Horizontal $=12\cos45^\circ=6\sqrt2$; speed $=\dfrac{6\sqrt2}{\cos50^\circ}\approx13.2\,\text{m}\,\text{s}^{-1}$.
+
+**c.** $\tfrac12(70)(174.26-144)\approx1060\,\text{J}$ (1059 J).
+
+**d.** $h=\dfrac{1059}{700}\approx1.51\,\text{m}$ (trampoline below the cannon mouth).
+
+**e.** He would be moving almost horizontally — he could skid across or overshoot the trampoline rather than bounce.
+
+**f.** He would be moving almost vertically and very fast (landing speed $=$ horizontal component $/\cos\alpha$ becomes huge), so he would hit the trampoline very hard — dangerous.
+
+</details>
+
+---
+
 ## Spaced recall
 
 Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, and Q7 cold (the combined GPE/KE calculation, energy loss to resistance on an incline, and the full energy-balance verification — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
@@ -244,7 +550,7 @@ Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Note on access:** as with the previous chapters, WebFetch (direct page browsing) is not available in this sandboxed environment, so this file was built from the syllabus's own stated objectives, the coursebook's stated chapter structure, and general 9709 Mechanics knowledge. The worked examples and practice set are original. If you send a real end-of-chapter set, I'll fold it in with full citations.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
 
 ---
 
