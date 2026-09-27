@@ -26,25 +26,30 @@ By the end of this topic you should be able to:
 | Reflections | Step 6c |
 | Stretches | Step 6b |
 | Combined transformation | Step 7 |
+| Self-inverse functions | Step 5 |
 
 ---
 
 ## Quick-reference box
 
+*(Rows 1–7 are your textbook's own "Checklist of learning and understanding," reproduced exactly.)*
+
+| Task | Rule |
+|---|---|
+| Functions | A function is a rule that maps each $x$ value to just one $y$ value for a defined set of input values; a function can be either **one-one** or **many-one**. The set of input values is the **domain**; the set of output values is the **range** (or image set). |
+| Composite functions | $fg(x)$ means the function $g$ acts on $x$ first, then $f$ acts on the result; $fg$ only exists if the **range of $g$** is contained within the **domain of $f$**; in general $fg(x)\neq gf(x)$. |
+| Inverse functions — definition & method | The inverse of $f(x)$ is the function that undoes what $f(x)$ has done: $ff^{-1}(x)=f^{-1}f(x)=x$, or if $y=f(x)$ then $x=f^{-1}(y)$. Steps to find it: **1.** write the function as $y=\ldots$; **2.** interchange the $x$ and $y$ variables; **3.** rearrange to make $y$ the subject. |
+| Inverse functions — domain, range, existence, graph | The domain of $f^{-1}(x)$ is the range of $f(x)$; the range of $f^{-1}(x)$ is the domain of $f(x)$. An inverse function $f^{-1}(x)$ can exist **if, and only if,** $f(x)$ is one-one. The graphs of $f$ and $f^{-1}$ are reflections of each other in the line $y=x$. |
+| Self-inverse functions | If $f(x)=f^{-1}(x)$, then $f$ is called a **self-inverse** function. If $f$ is self-inverse then $ff(x)=x$, and the graph of a self-inverse function has $y=x$ as a line of symmetry. |
+| Transformations of functions | $y=f(x)+a$: translation $\binom0a$. $\ y=f(x+a)$: translation $\binom{-a}0$. $\ y=-f(x)$: reflection in the $x$-axis. $\ y=f(-x)$: reflection in the $y$-axis. $\ y=af(x)$: stretch, factor $a$, parallel to the $y$-axis. $\ y=f(ax)$: stretch, factor $\frac1a$, parallel to the $x$-axis. |
+| Combining transformations | Two vertical (or two horizontal) transformations combined: the order **may** affect the outcome. One horizontal + one vertical combined: the order does **not** affect the outcome. Vertical transformations follow the "normal" order of operations, as used in arithmetic; horizontal transformations follow the **opposite** order to the "normal" order of operations. |
+
+**Beyond the textbook's own checklist**, two graphical tests worth having open:
+
 | Task | Rule |
 |---|---|
 | Is it a function? | Every input gives **exactly one** output (vertical line test) |
 | Is it one-one? | Every output comes from **only one** input (horizontal line test); many-one fails this |
-| Composite $fg(x)$ | Means $f(g(x))$ — apply the **right-hand** function first |
-| Composite exists when | The **range** of the function applied first is a subset of the **domain** of the function applied second |
-| Finding $f^{-1}$ | Write $y=f(x)$ → swap $x$ and $y$ → rearrange for $y$ |
-| Domain/range swap | $\text{domain of }f^{-1} = \text{range of }f$, and $\text{range of }f^{-1} = \text{domain of }f$ |
-| Graph of $f^{-1}$ | Reflection of $y=f(x)$ in the line $y=x$ |
-| $y=f(x)+a$ | translation, vector $\binom{0}{a}$ (up if $a>0$) |
-| $y=f(x+a)$ | translation, vector $\binom{-a}{0}$ (**left** if $a>0$ — the x-direction goes backwards) |
-| $y=af(x)$ | stretch, scale factor $a$, parallel to the **y-axis** |
-| $y=f(ax)$ | stretch, scale factor $\frac1a$, parallel to the **x-axis** |
-| Reflections | special cases: $y=-f(x)$ reflects in the $x$-axis; $y=f(-x)$ reflects in the $y$-axis |
 
 ---
 
@@ -101,6 +106,8 @@ The inverse $f^{-1}$ "undoes" $f$: if $f(a)=b$ then $f^{-1}(b)=a$. It exists **o
 
 The graph of $y=f^{-1}(x)$ is the graph of $y=f(x)$ **reflected in the line $y=x$**. If $(a,b)$ lies on $y=f(x)$, then $(b,a)$ lies on $y=f^{-1}(x)$ — swapping coordinates *is* the reflection. Sketches should always show the mirror line $y=x$ explicitly (Cambridge notes this directly).
 
+**Self-inverse functions — the special case where $f$ reflects onto itself.** If $f(x)=f^{-1}(x)$ for every $x$ in the domain, $f$ is called **self-inverse**. Two consequences follow directly from the definition: applying $f$ twice gets back to the start, $ff(x)=x$ (since $f^{-1}$ undoes $f$, and here $f^{-1}$ *is* $f$); and the graph of a self-inverse function is its **own** reflection in $y=x$, so $y=x$ is a line of symmetry of the graph. **Quick check:** $f(x)=\dfrac1x$ (for $x\neq0$) is self-inverse — from $y=\dfrac1x$, swapping $x$ and $y$ gives $x=\dfrac1y$, which rearranges straight back to $y=\dfrac1x$, i.e. $f^{-1}(x)=\dfrac1x=f(x)$.
+
 ### Step 6 — The four transformations of $y=f(x)$
 
 **(a) Translations**
@@ -134,6 +141,7 @@ Cambridge expects you to use the words **translation, reflection, stretch** prec
 - If the two transformations act on **different axes** (one is an $x$-direction change, the other a $y$-direction change), they're independent — describe each fully, and either order is correct.
 - If **both** transformations act on the **same axis** (e.g. $f(3x-6)$, two $x$-direction operations), the order you apply them in changes the numbers you must quote. Factor the bracket first — write $bx+c$ as $b\left(x+\frac{c}{b}\right)$ — then either: *(i)* stretch (using $b$) then translate (using $\frac{c}{b}$), or *(ii)* translate (using $c$) then stretch (using $b$). Both are valid *as long as you state which order you used and quote the matching number* — mixing the numbers from one order with the description from the other is the single most common error here.
 - **Reflections count as same-axis operations too.** A reflection in the $y$-axis ($f(-x)$) is an $x$-direction operation, so it's "same axis" as any other $x$-direction change (a translation-in-$x$, or a stretch-in-$x$) — the order-matters warning above applies just as much to a reflection-plus-translation pair as it does to a stretch-plus-translation pair (see Example 9).
+- **A memory aid, not a replacement for factoring:** for **vertical** ($y$-direction) combinations, the graphical order matches "normal" arithmetic — in $y=af(x)+d$, you'd multiply by $a$ before adding $d$, and that's genuinely also the order the transformations happen in (no factoring needed, since $x$ isn't touched). For **horizontal** ($x$-direction) combinations, the graphical order runs **opposite** to how you'd evaluate the arithmetic expression inside the bracket — which is exactly *why* reading a translation number straight off an unfactored $bx+c$ goes wrong, and why Step 7's "factor the bracket first" method exists: it's the reliable way to get the actual numbers right, whichever of the two valid orders (see Example 8) you then choose to state.
 
 ### Extension — piecewise-defined functions (not its own syllabus line, but genuinely examined)
 
