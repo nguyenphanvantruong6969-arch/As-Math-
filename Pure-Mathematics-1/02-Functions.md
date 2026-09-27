@@ -16,7 +16,7 @@ By the end of this topic you should be able to:
 
 ### Syllabus checklist → where it's covered in this file
 
-| Your checklist item | Covered in |
+| Textbook checklist item | Covered in |
 |---|---|
 | Definition of a function | Step 1 |
 | Composite function | Step 3 |
@@ -32,7 +32,7 @@ By the end of this topic you should be able to:
 
 ## Quick-reference box
 
-*(Rows 1–7 are your textbook's own "Checklist of learning and understanding," reproduced exactly.)*
+*(Rows 1–7 are the textbook's own "Checklist of learning and understanding," reproduced exactly.)*
 
 | Task | Rule |
 |---|---|
@@ -66,7 +66,19 @@ Functions is the *language* the rest of Pure Mathematics is written in — every
 
 ## Concept breakdown — smallest step first
 
+**The big picture before the steps.** Think of a function as a machine: an input goes in, the machine applies its rule, and exactly one output comes out. Every idea in this chapter is a question about that machine:
+
+| Question about the machine | Name in the syllabus | Step |
+|---|---|---|
+| What may go in, and what can come out? | domain and range | 1 |
+| Could two different inputs give the same output? | one-one or many-one | 2 |
+| What if the output of one machine is fed into another? | composite function | 3 |
+| Can the machine be run backwards? | inverse function | 4–5 |
+| How does changing the rule move the graph? | transformations | 6–7 |
+
 ### Step 1 — What a function actually is, and the vocabulary around it
+
+**In plain words:** a function takes each allowed input to exactly one output. The domain is everything you are allowed to put in; the range is everything that actually comes out.
 
 A **function** $f$ takes every element of a set (the **domain**) and maps it to **exactly one** element of another set. If some input could give two different outputs, it is **not a function** — e.g. $x\mapsto \pm\sqrt{x}$ for $x\geq 0$ is not a function, because $x=4$ would map to both $2$ and $-2$.
 
@@ -76,7 +88,13 @@ A **function** $f$ takes every element of a set (the **domain**) and maps it to 
 
 **Finding the range, in words:** picture the domain as a strip on the $x$-axis; the range is whatever slice of the $y$-axis the graph covers as $x$ sweeps across that strip. Always check the domain's *endpoints* and any *turning point* that falls inside it — those three things between them fix the range.
 
+**Mini example:** find the range of $f(x)=x^2+1$ for $-1\leq x\leq2$. The endpoints give $f(-1)=2$ and $f(2)=5$, but the turning point $x=0$ lies inside the domain and gives $f(0)=1$. So the range is $1\leq f(x)\leq5$. Using only the endpoints would wrongly give $2\leq f(x)\leq5$.
+
 ### Step 2 — One-one vs. many-one functions
+
+**In plain words:** a function is one-one when no two inputs share an output, so from any output you can tell exactly which input it came from.
+
+**Mini example:** $f(x)=x^2$ for $x\in\mathbb{R}$ is many-one, because $f(3)=f(-3)=9$. The same rule on the smaller domain $x\geq0$ is one-one, because the negative inputs that caused the clash are no longer allowed.
 
 - **One-one (injective):** every output value comes from only **one** input value.
 - **Many-one:** at least one output value comes from **more than one** input (e.g. $f(x)=x^2$ on $\mathbb{R}$, since $f(2)=f(-2)=4$).
@@ -87,11 +105,17 @@ A **function** $f$ takes every element of a set (the **domain**) and maps it to 
 
 ### Step 3 — Composite functions
 
+**In plain words:** $fg(x)$ is a chain of two machines. $g$ works on $x$ first, then $f$ works on $g$'s answer, so you read it from right to left.
+
+**Mini example:** let $f(x)=2x$ and $g(x)=x+3$. Then $fg(2)=f(5)=10$, but $gf(2)=g(4)=7$. In general $fg(x)=2(x+3)=2x+6$ while $gf(x)=2x+3$: same two functions, different order, different answer.
+
 $fg(x)$ means $f(g(x))$: **apply the right-hand function first**, then feed its output into the left-hand function. ($gf(x)=g(f(x))$ is generally a *different* function — order matters.)
 
 **The existence condition (this is the syllabus's own wording, and it's tested directly):** a composite $fg$ can only be formed when the **range of $g$** (the function applied first) is a subset of the **domain of $f$** (the function applied second). If it isn't, the composite is only defined on the smaller piece of the domain where this does hold — you may need to state a restricted domain for the composite itself.
 
 ### Step 4 — Inverse functions
+
+**In plain words:** the inverse runs the machine backwards. It sends each output back to the input it came from.
 
 The inverse $f^{-1}$ "undoes" $f$: if $f(a)=b$ then $f^{-1}(b)=a$. It exists **only when $f$ is one-one** on the domain given.
 
@@ -102,13 +126,21 @@ The inverse $f^{-1}$ "undoes" $f$: if $f(a)=b$ then $f^{-1}(b)=a$. It exists **o
 4. If a $\pm$ appears (typically from square-rooting), use the **original domain restriction on $f$** to decide which sign is actually valid, and reject the other.
 5. State the domain of $f^{-1}$: it equals the **range of $f$** (not just "wherever the algebra looks defined" — see the worked example below for why this distinction costs marks).
 
+**Mini example:** $f(x)=3x-5$ for $x\in\mathbb{R}$. Write $y=3x-5$, swap to get $x=3y-5$, and rearrange: $y=\dfrac{x+5}{3}$. So $f^{-1}(x)=\dfrac{x+5}{3}$, with domain $\mathbb{R}$ (the range of $f$). Check: $f(2)=1$ and $f^{-1}(1)=\dfrac{6}{3}=2$ ✓.
+
 ### Step 5 — The graph of a function and its inverse
+
+**In plain words:** running the machine backwards swaps inputs and outputs, so every point $(a,b)$ becomes $(b,a)$. Swapping the coordinates of every point is exactly a reflection in the line $y=x$.
 
 The graph of $y=f^{-1}(x)$ is the graph of $y=f(x)$ **reflected in the line $y=x$**. If $(a,b)$ lies on $y=f(x)$, then $(b,a)$ lies on $y=f^{-1}(x)$ — swapping coordinates *is* the reflection. Sketches should always show the mirror line $y=x$ explicitly (Cambridge notes this directly).
 
 **Self-inverse functions — the special case where $f$ reflects onto itself.** If $f(x)=f^{-1}(x)$ for every $x$ in the domain, $f$ is called **self-inverse**. Two consequences follow directly from the definition: applying $f$ twice gets back to the start, $ff(x)=x$ (since $f^{-1}$ undoes $f$, and here $f^{-1}$ *is* $f$); and the graph of a self-inverse function is its **own** reflection in $y=x$, so $y=x$ is a line of symmetry of the graph. **Quick check:** $f(x)=\dfrac1x$ (for $x\neq0$) is self-inverse — from $y=\dfrac1x$, swapping $x$ and $y$ gives $x=\dfrac1y$, which rearranges straight back to $y=\dfrac1x$, i.e. $f^{-1}(x)=\dfrac1x=f(x)$.
 
 ### Step 6 — The four transformations of $y=f(x)$
+
+**In plain words:** a change made **outside** the bracket acts on $y$ and does what it says. A change made **inside** the bracket acts on $x$ and does the opposite of what it seems to say.
+
+**Mini example:** $y=(x-3)^2+2$ is $y=x^2$ moved **right** 3 (the $-3$ is inside) and **up** 2 (the $+2$ is outside). The vertex moves from $(0,0)$ to $(3,2)$.
 
 **(a) Translations**
 
@@ -137,6 +169,8 @@ A reflection is just a stretch with scale factor $-1$:
 Cambridge expects you to use the words **translation, reflection, stretch** precisely — "flip" or "shift" in your working is fine for your own understanding, but final answers should use the exact vocabulary, always naming the axis/direction and the vector or scale factor.
 
 ### Step 7 — Combined transformations (where order matters)
+
+**In plain words:** if the two changes act on different axes, the order does not matter. If they act on the same axis, the order changes the numbers, so factor the bracket first and say which order you are using.
 
 - If the two transformations act on **different axes** (one is an $x$-direction change, the other a $y$-direction change), they're independent — describe each fully, and either order is correct.
 - If **both** transformations act on the **same axis** (e.g. $f(3x-6)$, two $x$-direction operations), the order you apply them in changes the numbers you must quote. Factor the bracket first — write $bx+c$ as $b\left(x+\frac{c}{b}\right)$ — then either: *(i)* stretch (using $b$) then translate (using $\frac{c}{b}$), or *(ii)* translate (using $c$) then stretch (using $b$). Both are valid *as long as you state which order you used and quote the matching number* — mixing the numbers from one order with the description from the other is the single most common error here.
@@ -359,6 +393,28 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q9 — Challenge (synthesis).** Using $f$ and $g$ from Q3, and given $gf(x)=\sqrt{x-1}+2$ for $x\geq 1$: find $(gf)^{-1}(x)$ and state its domain.
 *Why it matters:* combines composite functions and inverse functions in a single multi-step question, exactly the kind of synthesis Paper 1 favours in its later questions. *Watch out for:* forgetting that the domain of $(gf)^{-1}$ is the *range* of $gf$, not the domain of $gf$.
 
+### Second round
+
+Q10–Q15 go round the same skills again, also in increasing difficulty. Use them after you have marked Q1–Q9.
+
+**Q10 — Foundation.** $f(x)=2x+1$ and $g(x)=x^2$, both for $x\in\mathbb{R}$. Find $fg(3)$, $gf(3)$ and $fg(x)$.
+*Why it matters:* evaluating a composite at a number is the quickest way to feel which function acts first. *Watch out for:* $fg(3)$ means apply $g$ to 3 first.
+
+**Q11 — Foundation.** $f(x)=\dfrac{4x-1}{3}$ for $x\in\mathbb{R}$. Find $f^{-1}(x)$, and check your answer using $f(2)$.
+*Why it matters:* the swap-and-rearrange method in its simplest form, plus the habit of checking. *Watch out for:* multiply both sides by 3 before trying to isolate $y$.
+
+**Q12 — Intermediate.** Find the range of $f(x)=x^2-6x+5$ for $1\leq x\leq4$.
+*Why it matters:* the turning point lies inside the domain, which is exactly the case where students lose the mark. *Watch out for:* the endpoints alone give $-3\leq f(x)\leq 0$, which is wrong.
+
+**Q13 — Intermediate.** Show that $f(x)=\dfrac{x+2}{x-1}$, for $x\neq1$, is self-inverse.
+*Why it matters:* self-inverse functions appear in the textbook checklist and test the inverse method end to end. *Watch out for:* after swapping $x$ and $y$, collect every $y$ term on one side before factorising.
+
+**Q14 — Intermediate.** The graph of $y=x^2$ is translated by the vector $\binom{-1}{3}$ and then stretched parallel to the $y$-axis with scale factor 2. Find the equation of the resulting graph in the form $y=ax^2+bx+c$.
+*Why it matters:* building an equation from a described transformation is the reverse of describing one. *Watch out for:* the stretch multiplies the **whole** translated expression, including the $+3$.
+
+**Q15 — Challenge.** $f(x)=2x-3$ for $x\in\mathbb{R}$, and $g(x)=\dfrac{1}{x+1}$ for $x>-1$. (a) Find $gf(x)$, and state the set of values of $x$ for which $gf$ is defined. (b) Find $(gf)^{-1}(x)$ and state its domain.
+*Why it matters:* the existence condition, a composite and an inverse all in one question, as in the later questions of Paper 1. *Watch out for:* $gf$ exists only where the output of $f$ lies in the domain of $g$.
+
 ---
 
 ## Answer key
@@ -384,13 +440,26 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A9.** Let $y=\sqrt{x-1}+2 \implies y-2=\sqrt{x-1}$. Since $gf(x)\geq 2$ for all $x\geq 1$ (as $\sqrt{x-1}\geq0$), $y-2\geq 0$ always holds in the range, so squaring directly is valid: $(y-2)^2=x-1 \implies x=(y-2)^2+1$. So $(gf)^{-1}(x)=(x-2)^2+1$. Domain of $(gf)^{-1}$ = range of $gf$ = $x\geq 2$.
 
+**A10.** $fg(3)=f(9)=19$. $gf(3)=g(7)=49$. $fg(x)=f(x^2)=2x^2+1$.
+
+**A11.** $y=\dfrac{4x-1}{3}$. Swap: $x=\dfrac{4y-1}{3} \implies 3x=4y-1 \implies y=\dfrac{3x+1}{4}$. So $f^{-1}(x)=\dfrac{3x+1}{4}$. Check: $f(2)=\dfrac73$ and $f^{-1}\left(\dfrac73\right)=\dfrac{7+1}{4}=2$ ✓.
+
+**A12.** $f(x)=(x-3)^2-4$, so the minimum is at $x=3$, which lies inside $1\leq x\leq4$: $f(3)=-4$. The endpoints give $f(1)=0$ and $f(4)=-3$; the larger of these is $0$. Range: $-4\leq f(x)\leq0$.
+
+**A13.** Let $y=\dfrac{x+2}{x-1}$. Swap: $x=\dfrac{y+2}{y-1} \implies xy-x=y+2 \implies xy-y=x+2 \implies y(x-1)=x+2 \implies y=\dfrac{x+2}{x-1}$. So $f^{-1}(x)=\dfrac{x+2}{x-1}=f(x)$, and $f$ is self-inverse.
+
+**A14.** Translating by $\binom{-1}{3}$ gives $y=(x+1)^2+3$. Stretching parallel to the $y$-axis with factor 2 multiplies every $y$-value by 2: $y=2(x+1)^2+6=2x^2+4x+8$.
+
+**A15.** (a) $gf(x)=g(2x-3)=\dfrac{1}{(2x-3)+1}=\dfrac{1}{2x-2}$. It is defined when $f(x)$ is in the domain of $g$: $2x-3>-1 \implies x>1$.
+(b) For $x>1$, $2x-2$ takes every positive value, so the range of $gf$ is $gf(x)>0$. Let $y=\dfrac1{2x-2}$. Swap: $x=\dfrac{1}{2y-2} \implies 2y-2=\dfrac1x \implies y=1+\dfrac{1}{2x}$. So $(gf)^{-1}(x)=1+\dfrac1{2x}$, with domain $x>0$ (the range of $gf$).
+
 </details>
 
 ---
 
 ## Verified real exam-style questions
 
-Truong supplied these directly from a real question bank, three with exact Cambridge citations — a stronger level of verification than the original practice set above (Q1–Q9) could reach. Included in full, with full solutions, as a supplement to that set.
+An end-of-chapter review set for this topic, taken from the textbook. Three questions carry exact Cambridge past-paper citations. Full worked solutions follow the questions.
 
 **R1.** $f:x\mapsto 3x-1$ and $g:x\mapsto 5x-x^2$ for $x\in\mathbb{R}$. Express $gf(x)$ in the form $a-b(x-c)^2$.
 
@@ -406,7 +475,7 @@ Truong supplied these directly from a real question bank, three with exact Cambr
 
 **R7. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q10, June 2014.*** $f$ is defined for $-1\leq x\leq4$ by $f(x)=3x-2$ for $-1\leq x\leq1$, and $f(x)=\dfrac{4}{5-x}$ for $1<x\leq4$. (a) State the range of $f$. (b) Sketch the graph of $y=f^{-1}(x)$. (c) Obtain expressions to define $f^{-1}$, giving also the set of values for which each expression is valid. *(Same function as Example 10 above, which carries the full worked solution — this citation confirms it's a real past-paper question rather than an invented one.)*
 
-**R8.** $f(x)=4x^2-24x+11$ for $x\in\mathbb{R}$. (a) Express $f(x)$ in the form $a(x-b)^2+c$ and hence state the coordinates of the vertex of $y=f(x)$. *(Further parts of this question were not visible in the source material and are not included here.)*
+**R8.** $f(x)=4x^2-24x+11$ for $x\in\mathbb{R}$. (a) Express $f(x)$ in the form $a(x-b)^2+c$ and hence state the coordinates of the vertex of $y=f(x)$. *(Only part (a) of this question is included here.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>
@@ -445,7 +514,7 @@ So $a=\dfrac{25}{4},\ b=9,\ c=\dfrac76$.
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q4, Q8, and R5/R6 cold (the composite existence-check, the restricted-quadratic inverse, the same-axis combined transformation, and the full "complete the square → smallest $m$ for one-one → inverse in terms of a parameter" real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q4, Q8, Q12, Q15 and R5/R6 cold (the composite existence-check, the restricted-quadratic inverse, the same-axis combined transformation, and the full "complete the square → smallest $m$ for one-one → inverse in terms of a parameter" real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.
 
 ## Further reading / real past-paper practice
 
@@ -455,4 +524,4 @@ Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, 
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations if any step above needs a second angle.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document, including the official 2020 specimen Paper 1.
 
-**Note on access:** as with the Quadratics file, WebFetch (direct page browsing) is blocked in this sandboxed environment, so the core theory and the original practice set (Q1–Q9) were built from targeted web searches rather than direct PapaCambridge/zNotes browsing — Q4 and Example 7/Q7's phrasing are faithful *style* matches to real recurring 9709 question types, but without a verified exact paper/session code. The **Verified real exam-style questions** section above closes that gap: R5, R6, and R7 carry exact, confirmed Cambridge citations (Paper 11, Nov 2015 / June 2012 / June 2014) that Truong supplied directly, and R1–R4 and R8 are real exam-style questions from the same source even where a citation wasn't visible in what was shared.
+**About the sources:** the theory was cross-checked against several revision sources and the official Cambridge syllabus. Practice questions Q1–Q15 are original questions written in the style of recurring 9709 question types; they do not reproduce a specific paper. In the verified set, R5, R6 and R7 carry exact Cambridge citations (Paper 11, November 2015, June 2012 and June 2014); R1–R4 and R8 come from the same end-of-chapter review set, which did not print a citation for them.

@@ -623,9 +623,9 @@ window.MathJax = {
   document.querySelectorAll('.chapter-body table').forEach(function(t){
     var wrap = document.createElement('div');
     wrap.className = 'table-wrap';
-    // two-column "task / rule" tables stack into label + value cards on phones
+    // two- and three-column tables stack into label + value cards on phones
     var heads = Array.prototype.map.call(t.querySelectorAll('thead th'), function(th){ return th.textContent.trim(); });
-    if (heads.length === 2){
+    if (heads.length >= 2 && heads.length <= 3){
       wrap.className += ' stackable';
       t.querySelectorAll('tbody tr').forEach(function(tr){
         Array.prototype.forEach.call(tr.children, function(td, i){ td.setAttribute('data-label', heads[i] || ''); });
