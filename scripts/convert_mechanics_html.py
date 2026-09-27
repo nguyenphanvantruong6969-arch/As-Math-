@@ -205,6 +205,7 @@ SECTION_KINDS = [
     ("Chapter sections", "syllabus", "Sections"),
     ("Syllabus objectives", "syllabus", "Objectives"),
     ("Checklist of learning", "checklist", "Checklist"),
+    ("Question-type workflows", "types", "Question types"),
     ("Sample questions", "samples", "Sample questions"),
     ("Quick-reference", "quickref", "Quick reference"),
     ("Why this matters", "why", "Why it matters"),
@@ -289,7 +290,74 @@ def label_answers(section_html):
     )
 
 
-def samplify(section_html):
+def typify(section_html, chid):
+    """Turn the '### Type X — title' blocks into (1) a bar chart of how many
+    sample questions each type covers and (2) one flow diagram per type.
+    Returns the new html and a map {question number: (letter, title, anchor)}."""
+    parts = re.split(r"(?=<h3 id=)", section_html)
+    intro, types = parts[0], []
+    for part in parts[1:]:
+        m = re.match(r'<h3 id="[^"]+">Type ([A-Z])\s+—\s+(.*?)</h3>(.*)', part, flags=re.DOTALL)
+        body = m.group(3)
+        qs = [int(q) for q in re.findall(r"Q(\d+)", re.search(r"<strong>Seen in:</strong>(.*?)</p>", body).group(1))]
+        spot = re.search(r"<strong>Spot it:</strong>\s*(.*?)</p>", body, flags=re.DOTALL).group(1)
+        steps = re.findall(r"<li>(.*?)</li>", re.search(r"<ol>(.*?)</ol>", body, flags=re.DOTALL).group(1), flags=re.DOTALL)
+        trap = re.search(r"<strong>Trap:</strong>\s*(.*?)</p>", body, flags=re.DOTALL).group(1)
+        types.append({"L": m.group(1), "title": m.group(2), "qs": qs, "spot": spot, "steps": steps,
+                      "trap": trap, "id": f"{chid}-type-{m.group(1).lower()}"})
+    total = sum(len(x["qs"]) for x in types)
+    peak = max(len(x["qs"]) for x in types)
+    plain = lambda s: re.sub(r"<[^>]+>|\$|\\", "", s)
+    qmap = {q: (x["L"], plain(x["title"]), x["id"]) for x in types for q in x["qs"]}
+
+    # chart: one series, sorted by count, value at the bar tip, hover/focus tooltip
+    rows = []
+    for x in sorted(types, key=lambda x: (-len(x["qs"]), x["L"])):
+        n = len(x["qs"])
+        qlist = ", ".join(f"Q{q}" for q in x["qs"])
+        tip = f"Type {x['L']}: {plain(x['title'])} · {n} of {total} questions · {qlist}"
+        rows.append(
+            f'<a class="tc-row" href="#{x["id"]}" data-tip="{html.escape(tip)}">'
+            f'<span class="tc-label"><b>{x["L"]}</b> {x["title"]}</span>'
+            f'<span class="tc-track"><span class="tc-bar" style="--w:{n / peak:.3f}"></span>'
+            f'<span class="tc-val">{n}</span></span></a>'
+        )
+    table = "".join(
+        f'<tr><td>Type {x["L"]}</td><td>{x["title"]}</td><td class="num">{len(x["qs"])}</td>'
+        f'<td>{", ".join(f"Q{q}" for q in x["qs"])}</td></tr>' for x in types
+    )
+    chart = (
+        '<figure class="type-chart">'
+        f'<figcaption><span class="tc-title">Sample questions per type</span>'
+        f'<span class="tc-sub">{total} questions · {len(types)} types · select a bar to jump to its workflow</span></figcaption>'
+        f'<div class="tc-rows">{"".join(rows)}</div>'
+        '<details class="tc-table"><summary><span class="sum-closed">Show as table</span>'
+        '<span class="sum-open">Hide table</span></summary>'
+        '<table><thead><tr><th>Type</th><th>Name</th><th>Questions</th><th>Question numbers</th></tr></thead>'
+        f'<tbody>{table}</tbody></table></details></figure>'
+    )
+
+    cards = []
+    for x in types:
+        nodes = "".join(
+            f'<li class="flow-step"><span class="flow-n">{i}</span><span class="flow-t">{s}</span></li>'
+            for i, s in enumerate(x["steps"], 1)
+        )
+        seen = "".join(f'<a class="chip chip--q" href="#{chid}-sq{q}">Q{q}</a>' for q in x["qs"])
+        cards.append(
+            f'<article class="type-card" id="{x["id"]}">'
+            f'<header class="type-head"><span class="badge badge--type">Type {x["L"]}</span>'
+            f'<h3>{x["title"]}</h3><span class="type-count">{len(x["qs"])} of {total}</span></header>'
+            f'<p class="type-spot"><span class="type-k">Spot it</span> {x["spot"]}</p>'
+            f'<ol class="flow">{nodes}</ol>'
+            f'<p class="type-trap"><span class="type-k">Trap</span> {x["trap"]}</p>'
+            f'<p class="type-seen"><span class="type-k">Practise with</span> {seen}</p>'
+            '</article>\n'
+        )
+    return intro + chart + "".join(cards), qmap
+
+
+def samplify(section_html, chid="", qmap=None):
     """Turn each '### Sample Qn — title' block into a question card whose
     'Workflow' list is boxed and whose worked solution stays collapsed."""
     parts = re.split(r"(?=<h3 id=)", section_html)
@@ -300,6 +368,7 @@ def samplify(section_html):
             out.append(part)
             continue
         sid, num, title, body = m.groups()
+        qn = int(num[1:])
         cite = re.search(r"\((9709/[^)]*)\)", title)
         tags = re.findall(r"<em>\(([^)]*)\)</em>", title)
         title = re.sub(r"\s*<em>\([^)]*\)</em>", "", title)
@@ -308,6 +377,9 @@ def samplify(section_html):
                         for tag in tags for x in (y.strip() for y in tag.split(",")))
         if cite:
             chips += f'<span class="chip chip--paper">{cite.group(1)}</span>'
+        if qmap and qn in qmap:
+            L, tname, tid = qmap[qn]
+            chips += f'<a class="chip chip--type" href="#{tid}" title="{html.escape(tname)}">Type {L} · workflow</a>'
         body = re.sub(
             r"<p><strong>Workflow</strong>(.*?)</p>\n(<ol>.*?</ol>)?",
             lambda w: ('<div class="wf"><p class="wf-label">Workflow</p>'
@@ -321,7 +393,7 @@ def samplify(section_html):
             body)
         out.append(
             f'<article class="card card--sample" id="{sid}">'
-            f'<header class="card-head"><div class="sq-meta"><span class="badge badge--sample">{num}</span>{chips}</div>'
+            f'<header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="{chid}-sq{qn}">{num}</span>{chips}</div>'
             f'<h3>{title}</h3></header><div class="card-body">{body}</div></article>\n'
         )
     return "".join(out)
@@ -354,7 +426,8 @@ def enhance(body_html, chid):
     parts = re.split(r"(?=<h2 id=)", body_html)
     out = [parts[0]] if parts[0].strip() else []
     subheads = []
-    counts = {"examples": 0, "practice": 0, "samples": 0}
+    counts = {"examples": 0, "practice": 0, "samples": 0, "types": 0}
+    qmap = {}
     for part in parts[1:]:
         m = re.match(r'<h2 id="([^"]+)">(.*?)</h2>(.*)', part, flags=re.DOTALL)
         sid, htext, rest = m.group(1), m.group(2), m.group(3)
@@ -365,8 +438,11 @@ def enhance(body_html, chid):
         if kind in ("practice", "verified"):
             rest = questionify(rest)
             counts["practice" if kind == "practice" else "exam"] += len(re.findall(r'<span class="q-num">', rest))
+        if kind == "types":
+            rest, qmap = typify(rest, chid)
+            counts["types"] = rest.count('class="type-card"')
         if kind == "samples":
-            rest = samplify(rest)
+            rest = samplify(rest, chid, qmap)
             counts["samples"] += rest.count('class="card card--sample"')
         if kind in ("answers", "verified"):
             rest = label_answers(rest)

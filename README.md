@@ -41,11 +41,11 @@ Organised by **chapter**, following the chapter breakdown of the *Cambridge Inte
 
 Files are built one at a time, in chapter order, with a review checkpoint after each.
 
-Each Mechanics chapter file also carries the coursebook's own **Checklist of learning and understanding** (transcribed verbatim, with a knowledge summary) and the full **Sample questions** bank from the chapter-end exercise — 128 questions in total, each with a step-by-step workflow and a collapsible worked solution.
+Each Mechanics chapter file also carries the coursebook's own **Checklist of learning and understanding** (transcribed verbatim, with a knowledge summary) and the full **Sample questions** bank from the chapter-end exercise — 128 questions in total, each with a step-by-step workflow and a collapsible worked solution. A **Question-type workflows** section before the bank sorts those questions into 3–5 types per chapter (37 in all), each with how to spot it, a numbered workflow and the most common trap.
 
 ### Mechanics HTML study reference
 
-[`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all nine chapters on one page with sidebar navigation, rendered maths (MathJax) and diagrams (Mermaid), in light and dark themes. Rebuild it after editing any chapter file:
+[`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all nine chapters on one page with sidebar navigation, rendered maths (MathJax) and diagrams (Mermaid), in light and dark themes. Each chapter charts how many sample questions fall into each question type and draws every type's workflow as a step diagram; each sample question links to its type. Rebuild it after editing any chapter file:
 
 ```bash
 pip install -r scripts/requirements.txt

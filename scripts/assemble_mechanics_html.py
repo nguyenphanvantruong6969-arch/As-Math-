@@ -34,6 +34,7 @@ def stats_line(c):
         f'<span><b>{n["examples"]}</b> worked examples</span>'
         f'<span><b>{n["practice"]}</b> practice questions</span>'
         f'<span><b>{n["samples"]}</b> sample questions</span>'
+        f'<span><b>{n["types"]}</b> question types</span>'
     )
 
 
@@ -42,7 +43,7 @@ overview = "\n".join(
     f'<a class="ov-card" href="#{c["id"]}"><span class="ov-code">{c["code"]}</span>'
     f'<span class="ov-title">{c["title"]}</span>'
     + (f'<span class="ov-stats">{c["counts"]["examples"]} examples &middot; '
-       f'{c["counts"]["samples"]} sample questions</span></a>'
+       f'{c["counts"]["samples"]} questions &middot; {c["counts"]["types"]} types</span></a>'
        if any(c["counts"].values()) else '<span class="ov-stats">Start here before the exam</span></a>')
     for c in chapters
 )
@@ -87,6 +88,7 @@ for i, ch in enumerate(chapters):
 sections_html = "\n".join(sections)
 
 total_q = sum(c["counts"]["samples"] for c in chapters)
+total_t = sum(c["counts"]["types"] for c in chapters)
 total_p = sum(c["counts"]["practice"] for c in chapters)
 total_ex = sum(c["counts"]["examples"] for c in chapters)
 
@@ -117,6 +119,8 @@ TEMPLATE = r"""<title>9709 Mechanics Workbook</title>
   --zebra:#f7f3e8;
   --shadow: 0 1px 2px rgba(30,26,14,0.05), 0 6px 18px rgba(30,26,14,0.05);
   --measure: 46rem;
+  --mark:#3a8a58;
+  --mark-strong:#2b5a3d;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
@@ -140,6 +144,8 @@ TEMPLATE = r"""<title>9709 Mechanics Workbook</title>
     --rule-soft:#2a2e28;
     --zebra:#1c2124;
     --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 6px 18px rgba(0,0,0,0.3);
+    --mark:#46a872;
+    --mark-strong:#7bc39a;
   }
 }
 :root[data-theme="dark"]{
@@ -163,6 +169,8 @@ TEMPLATE = r"""<title>9709 Mechanics Workbook</title>
   --rule-soft:#2a2e28;
   --zebra:#1c2124;
   --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 6px 18px rgba(0,0,0,0.3);
+  --mark:#46a872;
+  --mark-strong:#7bc39a;
 }
 
 *{box-sizing:border-box;}
@@ -450,6 +458,91 @@ b, strong{ font-weight:700; }
 .blk--checklist > ul{ background:var(--citation-tint); border:1px solid var(--citation-line); border-radius:12px; padding:14px 20px 14px 38px; }
 .blk--checklist > p:first-of-type em{ font-size:14.5px; color:var(--ink-soft); }
 
+/* question-type workflows */
+.type-chart{
+  margin:8px 0 28px; padding:20px 22px 12px; border-radius:14px;
+  background:var(--surface-2); border:1px solid var(--rule);
+}
+.type-chart figcaption{ display:flex; flex-direction:column; gap:2px; margin-bottom:14px; }
+.tc-title{ font-family:"Spectral", Georgia, serif; font-weight:600; font-size:1.08rem; color:var(--ink); }
+.tc-sub{ font-size:13.5px; color:var(--ink-faint); }
+.tc-rows{ display:flex; flex-direction:column; gap:6px; }
+.tc-row{
+  display:grid; grid-template-columns:minmax(0, 15rem) minmax(0, 1fr); align-items:center; gap:14px;
+  padding:6px 8px; margin:0 -8px; border-radius:8px; text-decoration:none; color:var(--ink);
+}
+.tc-row:hover, .tc-row:focus-visible{ background:var(--zebra); color:var(--ink); }
+.tc-label{ font-size:14.5px; line-height:1.35; color:var(--ink-soft); }
+.tc-label b{ font:600 12px "IBM Plex Mono", monospace; color:var(--ink); margin-right:4px; }
+.tc-track{ display:flex; align-items:center; gap:8px; min-height:24px;
+  background:linear-gradient(var(--rule-soft), var(--rule-soft)) left center / 1px 100% no-repeat; }
+.tc-bar{
+  display:block; height:18px; width:calc(var(--w) * (100% - 2.5rem)); min-width:4px;
+  background:var(--mark); border-radius:0 4px 4px 0;
+}
+.tc-row:hover .tc-bar, .tc-row:focus-visible .tc-bar{ background:var(--mark-strong); }
+.tc-val{ font:600 13px "IBM Plex Mono", monospace; font-variant-numeric:tabular-nums; color:var(--ink); }
+.type-chart .tc-table{ margin:12px 0 4px; background:var(--surface); }
+.type-chart td.num{ text-align:right; font-variant-numeric:tabular-nums; }
+.chart-tip{
+  position:fixed; z-index:60; pointer-events:none; max-width:280px;
+  padding:8px 11px; border-radius:8px; font-size:13px; line-height:1.45;
+  background:var(--ink); color:var(--paper); box-shadow:var(--shadow);
+}
+
+.type-card{
+  margin:0 0 22px; padding:20px 22px 14px; border-radius:14px;
+  background:var(--surface-2); border:1px solid var(--rule);
+}
+.type-head{ display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; margin-bottom:10px; }
+.type-head h3{ margin:0; font-size:1.18rem; flex:1 1 14rem; }
+.badge--type{ background:var(--mark); color:#fff; }
+.type-count{ font:500 12.5px "IBM Plex Mono", monospace; color:var(--ink-faint); font-variant-numeric:tabular-nums; }
+.type-k{
+  display:inline-block; margin-right:6px; font:600 11px "IBM Plex Mono", monospace;
+  letter-spacing:.07em; text-transform:uppercase; color:var(--ink-faint);
+}
+.type-spot{ margin:0 0 14px; font-size:15.5px; }
+.type-trap{ margin:14px 0 8px; font-size:15px; padding:10px 14px; border-radius:10px; background:var(--warn-tint); }
+.type-trap .type-k{ color:var(--warn); }
+.type-seen{ margin:0; display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+.chip--q, .chip--type{ text-decoration:none; }
+.chip--q{ color:var(--board-strong); border-color:var(--board-line); background:var(--board-tint); }
+.chip--type{ color:var(--paper); background:var(--mark); border-color:var(--mark); }
+.chip--q:hover, .chip--type:hover{ filter:brightness(1.08); }
+
+/* the flow: numbered step nodes joined by connectors, wrapping into rows */
+.flow{
+  list-style:none; margin:0; padding:0;
+  display:grid; grid-template-columns:repeat(auto-fit, minmax(9.5rem, 1fr)); gap:10px 18px;
+}
+.flow-step{
+  position:relative; margin:0; padding:12px 12px 12px; border-radius:10px;
+  background:var(--board-tint); border:1px solid var(--board-line);
+  display:flex; flex-direction:column; gap:6px; font-size:14.5px; line-height:1.45;
+}
+.flow-step:not(:last-child)::after{
+  content:""; position:absolute; top:22px; right:-15px; width:12px; height:2px; background:var(--mark);
+}
+.flow-step:not(:last-child)::before{
+  content:""; position:absolute; top:18px; right:-16px;
+  border:5px solid transparent; border-left:6px solid var(--mark); border-right:0;
+}
+.flow-n{
+  width:24px; height:24px; border-radius:50%; display:grid; place-items:center;
+  font:600 12px "IBM Plex Mono", monospace; background:var(--mark); color:#fff;
+}
+.flow-step:last-child{ background:var(--surface); border-style:dashed; }
+@media (max-width: 640px){
+  .flow{ grid-template-columns:1fr; gap:14px; }
+  .flow-step{ flex-direction:row; align-items:flex-start; }
+  .flow-n{ flex:0 0 24px; }
+  .flow-step:not(:last-child)::after{ top:auto; bottom:-13px; right:auto; left:22px; width:2px; height:12px; }
+  .flow-step:not(:last-child)::before{ top:auto; bottom:-16px; right:auto; left:18px;
+    border:5px solid transparent; border-top:6px solid var(--mark); border-bottom:0; }
+  .tc-row{ grid-template-columns:1fr; gap:4px; }
+}
+
 /* callouts & notes */
 .callout{
   display:block; margin:18px 0 20px; padding:14px 18px;
@@ -628,10 +721,10 @@ p.ans{ padding-left:0; }
     <header class="intro">
       <span class="kicker">9709 &middot; Mechanics &middot; Paper 4</span>
       <h1>Mechanics, chapter by chapter</h1>
-      <p class="lead">All nine coursebook chapters in one place: the chapter-end checklist, the method for each question type, __TOTALEX__ worked examples, __TOTALP__ practice questions and all __TOTALQ__ end-of-chapter sample questions, each with a step-by-step workflow and a hidden worked solution.</p>
+      <p class="lead">All nine coursebook chapters in one place: the chapter-end checklist, the method for each question type, __TOTALEX__ worked examples, __TOTALP__ practice questions and all __TOTALQ__ end-of-chapter sample questions, sorted into __TOTALT__ question types. Each type has its own workflow diagram, and each question links back to it.</p>
       <ol class="howto">
         <li><b>Check the checklist</b>Each chapter's checklist is copied from the coursebook, with a summary of what every point asks you to do.</li>
-        <li><b>Learn the workflow</b>Every sample question lists the decisions an examiner rewards, in order.</li>
+        <li><b>Learn the question types</b>Each chapter charts how often every question type appears, then shows its workflow as a step-by-step diagram.</li>
         <li><b>Solve, then reveal</b>Attempt each question from its workflow alone, then open the worked solution to mark it.</li>
       </ol>
       <p class="ov-label">Chapters</p>
@@ -736,6 +829,23 @@ window.MathJax = {
   window.addEventListener('resize', update);
   update();
 
+  var tip = document.createElement('div');
+  tip.className = 'chart-tip'; tip.hidden = true; tip.setAttribute('role', 'tooltip');
+  document.body.appendChild(tip);
+  function showTip(el, x, y){
+    tip.textContent = el.getAttribute('data-tip'); tip.hidden = false;
+    var w = tip.offsetWidth, h = tip.offsetHeight;
+    tip.style.left = Math.max(8, Math.min(x + 14, window.innerWidth - w - 8)) + 'px';
+    tip.style.top = Math.max(8, y - h - 12) + 'px';
+  }
+  document.querySelectorAll('[data-tip]').forEach(function(el){
+    el.addEventListener('mousemove', function(e){ showTip(el, e.clientX, e.clientY); });
+    el.addEventListener('mouseleave', function(){ tip.hidden = true; });
+    el.addEventListener('focus', function(){ var r = el.getBoundingClientRect(); showTip(el, r.left + 120, r.top); });
+    el.addEventListener('blur', function(){ tip.hidden = true; });
+  });
+  window.addEventListener('scroll', function(){ tip.hidden = true; }, { passive: true });
+
   backTop.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); });
 })();
 </script>
@@ -748,6 +858,7 @@ html_out = (
     .replace("__TOTALEX__", str(total_ex))
     .replace("__TOTALQ__", str(total_q))
     .replace("__TOTALP__", str(total_p))
+    .replace("__TOTALT__", str(total_t))
     .replace("__SECTIONS__", sections_html)
 )
 
