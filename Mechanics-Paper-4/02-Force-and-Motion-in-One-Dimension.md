@@ -235,6 +235,75 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ---
 
+## Question-type workflows
+
+Every sample question in this chapter falls into one of 4 types. Learn the type's workflow, then use the question numbers to practise it (17 questions in total).
+
+### Type A — Forces known → find the motion
+
+**Seen in:** Q1, Q4, Q5, Q7, Q11, Q17
+
+**Spot it:** All forces are given; the question asks for a speed, distance or time.
+
+**Workflow**
+
+1. Force diagram; positive direction = direction of motion
+2. Resultant force $F_{\text{net}}$
+3. $a=F_{\text{net}}/m$
+4. SUVAT for the speed, distance or time
+5. New forces ⇒ new phase: carry the speed across
+
+**Trap:** Taking $a=g$ for a fall when there is air resistance.
+
+### Type B — Motion known → find a force
+
+**Seen in:** Q2, Q3, Q6, Q8, Q9
+
+**Spot it:** Speeds, distances or times are given; one force (resistance, reaction, tension) is unknown.
+
+**Workflow**
+
+1. SUVAT with the motion data ⇒ $a$
+2. Force diagram of the body in question
+3. $F_{\text{net}}=ma$ with the unknown force included
+4. Solve; check the sign and whether the force is a push or a drag
+
+**Trap:** Forgetting the weight in a vertical problem: $R-mg=ma$, not $R=ma$.
+
+### Type C — Two phases with changing forces
+
+**Seen in:** Q10, Q12, Q13, Q14
+
+**Spot it:** Something changes mid-motion (brakes on, rope released, pallet stops, bounce) and a total is given.
+
+**Workflow**
+
+1. Find $a$ for each phase from its own forces
+2. Call the speed at the switch-over $V$
+3. Write $V^2$ from each phase
+4. Use the total distance/time to link them; solve
+5. Answer for the phase the question asks about
+
+**Trap:** Assuming the second phase starts from rest.
+
+### Type D — Vertical motion under gravity
+
+**Seen in:** Q15, Q16
+
+**Spot it:** Particles projected up or dropped, with only weight acting.
+
+**Workflow**
+
+1. Take up as positive: $a=-10$
+2. Max height: $v=0$
+3. Same height / meeting: equate $s=ut-5t^2$ for both
+4. Later launch: use $(t-t_0)$ for that particle
+5. Read off $v=u-10t$ for the velocities
+
+**Trap:** Using $g=+10$ with upward positive $u$.
+
+---
+
 ## Sample questions (coursebook end-of-chapter set)
 
 Transcribed from the coursebook's chapter-end exercise in the original order (17 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.

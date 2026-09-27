@@ -262,6 +262,74 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ---
 
+## Question-type workflows
+
+Every sample question in this chapter falls into one of 4 types. Learn the type's workflow, then use the question numbers to practise it (16 questions in total).
+
+### Type A — Equilibrium of concurrent forces
+
+**Seen in:** Q1, Q2, Q5, Q16
+
+**Spot it:** A particle or knot at rest (or constant velocity) under three or more forces at angles.
+
+**Workflow**
+
+1. Diagram with every angle marked
+2. Pick two perpendicular directions — one perpendicular to an unwanted unknown
+3. Sum of components = 0 in each direction
+4. Solve the simultaneous equations
+5. Angles: $\tan\theta$ from the ratio of components
+
+**Trap:** Using $\sin$ where $\cos$ belongs: the side adjacent to the given angle takes $\cos$.
+
+### Type B — Resultant of several forces
+
+**Seen in:** Q4, Q7, Q15
+
+**Spot it:** Forces given with bearings or angles; the question asks for the resultant or the acceleration and its direction.
+
+**Workflow**
+
+1. Resolve each force: east/north or $x$/$y$
+2. Sum the components: $X$, $Y$
+3. $R=\sqrt{X^2+Y^2}$
+4. Direction: $\arctan(Y/X)$, placed in the right quadrant
+5. $a=R/m$ if asked
+
+**Trap:** Reporting the angle from the wrong reference line (a bearing is from north, clockwise).
+
+### Type C — Horizontal surface, pull at an angle
+
+**Seen in:** Q3, Q10
+
+**Spot it:** Dragging or pulling along level ground with a rope or strap at an angle.
+
+**Workflow**
+
+1. Vertical: $R+P\sin\theta=mg$
+2. Horizontal: $P\cos\theta-\text{resistance}=ma$
+3. SUVAT if a speed or distance follows
+
+**Trap:** Writing $R=mg$: the pull's vertical component lifts the body.
+
+### Type D — Smooth slope
+
+**Seen in:** Q6, Q8, Q9, Q11, Q12, Q13, Q14
+
+**Spot it:** A body on an inclined plane with no friction.
+
+**Workflow**
+
+1. Resolve parallel and perpendicular to the slope
+2. Weight components: $mg\sin\theta$ down the slope, $mg\cos\theta$ into it
+3. Parallel: $F_{\text{net}}=ma$
+4. Several stretches ⇒ one $a$ per stretch; carry $v$ across
+5. SUVAT for time, speed or distance
+
+**Trap:** Resolving the weight horizontally and vertically on a slope problem.
+
+---
+
 ## Sample questions (coursebook end-of-chapter set)
 
 Transcribed from the coursebook's chapter-end exercise in the original order (16 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.

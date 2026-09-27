@@ -305,6 +305,76 @@ Total distance $=18+0+|6-18|=18+0+12=30\,\text{m}$.
 
 ---
 
+## Question-type workflows
+
+Every sample question in this chapter falls into one of 4 types. Learn the type's workflow, then use the question numbers to practise it (17 questions in total).
+
+### Type A — One stage of constant acceleration
+
+**Seen in:** Q4
+
+**Spot it:** One journey, one constant acceleration, three of $s,u,v,a,t$ given.
+
+**Workflow**
+
+1. List $s,u,v,a,t$; tick the three you know
+2. Cross out the one you neither know nor want
+3. Pick the SUVAT equation without it
+4. Substitute with signs; solve
+5. State the magnitude with units (deceleration as positive)
+
+**Trap:** Using $a=+6.25$ when the particle is slowing: fix the positive direction first.
+
+### Type B — Multi-stage journey
+
+**Seen in:** Q1, Q2, Q8
+
+**Spot it:** The motion changes part-way (accelerate, cruise, brake) or a second process follows (sound returning).
+
+**Workflow**
+
+1. Split into phases; draw a one-line timeline
+2. Give each phase its own $s,u,v,a,t$
+3. Link phases through the shared speed (or total time/distance)
+4. Solve the phase with enough information first, often the last one
+5. Combine the phase times or distances
+
+**Trap:** Mixing a $u$ from one phase with a $t$ from another in the same equation.
+
+### Type C — Two bodies: catch-up, meet or overtake
+
+**Seen in:** Q3, Q7, Q9, Q10, Q11, Q13, Q14
+
+**Spot it:** Two moving objects, and the question asks when or where they are level, or the gap between them.
+
+**Workflow**
+
+1. Choose ONE origin and ONE clock for both bodies
+2. Write each position as a function of $t$ (piecewise if needed)
+3. Level ⇒ equate positions; gap ⇒ subtract
+4. Solve; keep only roots where both are still moving
+5. Answer the actual question: time, distance or gap
+
+**Trap:** Measuring the two positions from different origins, or starting one clock late.
+
+### Type D — Velocity–time graph: gradient and area
+
+**Seen in:** Q5, Q6, Q12, Q15, Q16, Q17
+
+**Spot it:** A $v$–$t$ sketch is given or asked for, or the data describe straight-line segments.
+
+**Workflow**
+
+1. Sketch or label the graph: every turning time and speed
+2. Gradient of each segment ⇒ acceleration
+3. Split the area into triangles, rectangles, trapezia
+4. Signed area ⇒ displacement; absolute area ⇒ distance
+5. Set the area equal to the given distance to find an unknown
+
+**Trap:** Adding areas across an axis crossing when displacement was asked for.
+
+---
+
 ## Sample questions (coursebook end-of-chapter set)
 
 Transcribed from the coursebook's chapter-end exercise in the original order (17 questions). Each has a **Workflow** (the decision steps an examiner rewards) and a hidden **Worked solution** — attempt the question from the workflow alone first.

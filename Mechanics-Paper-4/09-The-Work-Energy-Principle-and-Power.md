@@ -249,6 +249,57 @@ $$1750+525-320=1955\,\text{N} \implies a=\frac{1955}{1050}\approx1.86\,\text{m}\
 
 ---
 
+## Question-type workflows
+
+Every sample question in this chapter falls into one of 3 types. Learn the type's workflow, then use the question numbers to practise it (12 questions in total).
+
+### Type A — Power and driving force
+
+**Seen in:** Q1, Q4, Q6, Q8
+
+**Spot it:** An engine's power in W or kW, with a speed.
+
+**Workflow**
+
+1. Driving force $F=P/v$
+2. $F-R-mg\sin\alpha=ma$
+3. Max speed or constant speed ⇒ $a=0$
+4. Two situations ⇒ two equations; solve together
+
+**Trap:** Using kW without converting to W.
+
+### Type B — Work–energy for a single body
+
+**Seen in:** Q3, Q5, Q9, Q10
+
+**Spot it:** A body moves a distance under constant forces; find a speed or relation.
+
+**Workflow**
+
+1. KE gain = WD by driving − WD against resistance − GPE gain
+2. Express each term with the distance $x$
+3. Rearrange for $v$, $k$ or the angle
+
+**Trap:** Counting the weight as a work term AND as GPE.
+
+### Type C — Work–energy for connected particles
+
+**Seen in:** Q2, Q7, Q11, Q12
+
+**Spot it:** Two particles joined by a string; use energy instead of $F=ma$.
+
+**Workflow**
+
+1. Treat the particles and string as one system: tension does no net work
+2. KE gain of both particles
+3. GPE lost by one minus GPE gained by the other
+4. Subtract the work against friction
+5. Solve for $v$; then free motion if the string slackens
+
+**Trap:** Using only one particle's mass in the kinetic energy.
+
+---
+
 ## Sample questions (coursebook end-of-chapter set)
 
 Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.

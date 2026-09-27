@@ -260,6 +260,90 @@ $$a=\frac{18\cos20°-5.96}3=\frac{16.92-5.96}3\approx\frac{10.96}3\approx3.65\,\
 
 ---
 
+## Question-type workflows
+
+Every sample question in this chapter falls into one of 5 types. Learn the type's workflow, then use the question numbers to practise it (17 questions in total).
+
+### Type A — Limiting equilibrium / point of slipping
+
+**Seen in:** Q1, Q6, Q10
+
+**Spot it:** The words 'on the point of slipping', 'about to move' or 'limiting'.
+
+**Workflow**
+
+1. Resolve perpendicular to the surface ⇒ $R$
+2. Set $F=\mu R$
+3. Friction opposes the motion that is about to happen
+4. Resolve parallel; solve the equations together
+
+**Trap:** Using $F=\mu mg$ when a pulling force at an angle changes $R$.
+
+### Type B — Range of a force for equilibrium
+
+**Seen in:** Q2, Q16, Q17
+
+**Spot it:** 'Find the set of values' or 'show that $\mu\geq$…'.
+
+**Workflow**
+
+1. Find $R$ and $F_{\max}=\mu R$
+2. Case 1 — about to slide down: friction acts up
+3. Case 2 — about to slide up: friction acts down
+4. Solve each case for the boundary value
+5. Write the inequality between the two values
+
+**Trap:** Only doing one case, so half the range is missing.
+
+### Type C — Does it move?
+
+**Seen in:** Q7, Q8, Q9
+
+**Spot it:** The body starts at rest and you must decide whether it moves.
+
+**Workflow**
+
+1. Find $R$ and $F_{\max}=\mu R$
+2. Find the friction NEEDED for equilibrium
+3. Needed $\leq F_{\max}$ ⇒ stays at rest; friction = needed value
+4. Needed $> F_{\max}$ ⇒ moves; use $F=\mu R$ and $F_{\text{net}}=ma$
+5. Total contact force: $\sqrt{R^2+F^2}$ if asked
+
+**Trap:** Setting $F=\mu R$ for a body that is not moving.
+
+### Type D — Moving with friction
+
+**Seen in:** Q3, Q4, Q5, Q11, Q12, Q15
+
+**Spot it:** The body is sliding; the question wants an acceleration, speed, distance or time.
+
+**Workflow**
+
+1. New diagram for each direction of motion
+2. $R$ from perpendicular resolving
+3. $F=\mu R$, opposing the motion
+4. Parallel: $F_{\text{net}}=ma$
+5. SUVAT; after a change (string cut, reversal) start again at step 1
+
+**Trap:** Keeping the same friction direction after the body turns round.
+
+### Type E — Proofs with several surfaces
+
+**Seen in:** Q13, Q14
+
+**Spot it:** Letters instead of numbers; two surfaces or two stages.
+
+**Workflow**
+
+1. Stage 1: $a$ in symbols, $v^2=u^2+2as$
+2. Stage 2: new $\mu$ or angle, same method
+3. Link the stages through the shared speed
+4. Rearrange for the required expression
+
+**Trap:** Dropping the $g$ when writing deceleration as $\mu g$.
+
+---
+
 ## Sample questions (coursebook end-of-chapter set)
 
 Transcribed from the coursebook's chapter-end exercise in the original order (17 questions — Q16 and Q17 were found at the start of the chapter 5 screenshot folder and belong to this friction set). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.

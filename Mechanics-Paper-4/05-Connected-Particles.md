@@ -243,6 +243,72 @@ $50-T=5a$; $T-40.15-8.60=7a \implies T-48.75=7a$. Adding: $50-48.75=12a \implies
 
 ---
 
+## Question-type workflows
+
+Every sample question in this chapter falls into one of 4 types. Learn the type's workflow, then use the question numbers to practise it (13 questions in total).
+
+### Type A — Pulley system: find $a$ and $T$
+
+**Seen in:** Q1, Q8, Q12
+
+**Spot it:** Particles joined by a string over a smooth pulley, all moving together.
+
+**Workflow**
+
+1. Separate diagram for each particle
+2. Whole system: driving forces − resisting forces = (total mass)$a$
+3. One particle alone ⇒ tension
+4. SUVAT for the distance, speed or time asked
+
+**Trap:** Including the tension in the whole-system equation.
+
+### Type B — Towing and stacked bodies
+
+**Seen in:** Q2, Q3
+
+**Spot it:** Car and trailer, crate on a platform, lift with a passenger.
+
+**Workflow**
+
+1. Whole system ⇒ $a$
+2. The simpler body alone ⇒ tow-bar force or reaction
+3. A negative value means the opposite type (thrust, not tension)
+
+**Trap:** Forgetting the trailer's own resistance when isolating it.
+
+### Type C — String breaks or particle lands
+
+**Seen in:** Q4, Q5, Q6, Q9, Q10, Q11, Q13
+
+**Spot it:** The string snaps, is cut, or the hanging particle reaches the ground.
+
+**Workflow**
+
+1. Geometry: string length ⇒ how far each particle can move
+2. Phase 1 (connected): system $a$ ⇒ speed at the change
+3. Phase 2: string slack ⇒ each particle moves alone
+4. New $a$ for each particle (free fall, friction, $g\sin\theta$)
+5. SUVAT for the extra distance, time or final speed
+
+**Trap:** Keeping the tension in phase 2 after the string has gone slack.
+
+### Type D — Pulley equilibrium and modelling
+
+**Seen in:** Q7
+
+**Spot it:** A pulley or knot that must stay still while the rope moves.
+
+**Workflow**
+
+1. Tension is the same throughout (smooth, light rope)
+2. Moving masses ⇒ $a$ and $T$
+3. Resolve at the still pulley: vertical components balance its weight
+4. List the modelling assumptions
+
+**Trap:** Using the angle to the horizontal where the vertical is needed.
+
+---
+
 ## Sample questions (coursebook end-of-chapter set)
 
 Transcribed from the coursebook's chapter-end exercise in the original order (13 questions; Q13 is printed identically to Q11 in the source). The first screenshot in the chapter 5 folder actually showed friction Q16–Q17, which are filed under [Chapter 4](04-Friction.md). Each question has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.

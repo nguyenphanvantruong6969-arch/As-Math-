@@ -249,6 +249,71 @@ Distances: $|32-0|=32$, $|0-32|=32$, $|32-0|=32$. **Total distance** $=32+32+32=
 
 ---
 
+## Question-type workflows
+
+Every sample question in this chapter falls into one of 4 types. Learn the type's workflow, then use the question numbers to practise it (12 questions in total).
+
+### Type A — Acceleration given as $a(t)$
+
+**Seen in:** Q1, Q5, Q6, Q9, Q10
+
+**Spot it:** Acceleration depends on time; SUVAT is not allowed.
+
+**Workflow**
+
+1. $v=\int a\,dt+c$; find $c$ from the initial speed
+2. Max/min speed ⇒ $a=0$; at rest ⇒ $v=0$
+3. $s=\int v\,dt+c$ (or a definite integral)
+4. Solve for the time or distance asked
+
+**Trap:** Forgetting the constant of integration.
+
+### Type B — Velocity given as $v(t)$
+
+**Seen in:** Q2, Q3, Q11, Q12
+
+**Spot it:** $v$ is a function of $t$, often after a constant-acceleration stage.
+
+**Workflow**
+
+1. Differentiate for $a$
+2. Integrate between the stage's limits for distance
+3. Split at $v=0$ if direction changes
+4. Add the stages' distances
+
+**Trap:** Integrating from $t=0$ when the formula only applies from $t=16$.
+
+### Type C — Displacement given as $s(t)$
+
+**Seen in:** Q4
+
+**Spot it:** Position is the given function.
+
+**Workflow**
+
+1. $v=\dfrac{ds}{dt}$, $a=\dfrac{dv}{dt}$ on each piece
+2. Compare the values at the join
+3. Max velocity: check where $v$ increases and decreases
+
+**Trap:** Looking for $a=0$ when the maximum is at a join.
+
+### Type D — Piecewise models: match at the join
+
+**Seen in:** Q7, Q8
+
+**Spot it:** Two formulae for different time intervals, with unknown constants.
+
+**Workflow**
+
+1. Continuity at the join (equal $a$ or $v$) gives one equation
+2. Integrate each piece, carrying $v$ (and $s$) across
+3. Use the given final value for the other constant
+4. Criticise: look for jumps or corners at the join
+
+**Trap:** Restarting $v$ at zero for the second piece.
+
+---
+
 ## Sample questions (coursebook end-of-chapter set)
 
 Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**.

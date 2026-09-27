@@ -242,6 +242,72 @@ $$64=10d+5d=15d \implies d=\frac{64}{15}\approx4.27\,\text{m}$$
 
 ---
 
+## Question-type workflows
+
+Every sample question in this chapter falls into one of 4 types. Learn the type's workflow, then use the question numbers to practise it (12 questions in total).
+
+### Type A — Work done by a force
+
+**Seen in:** Q1, Q4
+
+**Spot it:** A force moves a body; the question asks for work or the force.
+
+**Workflow**
+
+1. Along the motion: $W=Fd$
+2. At angle $\theta$ to the motion: $W=Fd\cos\theta$
+3. Rearrange for the force, distance or angle
+
+**Trap:** Using $\sin\theta$ for the component along the motion.
+
+### Type B — Changes in KE and GPE
+
+**Seen in:** Q2, Q6, Q12
+
+**Spot it:** Speeds and heights at two points; find the energy changes.
+
+**Workflow**
+
+1. KE change $=\tfrac12m(v^2-u^2)$
+2. GPE change $=mg\Delta h$ with $h$ vertical
+3. State increase or decrease
+4. No resistance ⇒ KE lost = GPE gained
+
+**Trap:** Computing $\tfrac12m(v-u)^2$ instead of the difference of squares.
+
+### Type C — Energy accounting with resistance
+
+**Seen in:** Q3, Q5, Q7, Q9, Q10
+
+**Spot it:** Driving force, resistance and a slope all do work over a distance.
+
+**Workflow**
+
+1. KE at each end
+2. GPE change: vertical height $=d\sin\theta$
+3. Work by the driving force; work against resistance $=Rd$
+4. WD driving + KE$_1$ + GPE$_1$ = KE$_2$ + GPE$_2$ + WD resistance
+5. Solve for the unknown
+
+**Trap:** Using the slope length as the height.
+
+### Type D — Friction and lost mechanical energy
+
+**Seen in:** Q8, Q11
+
+**Spot it:** Friction does work until the body stops or reaches a point.
+
+**Workflow**
+
+1. $R$ from resolving; $F=\mu R$
+2. Distance from SUVAT or energy
+3. WD against friction $=Fd$
+4. Loss of mechanical energy = initial (KE+GPE) − final (KE+GPE)
+
+**Trap:** Forgetting the GPE gained when the body slides up a slope.
+
+---
+
 ## Sample questions (coursebook end-of-chapter set)
 
 Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.

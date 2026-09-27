@@ -242,6 +242,88 @@ $Q$'s velocity was $-5\,\text{m}\,\text{s}^{-1}$ before and $-1.25\,\text{m}\,\t
 
 ---
 
+## Question-type workflows
+
+Every sample question in this chapter falls into one of 5 types. Learn the type's workflow, then use the question numbers to practise it (12 questions in total).
+
+### Type A — Single collision, one unknown
+
+**Seen in:** Q1, Q4, Q6, Q7
+
+**Spot it:** Two bodies, one collision, one unknown velocity or mass.
+
+**Workflow**
+
+1. Sketch before/after; fix the positive direction
+2. Write every velocity with its sign
+3. Total momentum before = after
+4. Solve; a negative answer means the direction reversed
+
+**Trap:** Leaving a velocity positive when the body moves the other way.
+
+### Type B — Coalescence and separation
+
+**Seen in:** Q2, Q3
+
+**Spot it:** Bodies join and move as one, or one body splits (coupling breaks).
+
+**Workflow**
+
+1. Coalescence: one common velocity after
+2. Separation: one common velocity before
+3. Conserve momentum
+4. Kinematics afterwards if asked
+
+**Trap:** Using only one body's mass for the combined particle.
+
+### Type C — Collision with an extra condition
+
+**Seen in:** Q5
+
+**Spot it:** 'Same speed but opposite directions', or a given speed ratio.
+
+**Workflow**
+
+1. Write the unknown speeds in terms of one letter
+2. Choose directions the bodies can physically take
+3. Conserve momentum; solve
+4. Reject any sign case that breaks a condition
+
+**Trap:** Giving both bodies the same sign after a head-on collision.
+
+### Type D — Momentum with falls, bounces and walls
+
+**Seen in:** Q8, Q10, Q11
+
+**Spot it:** A collision happens mid-flight, or a ball hits a floor or wall.
+
+**Workflow**
+
+1. SUVAT to the moment of impact
+2. Momentum absorbed by a wall/floor = $m(v_{\text{after}}-v_{\text{before}})$ with signs
+3. Conserve momentum between two balls
+4. SUVAT again after the impact
+
+**Trap:** Subtracting speeds instead of adding when the ball reverses.
+
+### Type E — Several collisions; no further impacts
+
+**Seen in:** Q9, Q12
+
+**Spot it:** A chain of collisions and a question about ranges or 'no further collisions'.
+
+**Workflow**
+
+1. Take the collisions in time order
+2. Momentum equation for each, using the given conditions
+3. Test both sign cases where a speed is given
+4. No further impacts ⇒ each body no faster than the one ahead
+5. Turn those conditions into inequalities
+
+**Trap:** Forgetting the condition that the first collision must actually lead to the second.
+
+---
+
 ## Sample questions (coursebook end-of-chapter set)
 
 Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
