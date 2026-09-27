@@ -227,15 +227,22 @@ On the **displacement–time** graph: $s(4)=24\,\text{m}$ is reached smoothly fr
 
 ## Checklist of learning and understanding
 
-- Distance and speed are scalars; displacement, velocity and acceleration are vectors — in one dimension, a vector is simply a signed number.
-- "Deceleration" means the *speed* is decreasing; the signed acceleration can still come out positive if the particle is moving in the negative direction.
-- A displacement–time graph shows the position of a particle at different times. The gradient is equal to the velocity.
-- A velocity–time graph shows how quickly a particle is moving at a given time. The gradient is equal to the acceleration. The area under the graph is equal to the displacement.
+*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+
 - The equations of constant acceleration are:
 $$v=u+at \qquad s=\tfrac12(u+v)t \qquad s=ut+\tfrac12at^2 \qquad s=vt-\tfrac12at^2 \qquad v^2=u^2+2as$$
-- In a multi-stage problem, each phase of the journey is analysed separately, using its own values of $u$, $v$, $a$, $s$, and $t$ — then the phase results are combined to answer the question.
-- Total distance travelled is not the same as displacement whenever the direction of motion changes: split the motion at every point where the velocity is zero (or changes sign), and add the size of each part.
-- A discontinuity — an instantaneous change of velocity, such as a collision — shows as a vertical jump on a velocity–time graph, but only as a sharp corner (a jump in gradient) on a displacement–time graph. Displacement itself can never jump.
+- A displacement–time graph shows the position of an object at different times. The gradient is equal to the velocity.
+- A velocity–time graph shows how quickly an object is moving at a given time. The gradient is equal to the acceleration. The area under the graph is equal to the displacement.
+
+### Knowledge summary
+
+| Checklist point | What you must be able to do | Where in this file |
+|---|---|---|
+| Five SUVAT equations | List the five quantities $s,u,v,a,t$; tick the three you know, pick the equation that omits the one you neither know nor want | §1.3, Examples 3–4 |
+| $s$–$t$ graph: gradient $=$ velocity | Read velocity from a straight segment's gradient; sketch curves (parabolas) for constant-acceleration phases, horizontal tangent where $v=0$ | §1.4, Example 5 |
+| $v$–$t$ graph: gradient $=$ acceleration, area $=$ displacement | Split the graph into triangles/rectangles/trapezia; sum signed areas for displacement, absolute areas for distance | §1.5–1.6, Examples 7–8 |
+| *(Implied by all three)* Multi-stage motion | Give every phase its own $u,v,a,t,s$; link phases through the shared velocity at the boundary | §1.4–1.5, Example 6 |
+| *(Implied)* Two bodies / catch-up | Write each body's displacement from one common origin as a function of the same $t$; set them equal (catch-up) or subtract (gap) | Sample Q3, Q9–Q11, Q14 |
 
 ---
 
@@ -298,6 +305,415 @@ Total distance $=18+0+|6-18|=18+0+12=30\,\text{m}$.
 
 ---
 
+## Sample questions (coursebook end-of-chapter set)
+
+Transcribed from the coursebook's chapter-end exercise in the original order (17 questions). Each has a **Workflow** (the decision steps an examiner rewards) and a hidden **Worked solution** — attempt the question from the workflow alone first.
+
+```mermaid
+flowchart TD
+    A[Read the question] --> B{Is acceleration constant in each phase?}
+    B -- yes --> C[Split into phases; list s u v a t for each]
+    B -- no --> Z[Calculus — Chapter 6]
+    C --> D{Graph given or asked?}
+    D -- v–t graph --> E[Gradient = a, area = s]
+    D -- no graph --> F[Pick the SUVAT equation missing the unwanted quantity]
+    E --> G{Two moving bodies?}
+    F --> G
+    G -- yes --> H[Positions from ONE origin, same t; equate or subtract]
+    G -- no --> I[Combine phase results; check units and sign]
+    H --> I
+```
+
+### Sample Q1 — Ball and boy (two-phase motion)
+
+A man and his young son play a game. The man rolls a ball along the ground. His son runs after the ball to fetch it.
+
+**a.** The ball starts rolling at $10\,\text{m}\,\text{s}^{-1}$ but decelerates at a constant rate of $2\,\text{m}\,\text{s}^{-2}$. Find the distance covered when it comes to rest.
+
+**b.** Once the ball has stopped, the boy runs to fetch it. He starts from rest beside his father and accelerates at a constant rate of $2\,\text{m}\,\text{s}^{-2}$ for $3\,\text{s}$ before maintaining a constant speed. Find the time taken to reach the ball.
+
+**Workflow**
+1. (a) Known $u,v,a$; want $s$, no $t$ → $v^2=u^2+2as$.
+2. (b) Phase 1 (accelerating): find the speed and distance after $3\,\text{s}$.
+3. Phase 2 (constant speed): remaining distance ÷ speed.
+4. Add the two phase times.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $0=10^2+2(-2)s \Rightarrow s=25\,\text{m}$.
+
+**b.** Phase 1: $v=0+2(3)=6\,\text{m}\,\text{s}^{-1}$, $s_1=\tfrac12(2)(3^2)=9\,\text{m}$.
+Phase 2: $25-9=16\,\text{m}$ at $6\,\text{m}\,\text{s}^{-1}$ takes $\tfrac{16}{6}=\tfrac83\,\text{s}$.
+Total time $=3+\tfrac83=\tfrac{17}3\approx5.67\,\text{s}$.
+
+</details>
+
+### Sample Q2 — Car, speed limit and traffic lights
+
+A car is travelling at $15\,\text{m}\,\text{s}^{-1}$ when the speed limit increases and the car accelerates at a constant rate of $3\,\text{m}\,\text{s}^{-2}$ until reaching a top speed of $30\,\text{m}\,\text{s}^{-1}$.
+
+**a.** Find the distance covered until reaching top speed.
+
+**b.** Once the car is at top speed, there is a set of traffic lights $600\,\text{m}$ away. The car maintains $30\,\text{m}\,\text{s}^{-1}$ until it starts to decelerate at a constant rate of $5\,\text{m}\,\text{s}^{-2}$ to come to rest at the lights. Find the time taken from reaching top speed until it comes to rest at the traffic lights.
+
+**Workflow**
+1. (a) $u,v,a$ known, want $s$ → $v^2=u^2+2as$.
+2. (b) Work **backwards** from the lights: braking phase distance and time first.
+3. The constant-speed phase covers what is left of $600\,\text{m}$.
+4. Total time = constant-speed time + braking time.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $30^2=15^2+2(3)s \Rightarrow 675=6s \Rightarrow s=112.5\,\text{m}$.
+
+**b.** Braking: $0=30^2-2(5)s \Rightarrow s=90\,\text{m}$; $0=30-5t \Rightarrow t=6\,\text{s}$.
+Constant speed: $600-90=510\,\text{m}$ at $30\,\text{m}\,\text{s}^{-1}$ → $17\,\text{s}$.
+Total $=17+6=23\,\text{s}$.
+
+</details>
+
+### Sample Q3 — Catching the lead runner
+
+In a race, the lead runner is $60\,\text{m}$ ahead of the chaser with $200\,\text{m}$ to go and is running at $4\,\text{m}\,\text{s}^{-1}$. The chaser is running at $5\,\text{m}\,\text{s}^{-1}$.
+
+**a.** Find the minimum constant acceleration required by the chaser to catch the lead runner.
+
+**b.** If the lead runner is actually accelerating at a constant rate of $0.05\,\text{m}\,\text{s}^{-2}$, find the minimum constant acceleration required by the chaser to catch the lead runner.
+
+**Workflow**
+1. "Minimum acceleration to catch" means the chaser draws level **exactly at the finish line**.
+2. Find the time the lead runner takes to cover $200\,\text{m}$.
+3. The chaser must cover $260\,\text{m}$ in that same time: $s=ut+\tfrac12at^2$, solve for $a$.
+4. (b) Repeat step 2 with the lead runner's acceleration (a quadratic in $t$ — keep the positive root).
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** Lead: $200=4t \Rightarrow t=50\,\text{s}$. Chaser: $260=5(50)+\tfrac12a(50^2) \Rightarrow 10=1250a \Rightarrow a=0.008\,\text{m}\,\text{s}^{-2}$.
+
+**b.** Lead: $200=4t+0.025t^2 \Rightarrow t^2+160t-8000=0 \Rightarrow t=\dfrac{-160+\sqrt{57600}}2=40\,\text{s}$.
+Chaser: $260=5(40)+\tfrac12a(1600) \Rightarrow 60=800a \Rightarrow a=0.075\,\text{m}\,\text{s}^{-2}$.
+
+</details>
+
+### Sample Q4 — Jet landing
+
+A jet aeroplane coming in to land at $100\,\text{m}\,\text{s}^{-1}$ needs $800\,\text{m}$ of runway.
+
+**a.** Find the deceleration, assumed constant, the aeroplane can produce.
+
+*(Any further part of this question was cut off in the source screenshot.)*
+
+**Workflow**
+1. $u=100$, $v=0$, $s=800$; want $a$, no $t$ → $v^2=u^2+2as$.
+2. Report deceleration as a positive magnitude.
+
+<details>
+<summary>Worked solution</summary>
+
+$0=100^2+2a(800) \Rightarrow a=-6.25$, so the deceleration is $6.25\,\text{m}\,\text{s}^{-2}$. (Time on the runway, if needed: $0=100-6.25t \Rightarrow t=16\,\text{s}$.)
+
+</details>
+
+### Sample Q5 — Sled: sketch the displacement–time graph
+
+The sketch shows a velocity–time graph for a sled going down a slope: $v$ rises linearly from $0$ at $t=0$ to $18\,\text{m}\,\text{s}^{-1}$ at $t=6\,\text{s}$, then falls linearly to $0$ at $t=15\,\text{s}$. Sketch the displacement–time graph, marking the displacements at each change in the motion.
+
+**Workflow**
+1. Area of each phase → displacement at $t=6$ and $t=15$.
+2. Constant positive acceleration → $s$–$t$ curve concave up (getting steeper).
+3. Constant deceleration → concave down, flattening to a **horizontal tangent** where $v=0$.
+4. The two pieces join smoothly at $t=6$ (velocity is continuous there).
+
+<details>
+<summary>Worked solution</summary>
+
+$s(6)=\tfrac12(6)(18)=54\,\text{m}$; $s(15)=54+\tfrac12(9)(18)=54+81=135\,\text{m}$.
+Sketch: from the origin, a curve bending upwards to $(6,54)$; then a curve bending downwards to $(15,135)$, arriving with zero gradient.
+
+</details>
+
+### Sample Q6 — Rowers: find $v$ from the area
+
+The sketch shows a velocity–time graph for rowers in a race: $v$ rises linearly from $v$ at $t=0$ to $2v$ at $t=10\,\text{s}$, then falls linearly back to $v$ at $t=50\,\text{s}$. Given that the race is $350\,\text{m}$ long and finishes at time $50\,\text{s}$, find the value of $v$.
+
+**Workflow**
+1. Split into two trapezia (0–10 s and 10–50 s).
+2. Express total area in terms of $v$ and set equal to $350$.
+
+<details>
+<summary>Worked solution</summary>
+
+$\tfrac12(v+2v)(10)+\tfrac12(2v+v)(40)=15v+60v=75v=350 \Rightarrow v=\tfrac{14}{3}\approx4.67\,\text{m}\,\text{s}^{-1}$.
+
+</details>
+
+### Sample Q7 — Footballer, ball and wall *(Modelling)*
+
+A footballer kicks a ball directly towards a wall $10\,\text{m}$ away and walks after the ball in the same direction at a constant $2\,\text{m}\,\text{s}^{-1}$. The ball starts at $4\,\text{m}\,\text{s}^{-1}$ but decelerates at a constant rate of $0.5\,\text{m}\,\text{s}^{-2}$. When it hits the wall it rebounds to travel away from the wall at the same speed with which it hit the wall.
+
+**a.** Find the time after the initial kick when the ball returns to the footballer.
+
+**b.** What assumptions have been made in your answer?
+
+**Workflow**
+1. Phase 1 (ball to wall): solve $10=4t-\tfrac12(0.5)t^2$ (smaller root) and find the impact speed with $v^2=u^2+2as$.
+2. Phase 2 (rebound): the ball's position from the kick point is $10-(\text{distance back})$; the footballer's is $2t$.
+3. Set the two positions equal using the **same clock**; solve the quadratic.
+4. Sanity check: ball still moving, footballer hasn't reached the wall.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** To the wall: $t^2-16t+40=0 \Rightarrow t_1=8-2\sqrt6\approx3.10\,\text{s}$; impact speed $v^2=16-2(0.5)(10)=6 \Rightarrow v=\sqrt6$.
+Let $\tau$ = time after the rebound. Ball: $10-\sqrt6\,\tau+0.25\tau^2$; footballer: $2(t_1+\tau)=16-4\sqrt6+2\tau$.
+Equate: $0.25\tau^2-(2+\sqrt6)\tau+(4\sqrt6-6)=0$; multiplying by 4, $\tau^2-4(2+\sqrt6)\tau+4(4\sqrt6-6)=0$, whose discriminant simplifies to $256$, so $\tau=2\sqrt6-4\approx0.899\,\text{s}$.
+Total time $=t_1+\tau=(8-2\sqrt6)+(2\sqrt6-4)=4\,\text{s}$ (footballer is then $8\,\text{m}$ from the kick point).
+
+**b.** Ball and footballer are particles; motion is in one straight line; the deceleration is constant (and the same after the bounce); the rebound is instantaneous with no speed lost; the footballer walks at exactly constant speed.
+
+</details>
+
+### Sample Q8 — Model car and firework *(Problem solving)*
+
+An entrant enters a model car into a race. The car accelerates from rest at a constant rate of $2\,\text{m}\,\text{s}^{-2}$ down a slope. When it crosses the finishing line a firework is set off at the end of the course. The sound travels at $340\,\text{m}\,\text{s}^{-1}$. The time between the entrant starting and the firework being heard at the start of the course is $12\,\text{s}$.
+
+**a.** Find the length of the course.
+
+*(Any further part of this question was cut off in the source screenshot.)*
+
+**Workflow**
+1. Let the course be $L$. Car time: $L=\tfrac12(2)t_1^2 \Rightarrow t_1=\sqrt L$.
+2. Sound time: $t_2=L/340$.
+3. $t_1+t_2=12$ → substitute $x=\sqrt L$ to get a quadratic.
+
+<details>
+<summary>Worked solution</summary>
+
+$x+\dfrac{x^2}{340}=12 \Rightarrow x^2+340x-4080=0 \Rightarrow x=\dfrac{-340+\sqrt{131920}}2\approx11.60$.
+$L=x^2\approx135\,\text{m}$ (134.7 m).
+
+</details>
+
+### Sample Q9 — Lion and zebra
+
+A lion is watching a zebra from $35\,\text{m}$ behind it. Both are stationary. The lion then starts chasing by accelerating at a constant rate of $3\,\text{m}\,\text{s}^{-2}$ for $5\,\text{s}$. Once at top speed the lion decelerates at $0.5\,\text{m}\,\text{s}^{-2}$. The zebra starts moving $1\,\text{s}$ after the lion started, accelerating at a constant rate of $2\,\text{m}\,\text{s}^{-2}$ for $7\,\text{s}$ before maintaining a constant speed.
+
+**a.** Show that the lion has not caught the zebra after $8\,\text{s}$.
+
+**b.** Show that the gap between them at time $t\,\text{s}$, for $t>8$, after the start of the lion's motion is given by $\tfrac14t^2-5t+\tfrac{51}2$ and, hence, determine when the lion catches the zebra, or when the lion gets closest and how close it gets.
+
+**Workflow**
+1. Origin at the lion's start; clock starts when the lion moves. Write piecewise positions for each animal.
+2. Lion: $0\le t\le5$: $1.5t^2$; $t\ge5$: $37.5+15(t-5)-0.25(t-5)^2$.
+3. Zebra: $35$ for $t\le1$; $35+(t-1)^2$ for $1\le t\le8$; $84+14(t-8)$ for $t\ge8$.
+4. Gap $=$ zebra $-$ lion; check it stays positive; minimise the quadratic by completing the square (vertex).
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** At $t=8$: lion $=37.5+45-2.25=80.25\,\text{m}$; zebra $=35+49=84\,\text{m}$. Gap $=3.75\,\text{m}>0$. (On $5\le t\le8$ the gap is $1.25t^2-19.5t+79.75$, least value $3.7\,\text{m}$ at $t=7.8$, so the lion has not caught it at any earlier time either.)
+
+**b.** Using the printed model: $\tfrac14t^2-5t+\tfrac{51}2=\tfrac14(t-10)^2+\tfrac12>0$, so the lion never catches the zebra; it is closest at $t=10\,\text{s}$, when the gap is $0.5\,\text{m}$.
+
+**Check against the stated data:** with the numbers as printed, zebra $-$ lion for $t>8$ works out as $\tfrac14t^2-\tfrac72t+\tfrac{63}4$, whose vertex ($t=7$) is before $t=8$ — so from the given data the gap is least ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) *before* $t=8$ and then grows. The printed expression appears to rest on slightly different data; either way the lion does **not** catch the zebra. Use this as practice in verifying a "show that" rather than trusting it.
+
+</details>
+
+### Sample Q10 — Overtaking a tractor *(Problem solving)*
+
+A car is behind a tractor on a single-lane straight road with one lane in each direction. Both are moving at $15\,\text{m}\,\text{s}^{-1}$. The speed limit is $25\,\text{m}\,\text{s}^{-1}$, so the car wants to overtake. The safe distance between the car and the tractor is $20\,\text{m}$.
+
+**a.** To overtake, the car goes onto the other side of the road and accelerates at a constant rate of $2\,\text{m}\,\text{s}^{-2}$ until reaching the speed limit, when it continues at constant speed. Show that the distance the car is ahead of the tractor at time $t\,\text{s}$ after it starts to accelerate is given by $t^2-20$ for $0<t\le5$, and deduce that the car is not a safe distance ahead of the tractor before reaching the speed limit.
+
+**b.** The car pulls in ahead of the tractor once it is a safe distance ahead. Find the total time taken from the start of the overtaking manoeuvre until the car has safely overtaken the tractor.
+
+**c.** To overtake safely on the single-lane road, when the car returns to the correct side of the road in front of the tractor there must be a gap between the car and oncoming traffic of at least $20\,\text{m}$. Assuming a car travelling in the opposite direction is moving at the speed limit, find the minimum distance it must be from the initial position of the overtaking car at the point at which it starts to overtake.
+
+**Workflow**
+1. Origin at the car's start; tractor starts $20\,\text{m}$ ahead. Car: $15t+t^2$; tractor: $20+15t$.
+2. Time to reach $25\,\text{m}\,\text{s}^{-1}$: $t=5$; evaluate the lead there.
+3. After $t=5$ the relative speed is $10\,\text{m}\,\text{s}^{-1}$ → time to build the lead to $20\,\text{m}$.
+4. (c) Distance the car travels + distance the oncoming car travels in the same time + $20\,\text{m}$ gap.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** Lead $=(15t+t^2)-(20+15t)=t^2-20$. Speed limit reached when $15+2t=25 \Rightarrow t=5$; lead then $=5\,\text{m}<20\,\text{m}$, so not yet safe.
+
+**b.** For $t>5$: lead $=5+10(t-5)=20 \Rightarrow t=6.5\,\text{s}$.
+
+**c.** Overtaking car travels $15(5)+25+25(1.5)=100+37.5=137.5\,\text{m}$. Oncoming car travels $25(6.5)=162.5\,\text{m}$.
+Minimum initial separation $=137.5+162.5+20=320\,\text{m}$.
+
+</details>
+
+### Sample Q11 — Hockey balls meeting
+
+Two hockey players are practising their shots. They are $90\,\text{m}$ apart and hit their balls on the ground directly towards each other. The first player hits his ball at $6\,\text{m}\,\text{s}^{-1}$ and the other hits hers at $4\,\text{m}\,\text{s}^{-1}$. Both balls decelerate at $0.1\,\text{m}\,\text{s}^{-2}$. Find the distance from the first player when the balls collide.
+
+**Workflow**
+1. Measure both positions from the first player.
+2. Ball 1: $6t-0.05t^2$. Ball 2: $90-(4t-0.05t^2)$.
+3. Equate; take the root at which both balls are still moving.
+
+<details>
+<summary>Worked solution</summary>
+
+$6t-0.05t^2+4t-0.05t^2=90 \Rightarrow t^2-100t+900=0 \Rightarrow t=10$ (or $90$, rejected — ball 2 stops at $t=40$).
+Distance $=6(10)-0.05(100)=55\,\text{m}$.
+
+</details>
+
+### Sample Q12 — Skier: total distance from a $v$–$t$ sketch
+
+The sketch shows a velocity–time graph for a skier going down a slope: $v$ rises linearly from $0$ to $2v$ over $0\le t'\le t$; falls linearly from $2v$ to $v$ over $t\le t'\le5t$; then falls linearly to $0$ at $7t$. Given that the skier covers $80\,\text{m}$ during the first stage of acceleration, find the total distance covered.
+
+**Workflow**
+1. First triangle gives $vt=80$.
+2. Express every other area as a multiple of $vt$.
+
+<details>
+<summary>Worked solution</summary>
+
+Stage 1: $\tfrac12(t)(2v)=vt=80$. Stage 2: $\tfrac12(2v+v)(4t)=6vt$. Stage 3: $\tfrac12(2t)(v)=vt$.
+Total $=8vt=640\,\text{m}$.
+
+</details>
+
+### Sample Q13 — Fly between two trains *(Proof)*
+
+Two trains are travelling towards each other, one heading north at a constant speed of $u\,\text{m}\,\text{s}^{-1}$ and the other heading south at a constant speed of $v\,\text{m}\,\text{s}^{-1}$. When the trains are a distance $d\,\text{m}$ apart, a fly leaves the northbound train at a constant speed of $w\,\text{m}\,\text{s}^{-1}$. As soon as it reaches the other train, it instantly turns back travelling at $w\,\text{m}\,\text{s}^{-1}$ in the other direction. Show that the fly meets the southbound train having travelled a distance of $\dfrac{wd}{w+v}$ and returns to the northbound train when the train has travelled a distance of $\dfrac{2uwd}{(w+v)(w+u)}$.
+
+**Workflow**
+1. Closing speed of fly and southbound train $=w+v$ → time $d/(w+v)$.
+2. Gap between the trains at that moment $=d-(u+v)\cdot\dfrac d{w+v}$.
+3. Closing speed of fly and northbound train $=w+u$ → return time.
+4. Northbound train distance $=u\times$ (total time); simplify.
+
+<details>
+<summary>Worked solution</summary>
+
+Outward: $t_1=\dfrac d{w+v}$, fly distance $=\dfrac{wd}{w+v}$. ✓
+Gap then: $d-\dfrac{(u+v)d}{w+v}=\dfrac{(w-u)d}{w+v}$, so $t_2=\dfrac{(w-u)d}{(w+v)(w+u)}$.
+Northbound train: $u(t_1+t_2)=\dfrac{ud\,[(w+u)+(w-u)]}{(w+v)(w+u)}=\dfrac{2uwd}{(w+v)(w+u)}$. ✓
+
+</details>
+
+### Sample Q14 — Overtaking with equal deceleration *(Proof)*
+
+Two cars are on the same straight road, the first one $s\,\text{m}$ ahead of the second and travelling in the same direction. The first car is moving at initial speed $v\,\text{m}\,\text{s}^{-1}$ away from the second car. The second car is moving at initial speed $u\,\text{m}\,\text{s}^{-1}$, where $u>v$. Both cars decelerate at a constant rate of $a\,\text{m}\,\text{s}^{-2}$.
+
+**a.** Show that the second car overtakes at time $t=\dfrac s{u-v}$ irrespective of the deceleration, provided the cars do not come to rest before the second one passes.
+
+**b.** Show also that the distance from the starting point of the second car to the point where it overtakes depends on $a$ and find a formula for that distance.
+
+**Workflow**
+1. Origin at the second car. Positions: $ut-\tfrac12at^2$ and $s+vt-\tfrac12at^2$.
+2. Equate — the $\tfrac12at^2$ terms cancel.
+3. Substitute $t$ back into the second car's position.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $ut-\tfrac12at^2=s+vt-\tfrac12at^2 \Rightarrow (u-v)t=s \Rightarrow t=\dfrac s{u-v}$ — independent of $a$.
+
+**b.** Distance $=\dfrac{us}{u-v}-\dfrac{as^2}{2(u-v)^2}$, which contains $a$.
+
+</details>
+
+### Sample Q15 — Woman walking (9709/43/O/N/11 Q1)
+
+A woman walks in a straight line. The woman's velocity $t$ seconds after passing through a fixed point $A$ on the line is $v\,\text{m}\,\text{s}^{-1}$. The graph of $v$ against $t$ consists of 4 straight line segments: from $(0,1.5)$ to $(30,2.1)$, to $(40,0)$, to $(52,-2.2)$, to $(60,0)$. The woman is at the point $B$ when $t=60$. Find
+
+**a.** the woman's acceleration for $0<t<30$ and for $30<t<40$, **[3]**
+
+**b.** the distance $AB$, **[2]**
+
+**c.** the total distance walked by the woman. **[1]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 43 Q1 November 2011*
+
+**Workflow**
+1. Gradients of the first two segments.
+2. Area above the axis (0–40) and area below (40–60), separately.
+3. $AB$ = above − below; total distance = above + below.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $a=\dfrac{2.1-1.5}{30}=0.02\,\text{m}\,\text{s}^{-2}$; $a=\dfrac{0-2.1}{10}=-0.21\,\text{m}\,\text{s}^{-2}$.
+
+**b.** Above: $\tfrac12(1.5+2.1)(30)+\tfrac12(10)(2.1)=54+10.5=64.5\,\text{m}$. Below: $\tfrac12(20)(2.2)=22\,\text{m}$. $AB=64.5-22=42.5\,\text{m}$.
+
+**c.** $64.5+22=86.5\,\text{m}$.
+
+</details>
+
+### Sample Q16 — Car from $A$ to $B$ (9709/43/O/N/13 Q5)
+
+A car travels in a straight line from $A$ to $B$, a distance of $12\,\text{km}$, taking $552$ seconds. The car starts from rest at $A$ and accelerates for $T_1\,\text{s}$ at $0.3\,\text{m}\,\text{s}^{-2}$, reaching a speed of $V\,\text{m}\,\text{s}^{-1}$. The car then continues to move at $V\,\text{m}\,\text{s}^{-1}$ for $T_2\,\text{s}$. It then decelerates for $T_3\,\text{s}$ at $1\,\text{m}\,\text{s}^{-2}$, coming to rest at $B$.
+
+**a.** Sketch the velocity–time graph for the motion and express $T_1$ and $T_3$ in terms of $V$. **[3]**
+
+**b.** Express the total distance travelled in terms of $V$ and show that $13V^2-3312V+72000=0$. Hence find the value of $V$. **[5]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 43 Q5 November 2013*
+
+**Workflow**
+1. Trapezium-shaped $v$–$t$ graph; $T=\Delta v/a$ for each sloping side.
+2. $T_2=552-T_1-T_3$.
+3. Area $=12000$ (convert km to m!) → quadratic.
+4. Reject the root that makes $T_2<0$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $T_1=\dfrac V{0.3}=\dfrac{10V}3$, $T_3=V$.
+
+**b.** $T_2=552-\dfrac{13V}3$. Distance $=\tfrac12V\cdot\dfrac{10V}3+V\left(552-\dfrac{13V}3\right)+\tfrac12V^2=552V-\dfrac{13V^2}6=12000$
+$\Rightarrow 13V^2-3312V+72000=0 \Rightarrow V=\dfrac{3312\pm2688}{26}=24$ or $230.8$.
+$V=230.8$ gives $T_2<0$, so $V=24$.
+
+</details>
+
+### Sample Q17 — Particle between $A$ and $B$ (9709/42/O/N/10 Q6)
+
+The diagram shows the velocity–time graph for a particle $P$ which travels on a straight line $AB$, where $v\,\text{m}\,\text{s}^{-1}$ is the velocity of $P$ at time $t\,\text{s}$. The graph consists of five straight line segments. The particle starts from rest when $t=0$ at a point $X$ on the line between $A$ and $B$ and moves towards $A$. The particle comes to rest at $A$ when $t=2.5$.
+
+**a.** Given that the distance $XA$ is $4\,\text{m}$, find the greatest speed reached by $P$ during this stage of the motion. **[2]**
+
+**b.** In the second stage, $P$ starts from rest at $A$ when $t=2.5$ and moves towards $B$. The distance $AB$ is $48\,\text{m}$. The particle takes $12\,\text{s}$ to travel from $A$ to $B$ and comes to rest at $B$. For the first $2\,\text{s}$ of this stage $P$ accelerates at $3\,\text{m}\,\text{s}^{-2}$, reaching a velocity of $V\,\text{m}\,\text{s}^{-1}$. Find the value of $V$. **[2]**
+
+**c.** Find the value of $t$ at which $P$ starts to decelerate during this stage. **[3]**
+
+**d.** Find the deceleration of $P$ immediately before it reaches $B$. **[2]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 42 Q6 November 2010*
+
+**Workflow**
+1. Stage 1 is a triangle below the axis: area $=4$ with base $2.5$.
+2. Stage 2: $V=u+at$.
+3. Let the constant-speed time be $T$; trapezium area $=48$ with total base $12$.
+4. Deceleration time $=12-2-T$; deceleration $=V/\text{that time}$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $\tfrac12(2.5)v_{\max}=4 \Rightarrow v_{\max}=3.2\,\text{m}\,\text{s}^{-1}$.
+
+**b.** $V=0+3(2)=6$.
+
+**c.** $\tfrac12(2)(6)+6T+\tfrac12(10-T)(6)=36+3T=48 \Rightarrow T=4$. Deceleration starts at $t=2.5+2+4=8.5$.
+
+**d.** Decelerates from $6$ to $0$ in $14.5-8.5=6\,\text{s}$: deceleration $=1\,\text{m}\,\text{s}^{-2}$.
+
+</details>
+
+---
+
 ## Spaced recall
 
 Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q2, Q5, Q7, and Q8 cold (the deceleration sign nuance, the multi-stage graph method, the sign-splitting trap, and handling a discontinuity — the question types most likely to trip you up on the real Paper 4) before moving on.
@@ -310,7 +726,7 @@ Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Note on access:** WebFetch (direct page browsing) is not available in this sandboxed environment, so this file was built from the Cambridge 9709 syllabus's own stated objectives, the coursebook's stated chapter/section structure (as provided), and general 9709 Mechanics knowledge — not from direct PapaCambridge/zNotes/coursebook browsing. The worked examples and practice set are original, written in the same style as real 9709/4 and coursebook-style questions, but I don't have exact verified paper/session codes for this topic to cite. If you send a real end-of-chapter set, I'll fold it in with full citations the same way the Pure Mathematics 1 files were extended.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
 
 ---
 
