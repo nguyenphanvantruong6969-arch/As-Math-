@@ -225,6 +225,20 @@ On the **displacement–time** graph: $s(4)=24\,\text{m}$ is reached smoothly fr
 
 ---
 
+## Checklist of learning and understanding
+
+- Distance and speed are scalars; displacement, velocity and acceleration are vectors — in one dimension, a vector is simply a signed number.
+- "Deceleration" means the *speed* is decreasing; the signed acceleration can still come out positive if the particle is moving in the negative direction.
+- A displacement–time graph shows the position of a particle at different times. The gradient is equal to the velocity.
+- A velocity–time graph shows how quickly a particle is moving at a given time. The gradient is equal to the acceleration. The area under the graph is equal to the displacement.
+- The equations of constant acceleration are:
+$$v=u+at \qquad s=\tfrac12(u+v)t \qquad s=ut+\tfrac12at^2 \qquad s=vt-\tfrac12at^2 \qquad v^2=u^2+2as$$
+- In a multi-stage problem, each phase of the journey is analysed separately, using its own values of $u$, $v$, $a$, $s$, and $t$ — then the phase results are combined to answer the question.
+- Total distance travelled is not the same as displacement whenever the direction of motion changes: split the motion at every point where the velocity is zero (or changes sign), and add the size of each part.
+- A discontinuity — an instantaneous change of velocity, such as a collision — shows as a vertical jump on a velocity–time graph, but only as a sharp corner (a jump in gradient) on a displacement–time graph. Displacement itself can never jump.
+
+---
+
 ## Practice set
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.

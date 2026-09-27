@@ -158,6 +158,17 @@ Distances between consecutive instants: $|4-0|=4$, $|0-4|=4$, $|20-0|=20$. **Tot
 
 ---
 
+## Checklist of learning and understanding
+
+- When acceleration is not constant, velocity and acceleration are found from displacement by differentiation: $v=\dfrac{ds}{dt}$, $a=\dfrac{dv}{dt}$.
+- Velocity and displacement are found from acceleration (or velocity) by integration, using a given initial condition to fix the constant of integration.
+- The velocity is at a maximum or minimum exactly when $a=0$.
+- Displacement over an interval is the definite integral of velocity with respect to time; this is the calculus equivalent of "area under the velocity–time graph."
+- The total distance travelled is found by splitting the motion at every instant where the velocity is zero, then adding the size (absolute value) of each part — the same sign-splitting idea as Chapter 1, now done by calculus.
+- All techniques used here are restricted to Pure Mathematics 1: the power rule (including fractional and negative powers) and the $(at+b)^n$ rule.
+
+---
+
 ## Practice set
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.

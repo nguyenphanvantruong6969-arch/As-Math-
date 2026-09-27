@@ -185,6 +185,17 @@ $$25-mg\sin20°=ma \implies 25-6(10)(0.342)=6a \implies 25-20.5=6a \implies a=\f
 
 ---
 
+## Checklist of learning and understanding
+
+- A force can be resolved into two perpendicular components: a force $F$ at angle $\theta$ to a chosen axis has components $F\cos\theta$ and $F\sin\theta$.
+- The resultant of several forces is found by adding their components separately, then using Pythagoras and trigonometry to find its magnitude and direction.
+- A particle is in equilibrium when the resultant of the forces acting on it is zero — equivalently, the sum of the components in any chosen direction is zero.
+- On a smooth inclined plane, the normal reaction is $R=W\cos\theta$, and the component of the weight acting down the plane is $W\sin\theta$.
+- A force that is not parallel or perpendicular to a plane must itself be resolved into along-plane and perpendicular components before it can be used.
+- A particle sliding freely down a smooth plane inclined at $\theta$ has acceleration $g\sin\theta$; its mass makes no difference.
+
+---
+
 ## Practice set
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.

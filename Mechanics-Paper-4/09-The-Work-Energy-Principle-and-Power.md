@@ -166,6 +166,17 @@ $$1500+1200(10)(0.04)-350=1500+480-350=1630\,\text{N} \implies a=\frac{1630}{120
 
 ---
 
+## Checklist of learning and understanding
+
+- Power is the rate at which a force does work; the average power is $\dfrac{\text{work done}}{\text{time taken}}$.
+- For a force acting in the direction of motion, the power at any instant is $P=Fv$.
+- Constant power does **not** mean constant force: a vehicle's driving force at a given speed is $F=P/v$, which changes as the speed changes.
+- Work done by an engine over a known time at (average) power $P$ is $W=Pt$ — this feeds directly into the work–energy principle from Chapter 8.
+- At constant speed, the driving force exactly balances the resistance (plus any along-slope weight component), since the acceleration is zero.
+- For a vehicle on a hill, the weight's component along the slope, $mg\sin\theta$, opposes the motion going uphill and assists it going downhill.
+
+---
+
 ## Practice set
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.

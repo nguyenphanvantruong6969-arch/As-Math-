@@ -167,6 +167,16 @@ $B$'s velocity has changed from $-4\,\text{m}\,\text{s}^{-1}$ to $+2\,\text{m}\,
 
 ---
 
+## Checklist of learning and understanding
+
+- The linear momentum of a particle is $p=mv$; like velocity, it is a vector, and in one dimension it is simply a signed quantity.
+- Provided no external force acts, the total momentum of a system of colliding particles is conserved: total momentum before impact $=$ total momentum after impact.
+- For two particles that **coalesce** on impact: $m_1u_1+m_2u_2=(m_1+m_2)v$ — one unknown, solved directly.
+- For two particles that **separate** after impact: $m_1u_1+m_2u_2=m_1v_1+m_2v_2$ — this syllabus never uses the coefficient of restitution, so one of the two final velocities is always given directly.
+- A negative final velocity is a genuine result, not an error — it means that particle has reversed direction.
+
+---
+
 ## Practice set
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.

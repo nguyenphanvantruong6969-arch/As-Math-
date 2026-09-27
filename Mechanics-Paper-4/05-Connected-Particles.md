@@ -166,6 +166,16 @@ Adding: $50-40.39=11a \implies a\approx0.874\,\text{m}\,\text{s}^{-2}$; $T=50-5(
 
 ---
 
+## Checklist of learning and understanding
+
+- Particles connected by a light, inextensible string passing over a smooth pulley have the same magnitude of acceleration, and the same tension throughout the string.
+- To solve a connected-particles problem, work out which way the system will move, then write a separate equation of motion for each particle before solving the equations simultaneously.
+- Isolating one particle (not the whole system) is what reveals the connecting force — it cancels out of a whole-system equation.
+- A light rope can only pull, so its tension must come out $\geq0$; a rigid tow-bar can push or pull, so the force in it may be a tension or a **thrust**.
+- The same resolving and friction methods used for a single particle on an incline apply to a connected particle on an incline too — nothing new is needed there.
+
+---
+
 ## Practice set
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.

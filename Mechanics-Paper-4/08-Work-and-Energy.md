@@ -170,6 +170,17 @@ $$\text{gain in KE}=68.4-24=44.4\,\text{J}=\tfrac12(5)v^2=2.5v^2 \implies v^2=17
 
 ---
 
+## Checklist of learning and understanding
+
+- The work done by a constant force $F$, when its point of application moves through a displacement $d$ at angle $\theta$ to the force, is $W=Fd\cos\theta$.
+- A force perpendicular to the motion ($\theta=90°$) always does zero work, however large it is and however long it acts.
+- The kinetic energy of a particle of mass $m$ moving at speed $v$ is $\tfrac12mv^2$; its gravitational potential energy at height $h$ above a chosen reference level is $mgh$.
+- The work done by the resultant force acting on a particle is equal to its change in kinetic energy.
+- If no work is done against a resistive force, the total mechanical energy ($\text{KE}+\text{GPE}$) of a particle is conserved — this holds even along a curved path, since only the overall change in height and speed matter.
+- If a resistance does act, initial mechanical energy $=$ final mechanical energy $+$ work done against the resistance.
+
+---
+
 ## Practice set
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.

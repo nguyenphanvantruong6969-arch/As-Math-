@@ -180,6 +180,17 @@ $\tan15°\approx0.268<\mu(0.5)$ — the maximum available friction exceeds the w
 
 ---
 
+## Checklist of learning and understanding
+
+- The contact force between a particle and a rough surface can be represented by two components: the normal reaction $R$, perpendicular to the surface, and the frictional force $F$, along it.
+- Friction satisfies $F\leq\mu R$, where $\mu$ is the coefficient of friction; $F=\mu R$ only when the particle is in limiting equilibrium ("about to slip") or is actually sliding.
+- On a rough plane with no other forces, a particle stays at rest if $\mu\geq\tan\theta$, and slides if $\mu<\tan\theta$.
+- Moving up a rough plane, both gravity and friction oppose the motion: deceleration $=g\sin\theta+\mu g\cos\theta$.
+- Moving down a rough plane, friction acts up the slope: acceleration $=g\sin\theta-\mu g\cos\theta$ — genuine only if $\tan\theta>\mu$.
+- A particle that comes to rest partway up a rough plane must be re-checked against $\tan\theta$ vs. $\mu$ to see whether it slides back down.
+
+---
+
 ## Practice set
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.

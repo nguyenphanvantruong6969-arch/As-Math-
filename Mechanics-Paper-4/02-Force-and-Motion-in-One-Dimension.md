@@ -162,6 +162,17 @@ $$a=\frac{20-8-2}3=\frac{10}3\approx3.33\,\text{m}\,\text{s}^{-2}$$
 
 ---
 
+## Checklist of learning and understanding
+
+- Newton's first law: a particle continues at rest, or moves with constant velocity, unless a resultant force acts on it.
+- Newton's second law: the resultant force acting on a particle is equal to its mass times its acceleration, $F=ma$, and acts in the direction of the acceleration.
+- Newton's third law: if a body $A$ exerts a force on a body $B$, then $B$ exerts an equal and opposite force on $A$ — the two forces always act on two *different* bodies.
+- Mass and weight are related by $W=mg$; take $g=10\,\text{m}\,\text{s}^{-2}$ unless the question says otherwise.
+- To solve a one-dimensional equation of motion, fix one positive direction, write every force with its correct sign, and add them before applying $F=ma$.
+- A resistance force given directly as a number is simply subtracted from the driving force — no formula involving a coefficient of friction is needed unless the question is specifically about a rough surface.
+
+---
+
 ## Practice set
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.
