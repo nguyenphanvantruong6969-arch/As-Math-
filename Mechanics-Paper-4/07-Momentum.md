@@ -169,11 +169,21 @@ $B$'s velocity has changed from $-4\,\text{m}\,\text{s}^{-1}$ to $+2\,\text{m}\,
 
 ## Checklist of learning and understanding
 
-- The linear momentum of a particle is $p=mv$; like velocity, it is a vector, and in one dimension it is simply a signed quantity.
-- Provided no external force acts, the total momentum of a system of colliding particles is conserved: total momentum before impact $=$ total momentum after impact.
-- For two particles that **coalesce** on impact: $m_1u_1+m_2u_2=(m_1+m_2)v$ — one unknown, solved directly.
-- For two particles that **separate** after impact: $m_1u_1+m_2u_2=m_1v_1+m_2v_2$ — this syllabus never uses the coefficient of restitution, so one of the two final velocities is always given directly.
-- A negative final velocity is a genuine result, not an error — it means that particle has reversed direction.
+*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+
+- A body of mass $m\,\text{kg}$ moving with speed $v\,\text{m}\,\text{s}^{-1}$ has momentum given by $mv$.
+- Momentum is conserved in impacts. The total momentum is constant.
+- $m_1u_1+m_2u_2=m_1v_1+m_2v_2$
+
+### Knowledge summary
+
+| Checklist point | What you must be able to do | Where in this file |
+|---|---|---|
+| Momentum $=mv$ | Convert grams to kg; give momentum a **sign** by fixing a positive direction first | Sample Q6, Q8, Q11 |
+| Conservation in impacts | Total momentum before $=$ total after, for every collision, coalescence or separation (e.g. a coupling breaking) | Sample Q1–Q3 |
+| $m_1u_1+m_2u_2=m_1v_1+m_2v_2$ | Substitute *signed* velocities; an unknown velocity that comes out negative has reversed | Sample Q4, Q5, Q7 |
+| *(Implied)* Momentum absorbed by a wall/floor | $=$ change in the ball's momentum $=m(v_{\text{after}}-v_{\text{before}})$ with signs | Sample Q10, Q11 |
+| *(Implied)* "No further collisions" | Order the particles along the line: each must be no faster (in the positive direction) than the one in front of it | Sample Q9, Q12 |
 
 ---
 
@@ -232,6 +242,238 @@ $Q$'s velocity was $-5\,\text{m}\,\text{s}^{-1}$ before and $-1.25\,\text{m}\,\t
 
 ---
 
+## Sample questions (coursebook end-of-chapter set)
+
+Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+
+```mermaid
+flowchart TD
+    A[Sketch before and after; fix + direction] --> B[Write every velocity with its sign; unknowns as +v]
+    B --> C[Total momentum before = total momentum after]
+    C --> D{Extra condition given?}
+    D -- coalesce --> E[One common velocity after]
+    D -- speed ratio / same speed --> F[Decide directions; test each sign case]
+    D -- none --> G[Solve for the unknown]
+    E --> H{Further motion?}
+    F --> H
+    G --> H
+    H -- yes --> I[SUVAT / F = ma between impacts]
+    H -- no more impacts? --> J[Check ordering: rear particle not faster than the one ahead]
+```
+
+### Sample Q1 — Simple collision
+
+Particle $A$ moves across a smooth horizontal surface in a straight line. Particle $A$ has mass $4\,\text{kg}$ and speed $3\,\text{m}\,\text{s}^{-1}$. Particle $B$, which has mass $6\,\text{kg}$, is at rest on the surface. Particle $A$ collides with particle $B$. After the collision $A$ is at rest and $B$ moves away from $A$ with speed $u\,\text{m}\,\text{s}^{-1}$. Find the value of $u$. **[3]**
+
+**Workflow** — conservation of momentum, one unknown.
+
+<details>
+<summary>Worked solution</summary>
+
+$4(3)=6u \Rightarrow u=2$.
+
+</details>
+
+### Sample Q2 — Coalescence, head-on
+
+Two particles, $A$ and $B$, have masses of $3\,\text{kg}$ and $2\,\text{kg}$, respectively. They are moving along a straight horizontal line towards each other. Each particle is moving with a speed of $4\,\text{m}\,\text{s}^{-1}$ when they collide. The particles coalesce to form a single particle. Find the speed of the combined particle. **[3]**
+
+**Workflow**
+1. $A$'s direction positive: $B$'s velocity is $-4$.
+2. $3(4)+2(-4)=5v$.
+
+<details>
+<summary>Worked solution</summary>
+
+$v=\dfrac{12-8}5=0.8\,\text{m}\,\text{s}^{-1}$ in $A$'s original direction.
+
+</details>
+
+### Sample Q3 — Train coupling breaks
+
+A train consists of a locomotive, of $40\,000\,\text{kg}$, pulling four coaches, each of mass $50\,000\,\text{kg}$. The train is travelling at $5\,\text{m}\,\text{s}^{-1}$ along a straight horizontal line when the coupling between the second and third coaches breaks. The locomotive and the first two coaches continue at $7\,\text{m}\,\text{s}^{-1}$. The rear two coaches then decelerate at a constant rate to come to rest after travelling $100\,\text{m}$. Work out how long it takes from when the coupling breaks to when the rear two coaches come to rest. **[4]**
+
+**Workflow**
+1. Separation is the reverse of coalescence: momentum still conserved.
+2. Rear coaches' speed $v$; then $s=\tfrac12(u+v)t$ with final speed $0$.
+
+<details>
+<summary>Worked solution</summary>
+
+$240\,000(5)=140\,000(7)+100\,000v \Rightarrow v=2.2\,\text{m}\,\text{s}^{-1}$.
+$100=\tfrac12(2.2)t \Rightarrow t\approx90.9\,\text{s}$.
+
+</details>
+
+### Sample Q4 — Moving apart after impact
+
+Particle $A$ has mass $4\,\text{kg}$. It moves with speed $3\,\text{m}\,\text{s}^{-1}$ in a straight line on a smooth horizontal surface. Particle $B$ has mass $6\,\text{kg}$ and is at rest on the surface. Particle $A$ collides with particle $B$. After the collision, $A$ and $B$ move away from each other with speeds $v\,\text{m}\,\text{s}^{-1}$ and $4v\,\text{m}\,\text{s}^{-1}$, as shown in the diagram ($A$ moving back, $B$ moving on). Find the value of $v$. **[4]**
+
+**Workflow** — signs: $A$ after $=-v$, $B$ after $=+4v$.
+
+<details>
+<summary>Worked solution</summary>
+
+$12=-4v+24v=20v \Rightarrow v=0.6$.
+
+</details>
+
+### Sample Q5 — Same speed, opposite directions
+
+Two balls are travelling towards one another along the $x$-axis. The first ball has mass $2\,\text{kg}$ and is travelling at $3\,\text{m}\,\text{s}^{-1}$ in the positive $x$-direction. The second ball has mass $5\,\text{kg}$ and is travelling at $1\,\text{m}\,\text{s}^{-1}$ in the negative $x$-direction. The balls collide and after the collision the balls are travelling at the same speed but in opposite directions. Work out the speed of the balls after the collision. **[4]**
+
+**Workflow**
+1. Total momentum before.
+2. After: first ball $-w$, second ball $+w$ (they cannot pass through each other).
+
+<details>
+<summary>Worked solution</summary>
+
+$6-5=1=-2w+5w=3w \Rightarrow w=\tfrac13\,\text{m}\,\text{s}^{-1}$.
+
+</details>
+
+### Sample Q6 — Find the mass from coalescence
+
+Two particles, $A$ and $B$, are moving in a straight line on a smooth horizontal surface. $A$ has mass $m\,\text{kg}$ and is moving with velocity $5\,\text{m}\,\text{s}^{-1}$; $B$ has mass $0.2\,\text{kg}$ and is moving with velocity $2\,\text{m}\,\text{s}^{-1}$.
+
+**a.** Find, in terms of $m$, an expression for the total momentum of $A$ and $B$. **[1]**
+
+**b.** Particle $A$ collides with particle $B$ and they coalesce to form a single particle, $C$. Particle $C$ has velocity $3\,\text{m}\,\text{s}^{-1}$. Find the value of $m$. **[3]**
+
+**Workflow** — (a) sum of $mv$; (b) equate with $(m+0.2)(3)$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $5m+0.4$ N s.
+
+**b.** $5m+0.4=3m+0.6 \Rightarrow m=0.1$.
+
+</details>
+
+### Sample Q7 — $A$ continues, find $B$
+
+Two particles, $A$ and $B$, have masses of $3\,\text{kg}$ and $2\,\text{kg}$, respectively. They are moving along a straight horizontal line towards each other. Each particle is moving with a speed of $4\,\text{m}\,\text{s}^{-1}$ when they collide. After the collision, particle $A$ moves in the same direction as before the collision but with speed $0.4\,\text{m}\,\text{s}^{-1}$. Find the speed of $B$ after the collision. **[4]**
+
+**Workflow** — $A$'s direction positive; $B$ after $=v_B$ (expect positive: $B$ must now move ahead of $A$).
+
+<details>
+<summary>Worked solution</summary>
+
+$12-8=3(0.4)+2v_B \Rightarrow v_B=1.4\,\text{m}\,\text{s}^{-1}$ (in $A$'s original direction).
+
+</details>
+
+### Sample Q8 — Two balls meet in mid-air *(Proof)*
+
+Ball $X$ has mass $0.03\,\text{kg}$. It falls vertically from rest from a window that is $30\,\text{m}$ above the ground. Ball $Y$ has mass $0.01\,\text{kg}$. At the same time that ball $X$ starts to fall, ball $Y$ is projected vertically upwards from ground level directly towards ball $X$. The initial speed of ball $Y$ is $20\,\text{m}\,\text{s}^{-1}$ vertically upwards.
+
+**a.** Find the downward momentum of each ball just before they meet. **[3]**
+
+**b.** The balls coalesce and the combined object falls to the ground. Show that the combined object reaches the ground $2.68$ seconds after ball $X$ started to fall. **[5]**
+
+**Workflow**
+1. Meet when the distances fallen/risen add to $30$: $5t^2+(20t-5t^2)=30$.
+2. Velocities then; downward momentum (upward motion gives a negative downward momentum).
+3. Coalesce → common velocity; then free fall from the meeting height.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $20t=30 \Rightarrow t=1.5\,\text{s}$. $X$: $15\,\text{m}\,\text{s}^{-1}$ down → $0.45\,\text{N s}$ down. $Y$: $20-15=5\,\text{m}\,\text{s}^{-1}$ up → $-0.05\,\text{N s}$ downward (i.e. $0.05$ upward).
+
+**b.** $0.04v=0.45-0.05 \Rightarrow v=10\,\text{m}\,\text{s}^{-1}$ down, at height $30-11.25=18.75\,\text{m}$.
+$18.75=10t+5t^2 \Rightarrow t=\dfrac{-2+\sqrt{19}}2\approx1.18\,\text{s}$. Total $1.5+1.18=2.68\,\text{s}$. ✓
+
+</details>
+
+### Sample Q9 — Range of $m$ *(Proof)*
+
+Three balls, $A$, $B$ and $C$, are in that order in a straight line on a smooth horizontal surface. $A$ has mass $0.4\,\text{kg}$ and is moving at $4\,\text{m}\,\text{s}^{-1}$ towards $B$. $B$ has mass $m\,\text{kg}$ and is stationary. $C$ has mass $0.25\,\text{kg}$ and is moving at $0.8\,\text{m}\,\text{s}^{-1}$ away from $B$. $A$ hits $B$ and then $B$ hits $C$. There are no further impacts. $A$ and $C$ now each have a speed of $1\,\text{m}\,\text{s}^{-1}$ and are both moving in directions away from $B$. Find the range of possible values of $m$. **[8]**
+
+**Workflow**
+1. Impact 1: $1.6=0.4(-1)+mu$ → $mu$.
+2. Impact 2: $mu+0.25(0.8)=mw+0.25(1)$ → $mw$.
+3. Conditions: $B$ catches $C$ ⇒ $u>0.8$; no further impact ⇒ $-1\le w\le1$.
+
+<details>
+<summary>Worked solution</summary>
+
+$mu=2$, $mw=1.95$.
+$u=\dfrac2m>0.8 \Rightarrow m<2.5$; $w=\dfrac{1.95}m\le1 \Rightarrow m\ge1.95$ ($w>0>-1$ automatically, so $A$ is never caught).
+$1.95\le m<2.5$.
+
+</details>
+
+### Sample Q10 — Bouncing ball *(Modelling)*
+
+A ball of mass $0.6\,\text{kg}$ is dropped from a height of $1.8\,\text{m}$ onto a solid floor. Each time the ball bounces on the floor it loses $10\%$ of its speed.
+
+**a.** Work out how much momentum was absorbed by the floor in the first bounce. **[3]**
+
+**b.** Show that the ball first fails to reach a height of $1\,\text{m}$ after the third bounce. **[4]**
+
+**Workflow**
+1. Impact speed $\sqrt{2gh}$; rebound speed $\times0.9$.
+2. Momentum absorbed $=$ change in the ball's momentum (directions reverse — add magnitudes).
+3. Height after bounce $n$: $\dfrac{(6\times0.9^n)^2}{2g}$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** Impact $6\,\text{m}\,\text{s}^{-1}$ down, rebound $5.4\,\text{m}\,\text{s}^{-1}$ up. Change $=0.6(6+5.4)=6.84\,\text{N s}$ (the floor receives $6.84\,\text{N s}$ downwards). *(The loss in the size of the momentum is $0.6(6-5.4)=0.36$ N s — make sure you know which one a question wants.)*
+
+**b.** Heights: $\dfrac{5.4^2}{20}=1.46$, $\dfrac{4.86^2}{20}=1.18$, $\dfrac{4.374^2}{20}=0.957<1$. First below $1\,\text{m}$ after the third bounce. ✓
+
+</details>
+
+### Sample Q11 — Ball, ball and wall
+
+Ball $X$ has mass $30\,\text{g}$ and is moving at $0.51\,\text{m}\,\text{s}^{-1}$. The direction in which $X$ is travelling is taken as the positive direction. Ball $Y$ has mass $60\,\text{g}$ and is stationary. Ball $X$ collides with ball $Y$ and, after the impact, ball $X$ moves at $0.01\,\text{m}\,\text{s}^{-1}$ in the positive direction. Ball $Y$ then hits a wall and rebounds with half the speed with which it hit the wall.
+
+**a.** Work out how much momentum was absorbed by the wall. **[5]**
+
+**b.** After rebounding from the wall, ball $Y$ goes on to hit ball $X$. Explain why ball $X$ must be travelling in the negative direction after being hit by ball $Y$. **[2]**
+
+**c.** After this impact ball $X$ has speed $0.15\,\text{m}\,\text{s}^{-1}$. Find the final velocity of ball $Y$. **[3]**
+
+**Workflow**
+1. Grams → kg. First impact → $v_Y$.
+2. Wall: $v_Y\to-\tfrac12v_Y$; absorbed $=m\,|\Delta v|$.
+3. (b) Total momentum before the second impact is negative; $Y$ is on the positive side of $X$ and cannot pass through it.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $0.03(0.51)=0.03(0.01)+0.06v_Y \Rightarrow v_Y=0.25$. Rebound $-0.125$. Absorbed $=0.06(0.25+0.125)=0.0225\,\text{N s}$.
+
+**b.** Total momentum $=0.03(0.01)+0.06(-0.125)=-0.0072<0$. After impact $Y$ stays on the positive side of $X$, so $v_Y\ge v_X$; if $v_X\ge0$ then $v_Y\ge0$ too and the total would be $\ge0$ — contradiction. So $X$ moves in the negative direction.
+
+**c.** $-0.0072=0.03(-0.15)+0.06v_Y \Rightarrow v_Y=-0.045\,\text{m}\,\text{s}^{-1}$ (i.e. $0.045\,\text{m}\,\text{s}^{-1}$ in the negative direction).
+
+</details>
+
+### Sample Q12 — Three-ball sequence *(Proof)*
+
+Balls $X$, $Y$ and $Z$ lie at rest on a smooth horizontal surface, with $Y$ between $X$ and $Z$. Balls $X$ and $Z$ each have mass $2\,\text{kg}$ and ball $Y$ has mass $1\,\text{kg}$. Ball $X$ is given a velocity of $1\,\text{m}\,\text{s}^{-1}$ towards ball $Y$. Balls $X$ and $Y$ collide. After this collision the speed of ball $Y$ is three times the speed of ball $X$. Ball $Y$ goes on to collide with ball $Z$. After this collision the speed of ball $Y$ is the same as the speed of ball $X$, and the speed of ball $Z$ is twice the speed of ball $Y$. Finally ball $Y$ collides with ball $X$ again. After this collision the speed of ball $Y$ is twice the speed of ball $X$, and the speed of ball $Z$ is four times the speed of ball $Y$. Show that the balls are now all travelling in the same direction and that no further collisions occur. **[10]**
+
+**Workflow**
+1. Each collision: momentum equation + the given speed ratio; **test both sign cases** and keep the one consistent with every stated condition.
+2. Finish by listing the final velocities in positional order $X,Y,Z$.
+
+<details>
+<summary>Worked solution</summary>
+
+**1st ($X$–$Y$):** $2=2v_X+3v_X \Rightarrow v_X=0.4$, $v_Y=1.2$.
+**2nd ($Y$–$Z$):** $1.2=v_Y'+2v_Z$ with $|v_Y'|=0.4$, $v_Z=0.8$. $v_Y'=+0.4$ gives $v_Z=0.4\ne0.8$ ✗; $v_Y'=-0.4$ gives $v_Z=0.8$ ✓. So $Y$ rebounds at $0.4$.
+**3rd ($Y$–$X$):** momentum $2(0.4)+1(-0.4)=0.4$. Speed of $Y=\tfrac{0.8}4=0.2$, speed of $X=0.1$; $2(0.1)+0.2=0.4$ ✓ with both positive.
+Final: $X=0.1$, $Y=0.2$, $Z=0.8$ (all positive). Each ball is faster than the one behind it, so no further collisions occur. ✓
+
+</details>
+
+---
+
 ## Spaced recall
 
 Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, and Q7 cold (coalescing bodies approaching from opposite directions, a direction-reversal after separating, and correctly judging whether a reversal has occurred — the question types most likely to catch out a sign error on the real Paper 4) before moving on.
@@ -244,7 +486,7 @@ Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Note on access:** as with the previous chapters, WebFetch (direct page browsing) is not available in this sandboxed environment, so this file was built from the syllabus's own stated objectives and the coursebook's stated chapter structure, plus general 9709 Mechanics knowledge. The worked examples and practice set are original. If you send a real end-of-chapter set, I'll fold it in with full citations.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
 
 ---
 
