@@ -369,6 +369,64 @@ h1,h2,h3,h4{
 <p>Every item on your list — and every item on Cambridge's own grid — is covered below.</p>
 <hr />
 <h2 id="quick-reference-box">Quick-reference box</h2>
+<p><em>(Rows 1–5 plus the table are your textbook's own &quot;Checklist of learning and understanding,&quot; reproduced exactly.)</em></p>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Rule</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Quadratic equations can be solved by</td>
+<td>factorisation; completing the square; using the quadratic formula $x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$</td>
+</tr>
+<tr>
+<td>Simultaneous equations, one linear and one quadratic</td>
+<td>rearrange the linear equation to make either $x$ or $y$ the subject; substitute this for $x$ or $y$ in the quadratic equation, then solve</td>
+</tr>
+<tr>
+<td>Maximum/minimum points and lines of symmetry, for $f(x)=ax^2+bx+c$ written as $f(x)=a(x-h)^2+k$</td>
+<td>the line of symmetry is $x=h=-\dfrac{b}{2a}$; if $a&gt;0$, minimum point at $(h,k)$; if $a&lt;0$, maximum point at $(h,k)$</td>
+</tr>
+<tr>
+<td>Quadratic equation $ax^2+bx+c=0$ and corresponding curve $y=ax^2+bx+c$</td>
+<td>discriminant $=b^2-4ac$; the condition for real roots is $b^2-4ac\geq0$</td>
+</tr>
+<tr>
+<td>Intersection of a line and a general quadratic curve</td>
+<td>if a line and the curve intersect at <strong>one</strong> point, the line is a tangent there; solving simultaneously gives an equation $ax^2+bx+c=0$, and $b^2-4ac$ gives information about the intersection</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>$b^2-4ac$</th>
+<th>Nature of roots</th>
+<th>Line and parabola</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$&gt;0$</td>
+<td>two distinct real roots</td>
+<td>two distinct points of intersection</td>
+</tr>
+<tr>
+<td>$=0$</td>
+<td>two equal real roots</td>
+<td>one point of intersection (line is a tangent)</td>
+</tr>
+<tr>
+<td>$&lt;0$</td>
+<td>no real roots</td>
+<td>no points of intersection</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Beyond the textbook's own checklist</strong>, two more rows worth having open:</p>
 <table>
 <thead>
 <tr>
@@ -378,40 +436,12 @@ h1,h2,h3,h4{
 </thead>
 <tbody>
 <tr>
-<td>General quadratic</td>
-<td>$ax^2+bx+c=0,\ a\neq 0$</td>
-</tr>
-<tr>
-<td>Quadratic formula</td>
-<td>$x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$</td>
-</tr>
-<tr>
-<td>Completed square</td>
-<td>$ax^2+bx+c = a\left(x+\dfrac{b}{2a}\right)^2 + \left(c-\dfrac{b^2}{4a}\right)$</td>
-</tr>
-<tr>
-<td>Discriminant</td>
-<td>$\Delta = b^2-4ac$</td>
-</tr>
-<tr>
-<td>$\Delta&gt;0$</td>
-<td>two distinct real roots (curve crosses the $x$-axis twice / line crosses curve twice)</td>
-</tr>
-<tr>
-<td>$\Delta=0$</td>
-<td>one repeated real root (curve touches the $x$-axis / line is a <strong>tangent</strong>)</td>
-</tr>
-<tr>
-<td>$\Delta&lt;0$</td>
-<td>no real roots (curve doesn't reach the $x$-axis / line <strong>misses</strong> the curve)</td>
+<td>Completed square, general form</td>
+<td>$ax^2+bx+c = a\left(x+\dfrac{b}{2a}\right)^2 + \left(c-\dfrac{b^2}{4a}\right)$ — this is how you <em>reach</em> the $(h,k)$ vertex above</td>
 </tr>
 <tr>
 <td>Inequality, $a&gt;0$ (u-shape), <strong>assuming $\Delta&gt;0$ so real roots exist</strong></td>
 <td>$f(x)&gt;0$ or $\geq 0$ → <strong>outside</strong> the roots; $f(x)&lt;0$ or $\leq 0$ → <strong>between</strong> the roots (see Step 6 for what to do when $\Delta\leq0$ instead)</td>
-</tr>
-<tr>
-<td>Vertex from completed square $a(x+p)^2+q$</td>
-<td>vertex at $(-p,\,q)$; minimum if $a&gt;0$, maximum if $a&lt;0$</td>
 </tr>
 </tbody>
 </table>
@@ -444,7 +474,7 @@ $$ax^2+bx+c = a\left(x^2+\frac{b}{a}x\right)+c = a\left(x+\frac{b}{2a}\right)^2 
 <p>Completing the square on the <em>general</em> equation $ax^2+bx+c=0$ and solving for $x$ gives:
 $$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$
 This is completing the square done once, in general, so you never have to redo it for a specific equation you just want to <em>solve</em> (as opposed to one you need in vertex form).</p>
-<h3 id="step-4--the-discriminant-xqztokinl75zqx">Step 4 — The discriminant, $\Delta = b^2-4ac$</h3>
+<h3 id="step-4--the-discriminant-xqztokinl85zqx">Step 4 — The discriminant, $\Delta = b^2-4ac$</h3>
 <p>This is just the bit under the square root in the formula. Its <strong>sign</strong>, not its exact value, tells you the whole story of the roots, because you can never take the square root of a negative number (in the reals) and $\pm 0$ collapses to one value:</p>
 <table>
 <thead>
@@ -508,7 +538,7 @@ This is completing the square done once, in general, so you never have to redo i
 <li>Substitute each solution back into the <strong>linear</strong> equation (it's easier) to get the matching value of the other variable.</li>
 <li>There are normally <strong>two</strong> $(x,y)$ solution pairs — don't stop after finding one.</li>
 </ol>
-<h3 id="step-8--hidden-quadratics-quadratic-in-a-function-of-xqztokinl120zqx">Step 8 — &quot;Hidden&quot; quadratics (quadratic in a function of $x$)</h3>
+<h3 id="step-8--hidden-quadratics-quadratic-in-a-function-of-xqztokinl130zqx">Step 8 — &quot;Hidden&quot; quadratics (quadratic in a function of $x$)</h3>
 <p>An equation is a disguised quadratic whenever it has the shape $A\cdot u^2 + B\cdot u + C = 0$ for some repeated expression $u$. These three rows are <strong>Cambridge's own syllabus examples</strong> for this exact objective — if you're comfortable with all three, you're covered:</p>
 <table>
 <thead>

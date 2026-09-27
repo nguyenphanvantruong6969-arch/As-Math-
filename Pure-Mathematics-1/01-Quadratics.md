@@ -35,17 +35,28 @@ Every item on your list — and every item on Cambridge's own grid — is covere
 
 ## Quick-reference box
 
+*(Rows 1–5 plus the table are your textbook's own "Checklist of learning and understanding," reproduced exactly.)*
+
+| Task | Rule |
+|---|---|
+| Quadratic equations can be solved by | factorisation; completing the square; using the quadratic formula $x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$ |
+| Simultaneous equations, one linear and one quadratic | rearrange the linear equation to make either $x$ or $y$ the subject; substitute this for $x$ or $y$ in the quadratic equation, then solve |
+| Maximum/minimum points and lines of symmetry, for $f(x)=ax^2+bx+c$ written as $f(x)=a(x-h)^2+k$ | the line of symmetry is $x=h=-\dfrac{b}{2a}$; if $a>0$, minimum point at $(h,k)$; if $a<0$, maximum point at $(h,k)$ |
+| Quadratic equation $ax^2+bx+c=0$ and corresponding curve $y=ax^2+bx+c$ | discriminant $=b^2-4ac$; the condition for real roots is $b^2-4ac\geq0$ |
+| Intersection of a line and a general quadratic curve | if a line and the curve intersect at **one** point, the line is a tangent there; solving simultaneously gives an equation $ax^2+bx+c=0$, and $b^2-4ac$ gives information about the intersection |
+
+| $b^2-4ac$ | Nature of roots | Line and parabola |
+|---|---|---|
+| $>0$ | two distinct real roots | two distinct points of intersection |
+| $=0$ | two equal real roots | one point of intersection (line is a tangent) |
+| $<0$ | no real roots | no points of intersection |
+
+**Beyond the textbook's own checklist**, two more rows worth having open:
+
 | Task | Formula / rule |
 |---|---|
-| General quadratic | $ax^2+bx+c=0,\ a\neq 0$ |
-| Quadratic formula | $x=\dfrac{-b\pm\sqrt{b^2-4ac}}{2a}$ |
-| Completed square | $ax^2+bx+c = a\left(x+\dfrac{b}{2a}\right)^2 + \left(c-\dfrac{b^2}{4a}\right)$ |
-| Discriminant | $\Delta = b^2-4ac$ |
-| $\Delta>0$ | two distinct real roots (curve crosses the $x$-axis twice / line crosses curve twice) |
-| $\Delta=0$ | one repeated real root (curve touches the $x$-axis / line is a **tangent**) |
-| $\Delta<0$ | no real roots (curve doesn't reach the $x$-axis / line **misses** the curve) |
+| Completed square, general form | $ax^2+bx+c = a\left(x+\dfrac{b}{2a}\right)^2 + \left(c-\dfrac{b^2}{4a}\right)$ — this is how you *reach* the $(h,k)$ vertex above |
 | Inequality, $a>0$ (u-shape), **assuming $\Delta>0$ so real roots exist** | $f(x)>0$ or $\geq 0$ → **outside** the roots; $f(x)<0$ or $\leq 0$ → **between** the roots (see Step 6 for what to do when $\Delta\leq0$ instead) |
-| Vertex from completed square $a(x+p)^2+q$ | vertex at $(-p,\,q)$; minimum if $a>0$, maximum if $a<0$ |
 
 Keep this box open while you work through examples below — every method on this page reduces to one of these rows.
 
