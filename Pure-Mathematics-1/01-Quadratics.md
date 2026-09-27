@@ -412,6 +412,17 @@ $$2(-12)+5(y_A+y_B)=2 \implies 5(y_A+y_B)=26 \implies y_A+y_B=5.2 \implies y_{\t
 - **Inequality region errors.** Writing $x<p$ **and** $x>q$ (should be **or**) for an "outside the roots" answer, or vice versa — always sanity-check with a single test value.
 - **Forgetting to reject impossible substitution values.** In hidden-quadratic questions, forgetting that $x^2\geq 0$, $2^x>0$, or $-1\leq \sin x\leq 1$ restricts which roots of $u$ are actually usable.
 
+## From the examiner reports
+
+What Cambridge examiners report, session after session, about this topic. These points are paraphrased from recent Principal Examiner Reports (found by web search) and add to the Common mistakes above. See the [Exam technique](00-Exam-Technique.md) page for the rules that apply to every question.
+
+- **Show the method, not just the roots.** Writing down roots from a calculator's equation solver is not sufficient: show factorisation, the quadratic formula or completing the square. If you factorise, the brackets must expand back to the original quadratic.
+- **An inequality answer is a range.** A significant number of candidates give the critical values (for example $x=2$ and $x=5$) as the final answer. The question wants the set of values, such as $2<x<5$.
+- **Write $a$, $b$ and $c$ carefully when they contain $k$.** Taking $c$ as $4$ instead of $4k$ was a very common error across all levels of ability, and sign slips such as turning $64-8(5-k)$ into $64-40-8k$ are frequently reported. Put brackets round every coefficient before you square or multiply.
+- **Check whether a value must be rejected.** Candidates who used the discriminant correctly still lost a mark for not rejecting $k=0$ when it made the question meaningless (for example, when the equation stops being a quadratic).
+
+**Sources:** [Examiner report, June 2021](https://examsolutions.s3.eu-west-2.amazonaws.com/exam+papers/maths/IAL/9709_s21_er.pdf) · [Examiner report, June 2023](https://www.cambridgeinternational.org/Images/567737-june-2023-examiner-report.pdf) · [Examiner report, Nov 2016](https://bestexamhelp.com/exam/cambridge-international-a-level/mathematics-9709/2016/9709_w16_er.pdf) · [Tutopiya: 9709 common mistakes from examiner reports](https://www.tutopiya.com/blog/a-level/common-mistakes/cambridge-a-level-mathematics-9709-common-mistakes/) · [ExamPilot: 9709 Quadratics](https://exampilot.io/cambridge/9709/pure-1/quadratics)
+
 ---
 
 ## Practice set

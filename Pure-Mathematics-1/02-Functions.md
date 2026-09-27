@@ -360,6 +360,17 @@ $$f^{-1}(x)=\begin{cases}\dfrac{x+2}{3} & -5\leq x\leq 1\\[4pt] 5-\dfrac4x & 1<x
 - **Getting $x$-direction transformations backwards.** Believing $f(x+a)$ shifts right, or $f(ax)$ stretches (rather than compresses) for $a>1$ — the golden rule is that $x$-direction operations behave like they're "undoing" what's written, the opposite of $y$-direction operations.
 - **Incorrect transformation vocabulary.** Writing "flip" instead of "reflection," or "shift" instead of "translation," or omitting the axis/vector/scale factor — Cambridge mark schemes require the precise term plus a full description (not just the type).
 
+## From the examiner reports
+
+What Cambridge examiners report, session after session, about this topic. These points are paraphrased from recent Principal Examiner Reports (found by web search) and add to the Common mistakes above. See the [Exam technique](00-Exam-Technique.md) page for the rules that apply to every question.
+
+- **Say why an inverse does not exist in the right words.** When a function has no inverse, the reason examiners want is that it is **not one-one**. Many candidates wrongly answered that it was "undefined" or that it would involve the square root of a negative number.
+- **Use the earlier part.** Finding an inverse usually needs the completed-square form found in an earlier part of the same question. Only about two-thirds of candidates in one session made that connection; the rest restarted from scratch.
+- **Composite order is the most common procedural error.** Examiners single out $fg$ versus $gf$. Write $fg(x)=f\big(g(x)\big)$ on the page before substituting.
+- **Simple algebra slips cost the inverse marks.** Examiners note that marks were mostly lost to rearranging errors, not to misunderstanding. Check your inverse with one number: if $f(2)=7$, then $f^{-1}(7)$ must be $2$.
+
+**Sources:** [Examiner report, Nov 2022](https://pastpapers.co/caie/A-Level/Mathematics-9709/2022-Oct-Nov/9709_w22_er.pdf) · [Examiner report, June 2019](https://mes.govmu.org/mes/2020/pdf/9709_s19_er.pdf) · [Tutopiya: 9709 common mistakes from examiner reports](https://www.tutopiya.com/blog/a-level/common-mistakes/cambridge-a-level-mathematics-9709-common-mistakes/) · [ExamPilot: 9709 Functions](https://exampilot.io/cambridge/9709/pure-1/functions)
+
 ---
 
 ## Practice set

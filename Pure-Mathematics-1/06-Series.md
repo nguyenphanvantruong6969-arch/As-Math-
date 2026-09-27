@@ -236,6 +236,18 @@ $$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
 - **Factorial/coefficient arithmetic slips** — miscomputing $n!$ or $\dbinom nr$ by hand under time pressure; a quick Pascal's-triangle cross-check catches most of these for small $n$.
 - **Mixing up $a^{n-r}b^r$ the wrong way round** in $(a+b)^n$ — the power of $a$ decreases as $r$ increases, not the reverse.
 
+## From the examiner reports
+
+What Cambridge examiners report, session after session, about this topic. These points are paraphrased from recent Principal Examiner Reports (found by web search) and add to the Common mistakes above. See the [Exam technique](00-Exam-Technique.md) page for the rules that apply to every question.
+
+- **Watch the signs in the second and third terms.** Candidates who knew the binomial expansion were generally accurate, but sign errors in the second and third terms were common, especially with $(a-bx)^n$. Put $(-bx)$ in brackets when you raise it to a power.
+- **Include the constant term.** When asked for the first terms of an expansion, several candidates left out the constant term and lost a mark.
+- **Powers of powers multiply.** $(x^2)^5=x^{10}$, not $x^7$: this exact error cost candidates the correct term in $x^5$.
+- **Use the binomial formula, not repeated multiplication.** Weaker responses multiplied out five brackets by hand, which generated multiple errors.
+- **Don't round too early.** Keep fractions exact (for example $r=\tfrac{2}{3}$) until the final step; early rounding is a reported cause of inaccurate answers.
+
+**Sources:** [Examiner report, Nov 2022](https://pastpapers.co/caie/A-Level/Mathematics-9709/2022-Oct-Nov/9709_w22_er.pdf) · [Examiner report, June 2021](https://examsolutions.s3.eu-west-2.amazonaws.com/exam+papers/maths/IAL/9709_s21_er.pdf) · [ExamPilot: 9709 Series](https://exampilot.io/cambridge/9709/pure-1/series)
+
 ---
 
 ## Practice set

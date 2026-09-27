@@ -244,6 +244,17 @@ Total area $\approx40+23.97=63.97$ cm² $\approx64.0$ cm².
 - **Sign/order errors in the segment-area formula**, e.g. computing $\sin\theta-\theta$ or triangle-minus-sector instead of $\theta-\sin\theta$ / sector-minus-triangle.
 - **Insufficient working shown** — writing only a final calculator value loses method marks even when the answer is correct.
 
+## From the examiner reports
+
+What Cambridge examiners report, session after session, about this topic. These points are paraphrased from recent Principal Examiner Reports (found by web search) and add to the Common mistakes above. See the [Exam technique](00-Exam-Technique.md) page for the rules that apply to every question.
+
+- **Radians inside every formula.** Candidates wrote the curved part of a perimeter as $90x$ (degrees) instead of $\frac{\pi}{2}x$. Examiners report the same mistake in areas of quarter-circles.
+- **Use the right fraction of $2\pi$.** Common errors include using $2\pi$ where a semicircle needs $\pi$, or $180$ instead of $\pi$. Ask what fraction of a full turn the arc is before you write it.
+- **"Perimeter" is not "arc length".** Many candidates read perimeter as just the arc. The perimeter is the whole boundary of the shaded region.
+- **Identify each arc's centre before assuming a sector.** A large number of candidates assumed the shaded region was a sector of a circle when it was not, or calculated the unshaded region instead. Mark the centre and radius of every arc on the diagram first.
+
+**Sources:** [Examiner report, June 2023](https://www.cambridgeinternational.org/Images/567737-june-2023-examiner-report.pdf) · [Examiner report, June 2019](https://mes.govmu.org/mes/2020/pdf/9709_s19_er.pdf)
+
 ---
 
 ## Practice set

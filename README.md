@@ -4,7 +4,7 @@ Personal self-study notes for **Cambridge International AS & A Level Mathematics
 
 ## HTML study reference
 
-All eight Pure Mathematics 1 topics, converted from the Markdown files below into one navigable page — sidebar chapter navigation, LaTeX rendered with MathJax, native Mermaid diagrams, and collapsible answer keys.
+An exam-technique page plus all eight Pure Mathematics 1 topics, converted from the Markdown files below into one navigable page — sidebar chapter navigation, LaTeX rendered with MathJax, native Mermaid diagrams, and collapsible answer keys.
 
 Regenerate it after editing any `Pure-Mathematics-1/*.md` file:
 ```
@@ -14,7 +14,7 @@ python3 scripts/assemble_html.py
 ```
 This writes `html/pure-math-1.html`. It's meant to be published as a Claude Artifact, which renders Mermaid diagrams natively; opened directly in a plain browser instead, the math (MathJax, loaded from a CDN) and fonts still render, but the workflow-diagram blocks show as raw text since no Mermaid library is loaded.
 
-Every topic file follows the same template: syllabus objectives → a quick-reference cheat sheet → why it matters/how it connects to other topics → concept breakdown from the simplest step up → Mermaid workflow diagrams for "how do I solve this problem type" → worked examples → tips & tricks → common examiner-reported mistakes → a graded practice set with answer key → (where a real end-of-chapter set has been verified) additional citation-backed exam-style questions. Practice questions are original, written in the style of real past papers (never copied verbatim, since Cambridge Assessment holds copyright), each tagged with the real paper it's modeled on and a pointer to where to find that paper for authentic extra practice (CAIE School Support Hub, PapaCambridge, Physics & Maths Tutor, Save My Exams).
+Every topic file follows the same template: syllabus objectives → a quick-reference cheat sheet → why it matters/how it connects to other topics → concept breakdown from the simplest step up → Mermaid workflow diagrams for "how do I solve this problem type" → worked examples → tips & tricks → common examiner-reported mistakes → a sourced "From the examiner reports" section → a graded practice set with answer key → (where a real end-of-chapter set has been verified) additional citation-backed exam-style questions. Practice questions are original, written in the style of real past papers (never copied verbatim, since Cambridge Assessment holds copyright), each tagged with the real paper it's modeled on and a pointer to where to find that paper for authentic extra practice (CAIE School Support Hub, PapaCambridge, Physics & Maths Tutor, Save My Exams).
 
 ## Study order
 
@@ -22,6 +22,7 @@ Every topic file follows the same template: syllabus objectives → a quick-refe
 
 | # | Topic | File | Status |
 |---|-------|------|--------|
+| P1 | Exam technique (format, mark types, accuracy rules, examiner advice) | [`Pure-Mathematics-1/00-Exam-Technique.md`](Pure-Mathematics-1/00-Exam-Technique.md) | ✅ |
 | 1.1 | Quadratics | [`Pure-Mathematics-1/01-Quadratics.md`](Pure-Mathematics-1/01-Quadratics.md) | ✅ |
 | 1.2 | Functions | [`Pure-Mathematics-1/02-Functions.md`](Pure-Mathematics-1/02-Functions.md) | ✅ |
 | 1.3 | Coordinate geometry | [`Pure-Mathematics-1/03-Coordinate-Geometry.md`](Pure-Mathematics-1/03-Coordinate-Geometry.md) | ✅ |

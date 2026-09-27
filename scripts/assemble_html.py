@@ -28,6 +28,8 @@ nav_html = "\n".join(nav_items)
 
 def stats_line(c):
     n = c["counts"]
+    if not any(n.values()):
+        return "<span>Rules and habits that apply to every question on the paper</span>"
     return (
         f'<span><b>{n["examples"]}</b> worked examples</span>'
         f'<span><b>{n["practice"]}</b> practice questions</span>'
@@ -39,10 +41,15 @@ def stats_line(c):
 overview = "\n".join(
     f'<a class="ov-card" href="#{c["id"]}"><span class="ov-code">{c["code"]}</span>'
     f'<span class="ov-title">{c["title"]}</span>'
-    f'<span class="ov-stats">{c["counts"]["examples"]} examples &middot; '
-    f'{c["counts"]["practice"] + c["counts"]["exam"]} questions</span></a>'
+    + (f'<span class="ov-stats">{c["counts"]["examples"]} examples &middot; '
+       f'{c["counts"]["practice"] + c["counts"]["exam"]} questions</span></a>'
+       if any(c["counts"].values()) else '<span class="ov-stats">Start here before the exam</span></a>')
     for c in chapters
 )
+
+def eyebrow(c):
+    return "Before the exam" if not any(c["counts"].values()) else f"Syllabus {c['code']}"
+
 
 # ---------- main content sections ----------
 sections = []
@@ -63,7 +70,7 @@ for i, ch in enumerate(chapters):
     sections.append(f"""
 <section class="chapter" id="{ch['id']}">
   <header class="chapter-head">
-    <p class="eyebrow">Syllabus {ch['code']} &middot; Pure Mathematics 1</p>
+    <p class="eyebrow">{eyebrow(ch)} &middot; Pure Mathematics 1</p>
     <h1>{ch['title']}</h1>
     <p class="chapter-stats">{stats_line(ch)}</p>
     <nav class="chapter-toc" aria-label="{ch['title']} sections">
@@ -370,6 +377,28 @@ b, strong{ font-weight:700; }
 .blk--tips li::before{ content:"+"; background:var(--board); }
 .blk--mistakes li::before{ content:"!"; background:var(--warn); }
 
+.blk--technique ul{ list-style:none; padding:0; display:flex; flex-direction:column; gap:12px; }
+.blk--technique li{ margin:0; padding:14px 18px 14px 50px; position:relative; border-radius:10px; line-height:1.6; background:var(--board-tint); }
+.blk--technique li::before{
+  content:"+"; position:absolute; left:16px; top:15px; width:22px; height:22px; border-radius:50%;
+  display:grid; place-items:center; font:700 13px "IBM Plex Mono", monospace; color:var(--paper); background:var(--board);
+}
+.blk--examiner{
+  background:var(--citation-tint); border:1px solid var(--citation-line); border-radius:16px;
+  padding:26px 26px 10px;
+}
+.blk--examiner > h2{ color:var(--citation); }
+.blk--examiner > h2::after{ background:var(--citation-line); }
+.blk--examiner ol, .blk--examiner ul{ list-style:none; padding:0; counter-reset: er; display:flex; flex-direction:column; gap:12px; }
+.blk--examiner li{
+  counter-increment: er; margin:0; padding:12px 16px 12px 48px; position:relative;
+  background:var(--surface-2); border-radius:10px; line-height:1.6;
+}
+.blk--examiner li::before{
+  content: counter(er); position:absolute; left:14px; top:13px; width:22px; height:22px; border-radius:50%;
+  display:grid; place-items:center; font:600 12px "IBM Plex Mono", monospace; color:var(--paper); background:var(--citation);
+}
+.blk--examiner > p:last-child, .blk--technique > p:last-child{ font-size:14px; color:var(--ink-soft); }
 .blk--recall > p{ background:var(--citation-tint); border:1px solid var(--citation-line); border-radius:12px; padding:16px 20px; }
 .blk--reading{ font-size:16px; }
 .blk--reading > p:last-child{ color:var(--ink-soft); font-size:14.5px; }
@@ -512,6 +541,7 @@ p.ans{ padding-left:0; }
   .blk{ margin-top:48px; }
   .blk > h2{ font-size:1.4rem; }
   .blk--quickref{ padding:20px 16px 6px; margin-inline:-4px; }
+  .blk--examiner{ padding:20px 14px 6px; margin-inline:-4px; }
   .card--example{ padding:18px 16px 6px; }
   .q-card{ padding:14px 16px 12px; }
   .q-meta{ grid-template-columns:1fr; }

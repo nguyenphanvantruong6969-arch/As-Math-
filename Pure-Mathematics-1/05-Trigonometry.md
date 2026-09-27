@@ -296,6 +296,17 @@ $$\theta\approx70.53° \text{ or } 289.47°$$
 - **Losing solutions by dividing an equation by a trig function that could be zero** — e.g. dividing $\sin\theta\cos\theta=\sin\theta$ by $\sin\theta$ loses the solutions where $\sin\theta=0$; factorise instead ($\sin\theta(\cos\theta-1)=0$).
 - **Giving the calculator's principal value as the *only* answer** when the question asks for all solutions in a range — the principal value is a starting point, not the final answer.
 
+## From the examiner reports
+
+What Cambridge examiners report, session after session, about this topic. These points are paraphrased from recent Principal Examiner Reports (found by web search) and add to the Common mistakes above. See the [Exam technique](00-Exam-Technique.md) page for the rules that apply to every question.
+
+- **Set degree or radian mode before you start.** Examiner reports advise checking the mode before starting any trigonometry question, especially straight after a question that used the other unit. Read the interval to decide.
+- **Radian answers go to 3 significant figures,** not 1 decimal place as for degrees.
+- **Find every solution in the interval.** A common issue is finding only one solution when the question asks for all of them. Examiners note that the most direct route to third- and fourth-quadrant solutions was rarely used, and other methods often led to only one answer. Use the CAST diagram or the symmetry rules in Step 8.
+- **Use only correct identities, and justify each line of a proof.** Weaker candidates used incorrect identities. In a proof, check that each line follows logically from the one before; start from one side and work to the other.
+
+**Sources:** [Examiner report, June 2023](https://www.cambridgeinternational.org/Images/567737-june-2023-examiner-report.pdf) · [Examiner report, June 2021](https://examsolutions.s3.eu-west-2.amazonaws.com/exam+papers/maths/IAL/9709_s21_er.pdf) · [ExamPilot: 9709 Trigonometry](https://exampilot.io/cambridge/9709/pure-1/trigonometry)
+
 ---
 
 ## Practice set

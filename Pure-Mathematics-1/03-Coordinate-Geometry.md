@@ -286,6 +286,17 @@ $$m=\pm\frac{5}{12}$$
 - **Insufficient working shown**, especially on "show that" parts — Cambridge mark schemes award process marks for each algebraic step (substituting, expanding, completing the square), not just for a correct final answer.
 - **Confusing $\Delta\geq0$ with $\Delta>0$** for "intersects" vs "intersects at two distinct points" — read the question wording as carefully here as in Quadratics.
 
+## From the examiner reports
+
+What Cambridge examiners report, session after session, about this topic. These points are paraphrased from recent Principal Examiner Reports (found by web search) and add to the Common mistakes above. See the [Exam technique](00-Exam-Technique.md) page for the rules that apply to every question.
+
+- **Watch the signs in the completed-square circle equation.** Sign errors were common, particularly when the coefficient of $x$ or $y$ was negative. From $x^2+y^2-6x+10y+18=0$ the centre is $(3,-5)$: write the completed squares out in full rather than reading the centre off in your head.
+- **Find the perpendicular bisector of the right segment.** Examiners cannot give credit for the perpendicular bisector of the wrong line. Before you start, write down which two points the segment joins.
+- **Shortest distance from a circle to a line: have a plan.** Most candidates had no correct strategy. The reliable one is to find the perpendicular distance from the **centre** to the line (along the line through the centre perpendicular to it), then subtract the radius.
+- **No marks for unsupported calculator answers.** Intersection points and roots must come with visible algebra.
+
+**Sources:** [Examiner report, June 2024](https://www.cambridgeinternational.org/Images/567737-june-2024-examiner-report.pdf) · [ExamPilot: 9709 Coordinate Geometry](https://exampilot.io/cambridge/9709/pure-1/coordinate-geometry)
+
 ---
 
 ## Practice set

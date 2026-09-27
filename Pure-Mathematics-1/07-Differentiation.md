@@ -364,6 +364,17 @@ The negative sign shows $y$ (the height) is *decreasing* — the top of the ladd
 - **Accepting a mathematically valid root that's physically impossible** in a practical optimisation problem (e.g. a negative length, or a cut that removes more material than exists) without checking it against the problem's context.
 - **Missing an internal fence-line or a shared edge** when constructing the perimeter/area equation for a multi-compartment or composite diagram (sheep pens, L-shapes), giving a constraint equation that looks plausible but doesn't match the real geometry.
 
+## From the examiner reports
+
+What Cambridge examiners report, session after session, about this topic. These points are paraphrased from recent Principal Examiner Reports (found by web search) and add to the Common mistakes above. See the [Exam technique](00-Exam-Technique.md) page for the rules that apply to every question.
+
+- **Negative powers: subtract 1 from the power.** The derivative of $x^{-2}$ is $-2x^{-3}$, not $-2x^{-1}$. Revision guides based on the examiner reports list this sign-and-power slip among the most frequent errors.
+- **"Show there are no stationary points" needs an explanation.** Most candidates differentiated correctly but did not explain enough. Set $\dfrac{dy}{dx}=0$ and show that it has no real solution (for example, a negative discriminant, or a square equal to a negative number), then say so in words.
+- **Rates of change: a decreasing quantity has a negative rate.** In one question most candidates applied the chain rule but ignored that the $x$-coordinate was decreasing. If a quantity is decreasing, its rate $\dfrac{dx}{dt}$ is negative.
+- **Recognise a composite function.** Candidates who did not notice that an expression was composite missed the factor from the inner derivative (for example the $2$ in $\frac{d}{dx}(2x+1)^5$).
+
+**Sources:** [Examiner report, June 2019](https://mes.govmu.org/mes/2020/pdf/9709_s19_er.pdf) · [Examiner report, Nov 2016](https://bestexamhelp.com/exam/cambridge-international-a-level/mathematics-9709/2016/9709_w16_er.pdf) · [ExamPilot: 9709 Differentiation](https://exampilot.io/cambridge/9709/pure-1/differentiation)
+
 ---
 
 ## Practice set

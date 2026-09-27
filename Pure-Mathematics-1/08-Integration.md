@@ -350,6 +350,16 @@ Since $8^{4/3}=\left(8^{1/3}\right)^4=2^4=16$: $$\text{Area}=\frac34(16)=12$$
 - **Sign errors evaluating $F(b)-F(a)$**, especially when $a$ is negative — a very easy place to drop a minus sign.
 - **Only ever checking the lower limit for "does this blow up?"**, missing an improper integral where the function is undefined at the *upper* limit instead (Step 6, case 4).
 
+## From the examiner reports
+
+What Cambridge examiners report, session after session, about this topic. These points are paraphrased from recent Principal Examiner Reports (found by web search) and add to the Common mistakes above. See the [Exam technique](00-Exam-Technique.md) page for the rules that apply to every question.
+
+- **Area or volume? Read the question.** Some candidates calculated an area when the question asked for a volume of revolution, or the reverse.
+- **Substitute the lower limit properly.** A common error in volume questions was assuming that the limit $x=0$ makes the whole expression $0$. For $\big[(x-3)^5/5\big]$ at $x=0$ the value is $-\tfrac{243}{5}$, not $0$.
+- **Show the limits substituted.** Candidates who used a calculator to get the numerical value of a definite integral, without showing the limits substituted into their integrated expression, could not be awarded the final marks.
+
+**Sources:** [Examiner report, June 2021](https://examsolutions.s3.eu-west-2.amazonaws.com/exam+papers/maths/IAL/9709_s21_er.pdf) · [Examiner report, June 2019](https://mes.govmu.org/mes/2020/pdf/9709_s19_er.pdf) · [ExamPilot: 9709 Integration](https://exampilot.io/cambridge/9709/pure-1/integration)
+
 ---
 
 ## Practice set

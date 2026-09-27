@@ -25,6 +25,7 @@ SRC_DIR = REPO_ROOT / "Pure-Mathematics-1"
 BUILD_DIR = Path(__file__).resolve().parent / "_build"
 
 CHAPTERS = [
+    ("00-Exam-Technique.md", "P1", "Exam Technique"),
     ("01-Quadratics.md", "1.1", "Quadratics"),
     ("02-Functions.md", "1.2", "Functions"),
     ("03-Coordinate-Geometry.md", "1.3", "Coordinate Geometry"),
@@ -209,6 +210,7 @@ SECTION_KINDS = [
     ("Worked examples", "examples", "Worked examples"),
     ("Tips", "tips", "Tips"),
     ("Common mistakes", "mistakes", "Common mistakes"),
+    ("From the examiner reports", "examiner", "Examiner reports"),
     ("Practice set", "practice", "Practice"),
     ("Answer key", "answers", "Answer key"),
     ("Verified real exam-style questions", "verified", "Exam questions"),
@@ -316,6 +318,8 @@ def enhance(body_html, chid):
         m = re.match(r'<h2 id="([^"]+)">(.*?)</h2>(.*)', part, flags=re.DOTALL)
         sid, htext, rest = m.group(1), m.group(2), m.group(3)
         kind, label = classify(re.sub(r"<[^>]+>", "", htext))
+        if kind == "other" and chid == FILE_TO_ID[CHAPTERS[0][0]]:
+            kind = "technique"  # the exam-technique page: every list renders as tip cards
         if kind in ("concepts", "examples"):
             rest = cardify_h3(rest)
             counts["examples"] += rest.count('class="card card--example"')
