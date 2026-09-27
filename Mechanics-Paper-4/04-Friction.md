@@ -262,7 +262,7 @@ $$a=\frac{18\cos20°-5.96}3=\frac{16.92-5.96}3\approx\frac{10.96}3\approx3.65\,\
 
 ## Sample questions (coursebook end-of-chapter set)
 
-Transcribed from the coursebook's chapter-end exercise in the original order (15 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+Transcribed from the coursebook's chapter-end exercise in the original order (17 questions — Q16 and Q17 were found at the start of the chapter 5 screenshot folder and belong to this friction set). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
 
 ```mermaid
 flowchart TD
@@ -563,6 +563,50 @@ A particle moves up a line of greatest slope of a rough plane inclined at an ang
 **a.** $a=-10(0.28+\tfrac13\times0.96)=-10(0.6)=-6\,\text{m}\,\text{s}^{-2}$. ✓
 
 **b.** $s=\dfrac{5.4^2}{12}=2.43\,\text{m}$.
+
+</details>
+
+### Sample Q16 — Block held by a 7.2 N force (9709/41/O/N/14 Q3)
+
+A block of weight $7.5\,\text{N}$ is at rest on a plane which is inclined to the horizontal at angle $\alpha$, where $\tan\alpha=\tfrac7{24}$. The coefficient of friction between the block and the plane is $\mu$. A force of magnitude $7.2\,\text{N}$ acting parallel to a line of greatest slope is applied to the block. When the force acts up the plane (see Fig. 1) the block remains at rest.
+
+**a.** Show that $\mu\geqslant\tfrac{17}{24}$. **[4]**
+
+When the force acts down the plane (see Fig. 2) the block slides downwards.
+
+**b.** Show that $\mu<\tfrac{31}{24}$. **[2]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 41 Q3 November 2014*
+
+**Workflow**
+1. 7–24–25 triangle: $\sin\alpha=\tfrac7{25}$, $\cos\alpha=\tfrac{24}{25}$ ⇒ $R=7.2$, weight component $=2.1$.
+2. Fig. 1: net push up the slope $=7.2-2.1$ ⇒ friction needed acts down; needed $\le\mu R$.
+3. Fig. 2: push down $=7.2+2.1$ exceeds $\mu R$ (it slides).
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $5.1\le7.2\mu \Rightarrow \mu\ge\dfrac{5.1}{7.2}=\dfrac{17}{24}$. ✓
+
+**b.** $9.3>7.2\mu \Rightarrow \mu<\dfrac{9.3}{7.2}=\dfrac{31}{24}$. ✓
+
+</details>
+
+### Sample Q17 — Set of values of $P$ (9709/43/O/N/12 Q6)
+
+The diagram shows a particle of mass $0.6\,\text{kg}$ on a plane inclined at $25^\circ$ to the horizontal. The particle is acted on by a force of magnitude $P\,\text{N}$ directed up the plane parallel to a line of greatest slope. The coefficient of friction between the particle and the plane is $0.36$. Given that the particle is in equilibrium, find the set of possible values of $P$. **[9]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 43 Q6 November 2012*
+
+**Workflow**
+1. $R=0.6g\cos25^\circ$, $F_{\max}=0.36R$.
+2. Two limiting cases: about to slide down (friction up) and about to slide up (friction down).
+
+<details>
+<summary>Worked solution</summary>
+
+$R=5.438$, $F_{\max}=1.958$, $0.6g\sin25^\circ=2.536$.
+Lower: $P=2.536-1.958=0.578$; upper: $P=2.536+1.958=4.49$. So $0.578\le P\le4.49$.
 
 </details>
 
