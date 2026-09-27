@@ -168,12 +168,27 @@ $$1500+1200(10)(0.04)-350=1500+480-350=1630\,\text{N} \implies a=\frac{1630}{120
 
 ## Checklist of learning and understanding
 
-- Power is the rate at which a force does work; the average power is $\dfrac{\text{work done}}{\text{time taken}}$.
-- For a force acting in the direction of motion, the power at any instant is $P=Fv$.
-- Constant power does **not** mean constant force: a vehicle's driving force at a given speed is $F=P/v$, which changes as the speed changes.
-- Work done by an engine over a known time at (average) power $P$ is $W=Pt$ — this feeds directly into the work–energy principle from Chapter 8.
-- At constant speed, the driving force exactly balances the resistance (plus any along-slope weight component), since the acceleration is zero.
-- For a vehicle on a hill, the weight's component along the slope, $mg\sin\theta$, opposes the motion going uphill and assists it going downhill.
+*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+
+- The work–energy principle states that for *any* motion: increase in kinetic energy $=$ total work done by all forces
+$$\tfrac12mv^2-\tfrac12mu^2=\textstyle\sum Fs$$
+where the 'total work done' is the sum of the work done by forces with a component in the direction of motion (forces that speed up the motion) minus the work done against forces with a component in the direction opposing the motion (forces that slow down the motion).
+- The work–energy principle can also be written as: increase in mechanical energy $=$ total work done by forces that act to speed the body up $-$ total work done by forces that act to slow the body down. (In both cases 'forces' excludes the weight of the body.)
+- Kinetic energy and potential energy are types of mechanical energy. Other forms of energy (heat, light, sound, chemical, electrical, nuclear etc.) are non-mechanical energy.
+- A consequence of the work–energy principle is that for a system of conservative forces the total mechanical energy is constant. We call this conservation of mechanical energy.
+- Power is measured in Watts. The power of an engine, in watts, is the rate at which that engine can work: power $=$ work done $\div$ time taken
+- The power of an engine is also the product of the driving force of the engine and the velocity in the direction of the driving force: power $=Fv$, where $F$ is the driving force of the engine.
+
+### Knowledge summary
+
+| Checklist point | What you must be able to do | Where in this file |
+|---|---|---|
+| $\Delta\text{KE}=\sum Fs$ | Replace a SUVAT + $F=ma$ calculation by a single energy equation, e.g. to get $v$ in terms of distance | Sample Q3, Q5, Q7 |
+| Mechanical-energy form | $\Delta(\text{KE}+\text{GPE})=$ WD by driving force $-$ WD against resistance (weight handled through GPE, not as a work term) | Sample Q9, Q11, Q12 |
+| Mechanical vs non-mechanical energy | "Loss of mechanical energy" $=$ work done against friction/resistance (becomes heat, sound…) | Sample Q10 |
+| Conservation of mechanical energy | No resistance/driving force ⇒ KE $+$ GPE constant | Sample Q2(b) |
+| $P=W/t$ | Average power from work and time | Quick-reference box |
+| $P=Fv$ | $F=P/v$ is the driving force; then $F-R-mg\sin\alpha=ma$; maximum speed when $a=0$ | Sample Q1, Q4, Q6, Q8 |
 
 ---
 
@@ -234,6 +249,261 @@ $$1750+525-320=1955\,\text{N} \implies a=\frac{1955}{1050}\approx1.86\,\text{m}\
 
 ---
 
+## Sample questions (coursebook end-of-chapter set)
+
+Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+
+```mermaid
+flowchart TD
+    A{What is given?} -- power P and speed v --> B[Driving force F = P / v]
+    B --> C[F - resistance - m g sin alpha = m a]
+    C --> D{Max speed?}
+    D -- yes --> E[Set a = 0, solve for v]
+    A -- forces and distances --> F[Work-energy: gain in KE + gain in GPE = WD by driving - WD against resistance]
+    F --> G{Connected particles?}
+    G -- yes --> H[Use the whole system: tension does no net work]
+    G -- no --> I[Solve for v, x, angle or force]
+    H --> I
+```
+
+### Sample Q1 — Two accelerations, find $P$ and $R$ (9709/43/M/J/11 Q2)
+
+A car of mass $1250\,\text{kg}$ is travelling along a straight horizontal road with its engine working at a constant rate of $P\,\text{W}$. The resistance to the car's motion is constant and equal to $R\,\text{N}$. When the speed of the car is $19\,\text{m}\,\text{s}^{-1}$ its acceleration is $0.6\,\text{m}\,\text{s}^{-2}$, and when the speed of the car is $30\,\text{m}\,\text{s}^{-1}$ its acceleration is $0.16\,\text{m}\,\text{s}^{-2}$. Find the values of $P$ and $R$. **[6]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 43 Q2 June 2011*
+
+**Workflow** — at each speed: $\dfrac Pv-R=ma$; two simultaneous equations.
+
+<details>
+<summary>Worked solution</summary>
+
+$\dfrac P{19}-R=750$, $\dfrac P{30}-R=200$. Subtract: $P\left(\tfrac1{19}-\tfrac1{30}\right)=550 \Rightarrow P=28\,500$. $R=1500-750=750$.
+
+</details>
+
+### Sample Q2 — How close to the pulley? *(Problem solving)*
+
+Particle $X$, of mass $2\,\text{kg}$, and particle $Y$, of mass $m\,\text{kg}$, are attached to the ends of a light inextensible string of length $4.8\,\text{m}$. The string passes over a fixed small smooth pulley and hangs vertically either side of the pulley. Particle $X$ is held at ground level, $3\,\text{m}$ below the pulley. Particle $X$ is released and rises while particle $Y$ descends to the ground.
+
+**a.** Find an expression, in terms of $m$, for the tension in the string while both particles are moving. **[2]**
+
+**b.** Use the work–energy principle to find how close particle $X$ gets to the pulley in the subsequent motion. **[2]**
+
+**Workflow**
+1. Geometry: $Y$'s side is $1.8\,\text{m}$ ⇒ $Y$ starts $1.2\,\text{m}$ above the ground.
+2. (a) $a=\dfrac{(m-2)g}{m+2}$; $T=2(g+a)$.
+3. (b) Energy for the system over $1.2\,\text{m}$ → $v^2$; then $X$ rises freely a further $v^2/2g$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $T=2g\left(1+\dfrac{m-2}{m+2}\right)=\dfrac{40m}{m+2}\,\text{N}$.
+
+**b.** $\tfrac12(m+2)v^2=10m(1.2)-20(1.2) \Rightarrow v^2=\dfrac{24(m-2)}{m+2}$. Extra rise $=\dfrac{v^2}{20}=\dfrac{1.2(m-2)}{m+2}$.
+Closest distance $=1.8-\dfrac{1.2(m-2)}{m+2}=\dfrac{0.6m+6}{m+2}\,\text{m}$ (for $m>2$).
+
+</details>
+
+### Sample Q3 — Van up a slope: $v$ in terms of $x$
+
+A van of mass $1500\,\text{kg}$ starts from rest. It is driven in a straight line up a slope inclined at angle $\alpha$ to the horizontal, where $\sin\alpha=\tfrac1{10}$. The driving force of the engine is $2000\,\text{N}$ and the non-gravitational resistances total $350\,\text{N}$ throughout the motion. The speed of the van is $v\,\text{m}\,\text{s}^{-1}$ when it has travelled $x\,\text{m}$ from the start. Use the work–energy principle to find $v$ in terms of $x$. **[6]**
+
+**Workflow** — KE gain $=$ driving WD $-$ resistance WD $-$ GPE gain ($mgx\sin\alpha$).
+
+<details>
+<summary>Worked solution</summary>
+
+$750v^2=2000x-350x-1500x=150x \Rightarrow v=\sqrt{\dfrac x5}$.
+
+</details>
+
+### Sample Q4 — Speed from power and acceleration *(Modelling)*
+
+A car of mass $1000\,\text{kg}$ travels in a straight line up a slope inclined at angle $\alpha$ to the horizontal, where $\sin\alpha=0.05$. The non-gravitational resistances are $200\,\text{N}$ throughout the motion.
+
+**a.** When the power produced by the engine is $50\,\text{kW}$, the car is accelerating at $1.2\,\text{m}\,\text{s}^{-2}$. Find the speed of the car at this instant. **[4]**
+
+**b.** What would happen to the speed if the mass of the car increased? **[1]**
+
+**c.** What would happen to the speed if the power produced by the engine decreased? **[1]**
+
+**Workflow** — $F=ma+R+mg\sin\alpha$; $v=P/F$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $F=1200+200+500=1900\,\text{N}$; $v=\dfrac{50\,000}{1900}\approx26.3\,\text{m}\,\text{s}^{-1}$.
+
+**b.** A larger mass needs a larger driving force for the same acceleration, so (same power) the speed would be lower.
+
+**c.** Lower power with the same force needed ⇒ lower speed.
+
+</details>
+
+### Sample Q5 — Truck: find $k$ in $x=kv^2$
+
+A truck of mass $3000\,\text{kg}$ starts from rest. It is driven in a straight line up a slope inclined at angle $\alpha$ to the horizontal, where $\sin\alpha=0.08$. The driving force of the engine is $7000\,\text{N}$ and the non-gravitational resistances total $4000\,\text{N}$ throughout the motion. The speed of the truck is $v\,\text{m}\,\text{s}^{-1}$ when it has travelled $x\,\text{m}$ from the start. Find, to 3 significant figures, the value of $k$ for which $x=kv^2$. **[6]**
+
+**Workflow** — same structure as Q3.
+
+<details>
+<summary>Worked solution</summary>
+
+$1500v^2=7000x-4000x-2400x=600x \Rightarrow x=2.5v^2$, so $k=2.50$.
+
+</details>
+
+### Sample Q6 — Maximum speed and power used
+
+A car of mass $1200\,\text{kg}$ is driven along a straight horizontal road against a resistance of $5000\,\text{N}$. The engine has a maximum power output of $100\,\text{kW}$.
+
+**a.** Find the maximum speed the car can reach. **[2]**
+
+**b.** Find the power being used when the car is travelling at a speed of $15\,\text{m}\,\text{s}^{-1}$ and accelerating at $-2\,\text{m}\,\text{s}^{-2}$. **[4]**
+
+**Workflow** — max speed: $a=0$ ⇒ $F=R$, $v=P/R$. Otherwise $F=R+ma$, $P=Fv$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $v=\dfrac{100\,000}{5000}=20\,\text{m}\,\text{s}^{-1}$.
+
+**b.** $F=5000+1200(-2)=2600\,\text{N}$; $P=2600(15)=39\,000\,\text{W}=39\,\text{kW}$.
+
+</details>
+
+### Sample Q7 — Box up a rough slope, block hanging
+
+A box of mass $2\,\text{kg}$ is pulled up a rough slope by a rope. The rope passes over a smooth pulley and is attached, at the other end, to a block of mass $4\,\text{kg}$ with that end of the rope hanging vertically. The slope is inclined at $20^\circ$ to the horizontal and the coefficient of friction between the slope and the box is $0.3$. The system is released from rest. Use the work–energy principle to find the speed of the box when it has moved $1\,\text{m}$ up the slope. **[6]**
+
+**Workflow** — system KE gain $=$ GPE loss of block $-$ GPE gain of box $-$ WD against friction.
+
+<details>
+<summary>Worked solution</summary>
+
+$\tfrac12(6)v^2=40-20\sin20^\circ-0.3(20\cos20^\circ)=40-6.84-5.64=27.52 \Rightarrow v^2=9.17 \Rightarrow v\approx3.03\,\text{m}\,\text{s}^{-1}$.
+
+</details>
+
+### Sample Q8 — Car down a hill at constant speed
+
+A car of mass $1600\,\text{kg}$ travels down a straight road inclined at an angle $\theta$ to the horizontal. The power produced by the engine is $24\,\text{kW}$ and the non-gravitational resistance is a constant $1600\,\text{N}$.
+
+**a.** Find the driving force when the car is travelling at a constant $20\,\text{m}\,\text{s}^{-1}$. **[2]**
+
+**b.** Find the value of $\sin\theta$. **[4]**
+
+**Workflow** — $F=P/v$; constant speed ⇒ $F+mg\sin\theta=R$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $F=\dfrac{24\,000}{20}=1200\,\text{N}$. **b.** $1200+16\,000\sin\theta=1600 \Rightarrow \sin\theta=0.025$.
+
+</details>
+
+### Sample Q9 — Lorry from $O$ to $B$ (9709/41/M/J/15 Q4)
+
+A lorry of mass $14\,000\,\text{kg}$ moves along a road starting from rest at a point $O$. It reaches a point $A$, and then continues to a point $B$ which it reaches with a speed of $24\,\text{m}\,\text{s}^{-1}$. The part $OA$ of the road is straight and horizontal and has length $400\,\text{m}$. The part $AB$ of the road is straight and is inclined downwards at an angle of $\theta^\circ$ to the horizontal and has length $300\,\text{m}$.
+
+**a.** For the motion from $O$ to $B$, find the gain in kinetic energy of the lorry and express its loss in potential energy in terms of $\theta$. **[3]**
+
+The resistance to the motion of the lorry is $4800\,\text{N}$ and the work done by the driving force of the lorry from $O$ to $B$ is $5000\,\text{kJ}$.
+
+**b.** Find the value of $\theta$. **[3]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 41 Q4 June 2015*
+
+**Workflow** — KE gain; GPE loss $=mg(300\sin\theta)$; energy equation over the whole $700\,\text{m}$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** KE gain $=\tfrac12(14\,000)(576)=4\,032\,000\,\text{J}$; GPE loss $=42\,000\,000\sin\theta\,\text{J}$.
+
+**b.** $4\,032\,000=5\,000\,000+42\,000\,000\sin\theta-4800(700) \Rightarrow \sin\theta=0.05695 \Rightarrow \theta\approx3.3$.
+
+</details>
+
+### Sample Q10 — Block dragged by a rope at $30^\circ$
+
+A block of mass $25\,\text{kg}$ is dragged across a rough horizontal floor, using a rope that makes an angle of $30^\circ$ with the floor. The coefficient of friction between the floor and the block is $0.25$. The tension in the rope is $T\,\text{N}$ and air resistance can be ignored. After travelling a distance of $5\,\text{m}$, the speed of the box has increased by $2\,\text{m}\,\text{s}^{-1}$.
+
+**a.** Find the work done against friction, in terms of $T$. **[3]**
+
+**b.** Use the work–energy principle to find, in terms of $T$, the average of the initial and final speeds. **[4]**
+
+**Workflow**
+1. $R=250-T\sin30^\circ$; friction $=0.25R$; WD $=5\times$ friction.
+2. $\tfrac12m(v^2-u^2)=\tfrac12m(v-u)(v+u)$ with $v-u=2$ ⇒ brings in the average $\tfrac{u+v}2$.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $5\times0.25(250-0.5T)=312.5-0.625T\,\text{J}$.
+
+**b.** $\tfrac12(25)(2)(u+v)=50\cdot\tfrac{u+v}2=5T\cos30^\circ-(312.5-0.625T)$
+$\Rightarrow \dfrac{u+v}2=\dfrac{(4\sqrt3+1)T}{80}-6.25\approx0.0991T-6.25$.
+
+</details>
+
+### Sample Q11 — Rough plane and hanging block (9709/42/M/J/14 Q5)
+
+A light inextensible rope has a block $A$ of mass $5\,\text{kg}$ attached at one end, and a block $B$ of mass $16\,\text{kg}$ attached at the other end. The rope passes over a smooth pulley which is fixed at the top of a rough plane inclined at an angle of $30^\circ$ to the horizontal. Block $A$ is held at rest at the bottom of the plane and block $B$ hangs below the pulley (see diagram). The coefficient of friction between $A$ and the plane is $\tfrac1{\sqrt3}$. Block $A$ is released from rest and the system starts to move. When each of the blocks has moved a distance of $x\,\text{m}$ each has speed $v\,\text{m}\,\text{s}^{-1}$.
+
+**a.** Write down the gain in kinetic energy of the system in terms of $v$. **[1]**
+
+**b.** Find in terms of $x$ the loss of gravitational potential energy of the system. **[2]**
+
+**c.** Find in terms of $x$ the work done against the frictional force. **[3]**
+
+**d.** Show that $21v^2=220x$. **[2]**
+
+*Cambridge International AS & A Level Mathematics 9709 Paper 42 Q5 June 2014*
+
+**Workflow** — KE of both blocks; GPE: $B$ loses $16gx$, $A$ gains $5gx\sin30^\circ$; friction $=\mu(5g\cos30^\circ)$; combine.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $\tfrac12(21)v^2=10.5v^2$. **b.** $160x-25x=135x$. **c.** $F=\tfrac1{\sqrt3}(25\sqrt3)=25\,\text{N}$ ⇒ $25x$.
+**d.** $10.5v^2=135x-25x=110x \Rightarrow 21v^2=220x$. ✓
+
+</details>
+
+### Sample Q12 — Particles on a triangular wedge *(Problem solving)*
+
+Particle $W$, of mass $3\,\text{kg}$, and particle $X$, of mass $5\,\text{kg}$, are attached to the ends of a light, inextensible string of length $4\,\text{m}$. The string passes over a small smooth pulley fixed at the top of a fixed triangular wedge, $ABC$. The angles $BAC$ and $BCA$ are each $45^\circ$ and the side $AC$ is fixed to horizontal ground. The distance from $A$ to $C$ is $3\sqrt2\,\text{m}$. Surface $AB$ is smooth and surface $BC$ is rough, with coefficient of friction $\tfrac1{\sqrt8}$. Particle $W$ is held at the bottom of the slope $AB$ and is then gently released.
+
+**a.** Find the work done against friction when particle $X$ moves a distance $x\,\text{m}$. **[3]**
+
+**b.** Find the change in the total potential energy when particle $X$ moves a distance $x\,\text{m}$. **[3]**
+
+**c.** Use the work–energy principle to find the speed of the particles when particle $X$ reaches the ground at $C$. **[2]**
+
+**d.** Explain why the work done by the tension does not need to be included in the work–energy calculation. **[1]**
+
+**Workflow**
+1. Geometry: $AB=BC=3\,\text{m}$; $W$'s part of the string is $3\,\text{m}$ ⇒ $X$ starts $1\,\text{m}$ from $B$, i.e. $2\,\text{m}$ from $C$.
+2. Friction on $X$: $\mu(50\cos45^\circ)$.
+3. GPE: $X$ loses $50x\sin45^\circ$, $W$ gains $30x\sin45^\circ$.
+4. System KE at $x=2$ $=$ net GPE loss $-$ WD against friction.
+
+<details>
+<summary>Worked solution</summary>
+
+**a.** $F=\tfrac1{\sqrt8}\cdot\tfrac{50}{\sqrt2}=12.5\,\text{N}$ ⇒ $12.5x\,\text{J}$.
+
+**b.** Decrease of $50x\tfrac{\sqrt2}2-30x\tfrac{\sqrt2}2=10\sqrt2\,x\approx14.1x\,\text{J}$.
+
+**c.** $\tfrac12(8)v^2=20\sqrt2-25=3.28 \Rightarrow v^2=0.821 \Rightarrow v\approx0.906\,\text{m}\,\text{s}^{-1}$.
+
+**d.** Treating $W$, $X$ and the string as one system, the tension does equal amounts of positive work on one particle and negative work on the other (light inextensible string, smooth pulley), so its net work is zero.
+
+</details>
+
+---
+
 ## Spaced recall
 
 Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q7, and Q8 cold (constant power vs. constant force, the combined power-and-resistance energy balance, and both directions of the car-on-a-hill synthesis — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
@@ -246,7 +516,7 @@ Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Note on access:** as with the previous chapters, WebFetch (direct page browsing) is not available in this sandboxed environment, so this file was built from the syllabus's own stated objectives, the coursebook's stated chapter structure, and general 9709 Mechanics knowledge. The worked examples and practice set are original. If you send a real end-of-chapter set, I'll fold it in with full citations.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
 
 ---
 
