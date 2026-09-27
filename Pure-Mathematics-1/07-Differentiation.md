@@ -15,14 +15,14 @@ By the end of this topic you should be able to:
 
 ### Syllabus checklist → where it's covered in this file
 
-| Your textbook's checklist section | Covered in |
+| Textbook checklist section | Covered in |
 |---|---|
 | Gradient of a curve | Steps 1–2 |
 | The four rules of differentiation | Steps 3–5 |
 | Tangents and normals | Step 6 |
 | Second derivatives | Step 8 |
 | (increasing/decreasing, rates of change — syllabus-named, not in the checklist box) | Steps 7, 9 |
-| *Your textbook's Chapter 8 (a separate chapter from Chapter 7, though Cambridge's syllabus treats all of it as part of 1.7):* | |
+| *Textbook Chapter 8 (a separate chapter from Chapter 7, though Cambridge's syllabus treats all of it as part of 1.7):* | |
 | 8.1 Increasing and decreasing functions | Step 7 |
 | 8.2 Stationary points | Step 8 |
 | 8.3 Practical maximum and minimum problems | Step 11 |

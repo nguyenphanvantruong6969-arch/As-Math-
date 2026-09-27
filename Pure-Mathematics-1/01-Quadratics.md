@@ -538,7 +538,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Two questi
 
 **R11. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, June 2013.*** A curve has equation $y=x^2-4x+4$ and a line has the equation $y=mx$, where $m$ is a constant. (a) For the case where $m=1$, the curve and the line intersect at points $A$ and $B$. Find the coordinates of the midpoint of $AB$. (b) Find the non-zero value of $m$ for which the line is a tangent to the curve, and find the coordinates of the point where the tangent touches the curve.
 
-*(A twelfth question in the source material was cut off before any content was visible and is not included here.)*
+*(The review set's twelfth question is not included.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>

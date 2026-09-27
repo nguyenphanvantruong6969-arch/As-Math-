@@ -16,7 +16,7 @@ By the end of this topic you should be able to:
 
 ### Syllabus checklist → where it's covered in this file
 
-| Your textbook's chapter section | Covered in |
+| Textbook chapter section | Covered in |
 |---|---|
 | 5.1 Angles between $0°$ and $90°$ | Step 1 |
 | 5.2 The general definition of an angle | Step 2 |
@@ -390,7 +390,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 
 **R16.** Show that the equation $\dfrac{4\cos\theta}{\tan\theta}+15=0$ can be expressed as $4\sin^2\theta-15\sin\theta-4=0$. *(Only the part shown here is included.)*
 
-*(Questions 12 and 13 in the source material were not captured and are not included here.)*
+*(The review set's questions 12 and 13 are not included, which is why the numbering jumps from R11 to R14.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>

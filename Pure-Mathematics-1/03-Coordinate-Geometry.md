@@ -16,7 +16,7 @@ By the end of this topic you should be able to:
 
 ### Syllabus checklist → where it's covered in this file
 
-| Your textbook's chapter section | Covered in |
+| Textbook chapter section | Covered in |
 |---|---|
 | 3.1 Length of a line segment and midpoint | Steps 1–2 |
 | 3.2 Parallel and perpendicular lines | Steps 3–4 |

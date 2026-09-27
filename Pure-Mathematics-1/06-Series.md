@@ -15,7 +15,7 @@ By the end of this topic you should be able to:
 
 ### Syllabus checklist → where it's covered in this file
 
-| Your textbook's checklist section | Covered in |
+| Textbook checklist section | Covered in |
 |---|---|
 | Binomial expansions | Steps 1–3 |
 | Arithmetic series | Steps 4–5 |
@@ -326,7 +326,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Two questi
 
 **R20. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q8, November 2015.*** The first term of a progression is $4x$ and the second term is $x^2$. (a) For the case where the progression is arithmetic with a common difference of $12$, find the possible values of $x$ and the corresponding values of the third term. (b) For the case where the progression is geometric with a sum to infinity of $8$, find the third term.
 
-*(Questions 1–3, 7–9, 17–18 in the source material were not captured and are not included here.)*
+*(The review set's questions 1–3, 7–9 and 17–18 are not included, which is why the numbering has gaps.)*
 
 <details>
 <summary>Click to reveal full worked solutions</summary>

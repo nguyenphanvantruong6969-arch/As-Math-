@@ -13,7 +13,7 @@ By the end of this topic you should be able to:
 
 ### Syllabus checklist → where it's covered in this file
 
-| Your textbook's chapter section | Covered in |
+| Textbook chapter section | Covered in |
 |---|---|
 | 4.1 Radians | Steps 1–2 |
 | 4.2 Length of an arc | Step 3 |
