@@ -14,22 +14,22 @@
 
 | Task | Rule |
 |---|---|
-| $s(t)\to v(t)\to a(t)$ | differentiate: $v=\dfrac{ds}{dt}$, $a=\dfrac{dv}{dt}=\dfrac{d^2s}{dt^2}$ |
-| $a(t)\to v(t)\to s(t)$ | integrate: $v=\displaystyle\int a\,dt$, $s=\displaystyle\int v\,dt$ — fix each constant with a known initial value |
-| Maximum/minimum velocity | solve $\dfrac{dv}{dt}=0$ (i.e. $a=0$); confirm with the second derivative or by comparing endpoints |
-| Displacement over $[t_1,t_2]$ | $\displaystyle\int_{t_1}^{t_2}v\,dt$ |
-| Total distance, if $v$ changes sign in the interval | split at every $t$ where $v=0$; sum $\left|\displaystyle\int v\,dt\right|$ over each piece (or, equivalently, sum $|\Delta s|$ between consecutive rest instants) |
-| Allowed techniques | restricted to Pure Mathematics 1: the power rule (including fractional/negative powers) and the $(at+b)^n$ rule, for both differentiation and integration |
+| From $s$ to $v$ to $a$ | Differentiate: $v=\dfrac{ds}{dt}$, $a=\dfrac{dv}{dt}=\dfrac{d^2s}{dt^2}$ |
+| From $a$ to $v$ to $s$ | Integrate: $v=\displaystyle\int a\,dt$, $s=\displaystyle\int v\,dt$. Find each constant from a known starting value. |
+| Maximum or minimum velocity | Solve $a=0$. Check whether it is a maximum or minimum. |
+| Displacement from $t_1$ to $t_2$ | $\displaystyle\int_{t_1}^{t_2}v\,dt$ |
+| Total distance when the particle turns round | Split at every time when $v=0$. Add the sizes of the pieces. |
+| Calculus you need | Only Pure Mathematics 1: the power rule (including fractional and negative powers) and the $(at+b)^n$ rule. |
 
 ---
 
 ## Why this matters
 
-[Chapter 1](01-Velocity-and-Acceleration.md) covered constant (or piecewise-constant) acceleration only. The moment acceleration genuinely **varies continuously** with time — given as a formula in $t$ rather than a constant — SUVAT no longer applies, and calculus takes over completely.
+In [Chapter 1](01-Velocity-and-Acceleration.md) the acceleration was constant. Here it **changes with time**: you are given $a$, $v$ or $s$ as a formula in $t$. SUVAT no longer works, so you use calculus instead.
 
-**Connections to other chapters:**
-- **Chapter 1 (Velocity and acceleration)** — every idea (displacement, velocity, acceleration, the sign-splitting rule for distance) carries over unchanged; only the *method* for going between them changes, from SUVAT/graph-reading to differentiation/integration.
-- **Pure Mathematics 1, Differentiation and Integration** — every derivative and integral here is exactly the power-rule and $(ax+b)^n$-rule work from those files, just applied to $t$ instead of $x$.
+**Links to other chapters:**
+- **Chapter 1:** the ideas are the same (displacement, velocity, acceleration, splitting for distance). Only the method changes: calculus replaces SUVAT and graph reading.
+- **Pure Mathematics 1 (Differentiation and Integration):** the same rules, with $t$ in place of $x$.
 
 ---
 
@@ -37,43 +37,54 @@
 
 ### Step 1 — Why calculus is needed here
 
-SUVAT (Chapter 1) assumes $a$ is constant. If a question instead gives $s$, $v$, or $a$ as a genuine function of $t$ (anything beyond a linear function of $t$ for $s$, say), the relationships between them must be found by **differentiating** or **integrating** with respect to time — the SUVAT formulae would give wrong answers if forced onto a non-constant-acceleration situation.
+SUVAT only works when the acceleration is constant. If $a$ changes with time, SUVAT gives wrong answers. Instead:
+- **differentiate** to go from displacement to velocity to acceleration;
+- **integrate** to go back from acceleration to velocity to displacement.
 
 ### Step 2 — Differentiating: $s(t)\to v(t)\to a(t)$
 
 $$v=\frac{ds}{dt} \qquad\qquad a=\frac{dv}{dt}=\frac{d^2s}{dt^2}$$
-Differentiate once for velocity, twice for acceleration — using exactly the power rule from Pure Mathematics 1 Differentiation (Example 1).
+Differentiate $s$ once to get the velocity, and again to get the acceleration. Use the power rule from Pure Mathematics 1 (Example 1).
 
 ### Step 3 — Integrating: $a(t)\to v(t)\to s(t)$
 
 $$v=\int a\,dt \qquad\qquad s=\int v\,dt$$
-Each integration introduces a constant, pinned down by a stated initial condition (e.g. "starts from rest," "starts at $O$," or a given value of $v$ or $s$ at $t=0$) — exactly the method from Pure Mathematics 1 Integration (Example 2). Where $a$ or $v$ is given in $(at+b)^n$ form, the **reverse chain rule** is needed for the integration (Example 6).
+Each integration adds a **constant**, $+c$. Find it from information in the question, for example "starts from rest" ($v=0$ when $t=0$) or "starts at $O$" ($s=0$ when $t=0$) (Example 2).
+
+For an expression like $(2t+1)^3$, use the reverse chain rule: divide by the new power **and** by the number in front of $t$ (Example 6).
 
 ### Step 4 — Maximum/minimum velocity
 
-Since acceleration is $\dfrac{dv}{dt}$, the velocity is at a **turning point** (a candidate maximum or minimum) exactly when $a=0$. Solve $a=0$ for $t$, then confirm whether it's a maximum or minimum using the second derivative of $v$ (i.e. $\dfrac{da}{dt}$) or by comparing with the values of $v$ at the interval's endpoints (Example 3).
+The acceleration is the rate of change of velocity. So the velocity is at a maximum or minimum when $a=0$.
+1. Solve $a=0$ to find $t$.
+2. Check it is a maximum or minimum: look at the sign of $\dfrac{da}{dt}$, or compare with the velocity at the ends of the time interval (Example 3).
 
 ### Step 5 — Displacement and distance via definite integrals
 
-Displacement over an interval $[t_1,t_2]$ is $\displaystyle\int_{t_1}^{t_2}v\,dt$ — the calculus equivalent of "area under the velocity–time graph" from Chapter 1. If $v$ **changes sign** within the interval, the same sign-splitting rule applies: split the integral at every $t$ where $v=0$, and sum the **absolute value** of each piece to get total distance, rather than the (possibly much smaller, or even zero) net displacement (Examples 5 and 8).
+The displacement from $t_1$ to $t_2$ is $\displaystyle\int_{t_1}^{t_2}v\,dt$. This is the "area under the velocity–time graph" from Chapter 1.
+
+If the particle turns round ($v$ changes sign) during that time, the integral gives the displacement, not the distance. For the **total distance**:
+1. Find every time when $v=0$ inside the interval.
+2. Integrate over each piece separately.
+3. Add the sizes of the pieces (Examples 5 and 8).
 
 ---
 
 ## Workflow diagrams
 
-**A — Differentiate, or integrate?**
+**A — Differentiate or integrate?**
 
 ```mermaid
 flowchart TD
-    A["General-motion problem"] --> B{"What's given?"}
-    B -->|"s(t)"| C["Differentiate once for v(t), again for a(t)"]
-    B -->|"a(t) or v(t)"| D["Integrate; fix the constant using a stated initial condition"]
-    C --> E{"Asked for a maximum/minimum velocity?"}
+    A["Motion with changing acceleration"] --> B{"What is given?"}
+    B -->|"s as a formula in t"| C["Differentiate once for v, again for a"]
+    B -->|"a or v as a formula in t"| D["Integrate. Find the constant from the starting values"]
+    C --> E{"Asked for the maximum or minimum velocity?"}
     D --> E
-    E -->|Yes| F["Solve dv/dt = 0 (i.e. a = 0); confirm max/min"]
-    E -->|No| G{"Asked for displacement or total distance over an interval?"}
-    G -->|"Displacement"| H["∫ v dt over the interval — net (signed) value"]
-    G -->|"Total distance"| I["Split at every t where v = 0 within the interval; sum |each piece|"]
+    E -->|Yes| F["Solve a = 0, then check max or min"]
+    E -->|No| G{"Displacement or total distance?"}
+    G -->|"Displacement"| H["Integrate v over the time interval"]
+    G -->|"Total distance"| I["Split where v = 0, integrate each piece, add the sizes"]
 ```
 
 ---
@@ -99,7 +110,7 @@ $s=\displaystyle\int(3t^2-4t+2)\,dt=t^3-2t^2+2t+c_2$; at $t=0$, $s=0\implies c_2
 
 *A particle's velocity is $v=12t-3t^2\,\text{m}\,\text{s}^{-1}$ for $0\leq t\leq4$. Find the maximum velocity and when it occurs.*
 
-$\dfrac{dv}{dt}=12-6t=0\implies t=2$. Second derivative $-6<0$, so this is a maximum. $v(2)=24-12=12\,\text{m}\,\text{s}^{-1}$ *(consistent with $v(0)=v(4)=0$ at the endpoints)*.
+$\dfrac{dv}{dt}=12-6t=0$, so $t=2$. The second derivative is $-6<0$, so this is a maximum. $v(2)=24-12=12\,\text{m}\,\text{s}^{-1}$. (Check: at the ends, $v(0)=v(4)=0$, which is smaller.)
 
 ### Example 4 — Displacement via a definite integral (no sign change)
 
@@ -132,29 +143,29 @@ $$v=\frac{ds}{dt}=4\times\frac32t^{1/2}=6t^{1/2}=6\sqrt t \qquad\qquad a=\frac{d
 
 *A particle moves so that $s=t^3-6t^2+9t$ for $0\leq t\leq5$. Find the total distance travelled in this interval (not just the displacement).*
 
-$v=3t^2-12t+9=3(t-1)(t-3)$, so $v=0$ at $t=1,3$ — the particle reverses direction twice. Evaluating $s$ at each key instant:
+$v=3t^2-12t+9=3(t-1)(t-3)$, so $v=0$ at $t=1$ and $t=3$. The particle turns round twice. Find $s$ at each of these times:
 $$s(0)=0 \qquad s(1)=1-6+9=4 \qquad s(3)=27-54+27=0 \qquad s(5)=125-150+45=20$$
-Distances between consecutive instants: $|4-0|=4$, $|0-4|=4$, $|20-0|=20$. **Total distance** $=4+4+20=28\,\text{m}$ (compare with the much smaller net **displacement**, $s(5)-s(0)=20\,\text{m}$, which happens to look similar here only because the last leg dominates).
+Distances between consecutive instants: $|4-0|=4$, $|0-4|=4$, $|20-0|=20$. **Total distance** $=4+4+20=28\,\text{m}$. Compare this with the **displacement**, $s(5)-s(0)=20\,\text{m}$: the particle went out $4\,\text{m}$ and back again before its final leg.
 
 ---
 
 ## Tips & tricks (exam speed)
 
-- **Check whether acceleration is actually constant before reaching for SUVAT** — if $s$, $v$, or $a$ is given as a genuine (non-linear) function of $t$, this chapter's calculus is the only correct method.
-- **Never forget the constant of integration**, and pin it down immediately using the stated initial condition.
-- **"Maximum/minimum velocity" means solve $a=0$**, not $v=0$ — a very common mix-up (Example 3).
-- **For total distance, find every $t$ where $v=0$ inside the interval first**, then evaluate $s$ (or the definite integral) between each consecutive pair, and sum the absolute differences.
-- **The $(at+b)^n$ reverse-chain-rule pattern applies here exactly as in Pure Mathematics 1 Integration** — remember the extra factor of $a$ in the denominator.
-- **Fractional and negative powers of $t$ are fair game** (Example 7) — the ordinary power rule still applies without modification.
+- **Check whether the acceleration is constant before using SUVAT.** If $a$ changes with $t$, use calculus.
+- **Never forget the constant of integration.** Find it straight away from the starting values.
+- **Maximum or minimum velocity: solve $a=0$, not $v=0$** (Example 3).
+- **For total distance, first find every time when $v=0$ in the interval.** Then add the sizes of the displacements between those times.
+- **For $(at+b)^n$, remember the extra division by $a$** when integrating.
+- **Fractional and negative powers of $t$ use the ordinary power rule** (Example 7).
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
-- **Using SUVAT when acceleration is not actually constant.**
-- **Forgetting the constant of integration**, or fixing it using the wrong condition.
-- **Solving $v=0$ instead of $a=0$** when asked for a maximum or minimum velocity.
-- **Reporting net displacement when total distance was asked for** (or vice versa) in a problem where velocity changes sign — always check for a sign change first.
-- **Dividing by $a\times(n+1)$ incorrectly** (or forgetting the extra factor of $a$ entirely) when reversing the chain rule for an $(at+b)^n$ expression.
-- **Sign errors evaluating a definite integral at its limits**, especially when a limit is $0$ or gives a negative intermediate value.
+- **Using SUVAT when the acceleration is not constant.**
+- **Forgetting the constant of integration**, or finding it from the wrong condition.
+- **Solving $v=0$ instead of $a=0$** for a maximum or minimum velocity.
+- **Giving displacement when total distance was asked for** (or the reverse) when the particle turns round.
+- **Forgetting to divide by the number in front of $t$** when integrating $(at+b)^n$.
+- **Sign errors when substituting the limits** of a definite integral.
 
 ---
 
@@ -257,14 +268,14 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Seen in:** Q1, Q5, Q6, Q9, Q10
 
-**Spot it:** Acceleration depends on time; SUVAT is not allowed.
+**Spot it:** The acceleration is a formula in $t$, so SUVAT cannot be used.
 
 **Workflow**
 
-1. $v=\int a\,dt+c$; find $c$ from the initial speed
-2. Max/min speed ⇒ $a=0$; at rest ⇒ $v=0$
-3. $s=\int v\,dt+c$ (or a definite integral)
-4. Solve for the time or distance asked
+1. Integrate: $v=\int a\,dt+c$. Find $c$ from the starting speed
+2. For the maximum or minimum speed, solve $a=0$. For 'at rest', solve $v=0$
+3. Integrate again for $s$ (or use a definite integral between two times)
+4. Solve for the time or distance asked for
 
 **Trap:** Forgetting the constant of integration.
 
@@ -272,14 +283,14 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Seen in:** Q2, Q3, Q11, Q12
 
-**Spot it:** $v$ is a function of $t$, often after a constant-acceleration stage.
+**Spot it:** $v$ is given as a formula in $t$, often after a stage of constant acceleration.
 
 **Workflow**
 
-1. Differentiate for $a$
-2. Integrate between the stage's limits for distance
-3. Split at $v=0$ if direction changes
-4. Add the stages' distances
+1. Differentiate $v$ to get $a$
+2. Integrate $v$ between the start and end times of that stage
+3. If $v=0$ inside the stage, split there and add the sizes
+4. Add the distances of all the stages
 
 **Trap:** Integrating from $t=0$ when the formula only applies from $t=16$.
 
@@ -291,9 +302,9 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. $v=\dfrac{ds}{dt}$, $a=\dfrac{dv}{dt}$ on each piece
-2. Compare the values at the join
-3. Max velocity: check where $v$ increases and decreases
+1. Differentiate each formula: $v=\dfrac{ds}{dt}$, then $a=\dfrac{dv}{dt}$
+2. Compare the values from the two formulas where they meet
+3. For the maximum velocity, check where $v$ is rising and where it is falling
 
 **Trap:** Looking for $a=0$ when the maximum is at a join.
 
@@ -301,14 +312,14 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Seen in:** Q7, Q8
 
-**Spot it:** Two formulae for different time intervals, with unknown constants.
+**Spot it:** Two formulas for two time intervals, with unknown constants.
 
 **Workflow**
 
-1. Continuity at the join (equal $a$ or $v$) gives one equation
-2. Integrate each piece, carrying $v$ (and $s$) across
-3. Use the given final value for the other constant
-4. Criticise: look for jumps or corners at the join
+1. The two formulas give the same $a$ (or $v$) where they meet: that is one equation
+2. Integrate each formula. The second one starts from the $v$ (and $s$) where the first ended
+3. Use the given final value to find the other constant
+4. To criticise the model, look for sudden jumps or sharp corners where the formulas meet
 
 **Trap:** Restarting $v$ at zero for the second piece.
 
