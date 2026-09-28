@@ -15,22 +15,22 @@
 
 | Task | Rule |
 |---|---|
-| Average power | $P=\dfrac{\text{work done}}{\text{time taken}}$ |
-| Instantaneous power, force acting in the direction of motion | $P=Fv$ |
-| Constant power | does **not** mean constant force — $F=P/v$ changes as $v$ changes |
-| Work done by an engine over time $t$ at (average) power $P$ | $W=Pt$ — feed straight into [Chapter 8's](08-Work-and-Energy.md) energy balance |
-| Car at **constant speed** | driving force $=$ resistance ($+\,mg\sin\theta$ if travelling up an incline; $-\,mg\sin\theta$ if down), since $a=0$ |
-| Car on a hill, given constant power $P$ at speed $v$ | driving force $F=\dfrac Pv$; then $F-\text{resistance}-mg\sin\theta=ma$ (uphill; $+mg\sin\theta$ if downhill) |
+| Average power | $P=\dfrac{\text{work done}}{\text{time taken}}$, measured in watts (W) |
+| Power at an instant (force along the motion) | $P=Fv$ |
+| Constant power | Does **not** mean constant force. $F=P/v$ changes when $v$ changes. |
+| Work done by an engine working at power $P$ for time $t$ | $W=Pt$. Use it in the energy equation from [Chapter 8](08-Work-and-Energy.md). |
+| Car at **constant speed** | $a=0$, so driving force $=$ resistance, plus $mg\sin\theta$ uphill or minus $mg\sin\theta$ downhill |
+| Car on a hill, power $P$ at speed $v$ | Driving force $F=\dfrac Pv$. Uphill: $F-\text{resistance}-mg\sin\theta=ma$. Downhill: $+\,mg\sin\theta$ instead. |
 
 ---
 
 ## Why this matters
 
-This final chapter is the capstone of the whole Mechanics course: it takes [Chapter 8's](08-Work-and-Energy.md) work–energy principle and combines it with a genuinely new idea — power — while reusing the inclined-plane resolving from [Chapter 3](03-Forces-in-Two-Dimensions.md)/[Chapter 4](04-Friction.md) and the $F=ma$ method from [Chapter 2](02-Force-and-Motion-in-One-Dimension.md) one final time.
+This chapter finishes the course. It takes the work–energy principle from [Chapter 8](08-Work-and-Energy.md) and adds one new idea: **power**, how fast work is done. You also use slope resolving from [Chapters 3](03-Forces-in-Two-Dimensions.md) and [4](04-Friction.md), and $F=ma$ from [Chapter 2](02-Force-and-Motion-in-One-Dimension.md).
 
-**Connections to other chapters:**
-- **Chapter 8 (Work and energy)** — the work–energy principle applies unchanged; power simply gives you a new way to find the work done ($W=Pt$) or the driving force ($F=P/v$) that feeds into it.
-- **Chapters 2–4 (Force and motion, Forces in two dimensions, Friction)** — the "car on a hill" application needs precisely the inclined-plane $F=ma$ resolving built across those chapters, once the driving force is found from power.
+**Links to other chapters:**
+- **Chapter 8:** the work–energy principle is unchanged. Power gives you a new way to find the work done ($W=Pt$) or the driving force ($F=P/v$).
+- **Chapters 2–4:** for a car on a hill, once you have $F=P/v$, the rest is the usual $F=ma$ along a slope.
 
 ---
 
@@ -38,52 +38,56 @@ This final chapter is the capstone of the whole Mechanics course: it takes [Chap
 
 ### Step 1 — Power: the rate of doing work
 
-**Power** is the rate at which a force does work. **Average power** over a time interval:
+**Power** is how fast work is done. Its unit is the watt (W); $1\,\text{W}=1\,\text{J}$ per second, and $1\,\text{kW}=1000\,\text{W}$.
+
+**Average power** over a period of time:
 $$P=\frac{\text{work done}}{\text{time taken}}$$
 
 ### Step 2 — Instantaneous power, and why constant power ≠ constant force
 
-For a force acting **in the direction of motion** at the instant the particle has speed $v$:
+When a force $F$ acts in the direction of motion and the speed at that moment is $v$:
 $$P=Fv$$
-A subtlety worth flagging immediately: **constant power does *not* mean constant force** — if a vehicle's engine works at constant power $P$, its driving force $F=P/v$ actually *decreases* as its speed *increases* (and vice versa), unlike the constant-force problems of earlier chapters (Example 3).
+**Constant power does not mean constant force.** If an engine works at a constant power $P$, its driving force is $F=P/v$. So as the car speeds up, the driving force gets **smaller** (Example 3).
 
 ### Step 3 — Combining power with the work–energy principle
 
-Since $P=\dfrac{\text{work done}}{\text{time taken}}$, the work done by an engine working at (average) power $P$ for a time $t$ is simply $W=Pt$. This feeds directly into [Chapter 8's](08-Work-and-Energy.md) energy balance — e.g. work done by the engine, minus work done against any resistance, equals the gain in kinetic energy (Examples 4–5).
+An engine working at power $P$ for a time $t$ does work
+$$W=Pt$$
+Put this into the energy equation from [Chapter 8](08-Work-and-Energy.md). For example, on level ground: work by the engine $-$ work against resistance $=$ gain in KE (Examples 4–5).
 
 ### Step 4 — Application: a car on a hill against a resistance
 
-Combining Steps 1–2 with Newton's second law: given a vehicle's constant power $P$, its speed $v$ at some instant, and a resistance to motion, find the **instantaneous acceleration** by:
-1. finding the driving force at that instant: $F=\dfrac Pv$;
-2. resolving along the direction of travel: if travelling **up** a hill of angle $\theta$, the weight contributes a component $mg\sin\theta$ **against** the motion; if travelling **down**, it contributes **with** the motion;
-3. applying $F=ma$ to the resultant of driving force, resistance, and (if on a hill) the weight's component along the slope (Examples 6–8).
+To find a car's acceleration at a moment when you know its power $P$ and speed $v$:
+1. Find the driving force at that moment: $F=\dfrac Pv$.
+2. Resolve along the road. **Uphill**, the weight's part $mg\sin\theta$ acts **against** the motion. **Downhill**, it acts **with** the motion.
+3. Write resultant force $=ma$ using the driving force, the resistance and $mg\sin\theta$, then solve for $a$ (Examples 6–8).
 
 ---
 
 ## Workflow diagrams
 
-**A — What formula do I need: energy, or power?**
+**A — Energy or power?**
 
 ```mermaid
 flowchart TD
-    A["Work-energy / power problem"] --> B{"What's being asked?"}
-    B -->|"Rate at which work is done"| C{"Given work and time, or force and velocity?"}
-    C -->|"Work and time"| D["Average power P = work done / time taken"]
-    C -->|"Force and velocity, force along the direction of motion"| E["Instantaneous power P = Fv"]
-    B -->|"Work done over a known time, to feed into an energy balance"| F["W = Pt, then use Chapter 8's work-energy principle"]
-    E --> G{"Also asked for acceleration (e.g. a car on a hill)?"}
-    G -->|Yes| H["See Diagram B"]
+    A["Energy or power question"] --> B{"What is asked?"}
+    B -->|"How fast work is done"| C{"Given work and time, or force and speed?"}
+    C -->|"Work and time"| D["Average power P = work done ÷ time"]
+    C -->|"Force and speed"| E["Power at that moment P = Fv"]
+    B -->|"Work done over a known time"| F["W = Pt, then use the Chapter 8 energy equation"]
+    E --> G{"Also asked for the acceleration?"}
+    G -->|Yes| H["See diagram B"]
 ```
 
 **B — A car on a hill against a resistance**
 
 ```mermaid
 flowchart TD
-    A["Car with constant power P, speed v, on a hill"] --> B["Driving force F = P / v"]
-    B --> C{"Travelling up, or down, the hill?"}
+    A["Car with power P at speed v on a hill"] --> B["Driving force F = P ÷ v"]
+    B --> C{"Going up or down the hill?"}
     C -->|Up| D["F − resistance − mg sinθ = ma"]
     C -->|Down| E["F − resistance + mg sinθ = ma"]
-    D --> F["Solve for a"]
+    D --> F["Solve for a. Constant speed means a = 0"]
     E --> F
 ```
 
@@ -107,13 +111,13 @@ $$F=\frac Pv=\frac{20\,000}{25}=800\,\text{N}$$
 
 *A car engine works at a constant power of $24\,\text{kW}$. Find the driving force when the car travels at (a) $10\,\text{m}\,\text{s}^{-1}$, (b) $20\,\text{m}\,\text{s}^{-1}$.*
 
-(a) $F=\dfrac{24\,000}{10}=2400\,\text{N}$. (b) $F=\dfrac{24\,000}{20}=1200\,\text{N}$ — the driving force **halves** as the speed **doubles**, confirming that constant power does not mean constant force.
+(a) $F=\dfrac{24\,000}{10}=2400\,\text{N}$. (b) $F=\dfrac{24\,000}{20}=1200\,\text{N}$ The driving force **halves** when the speed **doubles**, so constant power does not mean constant force.
 
 ### Example 4 — Power and the work–energy principle, no resistance
 
 *A car of mass $900\,\text{kg}$ starts from rest on a smooth, level road. Its engine works at an average power of $18\,\text{kW}$ for $10\,\text{s}$. Find its speed at the end of the $10\,\text{s}$.*
 
-Work done by the engine: $W=Pt=18\,000\times10=180\,000\,\text{J}$. Since the road is smooth and level (no GPE change, no resistance), this all becomes KE:
+Work done by the engine: $W=Pt=18\,000\times10=180\,000\,\text{J}$. The road is smooth and level, so there is no change in GPE and no resistance. All the work becomes KE:
 $$180\,000=\tfrac12(900)v^2-0 \implies v^2=\frac{360\,000}{900}=400 \implies v=20\,\text{m}\,\text{s}^{-1}$$
 
 ### Example 5 — Power and the work–energy principle, with resistance
@@ -127,7 +131,7 @@ $$\text{net work}=180\,000-45\,000=135\,000\,\text{J}=\tfrac12(900)v^2 \implies 
 
 *A car of mass $1000\,\text{kg}$ travels at a constant $15\,\text{m}\,\text{s}^{-1}$ along a level road, engine working at $6\,\text{kW}$. Find the resistance to motion.*
 
-At constant speed, $a=0$, so the driving force exactly balances the resistance:
+At constant speed $a=0$, so the driving force balances the resistance:
 $$F=\frac{6000}{15}=400\,\text{N} \implies \text{resistance}=400\,\text{N}$$
 
 ### Example 7 — Capstone: a car on a hill against a resistance (uphill)
@@ -141,28 +145,28 @@ $$2000-400-1000(10)(0.05)=2000-400-500=1100\,\text{N} \implies a=\frac{1100}{100
 
 *A car of mass $1200\,\text{kg}$ has an engine working at a constant power of $15\,\text{kW}$. The car is moving at $10\,\text{m}\,\text{s}^{-1}$ **down** a hill for which $\sin\theta=0.04$, against a constant resistance of $350\,\text{N}$. Find the car's instantaneous acceleration.*
 
-Driving force: $F=\dfrac{15\,000}{10}=1500\,\text{N}$. Travelling downhill, the weight's component now acts **with** the motion:
+Driving force: $F=\dfrac{15\,000}{10}=1500\,\text{N}$. Going downhill, the weight's part along the slope acts **with** the motion:
 $$1500+1200(10)(0.04)-350=1500+480-350=1630\,\text{N} \implies a=\frac{1630}{1200}\approx1.36\,\text{m}\,\text{s}^{-2}$$
 
 ---
 
 ## Tips & tricks (exam speed)
 
-- **Constant power does not mean constant force.** As speed changes, so does $F=P/v$ — don't reuse a single "driving force" value across a change in speed within the same problem (Example 3).
-- **"Constant speed" is a shortcut to the resistance/driving-force relationship** — at $a=0$, the driving force exactly balances resistance (plus any along-slope weight component), no full $F=ma$ solving needed (Example 6).
-- **For a car on a hill, always identify uphill vs. downhill before writing the equation** — the weight's component along the slope switches from opposing to assisting the motion.
-- **$W=Pt$ turns a power-and-time problem into an ordinary work–energy problem** — once you have the work done, [Chapter 8's](08-Work-and-Energy.md) methods apply unchanged.
-- **Watch your units**: $1\,\text{kW}=1000\,\text{W}$ — a factor-of-1000 slip is an easy mistake under time pressure.
-- **Sign errors for $mg\sin\theta$** are the single most common mistake in "car on a hill" problems: always match the sign to the actual direction of travel (opposing uphill, assisting downhill).
+- **Constant power does not mean constant force.** Work out $F=P/v$ again whenever the speed changes (Example 3).
+- **"Constant speed" means $a=0$.** Then the driving force balances the resistance (plus or minus $mg\sin\theta$ on a hill) (Example 6).
+- **Decide uphill or downhill before writing the equation.** The weight's part along the slope works against the car uphill and helps it downhill.
+- **$W=Pt$ turns a power question into an ordinary energy question** ([Chapter 8](08-Work-and-Energy.md)).
+- **Convert kW to W:** $1\,\text{kW}=1000\,\text{W}$.
+- **The sign of $mg\sin\theta$ is the most common error** in car-on-a-hill questions. Match it to the direction of travel.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
-- **Treating a constant-power engine as if it produced a constant force**, especially when the car's speed changes during the motion.
-- **Omitting the weight's component along the slope** ($mg\sin\theta$) in a car-on-a-hill problem, effectively solving it as if the road were flat.
-- **Getting the sign of $mg\sin\theta$ backwards**: subtracting it when travelling downhill (where it should help), or adding it when travelling uphill (where it should oppose).
-- **Forgetting that "constant speed" means zero acceleration**, and instead trying to solve a full (unnecessary) $F=ma$ equation.
-- **Mixing up $W=Pt$ (work from power and time) with $P=Fv$ (power from force and velocity)** — use whichever the given quantities actually support.
-- **Mixing up kW and W** when substituting a given power into a formula.
+- **Treating a constant-power engine as a constant force** when the speed changes.
+- **Leaving out $mg\sin\theta$** on a hill, as if the road were flat.
+- **Getting the sign of $mg\sin\theta$ wrong**: it opposes the car uphill and helps it downhill.
+- **Forgetting that "constant speed" means zero acceleration.**
+- **Mixing up $W=Pt$ and $P=Fv$.** Use the one that matches what you are given.
+- **Using kW as if it were W.**
 
 ---
 
@@ -261,10 +265,10 @@ Every sample question in this chapter falls into one of 3 types. Learn the type'
 
 **Workflow**
 
-1. Driving force $F=P/v$
-2. $F-R-mg\sin\alpha=ma$
-3. Max speed or constant speed ⇒ $a=0$
-4. Two situations ⇒ two equations; solve together
+1. Find the driving force: $F=P/v$ (power in W)
+2. Resolve along the road: $F-\text{resistance}-mg\sin\alpha=ma$ uphill, or $+\,mg\sin\alpha$ downhill
+3. At maximum speed or constant speed, set $a=0$
+4. If two situations are given, write one equation for each and solve them together
 
 **Trap:** Using kW without converting to W.
 
@@ -276,11 +280,11 @@ Every sample question in this chapter falls into one of 3 types. Learn the type'
 
 **Workflow**
 
-1. KE gain = WD by driving − WD against resistance − GPE gain
-2. Express each term with the distance $x$
-3. Rearrange for $v$, $k$ or the angle
+1. Write: gain in KE = work by driving force − work against resistance − gain in GPE
+2. Write each term using the distance $x$ (height $=x\sin\alpha$ on a slope)
+3. Rearrange to find $v$, $k$ or the angle
 
-**Trap:** Counting the weight as a work term AND as GPE.
+**Trap:** Counting the weight twice: as a work term and again as GPE.
 
 ### Type C — Work–energy for connected particles
 
@@ -290,11 +294,11 @@ Every sample question in this chapter falls into one of 3 types. Learn the type'
 
 **Workflow**
 
-1. Treat the particles and string as one system: tension does no net work
-2. KE gain of both particles
-3. GPE lost by one minus GPE gained by the other
-4. Subtract the work against friction
-5. Solve for $v$; then free motion if the string slackens
+1. Treat both particles and the string as one system. The tension does no overall work
+2. Find the gain in KE of both particles (same speed, total mass)
+3. Find the net loss in GPE: GPE lost by one particle minus GPE gained by the other
+4. Subtract the work done against friction
+5. Solve for $v$. If the string then goes slack, treat each particle on its own
 
 **Trap:** Using only one particle's mass in the kinetic energy.
 
