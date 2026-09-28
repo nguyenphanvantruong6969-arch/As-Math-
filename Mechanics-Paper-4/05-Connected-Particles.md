@@ -14,22 +14,22 @@
 
 | Task | Rule |
 |---|---|
-| Light string over a smooth pulley | same acceleration **magnitude** $a$ for both particles; same tension $T$ throughout |
-| Two hanging masses (heavier one, $m_1$, descends) | $m_1g-T=m_1a$ and $T-m_2g=m_2a$ — add to eliminate $T$ |
-| One particle on a surface, one hanging | hanging: $mg-T=ma$; on the surface: $T\,(-\text{friction if rough})=ma$ |
-| Towing via a light **rope** | connecting force is a tension only, $T\geq0$ |
-| Towing via a light **rigid tow-bar** | connecting force can be a tension (pulling) or a **thrust** (pushing) — read the sign of the solved value |
-| Pulley at the top of an incline | resolve the on-incline particle along the slope exactly as in [Chapter 3](03-Forces-in-Two-Dimensions.md)/[Chapter 4](04-Friction.md), then combine with the hanging particle's equation |
+| Light string over a smooth pulley | Both particles have the same size of acceleration $a$. The tension $T$ is the same all along the string. |
+| Two hanging masses (the heavier one, $m_1$, goes down) | $m_1g-T=m_1a$ and $T-m_2g=m_2a$. Add them to remove $T$. |
+| One particle on a table, one hanging | Hanging: $mg-T=ma$. On the table: $T-\text{friction}=ma$ (no friction if smooth). |
+| Towing with a **rope** | The rope can only pull, so the force is a tension, $T\geq0$. |
+| Towing with a rigid **tow-bar** | The bar can pull (tension) or push (**thrust**). The sign of your answer tells you which. |
+| Pulley at the top of a slope | Resolve the particle on the slope along the slope, as in [Chapter 3](03-Forces-in-Two-Dimensions.md) and [Chapter 4](04-Friction.md). Then combine with the hanging particle's equation. |
 
 ---
 
 ## Why this matters
 
-This chapter is a synthesis chapter: it takes the single-particle $F=ma$ method from [Chapter 2](02-Force-and-Motion-in-One-Dimension.md), the resolving skills from [Chapter 3](03-Forces-in-Two-Dimensions.md), and the friction relationship from [Chapter 4](04-Friction.md), and applies all of them **simultaneously** to two particles at once, linked by a string or bar.
+This chapter brings the earlier chapters together. You use $F=ma$ from [Chapter 2](02-Force-and-Motion-in-One-Dimension.md), resolving from [Chapter 3](03-Forces-in-Two-Dimensions.md) and friction from [Chapter 4](04-Friction.md), but now for **two objects joined by a string or bar**.
 
-**Connections to other chapters:**
-- **Chapters 2–4** — every individual-particle equation here (vertical motion, inclined-plane resolving, friction) is exactly what you've already built; the only new idea is writing **two** such equations and solving them together.
-- **Chapter 7 (Momentum)** — the tension/thrust connecting two particles here is a genuine Newton's third-law pair, sustained continuously, unlike the instantaneous impact forces in that chapter.
+**Links to other chapters:**
+- **Chapters 2–4:** each particle's equation is one you already know. The new idea is writing **two** equations and solving them together.
+- **Chapter 7:** the pull in a string is a Newton's third-law pair that lasts a long time. In a collision the forces last only an instant.
 
 ---
 
@@ -37,30 +37,43 @@ This chapter is a synthesis chapter: it takes the single-particle $F=ma$ method 
 
 ### Step 1 — The two governing principles
 
-For particles joined by a **light, inextensible string** over a **smooth** pulley:
-- **inextensible** $\implies$ both particles have the **same magnitude of acceleration**, $a$;
-- **light string, smooth pulley** $\implies$ the **tension is the same throughout** the string.
+Most questions use a **light, inextensible string** over a **smooth pulley**:
+- **light** means the string has no mass;
+- **inextensible** means it cannot stretch;
+- **smooth** means the pulley has no friction.
 
-Method: work out which way the system will actually move (Step "which way does it move?" below), assign that direction as positive **for each particle individually**, write a separate $F=ma$ equation for each (sharing the same symbols $a$ and $T$), then solve simultaneously.
+These give two rules:
+1. The string cannot stretch, so both particles move with the **same size of acceleration**, $a$.
+2. The string is light and the pulley smooth, so the **tension is the same** all along the string.
 
-**Which way does the system move?** Compare the "driving" influence on each side — e.g. the two weights, for two hanging masses; or a weight's component along an incline vs. an opposing force — *before* assigning signs. Getting this direction right is what lets friction (if any) be assigned the correct opposing direction from the start.
+**Method:**
+1. Decide which way the system moves (see below).
+2. For each particle, take its own direction of motion as positive.
+3. Write $F=ma$ for each particle, using the same $a$ and $T$.
+4. Solve the two equations together. Adding them usually removes $T$.
+
+**Which way does it move?** Compare what pulls each way: for example the two weights, or a weight against the pull down a slope. Do this **before** writing equations, so you give friction the right direction.
 
 ### Step 2 — Two hanging masses (an Atwood machine)
 
-The classic case: two particles hang, one on each end of a string over a pulley. The **heavier** one descends, the lighter one rises, both at the same acceleration magnitude $a$ (Example 1).
+Two particles hang, one on each side of a pulley. The **heavier** one goes down and the lighter one goes up, with the same size of acceleration (Example 1).
 
 ### Step 3 — One particle on a surface, one hanging
 
-A particle on a table (smooth or rough) is connected, via a pulley at the table's edge, to a particle hanging over the side. The hanging particle's weight is the only "driving" influence; on the table, only the tension (and, if rough, friction opposing the resulting motion) acts horizontally (Examples 2–3). Exactly the same idea extends to a particle on an **inclined** plane instead of a horizontal table — resolve along the incline exactly as in Chapters 3–4 (Examples 7–8).
+One particle sits on a table, joined over a pulley at the edge to a particle hanging down. The hanging weight pulls the system. On the table, the tension pulls the particle along, and friction (if the table is rough) acts against the motion (Examples 2–3).
+
+The same method works when the first particle is on a **slope** instead of a table. Resolve along the slope as in Chapters 3–4 (Examples 7–8).
 
 ### Step 4 — Towing: rope vs. rigid tow-bar
 
-For a car towing a trailer along a horizontal line, treat car and trailer as two connected particles, exactly as above but horizontally: driving force and resistance act on the car, resistance (and sometimes its own driving force) acts on the trailer, and the connector transmits a single internal force between them.
+A car towing a trailer is two connected particles moving in a straight line. The driving force and a resistance act on the car. A resistance acts on the trailer. The rope or bar passes one force between them.
 
-- A **rope** can only **pull**: the force in it is a tension, $T\geq0$.
-- A **rigid tow-bar** can **push or pull**: solving gives one signed value, and its sign tells you whether it's a tension (pulling, positive in the "forward-on-the-trailer" convention) or a **thrust** (pushing, negative in that convention) — something only a rigid connector can supply (Examples 5–6).
+- A **rope** can only **pull**. The force in it is a tension, $T\geq0$.
+- A rigid **tow-bar** can **pull or push**. Solve for the force with "forward on the trailer" as positive. A positive answer is a **tension** (pull). A negative answer is a **thrust** (push) (Examples 5–6).
 
-To find the connecting force itself, first find the common acceleration from the **whole system** (total driving force minus total resistance, over total mass), then **isolate one particle** — the connecting force is internal and cancels out of the whole-system equation.
+**To find the connecting force:**
+1. Treat car and trailer as **one system**: $a=\dfrac{\text{total driving force}-\text{total resistance}}{\text{total mass}}$. The connecting force does not appear, because it acts equally and oppositely inside the system.
+2. Then take **one** of them on its own (usually the trailer) to find the connecting force.
 
 ---
 
@@ -70,16 +83,16 @@ To find the connecting force itself, first find the common acceleration from the
 
 ```mermaid
 flowchart TD
-    A["Connected particles problem"] --> B{"Pulley system, or towing along one line?"}
-    B -->|"Pulley"| C["Compare the driving influence on each side (weights, or a weight's component along an incline) to find which way the system moves"]
-    C --> D["Assign that direction as positive for EACH particle; same |a|, same T"]
-    D --> E["Write F = ma for each particle (include friction, opposing that direction, if the surface is rough)"]
-    E --> F["Solve simultaneously for a and T"]
-    B -->|"Towing"| G["Whole system: a = (total driving force − total resistance) / total mass"]
-    G --> H["Isolate ONE particle (car or trailer) to find the connecting force"]
-    H --> I{"Rope, or rigid tow-bar?"}
-    I -->|Rope| J["Force must come out ≥ 0 (tension) — a negative result signals the rope would go slack"]
-    I -->|"Rigid tow-bar"| K["Read the sign: positive (forward on the trailer) = tension; negative = thrust"]
+    A["Connected particles"] --> B{"Pulley, or towing in a line?"}
+    B -->|"Pulley"| C["Compare the pulls on each side to see which way it moves"]
+    C --> D["Take that direction as positive for EACH particle. Same a, same T"]
+    D --> E["Write F = ma for each particle. Friction acts against the motion"]
+    E --> F["Solve the two equations together for a and T"]
+    B -->|"Towing"| G["Whole system: a = (total driving − total resistance) ÷ total mass"]
+    G --> H["Take ONE vehicle alone to find the connecting force"]
+    H --> I{"Rope or rigid tow-bar?"}
+    I -->|Rope| J["The answer must be ≥ 0 (tension). Negative means the rope would go slack"]
+    I -->|"Rigid tow-bar"| K["Positive = tension (pull). Negative = thrust (push)"]
 ```
 
 ---
@@ -102,7 +115,7 @@ Hanging: $3g-T=3a$. Table: $T=5a$. So $3g=8a \implies a=\dfrac{30}8=3.75\,\text{
 
 *Repeat Example 2, but the table is rough with $\mu=0.2$. Find (a) the acceleration, (b) the tension.*
 
-$R=5g=50\,\text{N}$; friction $=\mu R=0.2(50)=10\,\text{N}$, opposing the table particle's motion (toward the pulley).
+$R=5g=50\,\text{N}$, so friction $=\mu R=0.2(50)=10\,\text{N}$. The table particle moves towards the pulley, so friction acts away from the pulley.
 $$\text{Table: } T-10=5a \qquad \text{Hanging: } 30-T=3a$$
 Adding: $30-10=8a \implies a=2.5\,\text{m}\,\text{s}^{-2}$; $T=5(2.5)+10=22.5\,\text{N}$ *(check: $30-22.5=7.5=3\times2.5$ ✓)*.
 
@@ -115,11 +128,11 @@ Trailer alone: $T-100=300a \implies T=100+300\left(\dfrac53\right)=100+500=600\,
 
 ### Example 5 — Towing with a rigid tow-bar: a thrust
 
-*The same car and trailer as Example 4 now brake (engine off), with resistances $800\,\text{N}$ (car) and $200\,\text{N}$ (trailer), masses $1000\,\text{kg}$ and $400\,\text{kg}$, connected by a **rigid** tow-bar. Find (a) the deceleration, (b) the force in the bar, stating tension or thrust.*
+*A car of mass $1000\,\text{kg}$ and a trailer of mass $400\,\text{kg}$ are joined by a **rigid** tow-bar. The engine is off and they slow down, with resistances $800\,\text{N}$ (car) and $200\,\text{N}$ (trailer). Find (a) the deceleration, (b) the force in the bar, stating tension or thrust.*
 
 Whole system: $a=-\dfrac{800+200}{1400}=-\dfrac57\approx-0.714\,\text{m}\,\text{s}^{-2}$.
 Trailer alone (forward positive): $-200+F=400\left(-\dfrac57\right) \implies F=200-\dfrac{2000}7=-\dfrac{600}7\approx-85.7\,\text{N}$.
-$F$ is negative: the bar pushes the trailer backward — it is in **thrust**, $\approx85.7\,\text{N}$, since the trailer's own resistance alone can't decelerate it fast enough to keep pace with the car.
+$F$ is negative, so the bar pushes the trailer backwards. It is a **thrust** of about $85.7\,\text{N}$. The reason: the trailer's own resistance would slow it by only $0.5\,\text{m}\,\text{s}^{-2}$, less than the car's $0.714$, so the bar must push it back to keep pace.
 
 ### Example 6 — Towing with a rigid tow-bar: a tension
 
@@ -132,7 +145,7 @@ Trailer alone: $-200+F=500(1.41) \implies F\approx905.9\,\text{N}$ — **positiv
 
 *Particle $A$ (mass $4\,\text{kg}$) hangs freely, connected by a light string over a smooth pulley at the top of a smooth plane inclined at $30°$, to particle $B$ (mass $6\,\text{kg}$) on the plane. Find (a) the acceleration, (b) the tension.*
 
-Compare $A$'s weight ($4g=40\,\text{N}$) with $B$'s along-plane weight component ($6g\sin30°=30\,\text{N}$): since $40>30$, $A$ descends and $B$ slides up the incline.
+Compare $A$'s weight, $4g=40\,\text{N}$, with $B$'s pull down the slope, $6g\sin30°=30\,\text{N}$. Since $40>30$, $A$ goes down and $B$ slides up the slope.
 $$A:\ 40-T=4a \qquad\qquad B:\ T-30=6a$$
 Adding: $10=10a \implies a=1\,\text{m}\,\text{s}^{-2}$; $T=6(1)+30=36\,\text{N}$ *(check: $40-36=4=4\times1$ ✓)*.
 
@@ -140,7 +153,7 @@ Adding: $10=10a \implies a=1\,\text{m}\,\text{s}^{-2}$; $T=6(1)+30=36\,\text{N}$
 
 *Repeat Example 7, but with particle $A$ of mass $5\,\text{kg}$, and the plane rough with $\mu=0.2$. Find (a) the acceleration, (b) the tension.*
 
-$R_B=6g\cos30°\approx51.96\,\text{N}$; friction $\approx0.2(51.96)\approx10.39\,\text{N}$. Check direction first: $A$'s weight ($5g=50\,\text{N}$) vs. $B$'s resisting total ($6g\sin30°+\text{friction}\approx30+10.39=40.39\,\text{N}$): since $50>40.39$, $A$ still descends, $B$ still moves up (friction opposes that, acting down the slope).
+$R_B=6g\cos30°\approx51.96\,\text{N}$; friction $\approx0.2(51.96)\approx10.39\,\text{N}$. Check the direction first. $A$'s weight is $5g=50\,\text{N}$. Against it: $B$'s pull down the slope plus friction, $6g\sin30°+10.39\approx40.39\,\text{N}$. Since $50>40.39$, $A$ goes down and $B$ moves up the slope, so friction on $B$ acts down the slope.
 $$A:\ 50-T=5a \qquad\qquad B:\ T-30-10.39=6a$$
 Adding: $50-40.39=11a \implies a\approx0.874\,\text{m}\,\text{s}^{-2}$; $T=50-5(0.874)\approx45.6\,\text{N}$.
 
@@ -148,21 +161,21 @@ Adding: $50-40.39=11a \implies a\approx0.874\,\text{m}\,\text{s}^{-2}$; $T=50-5(
 
 ## Tips & tricks (exam speed)
 
-- **Work out which way the system moves *before* assigning signs or friction's direction** — compare the driving influences on each side first (Examples 7–8).
-- **The connecting force is internal to the whole system** — it cancels out of a whole-system equation, so you must isolate one particle to find it (Examples 4–6).
-- **A rope's tension can never be negative.** If it comes out negative, the model has broken — only a rigid tow-bar can genuinely go into thrust.
-- **Same $|a|$, same $T$, throughout a single light string over a single smooth pulley** — never give the two sides different values of either.
-- **On a rough surface within a connected system, find $R$ first** (it may just be the weight, on a horizontal table) **before** computing friction $=\mu R$.
-- **Double-check your answer's sign makes physical sense** — a "tension" or "acceleration" with an unexpected sign is often a red flag for an earlier direction-assignment error.
+- **Decide which way the system moves before you write any signs.** Compare the pulls on each side first (Examples 7–8).
+- **The connecting force cancels in the whole-system equation.** To find it, take one particle on its own (Examples 4–6).
+- **A rope's tension can never be negative.** Only a rigid tow-bar can be in thrust.
+- **One light string over one smooth pulley: one value of $a$ and one value of $T$.** Never give the two sides different values.
+- **On a rough surface, find $R$ first**, then friction $=\mu R$.
+- **Check that the sign of each answer makes sense.** An unexpected sign usually means a direction was set up wrongly.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
-- **Assigning different accelerations (magnitude) to the two connected particles.**
-- **Applying $F=ma$ to the whole system when the connecting force itself is what's being asked for** — it cancels out of that equation.
-- **Getting friction's direction wrong** within a connected-particle system, especially after not checking which way the system actually moves first.
-- **Treating a negative tow-bar result as an error** rather than correctly reading it as a thrust.
-- **Forgetting the normal reaction on an inclined on-plane particle isn't simply its weight** — it's $mg\cos\theta$, needed before computing friction there.
-- **Mixing up which particle's weight/resistance goes into which equation** in a multi-body problem.
+- **Giving the two particles different sizes of acceleration.**
+- **Trying to find the tension from the whole-system equation.** It cancels out there.
+- **Putting friction in the wrong direction**, often because the direction of motion was not checked first.
+- **Calling a negative tow-bar force an error.** It is a thrust.
+- **Using $R=mg$ for a particle on a slope.** On a slope, $R=mg\cos\theta$.
+- **Putting one particle's weight or resistance into the other particle's equation.**
 
 ---
 
@@ -229,7 +242,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A4.** Whole system: $a=\dfrac{2200-250-50}{1250}=\dfrac{1900}{1250}=1.52\,\text{m}\,\text{s}^{-2}$. Trailer: $T-50=250(1.52) \implies T=50+380=430\,\text{N}$.
 
-**A5.** Whole system: $a=-\dfrac{700+150}{1550}=-\dfrac{850}{1550}\approx-0.548\,\text{m}\,\text{s}^{-2}$. Trailer: $-150+F=450(-0.548) \implies F\approx150-246.6\approx-96.6\,\text{N}$ — **thrust**, $\approx96.6\,\text{N}$.
+**A5.** Whole system: $a=-\dfrac{700+150}{1550}=-\dfrac{850}{1550}\approx-0.548\,\text{m}\,\text{s}^{-2}$. Trailer: $-150+F=450(-0.548) \implies F\approx150-246.8\approx-96.8\,\text{N}$ — **thrust**, $\approx96.8\,\text{N}$.
 
 **A6.** Whole system: $a=\dfrac{3200-450-250}{1850}=\dfrac{2500}{1850}\approx1.35\,\text{m}\,\text{s}^{-2}$. Trailer: $-250+F=550(1.35) \implies F\approx250+743.2\approx993.2\,\text{N}$ — **tension**.
 
@@ -255,10 +268,10 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Separate diagram for each particle
-2. Whole system: driving forces − resisting forces = (total mass)$a$
-3. One particle alone ⇒ tension
-4. SUVAT for the distance, speed or time asked
+1. Draw a separate force diagram for each particle, and decide which way the system moves
+2. Treat the particles as one system: (forces pulling it along) − (forces holding it back) = (total mass) × $a$
+3. Take one particle on its own to find the tension
+4. Use SUVAT for the distance, speed or time asked
 
 **Trap:** Including the tension in the whole-system equation.
 
@@ -270,9 +283,9 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Whole system ⇒ $a$
-2. The simpler body alone ⇒ tow-bar force or reaction
-3. A negative value means the opposite type (thrust, not tension)
+1. Treat both bodies as one system to find $a$
+2. Take the simpler body on its own to find the tow-bar force or the reaction
+3. A negative tow-bar force means a push (thrust), not a pull (tension)
 
 **Trap:** Forgetting the trailer's own resistance when isolating it.
 
@@ -284,13 +297,13 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Geometry: string length ⇒ how far each particle can move
-2. Phase 1 (connected): system $a$ ⇒ speed at the change
-3. Phase 2: string slack ⇒ each particle moves alone
-4. New $a$ for each particle (free fall, friction, $g\sin\theta$)
-5. SUVAT for the extra distance, time or final speed
+1. Use the string length to find how far each particle can move
+2. Stage 1 (still connected): find the system's $a$, then the speed when the change happens
+3. Stage 2: the string is slack, so each particle moves on its own
+4. Find a new $a$ for each particle (free fall, friction only, or $g\sin\theta$ on a slope)
+5. Use SUVAT for the extra distance, time or final speed
 
-**Trap:** Keeping the tension in phase 2 after the string has gone slack.
+**Trap:** Keeping the tension in stage 2, after the string has gone slack.
 
 ### Type D — Pulley equilibrium and modelling
 
@@ -300,10 +313,10 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Tension is the same throughout (smooth, light rope)
-2. Moving masses ⇒ $a$ and $T$
-3. Resolve at the still pulley: vertical components balance its weight
-4. List the modelling assumptions
+1. The tension is the same all along the rope (light rope, smooth pulleys)
+2. Use the moving masses to find $a$ and $T$
+3. At the still pulley, the upward parts of the two rope forces balance its weight
+4. List the modelling assumptions (light rope, smooth pulleys, particles, no air resistance)
 
 **Trap:** Using the angle to the horizontal where the vertical is needed.
 
