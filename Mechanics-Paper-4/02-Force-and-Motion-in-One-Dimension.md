@@ -16,24 +16,24 @@
 
 | Task | Rule |
 |---|---|
-| Newton's first law | no resultant force $\implies$ constant velocity (including staying at rest) |
-| Newton's second law | resultant force $F=ma$, in the direction of the acceleration |
-| Newton's third law | force of $A$ on $B$ $=-$(force of $B$ on $A$): equal magnitude, opposite direction, on **two different bodies** |
-| Mass and weight | $W=mg$ (take $g=10\,\text{m}\,\text{s}^{-2}$ unless told otherwise) |
-| Equation of motion, 1D | fix one positive direction; sum every force along the line with the correct sign; $F_{\text{net}}=ma$ |
-| Vertical motion (e.g. a lift, tension $T$, "up" positive) | $T-mg=ma$ |
+| Newton's first law | No resultant force means constant velocity (staying at rest counts). |
+| Newton's second law | Resultant force $=ma$. The acceleration points the same way as the resultant force. |
+| Newton's third law | If $A$ pushes $B$, then $B$ pushes $A$ with the same size of force in the opposite direction. The two forces act on **different bodies**. |
+| Mass and weight | $W=mg$. Take $g=10\,\text{m}\,\text{s}^{-2}$ unless told otherwise. |
+| Equation of motion in a straight line | Choose one positive direction. Add the forces with their signs. Set the total equal to $ma$. |
+| Vertical motion, "up" positive (for example a lift with cable tension $T$) | $T-mg=ma$ |
 
 ---
 
 ## Why this matters
 
-This chapter introduces the tool that makes the rest of Mechanics possible: Newton's second law, $F=ma$. Everything here stays in one dimension — forces acting along a single line — so it's the natural bridge between [Chapter 1's](01-Velocity-and-Acceleration.md) purely descriptive kinematics and the fuller force analysis of later chapters.
+This chapter introduces Newton's second law, $F=ma$. Almost every later calculation uses it. All the forces here act along one straight line, which keeps the algebra simple.
 
-**Connections to other chapters:**
-- **Chapter 1 (Velocity and acceleration)** — once an acceleration is found here from $F=ma$, it feeds straight into the SUVAT equations from that chapter to find a speed, distance, or time.
-- **Chapter 3 (Forces in two dimensions)** — extends this chapter's single-line resolving to forces at angles, and formalises the equilibrium case ($F=0$).
-- **Chapter 4 (Friction)** and **Chapter 5 (Connected particles)** — both reuse $F=ma$ exactly as introduced here, adding the friction relationship and multi-particle systems respectively.
-- **Chapter 9 (The work–energy principle and power)** — the work–energy theorem is $F=ma$ multiplied through by displacement.
+**Links to other chapters:**
+- **Chapter 1:** once $F=ma$ gives you the acceleration, SUVAT gives you a speed, distance or time.
+- **Chapter 3:** forces at angles. You split them into parts along two directions, and meet equilibrium (resultant force $=0$).
+- **Chapters 4 and 5:** the same $F=ma$, with friction added (Chapter 4) and with several connected objects (Chapter 5).
+- **Chapter 9:** multiply $F=ma$ by the distance moved and you get the work–energy principle.
 
 ---
 
@@ -41,31 +41,35 @@ This chapter introduces the tool that makes the rest of Mechanics possible: Newt
 
 ### Step 1 — Newton's three laws of motion
 
-**First law:** a particle continues at rest, or moves with constant velocity, unless acted on by a resultant force.
+**First law:** an object stays at rest, or keeps moving at constant velocity, unless a resultant force acts on it. (The **resultant** force is the single force that has the same effect as all the forces together.)
 
-**Second law:** for a particle of constant mass $m$ acted on by forces with resultant $F$, $F=ma$ — the acceleration is in the same direction as the resultant force. This is the law you'll use in almost every calculation from here on.
+**Second law:** for an object of constant mass $m$, resultant force $F=ma$. The acceleration points in the same direction as the resultant force. You will use this law in almost every question.
 
-**Third law:** if body $A$ exerts a force on body $B$, then $B$ exerts an equal and opposite force on $A$ — same magnitude, opposite direction, acting on **two different bodies**. *(Worked illustration, the syllabus's own example: the force exerted by a particle on the ground is equal and opposite to the force exerted by the ground on the particle — see Example 1 for the classic trap this sets up.)*
+**Third law:** if body $A$ pushes or pulls body $B$, then $B$ pushes or pulls $A$ with a force of the same size in the opposite direction. The two forces act on **two different bodies**. For example, a particle presses down on the ground, and the ground presses up on the particle with an equal force (see Example 1 for a common mix-up).
 
 ### Step 2 — Mass and weight
 
-**Mass** ($m$, in kilograms) is the amount of matter in a particle, and doesn't change due to gravity. **Weight** ($W$, in newtons) is the force of gravity on that mass:
+**Mass** ($m$, in kilograms) is the amount of matter in an object. It does not depend on gravity.
+
+**Weight** ($W$, in newtons) is the pull of gravity on that mass:
 $$W=mg$$
-Take $g\approx10\,\text{m}\,\text{s}^{-2}$ throughout this paper unless told otherwise — questions here are mainly numerical, so this substitution is expected.
+On this paper, take $g=10\,\text{m}\,\text{s}^{-2}$ unless the question says otherwise.
 
 ### Step 3 — The equation of motion in one dimension
 
-For a particle moving along a single straight line under several constant forces, fix **one** positive direction, write every force with the correct sign, and apply:
+For an object moving along one straight line:
+1. Choose **one** positive direction.
+2. Add the forces pointing that way. Subtract the forces pointing the other way. This gives the resultant force, $F_{\text{net}}$.
+3. Write $F_{\text{net}}=ma$ and solve for the unknown.
 $$F_{\text{net}}=ma$$
-This is exactly Newton's second law, just made concrete: add up the forces acting *with* your chosen positive direction, subtract those acting *against* it, and the result equals $ma$.
 
 ### Step 4 — Vertical motion under constant forces
 
-For a particle moving straight up or down (e.g. hanging from a lift cable, or moving under gravity plus some other constant force), the method from Step 3 applies directly along the vertical: fix "up" (or "down") as positive, resolve every force along that one direction, and solve for whichever quantity is unknown.
+For an object moving straight up or down (a lift on a cable, or a falling stone), use the same method along the vertical line. Choose "up" or "down" as positive, give every force a sign, and solve.
 
 ### Step 5 — General straight-line motion under several forces
 
-Nothing changes here besides having more terms in $F_{\text{net}}$: a driving force, an applied pull, and a resistance can all act along the *same* line at once (e.g. a train's engine driving it forward, air resistance opposing the motion). Resistances given as a stated numerical value are simply subtracted from the driving force in Step 3's equation — no extra formula is needed *(a resistance found instead from a coefficient of friction, $F=\mu R$, is the subject of [Chapter 4](04-Friction.md))*.
+Sometimes several forces act along the same line: a driving force, a pull and a resistance. You just get more terms in $F_{\text{net}}$. A resistance given as a number is subtracted from the forces that push the object along. (A resistance worked out from a coefficient of friction, $F=\mu R$, belongs to [Chapter 4](04-Friction.md).)
 
 ---
 
@@ -75,21 +79,21 @@ Nothing changes here besides having more terms in $F_{\text{net}}$: a driving fo
 
 ```mermaid
 flowchart TD
-    A["Force and motion problem, one dimension"] --> B["Draw every force acting along the line of motion"]
-    B --> C["Fix ONE positive direction, and use it for every force"]
-    C --> D["Resultant force = sum of forces, each with its correct sign"]
-    D --> E["Apply F = ma; solve for whichever quantity is unknown"]
+    A["Forces along one straight line"] --> B["Draw every force acting along the line"]
+    B --> C["Choose ONE positive direction and use it for every force"]
+    C --> D["Resultant force = sum of the forces, each with its sign"]
+    D --> E["Write F = ma and solve for the unknown"]
 ```
 
 **B — Vertical motion: which sign for which force?**
 
 ```mermaid
 flowchart TD
-    A["Vertical motion problem — take 'up' as positive"] --> B["Tension / driving force acting upward: positive"]
-    A --> C["Weight, mg: always negative (acts downward)"]
-    A --> D{"Which way is the particle moving?"}
-    D -->|Upward| E["Resistance acts DOWN: negative"]
-    D -->|Downward| F["Resistance acts UP: positive"]
+    A["Vertical motion, 'up' is positive"] --> B["Tension or upward push: positive"]
+    A --> C["Weight mg: negative (it acts down)"]
+    A --> D{"Which way is the object moving?"}
+    D -->|Up| E["Air resistance acts down: negative"]
+    D -->|Down| F["Air resistance acts up: positive"]
 ```
 
 ---
@@ -100,7 +104,9 @@ flowchart TD
 
 *A block of weight $30\,\text{N}$ rests on a horizontal table. Identify the Newton's third law pair for the contact force, and explain why the block's weight and the table's normal reaction on it are **not** a third-law pair.*
 
-The block pushes down on the table with $30\,\text{N}$; the table pushes up on the block with $30\,\text{N}$ — these **are** the third-law pair (same type of force — contact — equal magnitude, opposite direction, on two different bodies: block and table). The block's weight (gravity, on the block) and the table's normal reaction (contact, also on the block) act on the **same** body, and are equal only because the block is in vertical equilibrium (Newton's **second** law) — not because of the third law.
+The block pushes down on the table with $30\,\text{N}$, and the table pushes up on the block with $30\,\text{N}$. These two **are** a third-law pair: same type of force (contact), same size, opposite directions, on two different bodies.
+
+The block's weight and the table's normal reaction both act on the **block**, so they cannot be a third-law pair. They are equal only because the block is not accelerating, which is Newton's **second** law.
 
 ### Example 2 — Mass and weight
 
@@ -120,7 +126,7 @@ Taking "up" as positive:
 
 (a) $T-mg=ma \implies T=m(g+a)=650(10+1.8)=650(11.8)=7670\,\text{N}$.
 
-(b) Decelerating while moving up means the acceleration is downward, $a=-1.8\,\text{m}\,\text{s}^{-2}$: $T=650(10-1.8)=650(8.2)=5330\,\text{N}$.
+(b) Slowing down while moving up means the acceleration points down, so $a=-1.8\,\text{m}\,\text{s}^{-2}$. Then $T=650(10-1.8)=650(8.2)=5330\,\text{N}$.
 
 ### Example 5 — Vertical motion: falling against resistance
 
@@ -144,21 +150,21 @@ $$a=\frac{20-8-2}3=\frac{10}3\approx3.33\,\text{m}\,\text{s}^{-2}$$
 
 ## Tips & tricks (exam speed)
 
-- **Fix one positive direction and apply it to every force in the same equation** — this is the single most important habit in this chapter.
-- **Weight and normal reaction on the *same* particle are never a Newton's third-law pair**, even when numerically equal — the third law always pairs forces on *two different bodies* (Example 1).
-- **A resistance force *given as a number* is just subtracted from the driving force** — you don't need $F=\mu R$ unless the question is specifically about friction (that's [Chapter 4](04-Friction.md)).
-- **"Decelerating while moving up" means a downward acceleration**, not necessarily a downward *velocity* — don't confuse the two.
-- **Weight is a force in newtons ($W=mg$); mass is in kilograms** — never mix the two directly in an equation.
-- **$g=10\,\text{m}\,\text{s}^{-2}$ is the expected value** on this paper unless stated otherwise.
+- **Choose one positive direction and use it for every force** in the equation. This is the most important habit in this chapter.
+- **Weight and the normal reaction on the same object are never a third-law pair**, even when they are equal. Third-law pairs always act on two different bodies (Example 1).
+- **A resistance given as a number is simply subtracted.** You only need $F=\mu R$ in friction questions ([Chapter 4](04-Friction.md)).
+- **"Slowing down while moving up" means the acceleration points down.** The velocity still points up.
+- **Weight is a force in newtons; mass is in kilograms.** Never swap one for the other in an equation.
+- **Use $g=10\,\text{m}\,\text{s}^{-2}$** unless the question says otherwise.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
-- **Treating weight and normal reaction as a third-law pair** rather than recognising they act on the same body.
-- **Forgetting to add (not subtract) both $mg$ and $ma$** when a lift accelerates upward, or mixing up the sign when it decelerates.
-- **Adding a resistance force instead of subtracting it** (or vice versa) when it isn't clear which direction it acts — always check it opposes the *actual* direction of motion.
-- **Confusing mass (kg) with weight (N)** in a single equation.
-- **Losing track of the sign of a force** when more than two forces act along the same line (Example 7).
-- **Forgetting units** — reporting an acceleration without $\text{m}\,\text{s}^{-2}$, or a force without N.
+- **Calling weight and normal reaction a third-law pair.** They act on the same body.
+- **Getting the lift equation wrong.** Accelerating up: $T=m(g+a)$. Slowing down while moving up: $T=m(g-a)$.
+- **Giving the resistance the wrong sign.** Resistance always acts against the actual direction of motion.
+- **Mixing mass (kg) and weight (N)** in one equation.
+- **Losing a sign** when three or more forces act along the same line (Example 7).
+- **Leaving out units**, such as $\text{m}\,\text{s}^{-2}$ for acceleration or N for force.
 
 ---
 
@@ -241,32 +247,32 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 ### Type A — Forces known → find the motion
 
-**Seen in:** Q1, Q4, Q5, Q7, Q11, Q17
+**Seen in:** Q1, Q4, Q5, Q7, Q11
 
 **Spot it:** All forces are given; the question asks for a speed, distance or time.
 
 **Workflow**
 
-1. Force diagram; positive direction = direction of motion
-2. Resultant force $F_{\text{net}}$
-3. $a=F_{\text{net}}/m$
-4. SUVAT for the speed, distance or time
-5. New forces ⇒ new phase: carry the speed across
+1. Draw the forces. Take the direction of motion as positive
+2. Find the resultant force $F_{\text{net}}$
+3. Find the acceleration: $a=F_{\text{net}}/m$
+4. Use SUVAT for the speed, distance or time
+5. If the forces change, start a new stage. Its starting speed is the last stage's final speed
 
-**Trap:** Taking $a=g$ for a fall when there is air resistance.
+**Trap:** Taking $a=g$ for a fall when there is air resistance. Find $a$ from the forces first.
 
 ### Type B — Motion known → find a force
 
-**Seen in:** Q2, Q3, Q6, Q8, Q9
+**Seen in:** Q2, Q3, Q6, Q8, Q9, Q17
 
-**Spot it:** Speeds, distances or times are given; one force (resistance, reaction, tension) is unknown.
+**Spot it:** The motion (speeds, distances, times or the acceleration) is given, and one force is unknown: a resistance, a reaction or a tension.
 
 **Workflow**
 
-1. SUVAT with the motion data ⇒ $a$
-2. Force diagram of the body in question
-3. $F_{\text{net}}=ma$ with the unknown force included
-4. Solve; check the sign and whether the force is a push or a drag
+1. Use SUVAT with the motion data to find $a$ (skip if $a$ is given)
+2. Draw the forces on the body in question
+3. Write $F_{\text{net}}=ma$, including the unknown force
+4. Solve. Check the sign: is it a push or a drag?
 
 **Trap:** Forgetting the weight in a vertical problem: $R-mg=ma$, not $R=ma$.
 
@@ -278,11 +284,11 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Find $a$ for each phase from its own forces
+1. Find the acceleration of each stage from its own forces
 2. Call the speed at the switch-over $V$
-3. Write $V^2$ from each phase
-4. Use the total distance/time to link them; solve
-5. Answer for the phase the question asks about
+3. Write $V^2$ using each stage
+4. Use the total distance or time to link the stages, then solve
+5. Answer for the stage the question asks about
 
 **Trap:** Assuming the second phase starts from rest.
 
@@ -294,13 +300,13 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Take up as positive: $a=-10$
-2. Max height: $v=0$
-3. Same height / meeting: equate $s=ut-5t^2$ for both
-4. Later launch: use $(t-t_0)$ for that particle
-5. Read off $v=u-10t$ for the velocities
+1. Take up as positive, so $a=-10$
+2. At the highest point, $v=0$
+3. Same height: set $s=ut-5t^2$ equal for both particles
+4. A particle launched $t_0$ seconds later has been moving for $(t-t_0)$ seconds
+5. Find the velocities from $v=u-10t$
 
-**Trap:** Using $g=+10$ with upward positive $u$.
+**Trap:** Using $a=+10$ when up is positive. Gravity then needs $a=-10$.
 
 ---
 
