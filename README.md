@@ -45,7 +45,7 @@ Each Mechanics chapter file also carries the coursebook's own **Checklist of lea
 
 ### Mechanics HTML study reference
 
-[`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all nine chapters on one page with sidebar navigation, rendered maths (MathJax) and diagrams (Mermaid), in light and dark themes. Each chapter charts how many sample questions fall into each question type and draws every type's workflow as a step diagram; each sample question links to its type. Rebuild it after editing any chapter file:
+[`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all nine chapters on one page with sidebar navigation, rendered maths (MathJax) and diagrams (Mermaid), in light and dark themes. Each chapter has a "Which type is this question?" finder, a chart of how many sample questions fall into each type, and a step diagram for every workflow. Steps are colour-coded and labelled as Set up, Work or Check, and decision points are marked with a diamond. The intro charts the most common question types across the whole course. Rebuild it after editing any chapter file:
 
 ```bash
 pip install -r scripts/requirements.txt

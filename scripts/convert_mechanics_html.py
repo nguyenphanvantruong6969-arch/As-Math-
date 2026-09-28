@@ -290,6 +290,41 @@ def label_answers(section_html):
     )
 
 
+# ---------- workflow step kinds ----------
+# Every workflow step is tagged Set up / Work / Check from its opening words, so the
+# diagram shows the shape of a method; decision steps also get a diamond marker.
+STEP_SETUP = ("draw", "sketch", "choose", "pick", "decide", "list", "split into", "treat", "use the string length",
+              "take up as positive", "start with", "a particle launched", "for several", "if the forces change",
+              "for two balls", "take the collisions", "write both unknown", "write each position", "give each",
+              "call the speed", "if two situations")
+STEP_CHECK = ("check", "give the answer", "answer", "say whether", "reject", "state", "if needed", "a negative",
+              "if asked", "to criticise", "write the answer", "no further", "solve. check", "solve. keep")
+STEP_DECIDE = ("if ", "at maximum", "at the highest", "where only", "for the maximum", "side by side", "same height",
+               "case 1", "case 2", "joining", "splitting", "with no resistance", "at the still")
+STEP_OVERRIDE = {
+    "cross out the one": "setup", "if asked, the acceleration": "work", "point friction against": "setup",
+    "if asked for the total contact": "work", "treat the particles as one system": "work",
+    "treat both bodies as one system": "work", "the tension is the same all along": "setup",
+    "write every velocity with its sign": "setup", "joining:": "setup", "splitting:": "setup",
+    "for two balls, write": "work", "no further collisions means": "work", "if two situations are given": "work",
+}
+KIND_LABEL = {"setup": "Set up", "work": "Work", "check": "Check"}
+KIND_ICON = {"setup": "\u270e", "work": "=", "check": "\u2713"}
+
+
+def step_kind(step):
+    s = re.sub(r"<[^>]+>|\$", "", step).strip().lower()
+    k = "setup" if s.startswith(STEP_SETUP) else "check" if s.startswith(STEP_CHECK) else "work"
+    for prefix, forced in STEP_OVERRIDE.items():
+        if s.startswith(prefix):
+            k = forced
+    return k, s.startswith(STEP_DECIDE)
+
+
+# per-chapter type summaries collected by typify() for the course-wide overview chart
+TYPE_SUMMARY = []
+
+
 def typify(section_html, chid):
     """Turn the '### Type X — title' blocks into (1) a bar chart of how many
     sample questions each type covers and (2) one flow diagram per type.
@@ -337,24 +372,53 @@ def typify(section_html, chid):
         f'<tbody>{table}</tbody></table></details></figure>'
     )
 
+    # finder: cue in plain words -> type, so a student can name the type of the question in front of them
+    finder = "".join(
+        f'<tr><td>{x["spot"]}</td><td><a class="chip chip--type" href="#{x["id"]}">Type {x["L"]} · {x["title"]}</a></td></tr>'
+        for x in types
+    )
+    finder = (
+        '<div class="finder"><p class="finder-title">Which type is this question?</p>'
+        '<table><thead><tr><th>If the question…</th><th>…it is</th></tr></thead>'
+        f'<tbody>{finder}</tbody></table></div>'
+    )
+    legend = (
+        '<div class="kind-legend" aria-label="Step kinds">'
+        + "".join(f'<span class="kl k-{k}"><i class="kl-sw"></i>{KIND_ICON[k]} {KIND_LABEL[k]}</span>' for k in KIND_LABEL)
+        + '<span class="kl kl-dec"><i class="kl-dia"></i>Decision point</span></div>'
+    )
     cards = []
     for x in types:
+        tagged = [step_kind(s) for s in x["steps"]]
+        n = len(tagged)
         nodes = "".join(
-            f'<li class="flow-step"><span class="flow-n">{i}</span><span class="flow-t">{s}</span></li>'
-            for i, s in enumerate(x["steps"], 1)
+            f'<li class="flow-step k-{k}{" is-dec" if d else ""}" tabindex="0" '
+            f'data-tip="Step {i} of {n} · {KIND_LABEL[k]}{" · decision point" if d else ""}">'
+            f'<span class="flow-head"><span class="flow-n">{i}</span>'
+            f'<span class="flow-kind">{KIND_ICON[k]} {KIND_LABEL[k]}</span></span>'
+            f'<span class="flow-t">{s}</span></li>'
+            for i, (s, (k, d)) in enumerate(zip(x["steps"], tagged), 1)
         )
+        tally = {k: sum(1 for kk, _ in tagged if kk == k) for k in KIND_LABEL}
+        segs = "".join(f'<span class="ms-seg k-{k}" style="flex:{c}"></span>' for k, c in tally.items() if c)
+        words = " · ".join(f"{c} {KIND_LABEL[k].lower()}" for k, c in tally.items() if c)
+        strip = (f'<div class="mstrip" role="img" aria-label="{n} steps: {words}">'
+                 f'<span class="ms-bar">{segs}</span><span class="ms-txt">{n} steps · {words}</span></div>')
         seen = "".join(f'<a class="chip chip--q" href="#{chid}-sq{q}">Q{q}</a>' for q in x["qs"])
         cards.append(
             f'<article class="type-card" id="{x["id"]}">'
             f'<header class="type-head"><span class="badge badge--type">Type {x["L"]}</span>'
             f'<h3>{x["title"]}</h3><span class="type-count">{len(x["qs"])} of {total}</span></header>'
+            f'{strip}'
             f'<p class="type-spot"><span class="type-k">Spot it</span> {x["spot"]}</p>'
             f'<ol class="flow">{nodes}</ol>'
             f'<p class="type-trap"><span class="type-k">Trap</span> {x["trap"]}</p>'
             f'<p class="type-seen"><span class="type-k">Practise with</span> {seen}</p>'
             '</article>\n'
         )
-    return intro + chart + "".join(cards), qmap
+        TYPE_SUMMARY.append({"chid": chid, "L": x["L"], "title": x["title"], "plain": plain(x["title"]),
+                             "id": x["id"], "qs": x["qs"]})
+    return intro + finder + chart + legend + "".join(cards), qmap
 
 
 def samplify(section_html, chid="", qmap=None):
@@ -457,6 +521,7 @@ def enhance(body_html, chid):
 def main():
     chapters_out = []
     for fname, code, title in CHAPTERS:
+        TYPE_SUMMARY.clear()
         body_html, subheads, counts = convert_file(fname, code, title)
         chapters_out.append({
             "id": FILE_TO_ID[fname],
@@ -465,6 +530,7 @@ def main():
             "html": body_html,
             "subheads": subheads,
             "counts": counts,
+            "types": list(TYPE_SUMMARY),
         })
         print(f"converted {fname}: {len(body_html)} chars html, {len(subheads)} subheads")
 

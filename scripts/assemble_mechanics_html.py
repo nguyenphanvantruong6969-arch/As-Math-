@@ -2,6 +2,7 @@
 """Assemble chapters.json (from convert_to_html.py) into the final
 single-page HTML artifact at html/mechanics-paper-4.html."""
 import json
+from html import escape as html_escape
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -89,6 +90,33 @@ sections_html = "\n".join(sections)
 
 total_q = sum(c["counts"]["samples"] for c in chapters)
 total_t = sum(c["counts"]["types"] for c in chapters)
+
+all_types = [dict(x, code=c["code"]) for c in chapters for x in c["types"]]
+ranked = sorted(all_types, key=lambda x: -len(x["qs"]))
+top = ranked[:10]
+peak_all = len(top[0]["qs"])
+ov_rows = "".join(
+    f'<a class="tc-row" href="#{x["id"]}" data-tip="{x["code"]} Type {x["L"]}: {html_escape(x["plain"])} · '
+    f'{len(x["qs"])} sample questions · {", ".join("Q%d" % q for q in x["qs"])}">'
+    f'<span class="tc-label"><b>{x["code"]}</b> {x["title"]}</span>'
+    f'<span class="tc-track"><span class="tc-bar" style="--w:{len(x["qs"]) / peak_all:.3f}"></span>'
+    f'<span class="tc-val">{len(x["qs"])}</span></span></a>'
+    for x in top
+)
+ov_table = "".join(
+    f'<tr><td>{x["code"]}</td><td>Type {x["L"]}</td><td>{x["title"]}</td><td class="num">{len(x["qs"])}</td></tr>'
+    for x in ranked
+)
+overview_chart = (
+    '<figure class="type-chart type-chart--course">'
+    '<figcaption><span class="tc-title">Most common question types across the course</span>'
+    f'<span class="tc-sub">Top 10 of {len(ranked)} types by number of sample questions · select a bar to open its workflow</span></figcaption>'
+    f'<div class="tc-rows">{ov_rows}</div>'
+    '<details class="tc-table"><summary><span class="sum-closed">Show all ' + str(len(ranked)) + ' types as a table</span>'
+    '<span class="sum-open">Hide table</span></summary>'
+    '<table><thead><tr><th>Chapter</th><th>Type</th><th>Name</th><th>Questions</th></tr></thead>'
+    f'<tbody>{ov_table}</tbody></table></details></figure>'
+)
 total_p = sum(c["counts"]["practice"] for c in chapters)
 total_ex = sum(c["counts"]["examples"] for c in chapters)
 
@@ -121,6 +149,9 @@ TEMPLATE = r"""<title>9709 Mechanics Workbook</title>
   --measure: 46rem;
   --mark:#3a8a58;
   --mark-strong:#2b5a3d;
+  --k-setup:#2a78d6;
+  --k-work:#eb6834;
+  --k-check:#1baf7a;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
@@ -146,6 +177,9 @@ TEMPLATE = r"""<title>9709 Mechanics Workbook</title>
     --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 6px 18px rgba(0,0,0,0.3);
     --mark:#46a872;
     --mark-strong:#7bc39a;
+    --k-setup:#3987e5;
+    --k-work:#d95926;
+    --k-check:#199e70;
   }
 }
 :root[data-theme="dark"]{
@@ -171,6 +205,9 @@ TEMPLATE = r"""<title>9709 Mechanics Workbook</title>
   --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 6px 18px rgba(0,0,0,0.3);
   --mark:#46a872;
   --mark-strong:#7bc39a;
+  --k-setup:#3987e5;
+  --k-work:#d95926;
+  --k-check:#199e70;
 }
 
 *{box-sizing:border-box;}
@@ -511,36 +548,65 @@ b, strong{ font-weight:700; }
 .chip--type{ color:var(--paper); background:var(--mark); border-color:var(--mark); }
 .chip--q:hover, .chip--type:hover{ filter:brightness(1.08); }
 
-/* the flow: numbered step nodes joined by connectors, wrapping into rows */
-.flow{
-  list-style:none; margin:0; padding:0;
-  display:grid; grid-template-columns:repeat(auto-fit, minmax(9.5rem, 1fr)); gap:10px 18px;
+/* step kinds: colour + icon + label, never colour alone */
+.k-setup{ --k:var(--k-setup); }
+.k-work{ --k:var(--k-work); }
+.k-check{ --k:var(--k-check); }
+.kind-legend{
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; margin:6px 0 18px;
+  font-size:13.5px; color:var(--ink-soft);
 }
+.kl{ display:inline-flex; align-items:center; gap:7px; }
+.kl-sw{ width:14px; height:14px; border-radius:4px; background:var(--k); }
+.kl-dia{ width:11px; height:11px; transform:rotate(45deg); border:2px solid var(--ink-soft); border-radius:2px; margin:0 2px; }
+.mstrip{ display:flex; align-items:center; gap:10px; margin:0 0 12px; flex-wrap:wrap; }
+.ms-bar{ display:flex; gap:2px; width:9rem; max-width:40%; height:8px; }
+.ms-seg{ height:100%; background:var(--k); }
+.ms-seg:first-child{ border-radius:4px 0 0 4px; }
+.ms-seg:last-child{ border-radius:0 4px 4px 0; }
+.ms-seg:only-child{ border-radius:4px; }
+.ms-txt{ font:500 12.5px "IBM Plex Mono", monospace; color:var(--ink-faint); }
+.finder{ margin:8px 0 22px; }
+.finder-title{ margin:0 0 8px; font-family:"Spectral", Georgia, serif; font-weight:600; font-size:1.08rem; }
+.finder td:first-child{ color:var(--ink-soft); }
+.finder .chip--type{ white-space:normal; display:inline-block; line-height:1.4; }
+.type-chart--course{ margin-top:28px; }
+.type-chart--course .tc-row{ grid-template-columns:minmax(0, 20rem) minmax(0, 1fr); }
+
+/* the flow: a vertical list of numbered steps; the connector always leads to the next step */
+.flow{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px; max-width:40rem; }
 .flow-step{
-  position:relative; margin:0; padding:12px 12px 12px; border-radius:10px;
-  background:var(--board-tint); border:1px solid var(--board-line);
-  display:flex; flex-direction:column; gap:6px; font-size:14.5px; line-height:1.45;
+  position:relative; margin:0; padding:10px 14px 12px; border-radius:10px;
+  background:var(--surface-2); border:1px solid var(--rule); border-left:3px solid var(--k);
+  display:grid; grid-template-columns:auto 1fr; align-items:start; gap:2px 12px; font-size:15px; line-height:1.5;
 }
-.flow-step:not(:last-child)::after{
-  content:""; position:absolute; top:22px; right:-15px; width:12px; height:2px; background:var(--mark);
-}
-.flow-step:not(:last-child)::before{
-  content:""; position:absolute; top:18px; right:-16px;
-  border:5px solid transparent; border-left:6px solid var(--mark); border-right:0;
-}
+.flow-head{ display:contents; }
 .flow-n{
-  width:24px; height:24px; border-radius:50%; display:grid; place-items:center;
-  font:600 12px "IBM Plex Mono", monospace; background:var(--mark); color:#fff;
+  grid-row:1 / span 2; width:26px; height:26px; border-radius:50%; display:grid; place-items:center;
+  font:600 12px "IBM Plex Mono", monospace; background:var(--k); color:#fff; position:relative; z-index:0; margin-top:2px;
 }
-.flow-step:last-child{ background:var(--surface); border-style:dashed; }
+.is-dec .flow-n{ background:none; }
+.is-dec .flow-n::before{
+  content:""; position:absolute; inset:2px; z-index:-1; border-radius:3px;
+  background:var(--k); transform:rotate(45deg);
+}
+.flow-kind{ font:600 10.5px "IBM Plex Mono", monospace; letter-spacing:.07em; text-transform:uppercase; color:var(--ink-faint); }
+.flow-t{ grid-column:2; }
+.flow-step:focus-visible{ outline:2px solid var(--k); outline-offset:2px; }
+.flow-step:not(:last-child)::after{
+  content:""; position:absolute; left:26px; bottom:-15px; width:2px; height:14px; background:var(--ink-faint);
+}
+.flow-step:last-child{ background:var(--surface); border-style:dashed; border-left-style:solid; }
+.type-chart--course .tc-table summary{
+  cursor:pointer; padding:8px 12px; font:600 14px "Source Sans 3", sans-serif; color:var(--board-strong);
+}
+.type-chart--course .tc-table{ border-radius:10px; overflow-x:auto; }
+.type-chart--course .tc-table > table{ width:100%; border-collapse:collapse; font-size:14.5px; margin:4px 0 8px; }
+.type-chart--course .tc-table th, .type-chart--course .tc-table td{ padding:6px 10px; border-bottom:1px solid var(--rule-soft); text-align:left; }
+.type-chart--course .tc-table th{ font:600 11.5px "IBM Plex Mono", monospace; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-faint); }
 @media (max-width: 640px){
-  .flow{ grid-template-columns:1fr; gap:14px; }
-  .flow-step{ flex-direction:row; align-items:flex-start; }
-  .flow-n{ flex:0 0 24px; }
-  .flow-step:not(:last-child)::after{ top:auto; bottom:-13px; right:auto; left:22px; width:2px; height:12px; }
-  .flow-step:not(:last-child)::before{ top:auto; bottom:-16px; right:auto; left:18px;
-    border:5px solid transparent; border-top:6px solid var(--mark); border-bottom:0; }
   .tc-row{ grid-template-columns:1fr; gap:4px; }
+  .type-chart--course .tc-row{ grid-template-columns:1fr; }
 }
 
 /* callouts & notes */
@@ -731,6 +797,7 @@ p.ans{ padding-left:0; }
       <div class="overview">
         __OVERVIEW__
       </div>
+      __COURSECHART__
     </header>
 
     <main class="content">
@@ -859,6 +926,7 @@ html_out = (
     .replace("__TOTALQ__", str(total_q))
     .replace("__TOTALP__", str(total_p))
     .replace("__TOTALT__", str(total_t))
+    .replace("__COURSECHART__", overview_chart)
     .replace("__SECTIONS__", sections_html)
 )
 
