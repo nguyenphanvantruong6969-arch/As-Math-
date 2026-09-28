@@ -578,7 +578,7 @@ b, strong{ font-weight:700; }
 .flow-step{
   position:relative; margin:0; padding:10px 14px 12px; border-radius:10px;
   background:var(--surface-2); border:1px solid var(--rule); border-left:3px solid var(--k);
-  display:grid; grid-template-columns:auto 1fr; align-items:start; gap:2px 12px; font-size:15px; line-height:1.5;
+  display:grid; grid-template-columns:auto minmax(0, 1fr); align-items:start; gap:2px 12px; font-size:15px; line-height:1.5;
 }
 .flow-head{ display:contents; }
 .flow-n{
@@ -591,7 +591,9 @@ b, strong{ font-weight:700; }
   background:var(--k); transform:rotate(45deg);
 }
 .flow-kind{ font:600 10.5px "IBM Plex Mono", monospace; letter-spacing:.07em; text-transform:uppercase; color:var(--ink-faint); }
-.flow-t{ grid-column:2; }
+.flow-t{ grid-column:2; min-width:0; }
+.nobr{ white-space:nowrap; }
+.flow-t mjx-container{ display:inline-block; max-width:100%; overflow-x:auto; overflow-y:hidden; vertical-align:middle; }
 .flow-step:focus-visible{ outline:2px solid var(--k); outline-offset:2px; }
 .flow-step:not(:last-child)::after{
   content:""; position:absolute; left:26px; bottom:-15px; width:2px; height:14px; background:var(--ink-faint);

@@ -266,7 +266,7 @@ Every sample question in this chapter falls into one of 3 types. Learn the type'
 **Workflow**
 
 1. Find the driving force: $F=P/v$ (power in W)
-2. Resolve along the road: $F-\text{resistance}-mg\sin\alpha=ma$ uphill, or $+\,mg\sin\alpha$ downhill
+2. Resolve along the road. Uphill: $F-R-mg\sin\alpha=ma$. Downhill: $F-R+mg\sin\alpha=ma$ ($R$ = resistance)
 3. At maximum speed or constant speed, set $a=0$
 4. If two situations are given, write one equation for each and solve them together
 

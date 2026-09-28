@@ -66,8 +66,10 @@ def protect_math_and_mermaid(text):
     # requiring no leading/trailing whitespace immediately inside the delimiters
     # is NOT required here since our source never uses literal $ for currency)
     def inline_sub(m):
-        return stash("INL", m.group(1))
-    text = re.sub(r"\$(.+?)\$", inline_sub, text)
+        # keep a full stop / comma / colon glued to the formula it follows, so a
+        # long formula never leaves its punctuation alone on the next line
+        return stash("INL", m.group(1) + ("\x00" + m.group(2) if m.group(2) else ""))
+    text = re.sub(r"\$(.+?)\$([.,;:](?![0-9]))?", inline_sub, text)
 
     return text, store
 
@@ -159,9 +161,11 @@ def restore_math_and_mermaid(html_text, store):
         elif "TOKDISP" in key:
             replacement = "$$" + html.escape(align_display_math(content), quote=False) + "$$"
         else:  # INL
-            replacement = " ".join(
-                "$" + html.escape(piece, quote=False) + "$" for piece in split_inline_math(content)
-            )
+            content, _, punct = content.partition("\x00")
+            pieces = ["$" + html.escape(piece, quote=False) + "$" for piece in split_inline_math(content)]
+            if punct:
+                pieces[-1] = f'<span class="nobr">{pieces[-1]}{punct}</span>'
+            replacement = " ".join(pieces)
         html_text = html_text.replace(key, replacement)
     return html_text
 
