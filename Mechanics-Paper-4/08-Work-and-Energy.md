@@ -16,23 +16,23 @@
 
 | Task | Rule |
 |---|---|
-| Work done by a constant force $F$ over displacement $d$, at angle $\theta$ between them | $W=Fd\cos\theta$ ($\theta=0°\!: W=Fd$; $\theta=90°\!: W=0$; $\theta=180°\!: W=-Fd$) |
-| Gravitational potential energy (height $h$ above a chosen reference level) | $\text{GPE}=mgh$ |
+| Work done by a constant force $F$ moving a body a distance $d$, with angle $\theta$ between the force and the motion | $W=Fd\cos\theta$. Same direction ($\theta=0°$): $W=Fd$. At right angles ($\theta=90°$): $W=0$. Opposite ($\theta=180°$): $W=-Fd$. |
+| Gravitational potential energy (height $h$ above a chosen base level) | $\text{GPE}=mgh$ |
 | Kinetic energy | $\text{KE}=\tfrac12mv^2$ |
-| Work–energy principle | work done by the resultant force $=$ change in KE: $\Sigma W=\Delta(\text{KE})$ |
-| Conservation of energy (no resistance/friction doing work) | $\text{KE}+\text{GPE}=\text{constant}$ — true however curved the path, as long as it's smooth |
-| Motion with resistance/friction | initial mechanical energy $=$ final mechanical energy $+$ work done against the resistance |
+| Work–energy principle | Total work done by all the forces $=$ change in KE |
+| No friction or resistance doing work | $\text{KE}+\text{GPE}$ stays the same, even on a curved smooth path |
+| With friction or resistance | Starting energy $=$ final energy $+$ work done against the resistance |
 
 ---
 
 ## Why this matters
 
-This chapter draws together the whole course so far: the work–energy principle is literally [Chapter 1's](01-Velocity-and-Acceleration.md) $v^2=u^2+2as$ multiplied through by $\tfrac12m$; the "resultant force" doing the work is exactly the force analysis from [Chapter 3](03-Forces-in-Two-Dimensions.md) and [Chapters 2/4/5](02-Force-and-Motion-in-One-Dimension.md).
+Energy gives you a second way to solve many motion problems, often faster than $F=ma$ and SUVAT. It links back to earlier chapters: multiply [Chapter 1](01-Velocity-and-Acceleration.md)'s $v^2=u^2+2as$ by $\tfrac12m$ and you get the work–energy principle.
 
-**Connections to other chapters:**
-- **Chapter 1 (Velocity and acceleration)** — $v^2=u^2+2as$, multiplied through by $\tfrac12m$, gives $\tfrac12mv^2-\tfrac12mu^2=(ma)s=Fs$ (for constant $F$) — exactly the work–energy relationship for straight-line motion.
-- **Chapter 3 (Forces in two dimensions)** — a force perpendicular to the motion (e.g. a normal reaction) does **zero** work, exactly because $\cos90°=0$ — this is *why* energy is conserved on a smooth curved slide even though the normal reaction is a real force acting throughout.
-- **Chapter 9 (The work–energy principle and power)** — extends everything here with power, $P=Fv$, and applies it to problems like a car climbing a hill.
+**Links to other chapters:**
+- **Chapter 1:** $\tfrac12mv^2-\tfrac12mu^2=(ma)s=Fs$ for a constant force. That is "work done = change in kinetic energy".
+- **Chapter 3:** a force at right angles to the motion, like a normal reaction, does **no** work, because $\cos90°=0$. This is why energy is conserved on a smooth curved slide.
+- **Chapter 9:** adds power, $P=Fv$, for problems such as a car climbing a hill.
 
 ---
 
@@ -40,55 +40,59 @@ This chapter draws together the whole course so far: the work–energy principle
 
 ### Step 1 — Work done by a constant force
 
-When a constant force $F$ acts while its point of application moves through a displacement $d$, at angle $\theta$ between the force's direction and the displacement's direction:
+**Work** is done when a force moves something. If a constant force $F$ moves a body a distance $d$, and $\theta$ is the angle between the force and the direction of motion:
 $$W=Fd\cos\theta$$
-(no scalar/dot-product notation is needed or expected on this syllabus — just this formula). Three special cases are worth knowing immediately:
-- $\theta=0°$ (force and displacement in the same direction): $W=Fd$ — the maximum possible, and fully **positive**.
-- $\theta=90°$ (force perpendicular to the displacement): $W=0$ — a force can act throughout a motion and still do **no work at all** if it's always perpendicular to the direction of travel (e.g. the normal reaction on a particle sliding along a surface).
-- $\theta=180°$ (force directly opposing the displacement): $W=-Fd$ — **negative** work, e.g. friction or air resistance always does negative work on a moving particle, since it always opposes the motion.
+Work is measured in joules (J). Three cases to know:
+- **Same direction** ($\theta=0°$): $W=Fd$. The force helps the motion, so the work is positive.
+- **At right angles** ($\theta=90°$): $W=0$. A force can act the whole time and still do no work, for example the normal reaction on a particle sliding along a floor.
+- **Opposite direction** ($\theta=180°$): $W=-Fd$. The force works against the motion. Friction and air resistance always do this.
 
 ### Step 2 — Gravitational potential energy and kinetic energy
 
-**Gravitational potential energy**, measured relative to a chosen fixed reference height, for a particle of mass $m$ at height $h$ above it:
+**Gravitational potential energy (GPE)** is energy stored because of height. For a mass $m$ at height $h$ above a chosen base level:
 $$\text{GPE}=mgh$$
-**Kinetic energy**, for a particle of mass $m$ moving at speed $v$:
+Here $h$ is the **vertical** height. On a slope of length $d$ and angle $\theta$, the height is $d\sin\theta$.
+
+**Kinetic energy (KE)** is energy of movement. For a mass $m$ moving at speed $v$:
 $$\text{KE}=\tfrac12mv^2$$
-KE can never be negative (it depends on $v^2$), but a *change* in KE certainly can be — negative whenever the particle slows down.
+KE is never negative, but the **change** in KE is negative when the body slows down.
 
 ### Step 3 — Work–energy relationship, and conservation of energy
 
-**The core relationship:** the total work done by *all* the forces acting on a particle equals its change in kinetic energy:
-$$\Sigma W=\Delta(\text{KE})=\tfrac12mv^2-\tfrac12mu^2$$
-Separating out gravity's own work (which is exactly $-\Delta(\text{GPE})$, since gravity does positive work as height *decreases*) gives the more usable form for many problems: the loss in GPE, plus the work done by any other driving force, minus the work done *against* any resistance, equals the gain in KE.
+**The key idea:** the total work done by all the forces on a body equals its change in kinetic energy:
+$$\text{total work done}=\tfrac12mv^2-\tfrac12mu^2$$
 
-**Conservation of energy:** if the *only* forces doing work are gravity and forces that do no work at all (like a normal reaction perpendicular to the motion), then total mechanical energy is conserved:
+It is usually easier to deal with gravity through GPE. Then:
+$$\text{gain in KE}=\text{loss in GPE}+\text{work done by any driving force}-\text{work done against resistance}$$
+
+**Conservation of energy:** if no driving force and no resistance does work, then
 $$\text{KE}+\text{GPE}=\text{constant}$$
-**This holds even for non-linear motion** — the syllabus's own example is a child sliding down a smooth curved 'slide': however the path curves, the normal reaction from the slide is *at every instant* perpendicular to the child's direction of motion, so it does zero work throughout, exactly as in Step 1's $\theta=90°$ case. That means only the **overall** change in height and speed matter for the energy equation — the exact shape of the slide is irrelevant.
+This is true even on a **curved** path. On a smooth curved slide, the normal reaction is always at right angles to the motion, so it does no work. Only the change in height matters, not the shape of the slide.
 
-If a resistance or friction force *does* act (doing negative work), energy is **not** conserved — instead:
-$$\text{initial mechanical energy}=\text{final mechanical energy}+\text{work done against the resistance}$$
+If friction or resistance acts, some energy turns into heat and sound, so KE $+$ GPE is **not** conserved. Instead:
+$$\text{starting KE}+\text{GPE}=\text{final KE}+\text{GPE}+\text{work done against resistance}$$
 
 ---
 
 ## Workflow diagrams
 
-**A — What formula do I need: work, or energy?**
+**A — Work or energy?**
 
 ```mermaid
 flowchart TD
-    A["Work / energy problem"] --> B{"What's being asked?"}
-    B -->|"Work done by ONE specific force"| C["W = Fd cosθ, using the angle between THAT force and the displacement"]
-    B -->|"Change in energy / a final speed after some distance"| D["Use the work–energy principle — see Diagram B for whether energy is conserved"]
+    A["Work or energy question"] --> B{"What is asked?"}
+    B -->|"Work done by ONE force"| C["W = Fd cosθ, with θ the angle between that force and the motion"]
+    B -->|"A speed, distance or energy change"| D["Use an energy equation. See diagram B"]
 ```
 
-**B — Is energy conserved, or is some 'lost' to resistance?**
+**B — Is energy conserved?**
 
 ```mermaid
 flowchart TD
-    A["Energy problem"] --> B{"Does a resistance/friction force act during the motion?"}
-    B -->|"No — smooth/frictionless throughout, however curved the path"| C["Total mechanical energy conserved: loss in GPE = gain in KE (or vice versa) — the path's shape doesn't matter"]
-    B -->|Yes| D["Initial mechanical energy = final mechanical energy + work done against the resistance"]
-    D --> E["Work done against resistance = resistance force × distance moved along the path"]
+    A["Energy question"] --> B{"Does friction or resistance act?"}
+    B -->|"No, smooth everywhere (even if curved)"| C["KE + GPE stays the same: loss in GPE = gain in KE"]
+    B -->|Yes| D["Starting energy = final energy + work done against resistance"]
+    D --> E["Work against resistance = resistance × distance along the path"]
 ```
 
 ---
@@ -119,7 +123,7 @@ $$W=30\times5\times\cos40°=150\times0.7660\approx114.9\,\text{J}$$
 
 *A particle slides along a smooth horizontal floor. Explain why the normal reaction from the floor does no work on the particle.*
 
-The normal reaction is perpendicular ($\theta=90°$) to the particle's (horizontal) direction of motion at every instant, so $W=R\,d\cos90°=0$ — a real force, doing precisely zero work, however far the particle travels.
+The normal reaction acts straight up, at right angles ($\theta=90°$) to the horizontal motion. So $W=R\,d\cos90°=0$. It is a real force, but it does no work, however far the particle travels.
 
 ### Example 5 — GPE and KE changes
 
@@ -132,15 +136,15 @@ $$\Delta(\text{GPE})=mgh=3\times10\times4=120\,\text{J} \qquad\qquad \Delta(\tex
 *A particle of mass $2\,\text{kg}$, initially at rest, is acted on by a constant horizontal force of $10\,\text{N}$ over a distance of $6\,\text{m}$ on a smooth horizontal surface. Find its speed after moving $6\,\text{m}$.*
 
 $$W=Fd=10\times6=60\,\text{J}=\Delta(\text{KE})=\tfrac12(2)v^2-0=v^2 \implies v=\sqrt{60}\approx7.75\,\text{m}\,\text{s}^{-1}$$
-*(Cross-check using [Chapter 1](01-Velocity-and-Acceleration.md): $a=F/m=5\,\text{m}\,\text{s}^{-2}$, so $v^2=u^2+2as=0+2(5)(6)=60$ ✓ — the two methods must always agree.)*
+*(Check with [Chapter 1](01-Velocity-and-Acceleration.md): $a=F/m=5\,\text{m}\,\text{s}^{-2}$, so $v^2=u^2+2as=0+2(5)(6)=60$ ✓. Both methods always give the same answer.)*
 
 ### Example 7 — Conservation of energy on a smooth curved slide
 
 *A child of mass $25\,\text{kg}$ starts from rest at the top of a smooth curved slide and descends a vertical height of $2\,\text{m}$. Find her speed at the bottom.*
 
-Smooth throughout, so energy is conserved regardless of the slide's shape: loss in GPE $=$ gain in KE.
+The slide is smooth, so energy is conserved whatever its shape: loss in GPE $=$ gain in KE.
 $$mgh=\tfrac12mv^2 \implies v^2=2gh=2(10)(2)=40 \implies v=\sqrt{40}=2\sqrt{10}\approx6.32\,\text{m}\,\text{s}^{-1}$$
-(the mass cancels entirely — every child, whatever their mass, reaches the same speed from the same height on a smooth slide).
+The mass cancels, so every child reaches the same speed from the same height on a smooth slide.
 
 ### Example 8 — Energy with resistance, on an incline
 
@@ -153,20 +157,20 @@ $$\text{gain in KE}=68.4-24=44.4\,\text{J}=\tfrac12(5)v^2=2.5v^2 \implies v^2=17
 
 ## Tips & tricks (exam speed)
 
-- **The $\theta$ in $W=Fd\cos\theta$ is the angle between the force and the displacement** — not automatically the same as an incline's angle, unless that force happens to act along the slope. Check carefully which angle the question actually gives you.
-- **A force perpendicular to the motion always does zero work** — this is *why* energy is conserved on a smooth curved path even though the normal reaction is a real, continuously-acting force.
-- **On a smooth curved path, you never need the shape of the path** — only the overall change in height and speed matter for the energy equation.
-- **Friction/resistance always does *negative* work** — subtract it from the energy available, never add it.
-- **Energy is only conserved if no work is being done against resistance** — if a resistance or friction force acts, use "initial energy $=$ final energy $+$ work done against resistance" instead of simple conservation.
-- **Watch your units**: work/energy in joules — a slip here compounds into every later chapter that uses energy.
+- **In $W=Fd\cos\theta$, $\theta$ is the angle between the force and the motion.** It is not always the angle of the slope. Check which angle you are given.
+- **A force at right angles to the motion does no work.** That is why energy is conserved on a smooth curved path.
+- **On a smooth curved path you never need its shape.** Only the change in height and speed matter.
+- **Friction and resistance always take energy away.** Subtract the work done against them; never add it.
+- **KE $+$ GPE is conserved only when nothing does work against resistance.** If a resistance is given, use "starting energy = final energy + work against resistance".
+- **Give work and energy in joules (J).**
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
-- **Using the wrong angle in $W=Fd\cos\theta$**, particularly confusing an incline's angle with the angle between a specific applied force and the displacement.
-- **Forgetting that work done against resistance must be subtracted** from the mechanical energy balance, or adding it by mistake.
-- **Assuming energy is conserved when a resistance force is explicitly given** in the question — conservation only applies when *no* work is done against a resistive force.
-- **Confusing $\Delta(\text{KE})=\tfrac12m(v^2-u^2)$ with $\tfrac12m(v-u)^2$** — always expand $v^2-u^2$ using the individual squared values.
-- **Sign errors** when a force and displacement are in opposite directions — remember $\cos180°=-1$, giving genuinely negative work.
+- **Using the wrong angle in $W=Fd\cos\theta$**, especially the slope's angle instead of the angle between the force and the motion.
+- **Adding the work done against resistance** instead of subtracting it.
+- **Assuming energy is conserved when a resistance is given.**
+- **Writing $\tfrac12m(v-u)^2$ instead of $\tfrac12m(v^2-u^2)$.** Square each speed first, then subtract.
+- **Losing the minus sign** when the force opposes the motion: $\cos180°=-1$.
 
 ---
 
@@ -254,11 +258,11 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Along the motion: $W=Fd$
-2. At angle $\theta$ to the motion: $W=Fd\cos\theta$
-3. Rearrange for the force, distance or angle
+1. If the force acts along the motion: $W=Fd$
+2. If it acts at angle $\theta$ to the motion: $W=Fd\cos\theta$
+3. Rearrange to find the force, distance or angle
 
-**Trap:** Using $\sin\theta$ for the component along the motion.
+**Trap:** Using $\sin\theta$ instead of $\cos\theta$ for the part of the force along the motion.
 
 ### Type B — Changes in KE and GPE
 
@@ -268,12 +272,12 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. KE change $=\tfrac12m(v^2-u^2)$
-2. GPE change $=mg\Delta h$ with $h$ vertical
-3. State increase or decrease
-4. No resistance ⇒ KE lost = GPE gained
+1. Change in KE $=\tfrac12m(v^2-u^2)$
+2. Change in GPE $=mg\times$(change in vertical height)
+3. Say whether each is an increase or a decrease
+4. With no resistance, the KE lost equals the GPE gained (and the other way round)
 
-**Trap:** Computing $\tfrac12m(v-u)^2$ instead of the difference of squares.
+**Trap:** Working out $\tfrac12m(v-u)^2$ instead of $\tfrac12m(v^2-u^2)$.
 
 ### Type C — Energy accounting with resistance
 
@@ -283,10 +287,10 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. KE at each end
-2. GPE change: vertical height $=d\sin\theta$
-3. Work by the driving force; work against resistance $=Rd$
-4. WD driving + KE$_1$ + GPE$_1$ = KE$_2$ + GPE$_2$ + WD resistance
+1. Find the KE at the start and at the end
+2. Find the change in GPE, using vertical height $=d\sin\theta$ on a slope
+3. Find the work done by the driving force, and the work against resistance (resistance × distance)
+4. Write: work by driving force + starting KE + starting GPE = final KE + final GPE + work against resistance
 5. Solve for the unknown
 
 **Trap:** Using the slope length as the height.
@@ -299,10 +303,10 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. $R$ from resolving; $F=\mu R$
-2. Distance from SUVAT or energy
-3. WD against friction $=Fd$
-4. Loss of mechanical energy = initial (KE+GPE) − final (KE+GPE)
+1. Find $R$ by resolving, then friction $F=\mu R$
+2. Find the distance using SUVAT or energy
+3. Work done against friction $=$ friction × distance
+4. Loss of mechanical energy = starting (KE + GPE) − final (KE + GPE)
 
 **Trap:** Forgetting the GPE gained when the body slides up a slope.
 
