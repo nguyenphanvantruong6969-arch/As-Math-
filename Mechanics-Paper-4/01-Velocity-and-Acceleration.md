@@ -26,25 +26,27 @@
 
 | Task | Rule |
 |---|---|
-| Scalars vs vectors | distance, speed $\geq0$ (scalars); displacement, velocity, acceleration — signed in 1D (vectors) |
-| 'Deceleration' | means *speed* is decreasing — the *signed* acceleration can still come out positive, depending on the direction of motion |
-| Displacement–time graph | gradient $=$ velocity |
-| Velocity–time graph | gradient $=$ acceleration; **area** $=$ displacement (signed) |
-| Constant acceleration (SUVAT) | $v=u+at$ · $s=ut+\tfrac12at^2$ · $s=\dfrac{(u+v)}2t$ · $v^2=u^2+2as$ · $s=vt-\tfrac12at^2$ |
-| Multi-stage problem | treat each phase separately (its own $u,v,a,t$ or $s$), then combine the phase results for the whole journey |
-| Distance vs displacement, on a $v$–$t$ graph | split the area at every axis-crossing; sum **signed** areas for displacement, sum **absolute values** for total distance |
-| Discontinuity (e.g. an instantaneous collision) | $v$–$t$ graph jumps vertically; $s$–$t$ graph shows a sharp **corner** (gradient jumps), never an actual jump in position |
+| Scalars and vectors | Distance and speed are never negative (scalars). Displacement, velocity and acceleration have a sign in one dimension (vectors). |
+| "Deceleration" | The speed is getting smaller. The signed acceleration can still be positive if the object moves in the negative direction. |
+| Displacement–time graph | Gradient $=$ velocity. |
+| Velocity–time graph | Gradient $=$ acceleration. Area under the graph $=$ displacement (area below the axis counts as negative). |
+| Constant acceleration (SUVAT) | $v=u+at$ · $s=ut+\tfrac12at^2$ · $s=\tfrac12(u+v)t$ · $v^2=u^2+2as$ · $s=vt-\tfrac12at^2$ |
+| Multi-stage journey | Work on one stage at a time, each with its own $s,u,v,a,t$. Then combine the results. |
+| Distance from a $v$–$t$ graph | Split the area wherever the graph crosses the time axis. Add the sizes of the pieces. |
+| Sudden change of velocity (a collision) | The $v$–$t$ graph jumps straight up or down. The $s$–$t$ graph has a sharp corner, never a jump. |
 
 ---
 
 ## Why this matters
 
-This chapter sets up every tool the rest of Mechanics relies on for describing motion. It deliberately stays within **constant** (or piecewise-constant, "multi-stage") acceleration — the moment acceleration genuinely *varies* with time, you need calculus instead, which is exactly [Chapter 6](06-General-Motion-in-a-Straight-Line.md).
+This chapter gives you the language and tools for describing motion. Every later chapter uses them.
 
-**Connections to other chapters:**
-- **Chapter 6 (General motion in a straight line)** — reuses every idea here (displacement, velocity, acceleration, the graphs) but drops the "constant acceleration" restriction, replacing SUVAT with differentiation and integration.
-- **Chapter 2 (Force and motion in one dimension)** — once you find an acceleration from Newton's second law, it feeds straight into the SUVAT equations built here to find a speed, a distance, or a time.
-- **Chapter 9 (Work–energy principle and power)** — $v^2=u^2+2as$, multiplied through by $\tfrac12m$, is the direct ancestor of the work–energy relationship.
+Here the acceleration is **constant**, or constant within each stage of a journey. When the acceleration changes with time, you need calculus instead. That is [Chapter 6](06-General-Motion-in-a-Straight-Line.md).
+
+**Links to other chapters:**
+- **Chapter 2:** Newton's second law gives you an acceleration. You then use SUVAT from this chapter to find a speed, distance or time.
+- **Chapter 6:** the same ideas (displacement, velocity, graphs) without the "constant acceleration" rule. Differentiation and integration replace SUVAT.
+- **Chapter 9:** multiply $v^2=u^2+2as$ by $\tfrac12m$ and you get the work–energy principle.
 
 ---
 
@@ -52,77 +54,91 @@ This chapter sets up every tool the rest of Mechanics relies on for describing m
 
 ### 1.1 — Displacement and velocity
 
-**Distance** (total length travelled, always $\geq0$) and **speed** (rate of covering distance) are **scalars**. **Displacement** (position relative to a fixed origin) and **velocity** (rate of change of displacement) are **vectors** — but restricted to one dimension, a vector is simply a **signed number**: fix a positive direction once, and motion the other way is negative.
+**Distance** is how far you have travelled in total. **Speed** is how fast you cover distance. Both are **scalars**: they have a size only and are never negative.
 
-Distance and displacement are *not* the same thing whenever a particle changes direction, or its path isn't a straight line to where it ends up — distance only ever accumulates, while displacement can decrease, hit zero, or go negative (see Example 1).
+**Displacement** is your position measured from a fixed point, called the origin. **Velocity** is how fast your displacement changes. Both are **vectors**: they have a size and a direction. In a straight line, a vector is just a number with a sign. Choose one direction as positive; the other direction is negative.
+
+Distance and displacement differ when the object turns back. Distance only ever grows. Displacement can shrink, reach zero or become negative (Example 1).
 
 ### 1.2 — Acceleration
 
-**Acceleration** is the rate of change of velocity. Like velocity, it's signed in one dimension. **'Deceleration'** just means *speed is decreasing* — it does **not** automatically mean the signed acceleration is negative: if a particle moves in the negative direction and slows down, its velocity becomes *less negative*, meaning its acceleration is actually **positive** (Example 2). Always compute the signed acceleration first, and only translate to "speeding up"/"slowing down" language afterwards, if asked.
+**Acceleration** is how fast the velocity changes. In a straight line it also has a sign.
+
+**Deceleration** means the speed is falling. It does not always mean the acceleration is negative. Suppose an object moves in the negative direction and slows down. Its velocity goes from, say, $-15$ to $-9$. That is an increase, so the acceleration is **positive** (Example 2). Always work out the signed acceleration first. Describe it in words only at the end.
 
 ### 1.3 — Equations of constant acceleration (SUVAT)
 
-When acceleration $a$ is **constant**, five quantities — $s$ (displacement), $u$ (initial velocity), $v$ (final velocity), $a$, $t$ (time) — are linked by:
-$$v=u+at \qquad s=ut+\tfrac12at^2 \qquad s=\frac{(u+v)}2t \qquad v^2=u^2+2as \qquad s=vt-\tfrac12at^2$$
-Each equation omits exactly one of the five variables — given any three, pick the equation that skips whichever variable you neither know nor need, to avoid solving for something you don't have to report.
+When the acceleration $a$ is **constant**, five quantities are linked:
+$s$ = displacement, $u$ = starting velocity, $v$ = final velocity, $a$ = acceleration, $t$ = time.
+$$v=u+at \qquad s=ut+\tfrac12at^2 \qquad s=\tfrac12(u+v)t \qquad v^2=u^2+2as \qquad s=vt-\tfrac12at^2$$
+Each equation leaves out one of the five quantities. When you know three of them, pick the equation that leaves out the one you do not know and do not need.
 
 ### 1.4 — Displacement–time graphs and multi-stage problems
 
-A graph of displacement $s$ against time $t$ has **gradient $=$ velocity** at every point: a straight line means constant velocity, a horizontal stretch means the particle is at rest, and a negative gradient means motion in the negative direction.
+On a graph of displacement $s$ against time $t$, the **gradient is the velocity**.
+- A straight sloping line means constant velocity.
+- A flat line means the object is at rest.
+- A line sloping down means motion in the negative direction.
 
-**Multi-stage problems** describe a journey in **separate phases** — e.g. walking, then resting, then jogging; or several stages of a vehicle's trip, each with its own (constant) speed or acceleration. The method is always the same: analyse **each phase on its own** (its own duration, own displacement, own velocity), then combine the phase results — by adding displacements, by adding/comparing times, or by computing an overall average speed — to answer the actual question (Examples 5–6).
+A **multi-stage problem** splits a journey into stages, for example walk, rest, then jog. Each stage has its own constant speed or acceleration. The method:
+1. Work out each stage on its own: its time, displacement and velocity.
+2. Combine the stages: add the displacements or times, or find an average speed (Examples 5–6).
 
 ### 1.5 — Velocity–time graphs and multi-stage problems
 
-A graph of velocity $v$ against time $t$ carries two pieces of information: **gradient $=$ acceleration**, and the (signed) **area between the graph and the time-axis $=$ displacement**. Area above the axis is positive displacement; area below is negative (the particle is momentarily moving backwards). For **total distance**, split the area at every axis-crossing and add the **absolute value** of each piece instead.
+A graph of velocity $v$ against time $t$ tells you two things:
+- the **gradient is the acceleration**;
+- the **area between the graph and the time axis is the displacement**.
 
-For a **multi-stage** velocity–time graph (e.g. accelerate, then travel at constant speed, then decelerate — a classic trapezium), split it into its geometric pieces (triangles, rectangles, trapezia) and add their areas (Example 7); if any phase's velocity crosses zero, apply the sign-splitting rule from the previous paragraph within that phase too (Example 8).
+Area above the axis is positive displacement. Area below the axis is negative: the object is moving backwards. For the **total distance**, split the area wherever the graph crosses the axis and add the sizes of all the pieces.
+
+A multi-stage $v$–$t$ graph is often a trapezium: speed up, cruise, slow down. Split it into triangles, rectangles and trapezia and add their areas (Example 7). If the graph crosses the axis inside a stage, split there too (Example 8).
 
 ### 1.6 — Graphs with discontinuities
 
-Some motions include an **instantaneous** change of velocity — most commonly a collision or impact (e.g. a ball bouncing off a wall). This produces a genuine **discontinuity**: on a **velocity–time** graph, the value of $v$ jumps vertically at that instant (the function has no single well-defined value exactly at that moment — conventionally drawn with an open circle at the "before" value and a closed (or separate open) circle at the "after" value).
+Sometimes the velocity changes **instantly**, for example when a ball bounces off a wall. This is called a **discontinuity**. On a **velocity–time** graph the line jumps straight up or down at that moment.
 
-Crucially, **displacement itself can never jump** — position changes continuously, even through a collision. So on a **displacement–time** graph, the same instant shows up not as a jump, but as a **sharp corner**: the gradient (velocity) changes abruptly from one value to another, while $s(t)$ itself stays perfectly continuous (Examples 9–10).
+**Displacement can never jump.** An object cannot teleport, so its position changes smoothly even during a bounce. On a **displacement–time** graph the bounce shows as a **sharp corner**: the gradient changes suddenly, but the line itself is unbroken (Examples 9–10).
 
-To find displacement or distance across a discontinuity, treat it exactly like a multi-stage problem: split the motion into separate phases at the instant of the jump, find each phase's contribution as normal, and add them — **the jump itself has zero duration, so it contributes zero extra area.**
+To find displacement or distance across a jump, treat it as a multi-stage problem. Split the motion at the jump and work out each stage. The jump itself lasts no time, so it adds no area.
 
 ---
 
 ## Workflow diagrams
 
-**A — What method do I need for a Chapter 1 problem?**
+**A — Which method does a Chapter 1 problem need?**
 
 ```mermaid
 flowchart TD
-    A["Velocity/acceleration problem"] --> B{"Given a graph, or given numerical values?"}
-    B -->|"Displacement-time graph"| C["Gradient = velocity in each phase — read off directly (§1.4)"]
-    B -->|"Velocity-time graph"| D["Gradient = acceleration; area = displacement — see Diagram B (§1.5)"]
-    B -->|"Values u, v, a, s, t with constant acceleration"| E["Use the SUVAT equation that skips the variable you neither know nor need (§1.3)"]
-    B -->|"Multi-stage / multi-phase journey"| F["Analyse each phase separately, then combine the phase results (§1.4/1.5)"]
-    D --> G{"Does the graph jump instantaneously?"}
-    G -->|Yes| H["See Diagram C — a discontinuity (§1.6)"]
+    A["Motion problem"] --> B{"What are you given?"}
+    B -->|"A displacement–time graph"| C["Gradient of each stage = velocity (§1.4)"]
+    B -->|"A velocity–time graph"| D["Gradient = acceleration, area = displacement. See diagram B (§1.5)"]
+    B -->|"Values of u, v, a, s, t with constant acceleration"| E["Pick the SUVAT equation that leaves out the quantity you don't need (§1.3)"]
+    B -->|"A journey in several stages"| F["Work out each stage on its own, then combine (§1.4, §1.5)"]
+    D --> G{"Does the graph jump suddenly?"}
+    G -->|Yes| H["See diagram C (§1.6)"]
 ```
 
 **B — Reading a velocity–time graph**
 
 ```mermaid
 flowchart TD
-    A["Velocity-time graph"] --> B{"What's asked?"}
-    B -->|"Acceleration at an instant"| C["Gradient of the graph at that point/interval"]
-    B -->|"Displacement over an interval"| D["Signed area under the graph — area below the axis counts as negative"]
-    B -->|"Total distance travelled"| E{"Does the graph cross the time-axis in that interval?"}
-    E -->|Yes| F["Split at each crossing point, take |area| of each piece, then add"]
-    E -->|No| G["Same value as the signed area — no splitting needed"]
+    A["Velocity–time graph"] --> B{"What is asked?"}
+    B -->|"Acceleration"| C["Find the gradient of that part of the graph"]
+    B -->|"Displacement"| D["Find the area. Area below the axis counts as negative"]
+    B -->|"Total distance"| E{"Does the graph cross the time axis?"}
+    E -->|Yes| F["Split at each crossing, add the sizes of the areas"]
+    E -->|No| G["Distance = displacement, no split needed"]
 ```
 
-**C — Handling a discontinuity**
+**C — A sudden change of velocity**
 
 ```mermaid
 flowchart TD
-    A["Velocity changes instantaneously (e.g. a collision)"] --> B["Split the motion into separate phases at the instant of the jump"]
-    B --> C["Analyse each phase exactly as usual — it's a normal, continuous piece either side of the jump"]
-    C --> D["The jump itself has zero duration: it contributes zero extra area/displacement"]
-    D --> E["On a displacement-time graph, the same instant is a sharp CORNER (jump in gradient), never a jump in position"]
+    A["Velocity changes instantly, e.g. a bounce"] --> B["Split the motion into stages at that moment"]
+    B --> C["Work out each stage as normal"]
+    C --> D["The jump lasts no time, so it adds no area"]
+    D --> E["On the s–t graph draw a sharp corner, never a jump"]
 ```
 
 ---
@@ -137,13 +153,13 @@ Taking east as positive: $A$ is at $+5$, $B$ at $-3$, $C$ at $+8$.
 
 (a) $A\to B$: distance $=|(-3)-5|=8\,\text{m}$. $B\to C$: distance $=|8-(-3)|=11\,\text{m}$. Total distance $=8+11=19\,\text{m}$.
 
-(b) Final displacement from $O$ $=+8\,\text{m}$ (i.e. $8\,\text{m}$ east of $O$) — very different from the $19\,\text{m}$ actually walked.
+(b) Final displacement from $O$ $=+8\,\text{m}$, that is $8\,\text{m}$ east of $O$. This is very different from the $19\,\text{m}$ actually travelled.
 
 ### Example 2 — The 'deceleration' sign nuance (§1.2)
 
 *A particle moves in the negative direction at $15\,\text{m}\,\text{s}^{-1}$ and decelerates so that, after $3\,\text{s}$, its speed is $9\,\text{m}\,\text{s}^{-1}$, still moving in the negative direction. Find its acceleration.*
 
-$u=-15$, $v=-9$ (still negative, but smaller in magnitude): $a=\dfrac{v-u}t=\dfrac{-9-(-15)}3=\dfrac63=2\,\text{m}\,\text{s}^{-2}$ — **positive**, even though the particle is decelerating in everyday language.
+$u=-15$ and $v=-9$ (still negative, but smaller in size). $a=\dfrac{v-u}t=\dfrac{-9-(-15)}3=\dfrac63=2\,\text{m}\,\text{s}^{-2}$. The acceleration is **positive**, even though the particle is slowing down.
 
 ### Example 3 — Basic SUVAT (§1.3)
 
@@ -191,37 +207,37 @@ $v=0$ at $t=3$. On $[0,3]$: area $=\tfrac12(3)(9)=13.5$ (positive). On $[3,5]$: 
 
 Phase 1 ($0$–$4\,\text{s}$): displacement $=6(4)=24\,\text{m}$. At $t=4\,\text{s}$, velocity jumps discontinuously from $+6$ to $-4\,\text{m}\,\text{s}^{-1}$. Phase 2 ($4$–$7\,\text{s}$): displacement $=-4(3)=-12\,\text{m}$.
 
-(a) displacement at $t=7$: $24+(-12)=12\,\text{m}$. (b) total distance: $24+12=36\,\text{m}$ (the phases have opposite-sign velocity, so their magnitudes add for distance, exactly as in a sign-splitting problem — the jump instant itself contributes nothing).
+(a) displacement at $t=7$: $24+(-12)=12\,\text{m}$. (b) total distance: $24+12=36\,\text{m}$. The two stages move in opposite directions, so for distance you add their sizes. The bounce itself adds nothing.
 
 ### Example 10 — Same event, two different graphs (§1.6)
 
 *Explain how the instant of collision in Example 9 ($t=4\,\text{s}$) appears differently on a velocity–time graph compared to a displacement–time graph.*
 
-On the **velocity–time** graph: a genuine discontinuity — a vertical jump from $v=6$ down to $v=-4$ at $t=4$; $v(t)$ has no single value exactly at that instant.
+On the **velocity–time** graph: the line jumps straight down from $v=6$ to $v=-4$ at $t=4$.
 
-On the **displacement–time** graph: $s(4)=24\,\text{m}$ is reached smoothly from the left (gradient $6$) and departed from smoothly in value (though not in gradient) to the right (gradient $-4$) — a sharp **corner**, not a jump. Displacement is continuous throughout; only its *rate of change* (velocity) is discontinuous.
+On the **displacement–time** graph: the line rises with gradient $6$ to $s=24\,\text{m}$ at $t=4$, then falls with gradient $-4$. There is a sharp **corner** at $t=4$, but no gap. The position never jumps; only the velocity (the gradient) changes suddenly.
 
 ---
 
 ## Tips & tricks (exam speed)
 
-- **Fix a positive direction before writing a single number down**, and keep it consistent for the whole question.
-- **"Deceleration" describes speed, not the sign of $a$** — always compute the signed acceleration first (Example 2).
-- **In a multi-stage problem, never mix quantities from different phases into one SUVAT equation** — each phase gets its own mini-calculation.
-- **On a $v$–$t$ graph, always check for an axis-crossing before computing an area** — if there is one, and you need total *distance* (not displacement), split and take absolute values.
-- **A discontinuity has zero width** — when adding up areas/displacements across a jump, you never need to (and can't) assign it any duration of its own.
-- **Displacement can never jump; only velocity (the gradient of displacement) can, at a discontinuity** — don't draw a vertical jump on a displacement–time graph.
-- **Give exact values where the numbers are clean**, but don't hesitate to round sensibly (3 s.f.) elsewhere — check what the question's mark scheme convention expects.
+- **Choose the positive direction before you write any numbers.** Keep it for the whole question.
+- **"Deceleration" is about speed, not the sign of $a$.** Work out the signed acceleration first (Example 2).
+- **Never mix stages in one SUVAT equation.** Each stage gets its own small calculation.
+- **Before finding an area on a $v$–$t$ graph, check whether the graph crosses the axis.** If you need distance, split there and use sizes.
+- **A jump on a $v$–$t$ graph takes no time.** Do not give it any width in a calculation.
+- **Never draw a jump on a displacement–time graph.** Only the velocity can jump.
+- **Give exact answers when the numbers are simple.** Otherwise round to 3 significant figures.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
-- **Reporting distance when displacement was asked for, or vice versa** — especially in "there and back" or multi-stage motion (Example 1).
-- **Dropping or misreading a sign** for a particle moving in the negative direction, especially in "deceleration" questions.
-- **Combining two different phases' $u$, $v$, or $t$ into a single SUVAT equation** in a multi-stage problem.
-- **Computing area under a $v$–$t$ graph without checking for a sign change**, silently cancelling motion into a too-small (or zero) displacement.
-- **Drawing an actual jump on a displacement–time graph** to represent an instantaneous velocity change, instead of a sharp corner.
-- **Forgetting that a discontinuity contributes zero duration/area** and trying to assign it a "width" in a calculation.
-- **Rounding intermediate SUVAT results too early**, especially before squaring in $v^2=u^2+2as$.
+- **Giving distance when displacement was asked for**, or the other way round. This happens most in "there and back" journeys (Example 1).
+- **Losing a minus sign** for an object moving in the negative direction, especially in deceleration questions.
+- **Mixing values from two stages** (for example $u$ from one stage and $t$ from another) in one SUVAT equation.
+- **Finding the area of a $v$–$t$ graph without checking for a crossing.** The positive and negative parts then cancel, and the answer is too small.
+- **Drawing a jump on a displacement–time graph** for a bounce. It should be a sharp corner.
+- **Giving a jump some width** in a calculation. It lasts no time.
+- **Rounding too early**, especially before squaring in $v^2=u^2+2as$.
 
 ---
 
@@ -320,8 +336,8 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 1. List $s,u,v,a,t$; tick the three you know
 2. Cross out the one you neither know nor want
 3. Pick the SUVAT equation without it
-4. Substitute with signs; solve
-5. State the magnitude with units (deceleration as positive)
+4. Substitute with signs and solve
+5. Give the answer with units (a deceleration is given as a positive number)
 
 **Trap:** Using $a=+6.25$ when the particle is slowing: fix the positive direction first.
 
@@ -329,14 +345,14 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Seen in:** Q1, Q2, Q8
 
-**Spot it:** The motion changes part-way (accelerate, cruise, brake) or a second process follows (sound returning).
+**Spot it:** The motion changes part-way (speed up, cruise, brake), or a second event follows (a sound travelling back).
 
 **Workflow**
 
 1. Split into phases; draw a one-line timeline
 2. Give each phase its own $s,u,v,a,t$
 3. Link phases through the shared speed (or total time/distance)
-4. Solve the phase with enough information first, often the last one
+4. Start with the stage you know most about (often the last one)
 5. Combine the phase times or distances
 
 **Trap:** Mixing a $u$ from one phase with a $t$ from another in the same equation.
@@ -350,10 +366,10 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 **Workflow**
 
 1. Choose ONE origin and ONE clock for both bodies
-2. Write each position as a function of $t$ (piecewise if needed)
-3. Level ⇒ equate positions; gap ⇒ subtract
-4. Solve; keep only roots where both are still moving
-5. Answer the actual question: time, distance or gap
+2. Write each position as a formula in $t$ (one formula per stage if needed)
+3. Side by side: set the positions equal. Gap: subtract them
+4. Solve. Keep only answers where both are still moving
+5. Answer the question asked: a time, a distance or a gap
 
 **Trap:** Measuring the two positions from different origins, or starting one clock late.
 
@@ -365,10 +381,10 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Sketch or label the graph: every turning time and speed
-2. Gradient of each segment ⇒ acceleration
-3. Split the area into triangles, rectangles, trapezia
-4. Signed area ⇒ displacement; absolute area ⇒ distance
+1. Sketch the graph and label every time and speed where it changes
+2. Find the acceleration of each part from its gradient
+3. Split the area into triangles, rectangles and trapezia
+4. Displacement: add signed areas. Distance: add the sizes
 5. Set the area equal to the given distance to find an unknown
 
 **Trap:** Adding areas across an axis crossing when displacement was asked for.
