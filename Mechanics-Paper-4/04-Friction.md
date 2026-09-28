@@ -16,24 +16,26 @@
 
 | Task | Rule |
 |---|---|
-| Contact force | splits into $R$ (normal, $\perp$ to the surface) and $F$ (friction, along the surface) |
-| Limiting friction | $F=\mu R$ — the *maximum* possible friction, reached exactly when "about to slip" |
-| General static friction (not on the point of slipping) | $F\leq\mu R$ — whatever equilibrium requires, up to that maximum |
-| Kinetic friction (particle actually sliding) | $F=\mu R$ **exactly**, always opposing the direction of actual motion |
-| Rough incline, will it stay at rest? | compare $\tan\theta$ with $\mu$: $\mu\geq\tan\theta \implies$ stays put; $\mu<\tan\theta \implies$ cannot stay at rest unaided |
-| Rough incline, moving **up** | deceleration $=g\sin\theta+\mu g\cos\theta$ |
-| Rough incline, moving **down** | acceleration $=g\sin\theta-\mu g\cos\theta$ (only genuine if $\tan\theta>\mu$) |
+| Contact force on a rough surface | Two parts: $R$ (normal reaction, at right angles to the surface) and $F$ (friction, along the surface). |
+| At rest, not about to slip | $F\leq\mu R$. Friction is only as big as it needs to be. Find it by resolving. |
+| About to slip ("limiting") | $F=\mu R$. Friction is at its maximum. |
+| Sliding | $F=\mu R$ exactly, acting against the direction of motion. |
+| Will it stay still on a rough slope (no other force)? | If $\mu\geq\tan\theta$, it stays still. If $\mu<\tan\theta$, it slides down. |
+| Moving **up** a rough slope | Deceleration $=g\sin\theta+\mu g\cos\theta$ |
+| Moving **down** a rough slope | Acceleration $=g\sin\theta-\mu g\cos\theta$ (only when $\tan\theta>\mu$) |
 
 ---
 
 ## Why this matters
 
-[Chapter 3](03-Forces-in-Two-Dimensions.md) deliberately assumed every surface was **smooth**; this chapter adds the frictional component that a **rough** surface contributes, and asks the two extra questions every friction problem needs: *is it (about to be) limiting?* and *if it's a rough plane, which way does friction act?*
+In [Chapter 3](03-Forces-in-Two-Dimensions.md) every surface was smooth. Now surfaces can be **rough**, so friction acts. Every friction question asks two things:
+1. Is friction at its maximum (is the object sliding or about to slide)?
+2. Which way does friction act?
 
-**Connections to other chapters:**
-- **Chapter 3 (Forces in two dimensions)** — the normal reaction $R$ is found exactly as before; friction is simply an extra along-the-surface force added to the same resolving method.
-- **Chapter 2 (Force and motion in one dimension)** — a resistance that was previously just *given* as a number can now be *derived* from $\mu R$ once the object is known to be moving or on the point of moving.
-- **Chapter 5 (Connected particles)** — some connected-particle systems place one particle on a rough surface, reusing every idea from this chapter.
+**Links to other chapters:**
+- **Chapter 3:** you find the normal reaction $R$ exactly as before. Friction is one extra force along the surface.
+- **Chapter 2:** a resistance used to be given as a number. Now you can work it out as $\mu R$.
+- **Chapter 5:** connected particles often have one particle on a rough surface.
 
 ---
 
@@ -41,59 +43,75 @@
 
 ### Step 1 — Contact force: normal and frictional components
 
-A rough surface's contact force still splits into a **normal component** $R$ (perpendicular to the surface, pushing the particle away) and a **frictional component** $F$ (along the surface, opposing the particle's actual or tendency-to-slide motion) — exactly the split introduced in [Chapter 3](03-Forces-in-Two-Dimensions.md#step-3--contact-force-the-normal-reaction-smooth-surfaces), just with $F$ now genuinely non-zero.
+On a rough surface, the contact force has two parts:
+- the **normal reaction** $R$, at right angles to the surface, pushing the object away from it;
+- the **friction** $F$, along the surface, acting against the way the object moves (or would move).
+
+This is the same split as in [Chapter 3](03-Forces-in-Two-Dimensions.md#step-3--contact-force-the-normal-reaction-smooth-surfaces), but now $F$ is not zero.
 
 ### Step 2 — Limiting friction, limiting equilibrium, and kinetic friction
 
-Friction is a **passive** force at rest: it takes whatever value is needed for equilibrium, up to a maximum:
+When an object is at rest, friction is only as large as it needs to be to stop motion, up to a maximum:
 $$F\leq\mu R$$
-where $\mu$ is the **coefficient of friction**. **Limiting friction** is reached when $F=\mu R$ exactly; **limiting equilibrium** describes a particle at rest but on the verge of slipping. Exam phrases like **"about to slip"** or **"on the point of moving"** mean *use $F=\mu R$ as an equation*.
+The number $\mu$ is the **coefficient of friction**. It measures how rough the surface is.
 
-**Once a particle is actually sliding**, friction is no longer "up to a maximum" — it is **exactly** $\mu R$, always directed to oppose the actual direction of motion. This is the version of friction you'll use in every $F=ma$ problem in Steps 4–5.
+- **Limiting friction** means friction has reached its maximum, $F=\mu R$.
+- **Limiting equilibrium** means the object is still at rest but just about to slip.
+- Exam phrases such as **"about to slip"** or **"on the point of moving"** mean: write $F=\mu R$.
+
+Once an object is **sliding**, friction is exactly $F=\mu R$, and it acts against the direction of motion. You use this in every $F=ma$ problem with friction (Steps 4–5).
 
 ### Step 3 — Friction on a horizontal plane
 
-The method is unchanged from [Chapter 3](03-Forces-in-Two-Dimensions.md): resolve perpendicular to the surface to find $R$ (which may depend on an applied force's vertical component), then resolve along the surface. If the block is in **limiting equilibrium**, use $F=\mu R$; if it's simply **at rest** (not stated as limiting), find $F$ directly from the along-surface equilibrium equation, and check $F\leq\mu R$ if asked to justify equilibrium. If the block is **moving**, apply $F=ma$ with kinetic friction $F=\mu R$ (Example 3).
+Use the resolving method from [Chapter 3](03-Forces-in-Two-Dimensions.md):
+1. Resolve at right angles to the surface to find $R$. A pull at an angle changes $R$.
+2. Resolve along the surface.
+3. Then:
+   - **about to slip:** use $F=\mu R$;
+   - **at rest (not limiting):** find $F$ from the equilibrium equation, and check $F\leq\mu R$ if asked;
+   - **moving:** use $F=\mu R$ and $F_{\text{net}}=ma$ (Example 3).
 
 ### Step 4 — Rough inclined planes: equilibrium
 
-Resolve perpendicular to the plane ($R=W\cos\theta$, if nothing else has a perpendicular component) and along it. With no applied force, whether the particle can stay at rest comes down to comparing the weight's along-plane component with the maximum available friction:
-$$\text{stays at rest} \iff \mu R\geq W\sin\theta \iff \mu\geq\tan\theta$$
-If instead an applied force holds (or nearly fails to hold) the particle, use the same resolving method as [Chapter 3, Step 4](03-Forces-in-Two-Dimensions.md#step-4--smooth-inclined-planes-equilibrium), now with $F=\mu R$ substituted in at limiting equilibrium (Examples 4–6).
+Resolve at right angles to the slope ($R=W\cos\theta$ when no other force presses into the slope) and along it.
+
+With no other force acting, the object stays still if the maximum friction can balance the weight's pull down the slope:
+$$\mu R\geq W\sin\theta, \quad\text{which is the same as}\quad \mu\geq\tan\theta$$
+If a force holds the object on the slope, use the method of [Chapter 3, Step 4](03-Forces-in-Two-Dimensions.md#step-4--smooth-inclined-planes-equilibrium), with $F=\mu R$ when it is about to slip (Examples 4–6).
 
 ### Step 5 — Rough inclined planes: motion, and the up-vs-down asymmetry
 
-Friction always opposes the *actual* direction of motion, so its direction **flips** depending on which way the particle is moving:
-- moving **up**: both gravity's component and friction act **down** the plane — **deceleration** $=g\sin\theta+\mu g\cos\theta$;
-- moving **down**: friction acts **up** the plane, partly cancelling gravity — **acceleration** $=g\sin\theta-\mu g\cos\theta$, genuine only if $\tan\theta>\mu$ (otherwise the particle simply stays at rest once it stops, per Step 4).
+Friction always acts against the direction of motion, so it **changes direction** when the object turns round:
+- **moving up the slope:** gravity's part and friction both act down the slope. Deceleration $=g\sin\theta+\mu g\cos\theta$.
+- **moving down the slope:** friction acts up the slope. Acceleration $=g\sin\theta-\mu g\cos\theta$. This only happens if $\tan\theta>\mu$. Otherwise the object stays still once it stops (Step 4).
 
-This is precisely the asymmetry — different accelerations moving up vs. down the *same* rough plane — that the syllabus calls out by name (Examples 7–9).
+So the same object has different accelerations going up and coming down the same rough slope (Examples 7–9).
 
 ---
 
 ## Workflow diagrams
 
-**A — Is friction limiting?**
+**A — Is friction at its maximum?**
 
 ```mermaid
 flowchart TD
-    A["Rough contact in the problem"] --> B{"Does the question say 'about to slip' / 'limiting equilibrium' / 'on the point of moving'?"}
-    B -->|Yes| C["Friction is at its maximum: use F = μR as an equation"]
-    B -->|"No — object stays at rest"| D["Find F directly from the along-surface equilibrium equation"]
-    D --> E{"Asked to justify equilibrium is possible?"}
-    E -->|Yes| F["Check F ≤ μR"]
-    B -->|"Object is actually moving"| G["Kinetic friction: F = μR exactly, opposing the actual direction of motion"]
+    A["Rough surface in the question"] --> B{"What is the object doing?"}
+    B -->|"About to slip, 'limiting'"| C["Friction is at its maximum: F = μR"]
+    B -->|"At rest, not said to be limiting"| D["Find F from the equilibrium equation"]
+    D --> E{"Asked to show it stays at rest?"}
+    E -->|Yes| F["Check that F ≤ μR"]
+    B -->|"Sliding"| G["F = μR, acting against the motion"]
 ```
 
-**B — Rough inclined plane: equilibrium or motion?**
+**B — Rough slope: does it stay, slide or stop?**
 
 ```mermaid
 flowchart TD
-    A["Particle on a rough inclined plane, no applied force"] --> B{"Compare tanθ with μ"}
-    B -->|"μ ≥ tanθ"| C["Stays at rest — static friction is enough"]
-    B -->|"μ < tanθ"| D["Cannot stay at rest: accelerates down the plane at g sinθ − μg cosθ"]
-    E["Particle moving up the plane"] --> F["Friction acts DOWN: deceleration = g sinθ + μg cosθ"]
-    F --> G["Once it momentarily stops, re-check the tanθ-vs-μ condition (left) to see if it slides back down"]
+    A["Object on a rough slope, no other force"] --> B{"Compare μ with tanθ"}
+    B -->|"μ ≥ tanθ"| C["It stays still: friction is big enough"]
+    B -->|"μ < tanθ"| D["It slides down with a = g sinθ − μg cosθ"]
+    E["Object moving UP the slope"] --> F["Friction acts DOWN: deceleration = g sinθ + μg cosθ"]
+    F --> G["When it stops, compare μ with tanθ again to see if it slides back"]
 ```
 
 ---
@@ -136,7 +154,7 @@ $$\mu=\tan18°\approx0.325$$
 
 *A particle of weight $45\,\text{N}$ rests on a rough plane inclined at $28°$ ($\mu=0.35$), held by a force $P$ parallel to the plane, in limiting equilibrium and about to slide **up**. Find $P$.*
 
-Friction now acts **down** the plane (opposing impending upward motion):
+The particle is about to move up, so friction acts **down** the slope:
 $$P=W\sin28°+\mu W\cos28°=45(0.4695)+0.35(45)(0.8829)\approx21.1+13.9\approx35.0\,\text{N}$$
 
 ### Example 7 — Rough incline, deceleration moving up
@@ -149,34 +167,34 @@ $$a_{\text{up}}=g\sin24°+\mu g\cos24°=10(0.4067)+0.3(10)(0.9135)\approx4.07+2.
 
 *For the particle in Example 7, determine whether it slides back down once it momentarily stops, and if so, find its acceleration down the plane.*
 
-$\tan24°\approx0.445>\mu(0.3)$, so it **does** slide back down. Moving down, friction acts up the plane:
+$\tan24°\approx0.445>\mu=0.3$, so it **does** slide back down. On the way down, friction acts up the slope:
 $$a_{\text{down}}=g\sin24°-\mu g\cos24°\approx4.07-2.74\approx1.33\,\text{m}\,\text{s}^{-2}$$
 
-### Example 9 — A steeper friction: it does *not* slide back
+### Example 9 — More friction: it does *not* slide back
 
 *A particle is projected up a rough plane inclined at $15°$ ($\mu=0.5$). Determine whether it slides back down once it stops.*
 
-$\tan15°\approx0.268<\mu(0.5)$ — the maximum available friction exceeds the weight's component along the plane, so the particle **remains at rest** once it stops; it does **not** slide back down.
+$\tan15°\approx0.268<\mu=0.5$. The maximum friction is bigger than the weight's pull down the slope. So once the particle stops, it **stays at rest** and does **not** slide back.
 
 ---
 
 ## Tips & tricks (exam speed)
 
-- **$F=\mu R$ is only valid at limiting equilibrium, or when the object is actually sliding.** For a particle simply "at rest," find $F$ from resolving, and only compare it to $\mu R$ if asked to justify equilibrium.
-- **Once something is moving, friction stops being "up to a maximum" and becomes exactly $\mu R$** — always opposing the actual direction of travel.
-- **On any rough incline with no applied force, check $\tan\theta$ vs. $\mu$ before assuming the particle slides** — this single comparison answers "does it move at all?"
-- **Friction's direction reverses between "moving up" and "moving down" the same slope** — re-derive the along-plane equation each time, don't assume the same sign carries over.
-- **A particle projected up a rough slope, decelerating, does not necessarily slide back down once it stops** — that's a second, separate check (Examples 8 vs. 9).
-- **Give $\mu$ to 3 significant figures unless an exact surd/trig value is cleaner** — and sanity-check that $0<\mu<1$ in most syllabus-level answers.
+- **Use $F=\mu R$ only when the object is sliding or about to slip.** For an object simply at rest, find $F$ by resolving.
+- **Sliding friction is exactly $\mu R$**, always against the direction of travel.
+- **On a rough slope with no other force, compare $\tan\theta$ with $\mu$ first.** This tells you straight away whether it moves.
+- **Friction changes direction when the object turns round.** Write a new equation for the way down.
+- **An object that stops on a rough slope may not slide back.** That is a separate check (Examples 8 and 9).
+- **Give $\mu$ to 3 significant figures.** Most answers lie between 0 and 1, which is a useful sanity check.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
-- **Using $F=\mu R$ when the particle is not stated to be in limiting equilibrium** (and isn't moving) — inventing a "maximum" friction where the true friction force is smaller.
-- **Forgetting friction reverses direction** between "moving up" and "moving down" the same rough plane.
-- **Not checking $\tan\theta$ vs. $\mu$** before concluding a particle slides back down a slope once it stops.
-- **Swapping $\sin\theta$ and $\cos\theta$** when resolving weight along/perpendicular to the plane.
-- **Treating kinetic friction as "up to $\mu R$"** rather than exactly $\mu R$ once the object is genuinely sliding.
-- **Forgetting that an applied force's own vertical/perpendicular component changes $R$**, and hence changes the maximum available friction, before comparing $F$ to $\mu R$.
+- **Writing $F=\mu R$ for an object that is at rest and not about to slip.** The real friction is smaller.
+- **Keeping the same friction direction** after the object turns round on a slope.
+- **Not checking $\tan\theta$ against $\mu$** before saying an object slides back down.
+- **Swapping $\sin\theta$ and $\cos\theta$** for the weight on a slope.
+- **Treating sliding friction as "up to $\mu R$"** instead of exactly $\mu R$.
+- **Forgetting that a pull at an angle changes $R$**, and so changes the maximum friction.
 
 ---
 
@@ -254,7 +272,7 @@ $$a=\frac{18\cos20°-5.96}3=\frac{16.92-5.96}3\approx\frac{10.96}3\approx3.65\,\
 **A7.** (a) $a_{\text{up}}=g\sin27°+\mu g\cos27°=10(0.4540)+0.35(10)(0.8910)\approx4.54+3.12\approx7.66\,\text{m}\,\text{s}^{-2}$.
 (b) $\tan27°\approx0.510>\mu(0.35)$, so it slides back down: $a_{\text{down}}\approx4.54-3.12\approx1.42\,\text{m}\,\text{s}^{-2}$.
 
-**A8.** $\tan12°\approx0.213<\mu(0.4)$ — the maximum friction exceeds the weight's along-plane component, so the particle does **not** slide back; it remains at rest once it stops.
+**A8.** $\tan12°\approx0.213<\mu=0.4$. The maximum friction is bigger than the weight's pull down the slope, so the particle stays at rest once it stops. It does **not** slide back.
 
 </details>
 
