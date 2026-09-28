@@ -24,22 +24,24 @@ By the end of this chapter you should be able to:
 
 | Task | Rule |
 |---|---|
-| Linear momentum | $p=mv$ — a **vector**; in one dimension, its sign shows direction |
-| Conservation of momentum (isolated system) | total momentum before impact $=$ total momentum after impact |
-| Two bodies collide and **separate** | $m_1u_1+m_2u_2=m_1v_1+m_2v_2$ — the question must supply enough extra information (e.g. one final velocity) to pin down both unknowns |
-| Two bodies collide and **coalesce** (stick together) | $m_1u_1+m_2u_2=(m_1+m_2)v$ — a single common velocity $v$ after impact |
-| Reading the sign of an answer | positive $=$ moving in the chosen positive direction; **negative $=$ that body has reversed direction** |
+| Momentum | $p=mv$. It has a direction: in a straight line, its sign shows which way. |
+| Conservation of momentum | Total momentum just before a collision $=$ total momentum just after. |
+| Two bodies collide and **separate** | $m_1u_1+m_2u_2=m_1v_1+m_2v_2$. The question must give one extra fact (for example one final velocity). |
+| Two bodies collide and **coalesce** (stick together) | $m_1u_1+m_2u_2=(m_1+m_2)v$. They share one velocity $v$ afterwards. |
+| Sign of an answer | Positive: moving in the positive direction. **Negative: that body has turned round.** |
 
 ---
 
 ## Why this matters
 
-Momentum is a short topic (just two syllabus bullets), but it's really a direct consequence of ideas you've already built: it's built on the same **signed-vector convention for velocity** as [Chapter 1](01-Velocity-and-Acceleration.md), and conservation of momentum itself follows from **Newton's third law** ([Chapter 2, Step 1](02-Force-and-Motion-in-One-Dimension.md#step-1--newtons-three-laws-of-motion)) — during a collision, the force each body exerts on the other is equal and opposite at every instant, so (informally) their effects on the total momentum of the *system* cancel out exactly, leaving the total unchanged.
+Momentum is a short topic, but it rests on ideas you already have:
+- velocities with signs, from [Chapter 1](01-Velocity-and-Acceleration.md);
+- **Newton's third law**, from [Chapter 2, Step 1](02-Force-and-Motion-in-One-Dimension.md#step-1--newtons-three-laws-of-motion). During a collision the two bodies push on each other with equal and opposite forces. One body gains exactly the momentum the other loses, so the total stays the same.
 
-**Connections to other chapters:**
-- **Chapter 1 (Velocity and acceleration)** — momentum uses exactly the same signed velocity convention: fix a positive direction, and a negative value means "the other way."
-- **Chapter 2 (Force and motion in one dimension)** — conservation of momentum is a consequence of Newton's third law: the two colliding bodies exert equal-and-opposite forces on each other throughout the (very short) impact.
-- **Chapters 2, 4, 5 (Newton's second law and its applications)** — those chapters formalise $F=ma$ for individual bodies; momentum conservation is what you get when you apply that to *both* colliding bodies at once and let the internal forces cancel.
+**Links to other chapters:**
+- **Chapter 1:** the same sign rule. Choose a positive direction; a negative value means "the other way".
+- **Chapter 2:** Newton's third law is the reason momentum is conserved.
+- **Chapters 2, 4 and 5:** those chapters apply $F=ma$ to one body at a time. Momentum looks at both colliding bodies together, so the forces between them cancel.
 
 ---
 
@@ -47,47 +49,54 @@ Momentum is a short topic (just two syllabus bullets), but it's really a direct 
 
 ### Step 1 — The definition of linear momentum, and its vector nature
 
-The **linear momentum** of a body of mass $m$ moving with velocity $v$ is:
+The **momentum** of a body of mass $m$ moving with velocity $v$ is
 $$p=mv$$
-Since velocity is a vector, so is momentum — in the one-dimensional problems on this syllabus, that simply means momentum carries a **sign**: fix a positive direction, and a body moving the other way has *negative* momentum, even though its mass and speed are both positive numbers.
+Its unit is $\text{kg}\,\text{m}\,\text{s}^{-1}$ (the same as N s).
+
+Velocity has a direction, so momentum does too. In a straight line this just means momentum has a **sign**. Choose a positive direction. A body moving the other way has **negative** momentum, even though its mass and speed are positive.
 
 ### Step 2 — Conservation of linear momentum
 
-**Principle:** for an isolated system (no external horizontal force acting during the collision — e.g. no friction, no outside push), the **total momentum immediately before** an impact equals the **total momentum immediately after** it:
-$$\Sigma(\text{momentum before})=\Sigma(\text{momentum after})$$
-This holds for the *system as a whole* — individual bodies can gain or lose momentum during the collision (that's precisely what a collision does), but the sum across all bodies involved is unchanged.
+When two bodies collide and no outside force acts along the line of motion (no friction, no outside push):
+$$\text{total momentum just before}=\text{total momentum just after}$$
+Each body's own momentum changes in the collision; that is what a collision does. Only the **total** for both bodies stays the same.
 
 ### Step 3 — Direct impact: coalescing vs. separating bodies
 
-For **two** bodies, masses $m_1,m_2$, with velocities $u_1,u_2$ immediately before impact and $v_1,v_2$ immediately after, conservation of momentum gives:
+Call the masses $m_1$ and $m_2$, their velocities just before $u_1$ and $u_2$, and just after $v_1$ and $v_2$. Then
 $$m_1u_1+m_2u_2=m_1v_1+m_2v_2$$
 
-**If the bodies coalesce** (stick together and move as one afterwards — the syllabus explicitly includes this case), there's only **one** unknown final velocity $v$, and the equation simplifies to:
+**If the bodies coalesce** (stick together and move as one), they have a single velocity $v$ afterwards:
 $$m_1u_1+m_2u_2=(m_1+m_2)v$$
-— always solvable directly, since it has exactly one unknown.
+There is only one unknown, so you can always solve it.
 
-**If the bodies separate** (rebound off each other, each with its own final velocity), the single conservation equation has **two** unknowns ($v_1$ and $v_2$) — one equation can't determine both. On a syllabus that *did* require the coefficient of restitution, a second equation would come from that; **this syllabus explicitly does not require it**, so instead, every separating-collision question here will simply **give you one of the two final velocities directly** (or an equivalent piece of information, like a stated ratio), so that conservation of momentum alone lets you solve for the other.
+**If the bodies separate**, there are two unknowns, $v_1$ and $v_2$, but only one equation. So the question will always give you one more fact: one of the final velocities, or a link between them (for example "the same speed in opposite directions"). You do not need the coefficient of restitution on this syllabus.
 
 ### Step 4 — Sign convention, and interpreting a reversed direction
 
-Always fix a positive direction **before** substituting any numbers — a body moving in the *opposite* direction to your chosen positive one enters the equation with a **negative** velocity, both before and after impact. If a calculated final velocity comes out with the **opposite sign** to that body's velocity before the collision, that body has **reversed direction** — a real and common outcome (e.g. a light ball bouncing back off a much heavier, initially stationary one).
+Choose the positive direction **before** you put in any numbers. A body moving the other way goes into the equation with a **negative** velocity, before and after the collision.
+
+If a body's final velocity has the opposite sign to its starting velocity, that body has **turned round**. This often happens, for example when a light ball hits a heavy one and bounces back.
+
+**Sense check:** two bodies cannot pass through each other. After the collision, the body that was behind must not be moving forward faster than the body in front.
 
 ---
 
 ## Workflow diagrams
 
-**A — Solving a direct-impact momentum problem**
+**A — Solving a collision problem**
 
 ```mermaid
 flowchart TD
-    A["Direct impact of two bodies"] --> B["Fix a positive direction; write every given velocity with the correct sign"]
-    B --> C{"Do the bodies coalesce (stick together) on impact?"}
-    C -->|Yes| D["m1u1 + m2u2 = (m1+m2)v — one unknown, solve directly"]
-    C -->|No — they separate| E["m1u1 + m2u2 = m1v1 + m2v2 — two unknowns"]
-    E --> F["Use the extra information the question gives (one final velocity, or a stated relationship) to reduce to one unknown"]
-    F --> G["Solve for the remaining unknown velocity"]
-    D --> H["Interpret the sign of each final velocity: negative means that body has reversed direction"]
+    A["Two bodies collide in a straight line"] --> B["Choose a positive direction. Write every velocity with its sign"]
+    B --> C{"Do they stick together?"}
+    C -->|Yes| D["m1u1 + m2u2 = (m1 + m2)v. One unknown: solve"]
+    C -->|"No, they separate"| E["m1u1 + m2u2 = m1v1 + m2v2. Two unknowns"]
+    E --> F["Use the extra fact in the question to leave one unknown"]
+    F --> G["Solve for the remaining velocity"]
+    D --> H["Read each sign: negative means that body now moves the other way"]
     G --> H
+    H --> I["Check the bodies do not pass through each other"]
 ```
 
 ---
@@ -101,7 +110,7 @@ flowchart TD
 $$p_1=0.5\times6=3\,\text{kg}\,\text{m}\,\text{s}^{-1}$$
 Taking the original direction as positive, the rebound velocity is $-4\,\text{m}\,\text{s}^{-1}$:
 $$p_2=0.5\times(-4)=-2\,\text{kg}\,\text{m}\,\text{s}^{-1}$$
-(the negative sign shows the momentum is now directed the opposite way).
+The minus sign shows the momentum now points the opposite way.
 
 ### Example 2 — Coalescing bodies, one initially at rest
 
@@ -135,7 +144,7 @@ $$2\times5+3\times0=2\times1+3v_2 \implies 10=2+3v_2 \implies v_2=\frac83\approx
 
 Taking the $1\,\text{kg}$ ball's original direction as positive, its velocity after rebounding is $-2\,\text{m}\,\text{s}^{-1}$:
 $$1\times8+4\times0=1\times(-2)+4v_2 \implies 8=-2+4v_2 \implies 4v_2=10 \implies v_2=2.5\,\text{m}\,\text{s}^{-1}$$
-Positive — the heavier ball moves off in the direction the light ball originally travelled, while the light ball bounces back, exactly as expected physically.
+The answer is positive, so the heavy ball moves off in the light ball's original direction. The light ball bounces back, as you would expect.
 
 ### Example 7 — Two bodies moving towards each other, separating, with a reversal
 
@@ -143,27 +152,28 @@ Positive — the heavier ball moves off in the direction the light ball original
 
 Taking $A$'s original direction as positive, $B$'s velocity before impact is $-4\,\text{m}\,\text{s}^{-1}$:
 $$3\times5+2\times(-4)=3\times1+2v_B \implies 15-8=3+2v_B \implies 7-3=2v_B \implies v_B=2\,\text{m}\,\text{s}^{-1}$$
-$B$'s velocity has changed from $-4\,\text{m}\,\text{s}^{-1}$ to $+2\,\text{m}\,\text{s}^{-1}$ — the sign has flipped, so **yes, $B$ has reversed direction**, now moving the same way as $A$.
+$B$'s velocity changed from $-4$ to $+2\,\text{m}\,\text{s}^{-1}$. The sign has flipped, so **yes, $B$ has reversed direction**. It now moves the same way as $A$, and faster ($2>1$), so it stays in front.
 
 ---
 
 ## Tips & tricks (exam speed)
 
-- **Fix a positive direction and write down every velocity's sign before touching the conservation equation** — a missed negative sign for a body moving "the other way" is the single most common error in this topic.
-- **"Coalesce" means one final unknown, not two** — spot this word (or "stick together," "move as one," "couple") immediately, since it changes which form of the equation you need.
-- **If the bodies separate, expect the question to hand you one final velocity directly** — this syllabus never requires the coefficient of restitution, so don't go looking for a "missing" second equation; the extra information you need is always stated.
-- **A negative final velocity is a real, meaningful result** — it means that body has bounced back the way it came; don't "correct" it to a positive number.
-- **Momentum, not kinetic energy, is what's conserved here** — this syllabus does not require you to check or use energy conservation in collisions (many real collisions are inelastic, i.e. lose kinetic energy, even while total momentum is exactly conserved).
-- **Double-check every mass is paired with its own correct velocity** — with two bodies and (often) four different numbers in a question, transposing a mass with the wrong velocity is an easy slip.
+- **Choose a positive direction and write the sign of every velocity before writing the equation.** A missing minus sign is the most common error in this topic.
+- **"Coalesce" means one final velocity, not two.** Watch for "stick together", "move as one" or "couple".
+- **If the bodies separate, the question gives you the extra fact you need.** You never need the coefficient of restitution here.
+- **A negative final velocity is a real answer.** It means the body has turned round. Do not change it to positive.
+- **Momentum is conserved; kinetic energy usually is not.** Most collisions lose some kinetic energy, and you are not asked about it here.
+- **Pair each mass with its own velocity.** With four numbers in a question, it is easy to swap them.
+- **Check the answer makes sense:** after the collision, the rear body cannot be moving forward faster than the front one.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
-- **Forgetting the sign of a velocity** for a body moving opposite to the chosen positive direction, especially when it isn't the "first" body named in the question.
-- **Using $m_1u_1+m_2u_2=m_1v_1+m_2v_2$ with two unknowns** when the bodies actually coalesce, instead of the simpler single-unknown equation.
-- **Assuming an extra equation from the coefficient of restitution**, which is explicitly not required knowledge on this syllabus — the needed extra information will always be given directly in the question.
-- **Reporting a magnitude only, dropping a negative sign**, when a body has in fact reversed direction after the collision.
-- **Mixing up which mass moves at which velocity** when substituting into the conservation equation.
-- **Treating momentum as automatically conserved for a single body** — conservation applies to the *system* (both bodies together), not to either body individually.
+- **Forgetting the minus sign** for a body moving against the positive direction.
+- **Using the separating equation, with two unknowns, when the bodies actually coalesce.**
+- **Looking for a coefficient of restitution equation.** It is not on this syllabus; the extra fact is always given.
+- **Dropping the minus sign in the final answer** when a body has turned round.
+- **Pairing a mass with the wrong velocity.**
+- **Thinking one body's momentum is conserved on its own.** Only the total for the system is conserved.
 
 ---
 
@@ -209,7 +219,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q6 — Challenge.** A ball of mass $2\,\text{kg}$ moving at $6\,\text{m}\,\text{s}^{-1}$ collides with a stationary ball of mass $8\,\text{kg}$. After the collision, the $2\,\text{kg}$ ball rebounds, reversing direction, with speed $1.5\,\text{m}\,\text{s}^{-1}$. Find the velocity of the $8\,\text{kg}$ ball after the collision.
 *Why it matters:* rehearsal of the direction-reversal case, mirroring Example 6, with a bigger mass ratio. *Watch out for:* forgetting the negative sign on the rebounding ball's final velocity before substituting.
 
-**Q7 — Challenge (synthesis).** Particles $P$ (mass $6\,\text{kg}$, velocity $3\,\text{m}\,\text{s}^{-1}$) and $Q$ (mass $4\,\text{kg}$, velocity $5\,\text{m}\,\text{s}^{-1}$ in the opposite direction) collide directly. After the collision, $P$'s velocity is $0.5\,\text{m}\,\text{s}^{-1}$, still in its original direction. Find $Q$'s velocity after the collision, and state whether $Q$ has reversed direction.
+**Q7 — Challenge (synthesis).** Particles $P$ (mass $6\,\text{kg}$, velocity $3\,\text{m}\,\text{s}^{-1}$) and $Q$ (mass $4\,\text{kg}$, velocity $5\,\text{m}\,\text{s}^{-1}$ in the opposite direction) collide directly. After the collision, $P$ moves at $0.5\,\text{m}\,\text{s}^{-1}$ in the opposite direction to its original motion. Find $Q$'s velocity after the collision, and state whether $Q$ has reversed direction.
 *Why it matters:* the hardest question type in this chapter — combining an opposite-direction approach with a possible reversal, mirroring Example 7. *Watch out for:* comparing $Q$'s final velocity's sign to its *original* sign to correctly decide whether a reversal occurred.
 
 ---
@@ -234,9 +244,9 @@ Positive, so the combined mass moves at $0.25\,\text{m}\,\text{s}^{-1}$ in the d
 **A6.** Rebound velocity of the $2\,\text{kg}$ ball is $-1.5\,\text{m}\,\text{s}^{-1}$:
 $$2\times6+8\times0=2\times(-1.5)+8v_2 \implies 12=-3+8v_2 \implies 8v_2=15 \implies v_2=1.875\,\text{m}\,\text{s}^{-1}$$
 
-**A7.** Taking $P$'s direction as positive, $Q$'s velocity before impact is $-5\,\text{m}\,\text{s}^{-1}$:
-$$6\times3+4\times(-5)=6\times0.5+4v_Q \implies 18-20=3+4v_Q \implies -2-3=4v_Q \implies v_Q=-1.25\,\text{m}\,\text{s}^{-1}$$
-$Q$'s velocity was $-5\,\text{m}\,\text{s}^{-1}$ before and $-1.25\,\text{m}\,\text{s}^{-1}$ after — the sign is **unchanged**, so $Q$ has **not** reversed direction; it has simply slowed down while continuing the same way.
+**A7.** Take $P$'s original direction as positive. $Q$'s velocity before impact is $-5\,\text{m}\,\text{s}^{-1}$, and $P$'s velocity after impact is $-0.5\,\text{m}\,\text{s}^{-1}$:
+$$6\times3+4\times(-5)=6\times(-0.5)+4v_Q \implies -2=-3+4v_Q \implies v_Q=0.25\,\text{m}\,\text{s}^{-1}$$
+$Q$'s velocity changed from $-5$ to $+0.25\,\text{m}\,\text{s}^{-1}$. The sign has flipped, so **yes, $Q$ has reversed direction**. (Check: $P$ now moves back at $0.5$ and $Q$ moves forward at $0.25$, so they move apart and do not pass through each other.)
 
 </details>
 
@@ -254,10 +264,10 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 
 **Workflow**
 
-1. Sketch before/after; fix the positive direction
+1. Sketch the bodies before and after. Choose the positive direction
 2. Write every velocity with its sign
-3. Total momentum before = after
-4. Solve; a negative answer means the direction reversed
+3. Write: total momentum before = total momentum after
+4. Solve. A negative answer means that body moves the other way
 
 **Trap:** Leaving a velocity positive when the body moves the other way.
 
@@ -265,14 +275,14 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 
 **Seen in:** Q2, Q3
 
-**Spot it:** Bodies join and move as one, or one body splits (coupling breaks).
+**Spot it:** Bodies join and move as one, or one body splits in two (a coupling breaks).
 
 **Workflow**
 
-1. Coalescence: one common velocity after
-2. Separation: one common velocity before
-3. Conserve momentum
-4. Kinematics afterwards if asked
+1. Joining: the bodies share one velocity after
+2. Splitting: the bodies share one velocity before
+3. Write: total momentum before = total momentum after
+4. Use SUVAT afterwards if the question asks about later motion
 
 **Trap:** Using only one body's mass for the combined particle.
 
@@ -284,12 +294,12 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 
 **Workflow**
 
-1. Write the unknown speeds in terms of one letter
-2. Choose directions the bodies can physically take
-3. Conserve momentum; solve
-4. Reject any sign case that breaks a condition
+1. Write both unknown speeds using one letter
+2. Choose directions that are possible: the bodies cannot pass through each other
+3. Write the momentum equation and solve
+4. If a speed could be either direction, try both and reject the one that breaks a condition
 
-**Trap:** Giving both bodies the same sign after a head-on collision.
+**Trap:** Choosing directions that would make the bodies pass through each other.
 
 ### Type D — Momentum with falls, bounces and walls
 
@@ -299,10 +309,10 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 
 **Workflow**
 
-1. SUVAT to the moment of impact
-2. Momentum absorbed by a wall/floor = $m(v_{\text{after}}-v_{\text{before}})$ with signs
-3. Conserve momentum between two balls
-4. SUVAT again after the impact
+1. Use SUVAT to find the velocities just before the impact
+2. Momentum given to a wall or floor = the size of the ball's change in momentum, $m(v_{\text{after}}-v_{\text{before}})$ with signs
+3. For two balls, write: total momentum before = total momentum after
+4. Use SUVAT again for the motion after the impact
 
 **Trap:** Subtracting speeds instead of adding when the ball reverses.
 
@@ -315,10 +325,10 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 **Workflow**
 
 1. Take the collisions in time order
-2. Momentum equation for each, using the given conditions
-3. Test both sign cases where a speed is given
-4. No further impacts ⇒ each body no faster than the one ahead
-5. Turn those conditions into inequalities
+2. Write a momentum equation for each collision, using the given conditions
+3. Where only a speed is given, try both directions
+4. No further collisions means each body is no faster (forwards) than the one in front
+5. Write those conditions as inequalities and solve
 
 **Trap:** Forgetting the condition that the first collision must actually lead to the second.
 
