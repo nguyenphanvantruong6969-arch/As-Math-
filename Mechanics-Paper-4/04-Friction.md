@@ -322,7 +322,7 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 1. New diagram for each direction of motion
 2. $R$ from perpendicular resolving
 3. $F=\mu R$, opposing the motion
-4. Parallel: $F_{\text{net}}=ma$
+4. Along the slope: resultant force $=ma$ (include any given resistance)
 5. SUVAT; after a change (string cut, reversal) start again at step 1
 
 **Trap:** Keeping the same friction direction after the body turns round.

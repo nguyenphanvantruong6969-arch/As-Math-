@@ -17,24 +17,24 @@
 
 | Task | Rule |
 |---|---|
-| Resolve a force $F$ at angle $\theta$ to a chosen axis | $(F\cos\theta,\ F\sin\theta)$ |
-| Resultant of several forces | sum components separately, then $R=\sqrt{X^2+Y^2}$, direction $=\arctan\!\left(\dfrac YX\right)$ |
-| Equilibrium condition | $\Sigma F_x=0$ **and** $\Sigma F_y=0$, for any two perpendicular directions |
-| Smooth inclined plane, held by a string parallel to the plane | $T=W\sin\theta$, $R=W\cos\theta$ |
-| Smooth inclined plane, sliding freely | $a=g\sin\theta$ (mass cancels) |
-| Smooth inclined plane, applied force $P$ up the plane | $P-W\sin\theta=ma$ |
-| Horizontal force $P$ on a plane inclined at $\theta$ | along-plane component $=P\cos\theta$; perpendicular (into the surface) component $=P\sin\theta$ |
+| Split (resolve) a force $F$ at angle $\theta$ to an axis | Part along the axis $=F\cos\theta$. Part at right angles to it $=F\sin\theta$. |
+| Resultant of several forces | Add the $x$-parts to get $X$ and the $y$-parts to get $Y$. Size $R=\sqrt{X^2+Y^2}$. Angle $=\arctan\!\left(\dfrac YX\right)$. |
+| Equilibrium | The forces add to zero in **each** of two perpendicular directions: $\Sigma F_x=0$ and $\Sigma F_y=0$. |
+| Smooth slope, held by a string parallel to the slope | $T=W\sin\theta$ and $R=W\cos\theta$ |
+| Smooth slope, sliding freely | $a=g\sin\theta$ (the mass cancels) |
+| Smooth slope, force $P$ pushing up the slope | $P-W\sin\theta=ma$ |
+| Horizontal force $P$ on a slope of angle $\theta$ | Part along the slope $=P\cos\theta$. Part into the slope $=P\sin\theta$. |
 
 ---
 
 ## Why this matters
 
-[Chapter 2](02-Force-and-Motion-in-One-Dimension.md) restricted every force to a single line; this chapter drops that restriction — forces can now act at **any** angle, and resolving into two perpendicular directions becomes the core technique for everything that follows.
+In [Chapter 2](02-Force-and-Motion-in-One-Dimension.md) every force acted along one line. Now forces can act at **any** angle. The key skill is **resolving**: splitting each force into two parts at right angles. You will use it in every chapter that follows.
 
-**Connections to other chapters:**
-- **Chapter 2 (Force and motion in one dimension)** — Newton's second and third laws carry over unchanged; only the geometry becomes two-dimensional.
-- **Chapter 4 (Friction)** — reuses every resolving skill here, adding the frictional component ($F\leq\mu R$) to the normal reaction introduced here.
-- **Pure Mathematics 1, Trigonometry** — every component ($F\cos\theta$, $F\sin\theta$) and resultant-and-angle calculation (Pythagoras $+$ $\arctan$) is the same skill as resolving a vector on the unit circle.
+**Links to other chapters:**
+- **Chapter 2:** Newton's laws are unchanged. Only the geometry is new.
+- **Chapter 4:** friction problems use exactly the same resolving, plus the friction rule $F\leq\mu R$.
+- **Pure Mathematics 1 (Trigonometry):** $F\cos\theta$, $F\sin\theta$, Pythagoras and $\arctan$ are the same skills you use there.
 
 ---
 
@@ -42,35 +42,48 @@
 
 ### Step 1 — Force as a vector: components and resultants
 
-Before any calculation, draw a labelled force diagram showing **every** force acting: weight, normal reaction, tension, applied forces. Force is a vector, so to combine or analyse several forces at once, **resolve** each into components along two convenient perpendicular directions and add the components in each direction separately.
+First, draw a **force diagram** showing every force: weight, normal reaction, tension and any pushes or pulls.
 
-For a force of magnitude $F$ at angle $\theta$ to your chosen axis:
-$$\text{component along the axis}=F\cos\theta \qquad\qquad \text{component perpendicular to it}=F\sin\theta$$
-Once every force is resolved, the resultant has components $X=\Sigma(\text{along-axis})$, $Y=\Sigma(\text{perpendicular})$, and:
-$$|\text{Resultant}|=\sqrt{X^2+Y^2} \qquad\qquad \text{direction}=\arctan\!\left(\frac YX\right) \text{ from the axis}$$
-Calculations are always required — a scale drawing is never acceptable on this paper.
+A force is a vector, so you can split it into two parts at right angles. These parts are called **components**, and splitting a force is called **resolving** it. For a force $F$ at angle $\theta$ to your chosen axis:
+$$\text{part along the axis}=F\cos\theta \qquad\qquad \text{part at right angles to the axis}=F\sin\theta$$
+Tip: the side next to the angle gets $\cos$.
+
+To combine several forces into one **resultant** force:
+1. Add all the parts along the axis. Call the total $X$.
+2. Add all the parts at right angles. Call the total $Y$.
+3. Then
+$$\text{size}=\sqrt{X^2+Y^2} \qquad\qquad \text{angle from the axis}=\arctan\!\left(\frac YX\right)$$
+You must calculate. A scale drawing gets no marks on this paper.
 
 ### Step 2 — Equilibrium of a particle
 
-A particle is **in equilibrium** when the forces on it have **zero** resultant. Equivalently: the sum of the components of all the forces, **in any direction you choose**, is zero. In practice: pick two convenient perpendicular directions, resolve every force along each, and set each sum to zero:
+A particle is **in equilibrium** when the resultant force on it is **zero**. It is then at rest or moving at constant velocity.
+
+To use this, pick two directions at right angles. Resolve every force in each direction and set each total to zero:
 $$\Sigma F_x=0 \qquad\qquad \Sigma F_y=0$$
-This gives at most two independent equations, so a well-posed equilibrium problem has at most two unknowns.
+This gives two equations, so you can find up to two unknowns.
 
 ### Step 3 — Contact force: the normal reaction (smooth surfaces)
 
-Whenever a particle touches a surface, the surface exerts a **normal reaction** $R$, perpendicular to the surface, pushing the particle away from it (never pulling). This chapter assumes every contact is **smooth** — no frictional component at all; [Chapter 4](04-Friction.md) introduces the frictional component that a *rough* surface adds.
+When a particle touches a surface, the surface pushes back on it. This push is the **normal reaction** $R$. It acts at right angles to the surface, and it always pushes, never pulls.
+
+In this chapter every surface is **smooth**, which means there is no friction. Rough surfaces and friction are in [Chapter 4](04-Friction.md).
 
 ### Step 4 — Smooth inclined planes: equilibrium
 
-Resolve **perpendicular** to the plane (to find $R$) and **along** the plane (to apply equilibrium or $F=ma$). For a particle held in equilibrium on a smooth plane by a string **parallel to the plane**:
+On a slope, resolve in two directions:
+- **at right angles to the slope**, to find $R$;
+- **along the slope**, for equilibrium or for $F=ma$.
+
+The weight $W$ splits into $W\sin\theta$ down the slope and $W\cos\theta$ into the slope. So for a particle held still by a string **parallel to the slope**:
 $$R=W\cos\theta \qquad\qquad T=W\sin\theta$$
-If the holding force is **not** parallel to the plane (e.g. horizontal), resolve *that* force into along-plane and perpendicular components too, exactly as in Step 1, before writing the equilibrium equations (Example 8).
+If the holding force is **not** parallel to the slope (for example it is horizontal), split that force into its two parts as well before writing the equations (Example 8).
 
 ### Step 5 — Smooth inclined planes: motion
 
-If nothing holds the particle in equilibrium, the weight's component along the plane, $mg\sin\theta$, produces an acceleration via Newton's second law:
-$$mg\sin\theta=ma \implies a=g\sin\theta \quad(\text{sliding freely — mass cancels})$$
-If an additional constant force $P$ also acts along the plane, include it in the along-plane resultant before dividing by $m$ (Example 9).
+If nothing holds the particle, the part of its weight along the slope, $mg\sin\theta$, makes it accelerate down the slope:
+$$mg\sin\theta=ma \quad\text{so}\quad a=g\sin\theta$$
+The mass cancels, so every particle slides down a smooth slope with the same acceleration. If another force $P$ also acts along the slope, include it in the resultant before dividing by $m$ (Example 9).
 
 ---
 
@@ -80,24 +93,24 @@ If an additional constant force $P$ also acts along the plane, include it in the
 
 ```mermaid
 flowchart TD
-    A["Forces-in-2D problem"] --> B["Draw the full force diagram"]
-    B --> C{"Is the particle in equilibrium, or accelerating?"}
-    C -->|"Equilibrium"| D["Resolve into two perpendicular directions; ΣF = 0 in each"]
-    C -->|"Accelerating"| E["Resolve along the direction of motion; ΣF = ma"]
-    D --> F{"On an inclined plane?"}
+    A["Forces at angles"] --> B["Draw the full force diagram"]
+    B --> C{"Is the particle still, or accelerating?"}
+    C -->|"Still (equilibrium)"| D["Resolve in two directions at right angles. Each total = 0"]
+    C -->|"Accelerating"| E["Resolve along the motion: total = ma. At right angles: total = 0"]
+    D --> F{"Is it on a slope?"}
     E --> F
-    F -->|Yes| G["See Diagram B for resolving along/perpendicular to the plane"]
+    F -->|Yes| G["See diagram B"]
 ```
 
-**B — Resolving on an inclined plane**
+**B — Resolving on a slope**
 
 ```mermaid
 flowchart TD
-    A["Inclined plane, angle θ"] --> B["Resolve perpendicular to the plane to find R"]
-    A --> C["Resolve along the plane for equilibrium or F = ma"]
-    B --> D{"Is the extra force parallel to the plane, or at another angle (e.g. horizontal)?"}
-    D -->|"Parallel to the plane"| E["Its full magnitude acts along the plane; weight splits into W sinθ (along) and W cosθ (perpendicular)"]
-    D -->|"At another angle"| F["Resolve THAT force too, into along-plane (·cosθ) and perpendicular (·sinθ) components, before writing the equations"]
+    A["Slope at angle θ"] --> B["Resolve at right angles to the slope to find R"]
+    A --> C["Resolve along the slope for equilibrium or F = ma"]
+    B --> D{"Is the extra force parallel to the slope?"}
+    D -->|"Yes"| E["All of it acts along the slope. Weight: W sinθ along, W cosθ into the slope"]
+    D -->|"No, e.g. horizontal"| F["Split that force too: P cosθ along the slope, P sinθ into it"]
 ```
 
 ---
@@ -120,7 +133,7 @@ $$R=\sqrt{8^2+6^2}=10\,\text{N} \qquad\qquad \theta=\arctan\!\left(\frac68\right
 
 *Forces of $10\,\text{N}$ (along the $x$-axis) and $10\,\text{N}$ at $60°$ above it act on a particle. Find the resultant.*
 
-Components sum to $(15,\ 5\sqrt3)$: $R=\sqrt{15^2+(5\sqrt3)^2}=\sqrt{300}=10\sqrt3\approx17.3\,\text{N}$, at $\theta=\arctan\!\left(\dfrac{5\sqrt3}{15}\right)=30°$ (the bisector, by symmetry of equal magnitudes).
+Components sum to $(15,\ 5\sqrt3)$: $R=\sqrt{15^2+(5\sqrt3)^2}=\sqrt{300}=10\sqrt3\approx17.3\,\text{N}$, at $\theta=\arctan\!\left(\dfrac{5\sqrt3}{15}\right)=30°$. This is halfway between the two forces, as expected when they are equal in size.
 
 ### Example 4 — Three concurrent forces in equilibrium
 
@@ -133,7 +146,7 @@ From the first: $T_2=\sqrt3T_1$. Substituting: $2T_1=20 \implies T_1=10\,\text{N
 
 *A particle of weight $40\,\text{N}$ hangs in equilibrium, supported symmetrically by two strings each inclined at $45°$ to the horizontal. Find the tension in each string.*
 
-By symmetry $T_1=T_2=T$; horizontal components cancel automatically. Vertical: $2T\sin45°=40 \implies T=\dfrac{40}{2\times\frac{\sqrt2}2}=20\sqrt2\approx28.3\,\text{N}$.
+By symmetry both tensions are equal, $T_1=T_2=T$, and their horizontal parts cancel. Vertical: $2T\sin45°=40 \implies T=\dfrac{40}{2\times\frac{\sqrt2}2}=20\sqrt2\approx28.3\,\text{N}$.
 
 ### Example 6 — Smooth inclined plane, equilibrium
 
@@ -151,7 +164,7 @@ $$a=g\sin25°=10(0.4226)\approx4.23\,\text{m}\,\text{s}^{-2}$$
 
 *A particle of weight $40\,\text{N}$ rests in equilibrium on a smooth plane inclined at $30°$, held by a **horizontal** force $P$ pushing into the slope. Find $P$ and the normal reaction $R$.*
 
-Resolving the horizontal force $P$ into along-plane ($P\cos\theta$) and perpendicular ($P\sin\theta$, into the surface) components:
+Split the horizontal force $P$ into a part along the slope, $P\cos\theta$, and a part into the slope, $P\sin\theta$.
 
 Along the plane: $P\cos30°=40\sin30° \implies P=40\tan30°=\dfrac{40}{\sqrt3}\approx23.1\,\text{N}$.
 
@@ -167,21 +180,21 @@ $$25-mg\sin20°=ma \implies 25-6(10)(0.342)=6a \implies 25-20.5=6a \implies a=\f
 
 ## Tips & tricks (exam speed)
 
-- **Draw the full force diagram before writing a single equation** — a missing force is the single most common cause of a wrong answer.
-- **On an inclined plane, resolve *along* the plane (using $\sin\theta$ for the weight) and *perpendicular* to it (using $\cos\theta$)** — mixing these up is an extremely common slip.
-- **A force that isn't parallel or perpendicular to the plane must itself be resolved** into along-plane and perpendicular components before you can use it (Example 8) — don't assume every applied force is conveniently aligned.
-- **Only two equilibrium equations are ever independent**, however many forces act — don't expect a third equation from "resolving in a third direction."
-- **Give exact surds where the numbers are clean** (Examples 1, 3, 4, 5) — it shows you understood the trig cleanly, and many mark schemes accept either form.
-- **"Sliding freely" (Example 7) vs. "with an applied force" (Example 9) changes the along-plane equation** — check carefully whether anything besides gravity acts along the slope.
+- **Draw the full force diagram before any equation.** A missing force is the most common cause of a wrong answer.
+- **On a slope, the weight's part along the slope uses $\sin\theta$; the part into the slope uses $\cos\theta$.** Swapping them is a very common slip.
+- **A force that is not parallel to the slope must be split too** (Example 8).
+- **A particle gives only two independent equations**, however many forces act. Resolving in a third direction adds nothing new.
+- **Give exact surds when the numbers are simple** (Examples 1, 3, 4, 5).
+- **Check whether anything besides gravity acts along the slope.** "Sliding freely" (Example 7) and "pushed by a force" (Example 9) need different equations.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
-- **Resolving only in one direction** for a problem with more than one unknown.
-- **Swapping $\sin\theta$ and $\cos\theta$** when resolving weight along/perpendicular to an inclined plane.
-- **Forgetting to resolve a non-parallel applied force** on an incline into its own along-plane and perpendicular components.
-- **Sign errors** from not fixing one consistent positive direction before resolving every force.
-- **Reporting $R$ or $T$ as negative** without noticing this signals an earlier setup error (a normal reaction and a string tension are always $\geq0$ in these problems).
-- **Treating a "sliding freely" incline problem as equilibrium**, setting the along-plane resultant to zero when it should equal $ma$.
+- **Resolving in only one direction** when there are two unknowns.
+- **Swapping $\sin\theta$ and $\cos\theta$** for the weight on a slope.
+- **Not splitting a force that is not parallel to the slope** into its two parts.
+- **Sign errors** from not choosing a positive direction first.
+- **Getting a negative $R$ or $T$ and not noticing.** A normal reaction or a tension is never negative, so a negative value means the set-up is wrong.
+- **Setting the forces along a slope to zero when the particle is sliding.** If it accelerates, the total must equal $ma$.
 
 ---
 
@@ -274,11 +287,11 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Diagram with every angle marked
-2. Pick two perpendicular directions — one perpendicular to an unwanted unknown
-3. Sum of components = 0 in each direction
-4. Solve the simultaneous equations
-5. Angles: $\tan\theta$ from the ratio of components
+1. Draw the diagram and mark every angle
+2. Pick two directions at right angles. If possible, make one of them at right angles to a force you do not need
+3. Set the total of the parts in each direction to zero
+4. Solve the two equations together
+5. For an angle, use $\tan\theta$ = one part ÷ the other
 
 **Trap:** Using $\sin$ where $\cos$ belongs: the side adjacent to the given angle takes $\cos$.
 
@@ -290,11 +303,11 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Resolve each force: east/north or $x$/$y$
-2. Sum the components: $X$, $Y$
+1. Split each force into an east part and a north part (or $x$ and $y$)
+2. Add the parts: total $X$ and total $Y$
 3. $R=\sqrt{X^2+Y^2}$
-4. Direction: $\arctan(Y/X)$, placed in the right quadrant
-5. $a=R/m$ if asked
+4. Angle: $\arctan(Y/X)$. Check which quarter of the compass it lies in
+5. If asked, the acceleration is $a=R/m$
 
 **Trap:** Reporting the angle from the wrong reference line (a bearing is from north, clockwise).
 
@@ -306,25 +319,25 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 **Workflow**
 
-1. Vertical: $R+P\sin\theta=mg$
+1. Vertical (no vertical motion): $R+P\sin\theta=mg$
 2. Horizontal: $P\cos\theta-\text{resistance}=ma$
-3. SUVAT if a speed or distance follows
+3. Use SUVAT if a speed or distance is asked for
 
 **Trap:** Writing $R=mg$: the pull's vertical component lifts the body.
 
-### Type D — Smooth slope
+### Type D — Motion on a slope
 
 **Seen in:** Q6, Q8, Q9, Q11, Q12, Q13, Q14
 
-**Spot it:** A body on an inclined plane with no friction.
+**Spot it:** A body on a slope with no friction (any resistance is given as a number).
 
 **Workflow**
 
-1. Resolve parallel and perpendicular to the slope
-2. Weight components: $mg\sin\theta$ down the slope, $mg\cos\theta$ into it
-3. Parallel: $F_{\text{net}}=ma$
-4. Several stretches ⇒ one $a$ per stretch; carry $v$ across
-5. SUVAT for time, speed or distance
+1. Resolve along the slope and at right angles to it
+2. Split the weight: $mg\sin\theta$ down the slope, $mg\cos\theta$ into it
+3. Along the slope: resultant force $=ma$ (include any given resistance)
+4. For several stretches, find $a$ for each one. The speed at the end of one is the start of the next
+5. Use SUVAT for the time, speed or distance
 
 **Trap:** Resolving the weight horizontally and vertically on a slope problem.
 
