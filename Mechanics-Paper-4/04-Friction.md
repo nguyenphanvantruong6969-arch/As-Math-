@@ -290,10 +290,10 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 
 **Workflow**
 
-1. Resolve perpendicular to the surface ⇒ $R$
-2. Set $F=\mu R$
-3. Friction opposes the motion that is about to happen
-4. Resolve parallel; solve the equations together
+1. Resolve at right angles to the surface to find $R$
+2. Write $F=\mu R$ (friction is at its maximum)
+3. Point friction against the motion that is about to happen
+4. Resolve along the surface and solve the equations together
 
 **Trap:** Using $F=\mu mg$ when a pulling force at an angle changes $R$.
 
@@ -306,10 +306,10 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 **Workflow**
 
 1. Find $R$ and $F_{\max}=\mu R$
-2. Case 1 — about to slide down: friction acts up
-3. Case 2 — about to slide up: friction acts down
+2. Case 1: about to slide down, so friction acts up the slope
+3. Case 2: about to slide up, so friction acts down the slope
 4. Solve each case for the boundary value
-5. Write the inequality between the two values
+5. Write the answer as smallest value ≤ force ≤ largest value
 
 **Trap:** Only doing one case, so half the range is missing.
 
@@ -322,12 +322,12 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 **Workflow**
 
 1. Find $R$ and $F_{\max}=\mu R$
-2. Find the friction NEEDED for equilibrium
-3. Needed $\leq F_{\max}$ ⇒ stays at rest; friction = needed value
-4. Needed $> F_{\max}$ ⇒ moves; use $F=\mu R$ and $F_{\text{net}}=ma$
-5. Total contact force: $\sqrt{R^2+F^2}$ if asked
+2. Find the friction NEEDED to keep it still
+3. If needed ≤ $F_{\max}$: it stays still, and friction = the needed value
+4. If needed > $F_{\max}$: it moves. Use $F=\mu R$ and resultant force $=ma$
+5. If asked for the total contact force, it is $\sqrt{R^2+F^2}$
 
-**Trap:** Setting $F=\mu R$ for a body that is not moving.
+**Trap:** Writing $F=\mu R$ for a body that is at rest and not about to slip.
 
 ### Type D — Moving with friction
 
@@ -337,11 +337,11 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 
 **Workflow**
 
-1. New diagram for each direction of motion
-2. $R$ from perpendicular resolving
-3. $F=\mu R$, opposing the motion
-4. Along the slope: resultant force $=ma$ (include any given resistance)
-5. SUVAT; after a change (string cut, reversal) start again at step 1
+1. Draw a new diagram for each direction of motion
+2. Find $R$ by resolving at right angles to the surface
+3. Friction $F=\mu R$, against the motion
+4. Along the surface: resultant force $=ma$
+5. Use SUVAT. After any change (string cut, turning round) go back to step 1
 
 **Trap:** Keeping the same friction direction after the body turns round.
 
@@ -353,10 +353,10 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 
 **Workflow**
 
-1. Stage 1: $a$ in symbols, $v^2=u^2+2as$
-2. Stage 2: new $\mu$ or angle, same method
-3. Link the stages through the shared speed
-4. Rearrange for the required expression
+1. Stage 1: find $a$ in symbols, then use $v^2=u^2+2as$
+2. Stage 2: same method with the new $\mu$ or angle
+3. Link the stages: the speed at the end of stage 1 starts stage 2
+4. Rearrange to get the expression asked for
 
 **Trap:** Dropping the $g$ when writing deceleration as $\mu g$.
 
