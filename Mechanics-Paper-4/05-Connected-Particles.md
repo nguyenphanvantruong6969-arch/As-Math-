@@ -472,7 +472,7 @@ A crate of mass $20\,\text{kg}$ is pulled vertically upwards using a rope that p
 **b.** Find the value of $m$. **[5]**
 
 **Workflow**
-1. Second pulley still ⇒ crate and ball have equal and opposite accelerations; same tension throughout (smooth pulleys).
+1. Second pulley still, so crate and ball have equal and opposite accelerations; same tension throughout (smooth pulleys).
 2. Ball/crate system: $30g-20g=50a$; $T$ from the crate.
 3. Second pulley: two rope segments at $45^\circ$ to the vertical (2 m across, 2 m down): $2T\cos45^\circ=mg$.
 
@@ -502,7 +502,7 @@ A light inextensible string of length $5.28\,\text{m}$ has particles $A$ and $B$
 **Workflow**
 1. $A$ (up): $T_A-2.5=0.25a$. $B$ (down): $7.5-T_B=0.75a$.
 2. $P$: $T_B-T_A-0.4(5)=0.5a$.
-3. Geometry: each half of the string is $2.64\,\text{m}$; $2\,\text{m}$ lies on the table, so $B$ hangs $0.64\,\text{m}$ below the table top ⇒ $0.36\,\text{m}$ above the floor.
+3. Geometry: each half of the string is $2.64\,\text{m}$; $2\,\text{m}$ lies on the table, so $B$ hangs $0.64\,\text{m}$ below the table top, so $0.36\,\text{m}$ above the floor.
 4. After $B$ lands: $PB$ slack; $P$ and $A$ decelerate together.
 
 <details>
@@ -523,7 +523,7 @@ A light inextensible string of length $5.28\,\text{m}$ has particles $A$ and $B$
 Particles $A$ and $B$, of masses $0.5\,\text{kg}$ and $2.5\,\text{kg}$, respectively, are attached to the ends of a light inextensible string. Particle $A$ is held on a rough slope. The slope is inclined at $30^\circ$ to the horizontal and the coefficient of friction between the slope and particle $A$ is $0.3$. The string passes over a small smooth pulley at the top of the slope and particle $B$ hangs vertically below the pulley. The length of the slope is $4\,\text{m}$ and the length of the string is $3\,\text{m}$. Particle $B$ is $1\,\text{m}$ above the ground. Particle $A$ is released and moves up the slope. When particle $B$ reaches the ground the string is cut. Show that particle $A$ does not reach the pulley. **[11]**
 
 **Workflow**
-1. Geometry: the pulley is $4\sin30^\circ=2\,\text{m}$ above the ground; $B$ is $1\,\text{m}$ up ⇒ $1\,\text{m}$ of string hangs ⇒ $A$ starts $2\,\text{m}$ from the pulley.
+1. Geometry: the pulley is $4\sin30^\circ=2\,\text{m}$ above the ground; $B$ is $1\,\text{m}$ up, so $1\,\text{m}$ of string hangs, so $A$ starts $2\,\text{m}$ from the pulley.
 2. System: $25-2.5-0.3(5\cos30^\circ)=3a$; $v^2$ after $1\,\text{m}$.
 3. After the cut: $A$ decelerates at $g(\sin30^\circ+0.3\cos30^\circ)$; extra distance; compare the total with $2\,\text{m}$.
 
@@ -531,7 +531,7 @@ Particles $A$ and $B$, of masses $0.5\,\text{kg}$ and $2.5\,\text{kg}$, respecti
 <summary>Worked solution</summary>
 
 $F=1.299$; $a=\dfrac{25-2.5-1.299}3=7.067$; $v^2=14.13$.
-Deceleration $=7.598$; extra distance $=\dfrac{14.13}{15.20}=0.930\,\text{m}$. Total $1.93\,\text{m}<2\,\text{m}$ ⇒ $A$ stops about $7\,\text{cm}$ short of the pulley. ✓
+Deceleration $=7.598$; extra distance $=\dfrac{14.13}{15.20}=0.930\,\text{m}$. Total $1.93\,\text{m}<2\,\text{m}$, so $A$ stops about $7\,\text{cm}$ short of the pulley. ✓
 
 </details>
 
@@ -546,7 +546,7 @@ Particles $A$ and $B$, of masses $0.2\,\text{kg}$ and $0.45\,\text{kg}$ respecti
 *Cambridge International AS & A Level Mathematics 9709 Paper 42 Q6 June 2010*
 
 **Workflow**
-1. Geometry: hanging part $=2.8-2.1=0.7\,\text{m}$ ⇒ $B$ is $1.3\,\text{m}$ above the floor.
+1. Geometry: hanging part $=2.8-2.1=0.7\,\text{m}$, so $B$ is $1.3\,\text{m}$ above the floor.
 2. System: $4.5-0.3(2)=0.65a$; $v^2=2a(1.3)$.
 3. $A$ alone for the last $0.8\,\text{m}$: deceleration $0.3g$.
 
@@ -598,7 +598,7 @@ The distance from the bottom of the slope to $A$ is $1\,\text{m}$ and the distan
 **d.** When box $B$ hits the pulley, the string breaks. Find the speed of box $A$ just before it reaches the bottom of the slope. **[6]**
 
 **Workflow**
-1. $s=0.6$, $t=1$, $u=0$ ⇒ $a$, then $v$.
+1. $s=0.6$, $t=1$, $u=0$, so $a$, then $v$.
 2. $A$ (down the slope): $20\sin30^\circ-0.2(20\cos30^\circ)-T=2a$.
 3. $B$: $T-\mu(20)=2a$.
 4. After the break: $A$ alone, $a=g(\sin30^\circ-0.2\cos30^\circ)$ over the remaining $0.4\,\text{m}$.

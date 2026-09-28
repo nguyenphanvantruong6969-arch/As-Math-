@@ -139,7 +139,7 @@ At $t=0$, $v=0$: $0=1+c\implies c=-1$, so $v=(2t+1)^3-1$.
 
 $$v=\frac{ds}{dt}=4\times\frac32t^{1/2}=6t^{1/2}=6\sqrt t \qquad\qquad a=\frac{dv}{dt}=6\times\frac12t^{-1/2}=3t^{-1/2}=\frac3{\sqrt t}$$
 
-### Example 8 — Capstone: total distance for a cubic displacement
+### Example 8 — total distance for a cubic displacement
 
 *A particle moves so that $s=t^3-6t^2+9t$ for $0\leq t\leq5$. Find the total distance travelled in this interval (not just the displacement).*
 
@@ -194,7 +194,7 @@ flowchart LR
 |---|---|---|
 | $v=\dot s$, $a=\dot v$ | Differentiate powers of $t$ (including fractional and negative powers) | Sample Q2, Q4, Q8 |
 | $s=\int v\,dt$, $v=\int a\,dt$ | Integrate and **find the constant** from an initial/boundary condition; use definite integrals for distance between two times | Sample Q1, Q5, Q6 |
-| Direction chain | Max/min velocity ⇒ $a=0$; at rest ⇒ $v=0$; "comes to rest" found by solving $v=0$ | Sample Q6, Q9 |
+| Direction chain | Max/min velocity, so $a=0$; at rest, so $v=0$; "comes to rest" found by solving $v=0$ | Sample Q6, Q9 |
 | Calculator checks | Verify a root or a definite integral numerically — but write every step | Sample Q9(c), Q12(e) |
 | *(Implied)* Piecewise motion | At a join, velocity (and displacement) carry over; acceleration may jump | Sample Q2, Q3, Q4, Q7, Q8, Q11 |
 | *(Implied)* Distance vs displacement | Split the integral where $v=0$ and add absolute values | Sample Q3 |
@@ -227,7 +227,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* rehearsal of differentiating a fractional power, mirroring Example 7. *Watch out for:* an arithmetic slip multiplying the fractional powers together.
 
 **Q8 — Challenge (synthesis).** A particle moves so that $s=t^3-12t^2+36t$ for $0\leq t\leq8$. Find the total distance travelled in this interval.
-*Why it matters:* the hardest question type in this chapter — a full capstone combining differentiation (to find rest points) with careful sign analysis, mirroring Example 8. *Watch out for:* reporting the net displacement instead of the total distance.
+*Why it matters:* the hardest question type in this chapter — combining differentiation (to find rest points) with careful sign analysis, mirroring Example 8. *Watch out for:* reporting the net displacement instead of the total distance.
 
 ---
 

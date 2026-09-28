@@ -214,9 +214,9 @@ $\tan15°\approx0.268<\mu=0.5$. The maximum friction is bigger than the weight's
 |---|---|---|
 | Friction up to a limit | At rest, find the friction *needed* for equilibrium; compare it with $\mu R$ to decide "moves / does not move" | Sample Q7, Q8, Q9 |
 | $F\le\mu R$ | Always find $R$ first (resolve perpendicular to the surface), then $F_{\max}=\mu R$ | Quick-reference box |
-| Moving / limiting ⇒ $F=\mu R$ | Use the equality whenever it moves or is "about to move"; friction opposes the (possible) motion | Sample Q1, Q2, Q6 |
+| Moving / limiting, so $F=\mu R$ | Use the equality whenever it moves or is "about to move"; friction opposes the (possible) motion | Sample Q1, Q2, Q6 |
 | Total contact force | $C=\sqrt{R^2+F^2}$, at angle $\arctan(R/F)$ to the surface | Sample Q9, Q10 |
-| New situation ⇒ new diagram | A pulling rope at an angle changes $R$; reversing direction flips friction; cutting a string changes $R$ | Sample Q11, Q12 |
+| New situation, so new diagram | A pulling rope at an angle changes $R$; reversing direction flips friction; cutting a string changes $R$ | Sample Q11, Q12 |
 | *(Implied)* Angle of friction | On the point of slipping on a plane, $\mu=\tan\alpha$ | Sample Q14 |
 
 ---
@@ -385,7 +385,7 @@ flowchart TD
 A horizontal force, $T$, acts on a particle of mass $12\,\text{kg}$, which is on a rough horizontal plane. Given that the particle is on the point of slipping and that the coefficient of friction is $0.35$, find the size of $T$.
 
 **Workflow**
-1. $R=mg$. 2. Point of slipping ⇒ $T=F=\mu R$.
+1. $R=mg$. 2. Point of slipping, so $T=F=\mu R$.
 
 <details>
 <summary>Worked solution</summary>
@@ -486,9 +486,9 @@ A book of mass $1.3\,\text{kg}$ is on a plank of wood, which is held at an angle
 <details>
 <summary>Worked solution</summary>
 
-**a.** Needed $=13\sin16^\circ=3.58\,\text{N}$; available $=0.45\times13\cos16^\circ=5.62\,\text{N}$. Needed < available ⇒ at rest; friction $=3.58\,\text{N}$.
+**a.** Needed $=13\sin16^\circ=3.58\,\text{N}$; available $=0.45\times13\cos16^\circ=5.62\,\text{N}$. Needed < available, so at rest; friction $=3.58\,\text{N}$.
 
-**b.** Needed $=13\sin27^\circ=5.90$; available $=0.45\times13\cos27^\circ=5.21$ ⇒ slides. $a=10(\sin27^\circ-0.45\cos27^\circ)\approx0.530\,\text{m}\,\text{s}^{-2}$.
+**b.** Needed $=13\sin27^\circ=5.90$; available $=0.45\times13\cos27^\circ=5.21$, so slides. $a=10(\sin27^\circ-0.45\cos27^\circ)\approx0.530\,\text{m}\,\text{s}^{-2}$.
 
 </details>
 
@@ -505,7 +505,7 @@ Two boys are arguing over who gets to play with a toy. The toy has mass $3\,\tex
 <summary>Worked solution</summary>
 
 $R=30-16.36-3.75=9.88\,\text{N}$, $F_{\max}=2.96\,\text{N}$. Net horizontal $=23.70-20.21=3.50\,\text{N}$ towards the **younger** boy.
-$3.50>2.96$ ⇒ it moves towards the younger boy with $a=\dfrac{3.50-2.96}3\approx0.178\,\text{m}\,\text{s}^{-2}$.
+$3.50>2.96$, so it moves towards the younger boy with $a=\dfrac{3.50-2.96}3\approx0.178\,\text{m}\,\text{s}^{-2}$.
 
 </details>
 
@@ -520,12 +520,12 @@ A mass of $6\,\text{kg}$ is on a slope at an angle of $14^\circ$ to the horizont
 **Workflow**
 1. $R=mg\cos14^\circ$; compare down-slope push ($mg\sin14^\circ+5$) with $\mu R$.
 2. Friction $=$ push needed; $C=\sqrt{R^2+F^2}$.
-3. (b) Only weight and contact force act ⇒ $C=mg$, vertical.
+3. (b) Only weight and contact force act, so $C=mg$, vertical.
 
 <details>
 <summary>Worked solution</summary>
 
-**a.** $R=58.22$, $\mu R=23.29$; down-slope push $=14.52+5=19.52<23.29$ ⇒ no motion. $F=19.52$; $C=\sqrt{58.22^2+19.52^2}\approx61.4\,\text{N}$.
+**a.** $R=58.22$, $\mu R=23.29$; down-slope push $=14.52+5=19.52<23.29$, so no motion. $F=19.52$; $C=\sqrt{58.22^2+19.52^2}\approx61.4\,\text{N}$.
 
 **b.** $F=14.52$; $C=\sqrt{58.22^2+14.52^2}=60\,\text{N}$ (equal to the weight, acting vertically upwards), at $\arctan\tfrac{58.22}{14.52}=76^\circ$ to the slope.
 
@@ -540,7 +540,7 @@ A box of mass $9\,\text{kg}$ rests on a slope, which is at an angle of $34^\circ
 **b.** Given that friction is limiting, find the coefficient of friction between the box and the slope.
 
 **Workflow**
-1. Three forces in equilibrium: weight ($90$ down), $20$ horizontal, contact force $C$ ⇒ $C=\sqrt{90^2+20^2}$.
+1. Three forces in equilibrium: weight ($90$ down), $20$ horizontal, contact force $C$, so $C=\sqrt{90^2+20^2}$.
 2. (b) Resolve perpendicular and parallel to the slope for $R$ and $F$; $\mu=F/R$.
 
 <details>
@@ -562,7 +562,7 @@ A particle of mass $6\,\text{kg}$ is on a slope at an angle of $20^\circ$ to the
 
 **Workflow**
 1. Up: friction and weight component both down the slope: $a=-g(\sin20^\circ+\mu\cos20^\circ)$.
-2. At rest: check $\tan20^\circ>\mu$ ⇒ it slides back.
+2. At rest: check $\tan20^\circ>\mu$, so it slides back.
 3. Down: friction now up the slope: $a=g(\sin20^\circ-\mu\cos20^\circ)$ over $5+s$ m.
 
 <details>
@@ -681,8 +681,8 @@ When the force acts down the plane (see Fig. 2) the block slides downwards.
 *Cambridge International AS & A Level Mathematics 9709 Paper 41 Q3 November 2014*
 
 **Workflow**
-1. 7–24–25 triangle: $\sin\alpha=\tfrac7{25}$, $\cos\alpha=\tfrac{24}{25}$ ⇒ $R=7.2$, weight component $=2.1$.
-2. Fig. 1: net push up the slope $=7.2-2.1$ ⇒ friction needed acts down; needed $\le\mu R$.
+1. 7–24–25 triangle: $\sin\alpha=\tfrac7{25}$, $\cos\alpha=\tfrac{24}{25}$, so $R=7.2$, weight component $=2.1$.
+2. Fig. 1: net push up the slope $=7.2-2.1$, so friction needed acts down; needed $\le\mu R$.
 3. Fig. 2: push down $=7.2+2.1$ exceeds $\mu R$ (it slides).
 
 <details>

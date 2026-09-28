@@ -463,7 +463,7 @@ A lorry of mass $16\,000\,\text{kg}$ moves on a straight hill inclined at angle 
 *Cambridge International AS & A Level Mathematics 9709 Paper 43 Q5 June 2012*
 
 **Workflow**
-1. Constant speed ⇒ $\Delta\text{KE}=0$: driving WD $=$ resistance WD $+$ GPE gain.
+1. Constant speed, so $\Delta\text{KE}=0$: driving WD $=$ resistance WD $+$ GPE gain.
 2. Down: KE bottom $=$ KE top $+$ driving WD $+$ GPE loss $-$ resistance WD.
 
 <details>
@@ -471,7 +471,7 @@ A lorry of mass $16\,000\,\text{kg}$ moves on a straight hill inclined at angle 
 
 **a.** $2\,800\,000=800(500)+16\,000(10)(500\sin\alpha) \Rightarrow \sin\alpha=0.03 \Rightarrow \alpha\approx1.72$.
 
-**b.** GPE loss $=16\,000(10)(15)=2400\,\text{kJ}$. KE bottom $=3200+2400+2400-800=7200\,\text{kJ}$ ⇒ $v^2=\dfrac{2(7\,200\,000)}{16\,000}=900 \Rightarrow v=30\,\text{m}\,\text{s}^{-1}$.
+**b.** GPE loss $=16\,000(10)(15)=2400\,\text{kJ}$. KE bottom $=3200+2400+2400-800=7200\,\text{kJ}$, so $v^2=\dfrac{2(7\,200\,000)}{16\,000}=900 \Rightarrow v=30\,\text{m}\,\text{s}^{-1}$.
 
 </details>
 
@@ -585,7 +585,7 @@ Jack has mass $70\,\text{kg}$. He works as a 'human cannon ball'. Jack is projec
 **f.** What could happen if $\alpha$ is close to $90^\circ$? **[1]**
 
 **Workflow**
-1. Only force is weight (vertical) ⇒ no horizontal acceleration.
+1. Only force is weight (vertical), so no horizontal acceleration.
 2. Landing speed $=\dfrac{\text{horizontal component}}{\cos50^\circ}$.
 3. $\Delta\text{KE}$, then $h=\Delta\text{KE}/(mg)$.
 

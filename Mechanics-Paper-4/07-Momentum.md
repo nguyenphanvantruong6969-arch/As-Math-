@@ -487,7 +487,7 @@ Three balls, $A$, $B$ and $C$, are in that order in a straight line on a smooth 
 **Workflow**
 1. Impact 1: $1.6=0.4(-1)+mu$ → $mu$.
 2. Impact 2: $mu+0.25(0.8)=mw+0.25(1)$ → $mw$.
-3. Conditions: $B$ catches $C$ ⇒ $u>0.8$; no further impact ⇒ $-1\le w\le1$.
+3. Conditions: $B$ catches $C$, so $u>0.8$; no further impact, so $-1\le w\le1$.
 
 <details>
 <summary>Worked solution</summary>

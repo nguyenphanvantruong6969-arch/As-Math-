@@ -472,7 +472,7 @@ Three boys are having a strength competition. They hold ropes attached to the sa
 **b.** Find the resultant acceleration.
 
 **Workflow**
-1. "Accelerate due east" ⇒ the **north** components sum to zero → bearing of the third rope.
+1. "Accelerate due east", so the **north** components sum to zero → bearing of the third rope.
 2. East components sum to the resultant → $a=R/m$.
 
 <details>
@@ -629,7 +629,7 @@ Coplanar forces of magnitudes $58\,\text{N}$, $31\,\text{N}$ and $26\,\text{N}$ 
 *Cambridge International AS & A Level Mathematics 9709 Paper 43 Q2 November 2011*
 
 **Workflow**
-1. $\tan\alpha=\tfrac5{12}$ ⇒ $\sin\alpha=\tfrac5{13}$, $\cos\alpha=\tfrac{12}{13}$ (5–12–13 triangle).
+1. $\tan\alpha=\tfrac5{12}$, so $\sin\alpha=\tfrac5{13}$, $\cos\alpha=\tfrac{12}{13}$ (5–12–13 triangle).
 2. Sum components; magnitude and angle.
 
 <details>

@@ -100,7 +100,7 @@ flowchart TD
 
 ## Worked examples
 
-### Example 1 — Newton's third law: the classic trap
+### Example 1 — Newton's third law: a common mix-up
 
 *A block of weight $30\,\text{N}$ rests on a horizontal table. Identify the Newton's third law pair for the contact force, and explain why the block's weight and the table's normal reaction on it are **not** a third-law pair.*
 
@@ -196,7 +196,7 @@ $$a=\frac{20-8-2}3=\frac{10}3\approx3.33\,\text{m}\,\text{s}^{-2}$$
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.
 
 **Q1 — Foundation.** A book rests on a table, which rests on the floor. State the Newton's third law pair to the force exerted by the table on the floor.
-*Why it matters:* tests genuine understanding of the third law, not just the formula. *Watch out for:* naming a force that acts on the book instead of the floor/table pair.
+*Why it matters:* tests real understanding of the third law, not just the formula. *Watch out for:* naming a force that acts on the book instead of the floor/table pair.
 
 **Q2 — Foundation.** Find the weight of a particle of mass $14\,\text{kg}$.
 *Why it matters:* direct rehearsal of $W=mg$. *Watch out for:* reporting the answer in kilograms instead of newtons.

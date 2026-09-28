@@ -134,7 +134,7 @@ $$\text{net work}=180\,000-45\,000=135\,000\,\text{J}=\tfrac12(900)v^2 \implies 
 At constant speed $a=0$, so the driving force balances the resistance:
 $$F=\frac{6000}{15}=400\,\text{N} \implies \text{resistance}=400\,\text{N}$$
 
-### Example 7 — Capstone: a car on a hill against a resistance (uphill)
+### Example 7 — a car on a hill against a resistance (uphill)
 
 *A car of mass $1000\,\text{kg}$ has an engine working at a constant power of $24\,\text{kW}$. The car is moving at $12\,\text{m}\,\text{s}^{-1}$ up a hill for which $\sin\theta=0.05$, against a constant resistance of $400\,\text{N}$. Find the car's instantaneous acceleration.*
 
@@ -190,7 +190,7 @@ where the 'total work done' is the sum of the work done by forces with a compone
 | $\Delta\text{KE}=\sum Fs$ | Replace a SUVAT + $F=ma$ calculation by a single energy equation, e.g. to get $v$ in terms of distance | Sample Q3, Q5, Q7 |
 | Mechanical-energy form | $\Delta(\text{KE}+\text{GPE})=$ WD by driving force $-$ WD against resistance (weight handled through GPE, not as a work term) | Sample Q9, Q11, Q12 |
 | Mechanical vs non-mechanical energy | "Loss of mechanical energy" $=$ work done against friction/resistance (becomes heat, sound…) | Sample Q10 |
-| Conservation of mechanical energy | No resistance/driving force ⇒ KE $+$ GPE constant | Sample Q2(b) |
+| Conservation of mechanical energy | No resistance/driving force, so KE $+$ GPE constant | Sample Q2(b) |
 | $P=W/t$ | Average power from work and time | Quick-reference box |
 | $P=Fv$ | $F=P/v$ is the driving force; then $F-R-mg\sin\alpha=ma$; maximum speed when $a=0$ | Sample Q1, Q4, Q6, Q8 |
 
@@ -345,7 +345,7 @@ Particle $X$, of mass $2\,\text{kg}$, and particle $Y$, of mass $m\,\text{kg}$, 
 **b.** Use the work–energy principle to find how close particle $X$ gets to the pulley in the subsequent motion. **[2]**
 
 **Workflow**
-1. Geometry: $Y$'s side is $1.8\,\text{m}$ ⇒ $Y$ starts $1.2\,\text{m}$ above the ground.
+1. Geometry: $Y$'s side is $1.8\,\text{m}$, so $Y$ starts $1.2\,\text{m}$ above the ground.
 2. (a) $a=\dfrac{(m-2)g}{m+2}$; $T=2(g+a)$.
 3. (b) Energy for the system over $1.2\,\text{m}$ → $v^2$; then $X$ rises freely a further $v^2/2g$.
 
@@ -391,7 +391,7 @@ A car of mass $1000\,\text{kg}$ travels in a straight line up a slope inclined a
 
 **b.** A larger mass needs a larger driving force for the same acceleration, so (same power) the speed would be lower.
 
-**c.** Lower power with the same force needed ⇒ lower speed.
+**c.** Lower power with the same force needed, so lower speed.
 
 </details>
 
@@ -416,7 +416,7 @@ A car of mass $1200\,\text{kg}$ is driven along a straight horizontal road again
 
 **b.** Find the power being used when the car is travelling at a speed of $15\,\text{m}\,\text{s}^{-1}$ and accelerating at $-2\,\text{m}\,\text{s}^{-2}$. **[4]**
 
-**Workflow** — max speed: $a=0$ ⇒ $F=R$, $v=P/R$. Otherwise $F=R+ma$, $P=Fv$.
+**Workflow** — max speed: $a=0$, so $F=R$, $v=P/R$. Otherwise $F=R+ma$, $P=Fv$.
 
 <details>
 <summary>Worked solution</summary>
@@ -448,7 +448,7 @@ A car of mass $1600\,\text{kg}$ travels down a straight road inclined at an angl
 
 **b.** Find the value of $\sin\theta$. **[4]**
 
-**Workflow** — $F=P/v$; constant speed ⇒ $F+mg\sin\theta=R$.
+**Workflow** — $F=P/v$; constant speed, so $F+mg\sin\theta=R$.
 
 <details>
 <summary>Worked solution</summary>
@@ -490,7 +490,7 @@ A block of mass $25\,\text{kg}$ is dragged across a rough horizontal floor, usin
 
 **Workflow**
 1. $R=250-T\sin30^\circ$; friction $=0.25R$; WD $=5\times$ friction.
-2. $\tfrac12m(v^2-u^2)=\tfrac12m(v-u)(v+u)$ with $v-u=2$ ⇒ brings in the average $\tfrac{u+v}2$.
+2. $\tfrac12m(v^2-u^2)=\tfrac12m(v-u)(v+u)$ with $v-u=2$, so brings in the average $\tfrac{u+v}2$.
 
 <details>
 <summary>Worked solution</summary>
@@ -521,7 +521,7 @@ A light inextensible rope has a block $A$ of mass $5\,\text{kg}$ attached at one
 <details>
 <summary>Worked solution</summary>
 
-**a.** $\tfrac12(21)v^2=10.5v^2$. **b.** $160x-25x=135x$. **c.** $F=\tfrac1{\sqrt3}(25\sqrt3)=25\,\text{N}$ ⇒ $25x$.
+**a.** $\tfrac12(21)v^2=10.5v^2$. **b.** $160x-25x=135x$. **c.** $F=\tfrac1{\sqrt3}(25\sqrt3)=25\,\text{N}$, so $25x$.
 **d.** $10.5v^2=135x-25x=110x \Rightarrow 21v^2=220x$. ✓
 
 </details>
@@ -539,7 +539,7 @@ Particle $W$, of mass $3\,\text{kg}$, and particle $X$, of mass $5\,\text{kg}$, 
 **d.** Explain why the work done by the tension does not need to be included in the work–energy calculation. **[1]**
 
 **Workflow**
-1. Geometry: $AB=BC=3\,\text{m}$; $W$'s part of the string is $3\,\text{m}$ ⇒ $X$ starts $1\,\text{m}$ from $B$, i.e. $2\,\text{m}$ from $C$.
+1. Geometry: $AB=BC=3\,\text{m}$; $W$'s part of the string is $3\,\text{m}$, so $X$ starts $1\,\text{m}$ from $B$, i.e. $2\,\text{m}$ from $C$.
 2. Friction on $X$: $\mu(50\cos45^\circ)$.
 3. GPE: $X$ loses $50x\sin45^\circ$, $W$ gains $30x\sin45^\circ$.
 4. System KE at $x=2$ $=$ net GPE loss $-$ WD against friction.
@@ -547,7 +547,7 @@ Particle $W$, of mass $3\,\text{kg}$, and particle $X$, of mass $5\,\text{kg}$, 
 <details>
 <summary>Worked solution</summary>
 
-**a.** $F=\tfrac1{\sqrt8}\cdot\tfrac{50}{\sqrt2}=12.5\,\text{N}$ ⇒ $12.5x\,\text{J}$.
+**a.** $F=\tfrac1{\sqrt8}\cdot\tfrac{50}{\sqrt2}=12.5\,\text{N}$, so $12.5x\,\text{J}$.
 
 **b.** Decrease of $50x\tfrac{\sqrt2}2-30x\tfrac{\sqrt2}2=10\sqrt2\,x\approx14.1x\,\text{J}$.
 
