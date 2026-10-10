@@ -2,533 +2,571 @@
 <meta name="description" content="Complete Cambridge 9709 Pure Mathematics 1 study reference: all eight syllabus topics, worked examples, workflow diagrams and verified exam questions in one page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Be+Vietnam+Pro:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
+/* Shared design for both 9709 study pages (Pure Mathematics 1 and Mechanics).
+   Look: a warm cream page, serif reading text, sans headings and labels, and
+   ink-ruled boxes — taken from the Olympic physics handout the pages are
+   modelled on. assemble_html.py and assemble_mechanics_html.py inline this file. */
 :root{
-  --paper:#faf7ef;
-  --surface:#f2ede0;
-  --surface-2:#fffdf8;
-  --ink:#20242b;
-  --ink-soft:#5c5646;
-  --ink-faint:#857f6a;
-  --board:#2b5a3d;
-  --board-strong:#1e4029;
-  --board-tint:#e4ece1;
-  --board-line:#b9cdb8;
-  --citation:#9a5a1d;
-  --citation-tint:#f5e8d3;
-  --citation-line:#e2c49a;
-  --warn:#a23b2a;
-  --warn-tint:#f7e4dc;
-  --rule:#ddd4bd;
-  --rule-soft:#e9e2cf;
-  --zebra:#f7f3e8;
-  --shadow: 0 1px 2px rgba(30,26,14,0.05), 0 6px 18px rgba(30,26,14,0.05);
-  --measure: 46rem;
+  color-scheme: light;
+  --bg:#FBF6E9;          /* page */
+  --paper:#FFFDF6;       /* cards, boxes */
+  --ink:#111111;
+  --mute:#5c5446;
+  --faint:#8a8069;
+  --line:#d9cfb8;
+  --line-soft:#e9e1cc;
+  --head:#f1e9d6;        /* table heads, hover wash */
+  --on-ink:#FFFDF6;      /* text on an ink fill */
+  --amber:#b7791f; --amber-bg:#fbefd5;
+  --green:#2f6b3a; --green-bg:#e7f0e1;
+  --blue:#1f4e79;  --blue-bg:#e6edf3;
+  --red:#9b2c2c;   --red-bg:#f7e5df;
+  /* data colours — validated with the dataviz palette checker on --paper:
+     all-pairs CVD ΔE ≥ 9.4, normal-vision ΔE ≥ 21.6, every slot ≥ 3:1 */
+  --k-setup:#256abf;
+  --k-work:#d95926;
+  --k-check:#199e70;
+  --mark:#256abf;        /* single-series bars = slot 1 */
+  --mark-strong:#1c5cab;
+  --shadow:0 1px 2px rgba(60,48,20,.06), 0 8px 24px rgba(60,48,20,.07);
+  --measure:860px;
+  --sans:"Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif:"Noto Serif", Georgia, serif;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     color-scheme: dark;
-    --paper:#141719;
-    --surface:#1b1f22;
-    --surface-2:#1f2427;
-    --ink:#e9e5d8;
-    --ink-soft:#b0a891;
-    --ink-faint:#7d7763;
-    --board:#7bc39a;
-    --board-strong:#a3dcbc;
-    --board-tint:#1a2820;
-    --board-line:#2f4a39;
-    --citation:#e3a862;
-    --citation-tint:#2a2117;
-    --citation-line:#5a4225;
-    --warn:#f08f78;
-    --warn-tint:#2e1c18;
-    --rule:#33372f;
-    --rule-soft:#2a2e28;
-    --zebra:#1c2124;
-    --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 6px 18px rgba(0,0,0,0.3);
+    --bg:#17150f; --paper:#211d16; --ink:#efe8d6; --mute:#c2b89f; --faint:#8f8672;
+    --line:#3d3628; --line-soft:#2e291f; --head:#2a251b; --on-ink:#17150f;
+    --amber:#e0a84e; --amber-bg:#2e2415;
+    --green:#8cc79a; --green-bg:#1b2a1d;
+    --blue:#8fb6dc;  --blue-bg:#18222c;
+    --red:#e8968c;   --red-bg:#2e1a17;
+    --k-setup:#3987e5; --k-work:#d95926; --k-check:#199e70;
+    --mark:#3987e5; --mark-strong:#6da7ec;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
   }
 }
 :root[data-theme="dark"]{
   color-scheme: dark;
-  --paper:#141719;
-  --surface:#1b1f22;
-  --surface-2:#1f2427;
-  --ink:#e9e5d8;
-  --ink-soft:#b0a891;
-  --ink-faint:#7d7763;
-  --board:#7bc39a;
-  --board-strong:#a3dcbc;
-  --board-tint:#1a2820;
-  --board-line:#2f4a39;
-  --citation:#e3a862;
-  --citation-tint:#2a2117;
-  --citation-line:#5a4225;
-  --warn:#f08f78;
-  --warn-tint:#2e1c18;
-  --rule:#33372f;
-  --rule-soft:#2a2e28;
-  --zebra:#1c2124;
-  --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 6px 18px rgba(0,0,0,0.3);
+  --bg:#17150f; --paper:#211d16; --ink:#efe8d6; --mute:#c2b89f; --faint:#8f8672;
+  --line:#3d3628; --line-soft:#2e291f; --head:#2a251b; --on-ink:#17150f;
+  --amber:#e0a84e; --amber-bg:#2e2415;
+  --green:#8cc79a; --green-bg:#1b2a1d;
+  --blue:#8fb6dc;  --blue-bg:#18222c;
+  --red:#e8968c;   --red-bg:#2e1a17;
+  --k-setup:#3987e5; --k-work:#d95926; --k-check:#199e70;
+  --mark:#3987e5; --mark-strong:#6da7ec;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
 }
 
-*{box-sizing:border-box;}
-html{scroll-behavior:smooth; scroll-padding-top:24px;}
-@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{transition:none!important;} }
+/* ---------- base ---------- */
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; scroll-padding-top:24px; }
+@media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } *{ transition:none !important; } }
 body{
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
-  font-family:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
-  font-size:17.5px;
-  line-height:1.7;
-  -webkit-font-smoothing:antialiased;
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--serif); font-size:17px; line-height:1.7;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
 }
-::selection{ background: var(--board-tint); color: var(--board-strong); }
-
-a{ color: var(--board); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-a:hover{ color: var(--board-strong); }
-a:focus-visible, button:focus-visible, summary:focus-visible{
-  outline: 2px solid var(--board); outline-offset: 2px; border-radius:4px;
+::selection{ background:var(--amber-bg); color:var(--ink); }
+a{ color:var(--ink); text-decoration-thickness:1px; text-underline-offset:3px; text-decoration-color:var(--faint); }
+a:hover{ text-decoration-color:var(--ink); }
+a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible{
+  outline:2px solid var(--ink); outline-offset:2px; border-radius:4px;
 }
-h1,h2,h3,h4{
-  font-family:"Spectral", Georgia, serif;
-  color:var(--ink);
-  font-weight:600;
-  text-wrap:balance;
-  line-height:1.25;
-}
+h1,h2,h3,h4{ font-family:var(--sans); color:var(--ink); font-weight:700; line-height:1.25; text-wrap:balance; }
 b, strong{ font-weight:700; }
+.kicker, .eyebrow, .ov-label, .toc-label{
+  font-family:var(--sans); font-size:12.5px; font-weight:600; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--mute);
+}
 
 /* ---------- reading progress ---------- */
-.progress{
-  position:fixed; top:0; left:0; right:0; height:3px; z-index:50;
-  background:transparent; pointer-events:none;
-}
-.progress span{ display:block; height:100%; width:0; background:var(--board); }
+.progress{ position:fixed; top:0; left:0; right:0; height:3px; z-index:50; pointer-events:none; }
+.progress span{ display:block; height:100%; width:0; background:var(--ink); }
 
-/* ---------- shell ---------- */
+/* ---------- shell + sidebar ---------- */
 .shell{ display:flex; min-height:100vh; }
-
 .sidebar{
-  width:280px; flex:0 0 280px;
-  background:var(--surface);
-  border-right:1px solid var(--rule);
-  position:sticky; top:0; height:100vh;
-  overflow-y:auto; overscroll-behavior:contain;
-  padding: 24px 0 28px;
+  width:286px; flex:0 0 286px; background:var(--bg); border-right:1px solid var(--line);
+  position:sticky; top:0; height:100vh; overflow-y:auto; overscroll-behavior:contain;
+  padding:28px 0 28px;
 }
-.brand{ padding: 0 24px 20px; border-bottom:1px solid var(--rule); }
-.kicker{
-  font-family:"IBM Plex Mono", monospace; font-size:11.5px; letter-spacing:.08em;
-  text-transform:uppercase; color:var(--citation); font-weight:500;
-}
-.brand h2{ margin:8px 0 4px; font-size:1.3rem; }
-.brand p{ margin:0; font-size:13.5px; color:var(--ink-soft); }
-
-.nav{ list-style:none; margin:14px 0 0; padding:0 12px; display:flex; flex-direction:column; gap:2px; }
+.brand{ padding:0 24px 20px; margin:0 0 6px; border-bottom:2px solid var(--ink); margin-inline:24px; padding-inline:0; }
+.brand .kicker{ font-size:11.5px; }
+.brand h2{ margin:6px 0 2px; font-size:1.45rem; }
+.brand p{ margin:0; font-size:14px; color:var(--mute); }
+.nav{ list-style:none; margin:14px 0 0; padding:0 14px; display:flex; flex-direction:column; gap:2px; }
 .navlink{
-  display:flex; align-items:baseline; gap:12px;
-  padding:9px 12px; border-radius:8px;
-  color:var(--ink); text-decoration:none;
+  display:flex; align-items:center; gap:12px; padding:8px 10px; border-radius:8px;
+  color:var(--ink); text-decoration:none; border-left:3px solid transparent;
 }
-.navlink:hover{ background:var(--board-tint); color:var(--ink); }
-.navitem.active > .navlink{ background:var(--board-tint); color:var(--board-strong); font-weight:600; }
+.navlink:hover{ background:var(--head); }
+.navitem.active > .navlink{ background:var(--paper); border-left-color:var(--ink); box-shadow:0 0 0 1px var(--line); }
 .navcode{
-  font-family:"IBM Plex Mono", monospace; font-size:12px; color:var(--ink-faint);
-  flex:0 0 28px;
+  flex:0 0 auto; min-width:34px; text-align:center; font:700 11.5px/1 var(--sans);
+  padding:4px 7px; border-radius:999px; border:1px solid var(--line); color:var(--mute); background:var(--paper);
 }
-.navitem.active .navcode{ color:var(--board); }
-.navtitle{ font-size:15px; }
-.subnav{ list-style:none; margin:4px 0 8px; padding:0 0 0 52px; display:none; }
+.navitem.active .navcode{ border-color:var(--ink); background:var(--ink); color:var(--on-ink); }
+.navtitle{ font:600 14.5px/1.35 var(--sans); }
+.subnav{ list-style:none; margin:4px 0 10px; padding:0 0 0 58px; display:none; }
 .navitem.active .subnav{ display:block; }
 .sublink{
-  display:block; padding:3px 10px; font-size:13.5px; line-height:1.45;
-  color:var(--ink-soft); text-decoration:none; border-radius:6px;
+  display:block; padding:3px 8px; font-size:14px; line-height:1.45; color:var(--mute);
+  text-decoration:none; border-radius:6px;
 }
-.sublink:hover{ color:var(--board-strong); background:var(--board-tint); }
-.sublink.current{ color:var(--board-strong); font-weight:600; }
-
+.sublink:hover{ color:var(--ink); background:var(--head); }
+.sublink.current{ color:var(--ink); font-weight:700; }
 .sidebar-foot{
-  padding: 18px 24px 0; margin-top:18px; border-top:1px solid var(--rule);
-  font-size:12.5px; color:var(--ink-faint); line-height:1.6;
+  margin:18px 24px 0; padding-top:16px; border-top:1px solid var(--line);
+  font-size:13px; color:var(--mute); line-height:1.6;
 }
-
 .main{ flex:1 1 auto; min-width:0; }
 .topbar{
-  display:none;
-  position:sticky; top:env(safe-area-inset-top, 0px); z-index:20;
-  background:var(--paper); border-bottom:1px solid var(--rule);
+  display:none; position:sticky; top:env(safe-area-inset-top, 0px); z-index:20;
+  background:var(--bg); border-bottom:1px solid var(--line);
   padding:10px 16px; align-items:center; justify-content:space-between; gap:12px;
 }
 .topbar h2{ font-size:1rem; margin:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .menu-btn{
-  border:1px solid var(--rule); background:var(--surface-2); color:var(--ink);
-  border-radius:8px; padding:7px 12px; font-size:14px; cursor:pointer;
-  font-family:inherit; flex:0 0 auto;
+  border:1px solid var(--ink); background:var(--paper); color:var(--ink); border-radius:999px;
+  padding:6px 14px; font:600 14px var(--sans); cursor:pointer; flex:0 0 auto;
 }
 
-/* ---------- intro ---------- */
-.intro, .content{ max-width: calc(var(--measure) + 64px); margin:0 auto; padding-inline:32px; }
-.intro{ padding-block: 64px 24px; }
-.intro .kicker{ display:block; margin-bottom:12px; }
-.intro h1{ font-size:2.5rem; margin:0 0 16px; letter-spacing:-.01em; }
-.intro .lead{ font-size:1.12rem; color:var(--ink-soft); max-width:60ch; margin:0 0 28px; }
-.howto{
-  display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; margin:0 0 36px; padding:0; list-style:none;
-  counter-reset: how;
-}
+/* ---------- intro (hero) ---------- */
+.intro, .content{ max-width:calc(var(--measure) + 64px); margin:0 auto; padding-inline:32px; }
+.intro{ padding-block:56px 8px; }
+.intro > .kicker{ display:block; margin:0 0 10px; }
+.intro h1{ font-size:clamp(30px, 5vw, 44px); margin:0 0 14px; letter-spacing:-.01em; }
+.intro .lead{ font-size:18px; color:var(--mute); margin:0 0 26px; padding-bottom:26px; border-bottom:2px solid var(--ink); }
+.howto{ display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; margin:0 0 34px; padding:0; list-style:none; counter-reset:how; }
 .howto li{
-  background:var(--surface-2); border:1px solid var(--rule-soft); border-radius:12px;
-  padding:14px 16px; font-size:15px; line-height:1.5; color:var(--ink-soft);
-  counter-increment: how;
+  background:var(--paper); border:1px solid var(--line); border-left:5px solid var(--ink); border-radius:8px;
+  padding:12px 14px; font-size:15px; line-height:1.55; color:var(--mute); counter-increment:how;
 }
 .howto li::before{
-  content: counter(how); display:inline-grid; place-items:center;
-  width:22px; height:22px; border-radius:50%; margin-bottom:8px;
-  background:var(--board); color:var(--paper); font:600 12px "IBM Plex Mono", monospace;
+  content:counter(how); display:inline-grid; place-items:center; width:22px; height:22px; border-radius:50%;
+  margin-bottom:6px; background:var(--ink); color:var(--on-ink); font:700 12px var(--sans);
 }
-.howto b{ display:block; color:var(--ink); font-size:15.5px; }
-.ov-label{ font-family:"IBM Plex Mono", monospace; font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint); margin:0 0 12px; }
-.overview{ display:grid; grid-template-columns:repeat(4, 1fr); gap:10px; }
+.howto b{ display:block; color:var(--ink); font:700 15.5px/1.4 var(--sans); margin-bottom:2px; }
+.ov-label{ margin:0 0 10px; }
+.overview{ display:grid; grid-template-columns:repeat(auto-fill, minmax(210px, 1fr)); gap:10px; }
 .ov-card{
-  display:flex; flex-direction:column; gap:2px;
-  padding:14px 14px 12px; border-radius:10px; text-decoration:none;
-  background:var(--surface); border:1px solid var(--rule-soft); color:var(--ink);
-  transition: border-color .15s ease, background .15s ease;
+  display:flex; flex-direction:column; gap:3px; padding:14px 14px 12px; border-radius:10px; text-decoration:none;
+  background:var(--paper); border:1px solid var(--line); color:var(--ink);
+  transition:border-color .15s ease, transform .15s ease;
 }
-.ov-card:hover{ border-color:var(--board-line); background:var(--board-tint); color:var(--ink); }
-.ov-code{ font-family:"IBM Plex Mono", monospace; font-size:12px; color:var(--citation); }
-.ov-title{ font-family:"Spectral", Georgia, serif; font-weight:600; font-size:1.05rem; line-height:1.25; }
-.ov-stats{ font-size:12.5px; color:var(--ink-faint); margin-top:auto; padding-top:6px; }
+.ov-card:hover{ border-color:var(--ink); transform:translateY(-1px); }
+.ov-code{
+  align-self:flex-start; font:700 11.5px var(--sans); padding:1px 8px; border-radius:999px; border:1px solid var(--ink);
+}
+.ov-title{ font:700 16px/1.3 var(--sans); margin-top:4px; }
+.ov-stats{ font-size:13px; color:var(--mute); margin-top:auto; padding-top:6px; }
 
 /* ---------- chapters ---------- */
-.content{ padding-block: 8px 96px; }
-.chapter{ padding-top:72px; }
-.chapter + .chapter{ border-top:2px solid var(--rule); margin-top:72px; }
-.eyebrow{
-  font-family:"IBM Plex Mono", monospace; font-size:12.5px; letter-spacing:.06em;
-  text-transform:uppercase; color:var(--citation); margin:0 0 10px;
+.content{ padding-block:8px 96px; }
+.chapter{ padding-top:64px; }
+.chapter + .chapter{ margin-top:72px; }
+.chapter-head{ padding-bottom:22px; border-bottom:2px solid var(--ink); }
+.eyebrow{ margin:0 0 8px; }
+.chapter-head h1{ font-size:clamp(28px, 5vw, 40px); margin:0 0 10px; letter-spacing:-.01em; }
+.chapter-stats{ display:flex; flex-wrap:wrap; gap:4px 18px; margin:0 0 18px; font-size:15.5px; color:var(--mute); }
+.chapter-stats b{ color:var(--ink); font-family:var(--sans); }
+/* in-chapter contents: the reference handout's pill row */
+.chapter-toc{ margin:0; }
+.toc-label{ margin:0 0 8px; }
+.chapter-toc ol{ margin:0; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:6px; }
+.chapter-toc li{ margin:0; }
+.chapter-toc a{
+  display:inline-block; font:600 13px/1.3 var(--sans); text-decoration:none; color:var(--ink);
+  padding:6px 11px; border-radius:999px; border:1px solid var(--line); background:var(--paper);
 }
-.chapter-head h1{ font-size:2.4rem; margin:0 0 12px; letter-spacing:-.01em; }
-.chapter-stats{ display:flex; flex-wrap:wrap; gap:6px 20px; margin:0 0 24px; font-size:14.5px; color:var(--ink-soft); }
-.chapter-stats b{ color:var(--board-strong); font-variant-numeric:tabular-nums; }
-.chapter-toc{
-  background:var(--surface); border:1px solid var(--rule-soft); border-radius:12px;
-  padding:16px 20px 18px;
-}
-.toc-label{ font-family:"IBM Plex Mono", monospace; font-size:11.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--ink-faint); margin:0 0 10px; }
-.chapter-toc ol{
-  margin:0; padding:0; list-style:none; counter-reset: toc;
-  display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:4px 18px;
-}
-.chapter-toc li{ counter-increment: toc; font-size:14.5px; line-height:1.45; }
-.chapter-toc a{ display:flex; gap:8px; padding:3px 0; text-decoration:none; color:var(--ink); }
-.chapter-toc a::before{
-  content: counter(toc, decimal-leading-zero); font:500 11.5px "IBM Plex Mono", monospace;
-  color:var(--ink-faint); padding-top:3px;
-}
-.chapter-toc a:hover{ color:var(--board-strong); text-decoration:underline; }
+.chapter-toc a:hover{ border-color:var(--ink); }
 
 /* ---------- body typography ---------- */
-.chapter-body{ margin-top:16px; overflow-wrap:break-word; }
+.chapter-body{ overflow-wrap:break-word; }
 .chapter-body mjx-container.wide{ display:inline-block; max-width:100%; overflow-x:auto; overflow-y:hidden; vertical-align:middle; }
-.chapter-body > .blk:first-child{ margin-top:48px; }
-.blk{ margin-top:64px; }
-.blk > h2{
-  font-size:1.6rem; margin:0 0 20px; color:var(--board-strong);
-  display:flex; align-items:baseline; gap:12px;
-}
-.blk > h2::after{ content:""; flex:1; height:1px; background:var(--rule); transform:translateY(-6px); }
-.chapter-body h3{ font-size:1.18rem; margin:32px 0 12px; }
-.chapter-body p{ margin:0 0 16px; }
-.chapter-body ul, .chapter-body ol{ margin:0 0 18px; padding-left:1.4em; }
-.chapter-body li{ margin:6px 0; }
-.chapter-body li::marker{ color:var(--ink-faint); }
-.chapter-body mjx-container[display="true"]{ margin:18px 0 !important; overflow-x:auto; overflow-y:hidden; padding:2px 0; }
+.blk{ margin-top:56px; }
+.blk > h2{ font-size:26px; line-height:1.3; margin:0 0 14px; padding-top:14px; border-top:1px solid var(--line); }
+.chapter-body > .blk:first-child > h2{ border-top:none; padding-top:0; }
+.chapter-body h3{ font-size:20px; margin:32px 0 8px; }
+.chapter-body h4{ font-size:17px; margin:20px 0 6px; }
+.chapter-body p{ margin:10px 0; }
+.chapter-body ul, .chapter-body ol{ margin:10px 0 14px; padding-left:22px; }
+.chapter-body li{ margin:4px 0; }
+.chapter-body li::marker{ color:var(--mute); }
+.chapter-body mjx-container[display="true"]{ margin:14px 0 !important; overflow-x:auto; overflow-y:hidden; padding:2px 0; }
+.nobr{ white-space:nowrap; }
 
 /* tables */
-.table-wrap{ overflow-x:auto; margin:8px 0 24px; border:1px solid var(--rule); border-radius:10px; background:var(--surface-2); }
-.chapter-body table{ width:100%; border-collapse:collapse; font-size:15.5px; line-height:1.55; }
-.chapter-body th, .chapter-body td{
-  padding:11px 16px; border-bottom:1px solid var(--rule-soft); text-align:left;
-  vertical-align:top; font-variant-numeric:tabular-nums;
-}
-.chapter-body tbody tr:nth-child(even) td{ background:var(--zebra); }
-.chapter-body thead th{
-  background:var(--board-tint); color:var(--board-strong);
-  font-family:"IBM Plex Mono", monospace; font-size:12px;
-  text-transform:uppercase; letter-spacing:.04em; font-weight:600;
-  border-bottom:1px solid var(--board-line);
-}
-.chapter-body tbody tr:last-child td{ border-bottom:none; }
+.table-wrap{ overflow-x:auto; margin:14px 0 18px; }
+.chapter-body table{ width:100%; border-collapse:collapse; background:var(--paper); font-size:15.5px; line-height:1.55; }
+.chapter-body th, .chapter-body td{ border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+.chapter-body thead th, .chapter-body th{ background:var(--head); font:700 14px/1.4 var(--sans); }
+td.num{ text-align:right; font-variant-numeric:tabular-nums; }
 
-/* section-specific treatments */
-.blk--quickref{
-  background:var(--surface); border:1px solid var(--rule); border-radius:16px;
-  padding:28px 28px 12px;
+/* ---------- boxes (the handout's ink-ruled callouts) ---------- */
+.callout, .blk--recall > p, .blk--quickref, .blk--examiner, .blk--checklist > ul{
+  display:block; background:var(--paper); border:1px solid var(--line); border-left:5px solid var(--ink);
+  border-radius:8px; padding:12px 16px; margin:16px 0;
 }
-.blk--quickref > h2::after{ display:none; }
-.blk--why > p:first-of-type{ font-size:1.08rem; }
+.callout > :first-child{ margin-top:0; } .callout > :last-child{ margin-bottom:0; }
+aside.callout > p{ margin:6px 0; }
+.callout--plain{ font-size:17.5px; }
+/* the bold lead ("Key idea:", "In plain words:") becomes the box's small caps tag */
+.callout > strong:first-child, .callout > p:first-child > strong:first-child{
+  display:block; margin-bottom:4px; font:700 12px/1.4 var(--sans); letter-spacing:.08em; text-transform:uppercase;
+}
+.blk--quickref{ background:var(--blue-bg); border-color:var(--line); border-left-color:var(--blue); padding:6px 22px 14px; margin-top:56px; }
+.blk--quickref > h2{ border-top:none; padding-top:10px; font-size:22px; }
+.blk--quickref table{ background:var(--paper); }
+.blk--why > p:first-of-type{ font-size:18px; }
+.lede{ font-size:18px; }
+.blk--recall > p{ font-size:16.5px; }
+.blk--checklist > ul{ padding:12px 18px 12px 36px; }
+.blk--checklist > p:first-of-type em{ font-size:15px; color:var(--mute); }
 
-.blk--tips ul, .blk--mistakes ul{ list-style:none; padding:0; display:flex; flex-direction:column; gap:12px; }
-.blk--tips li, .blk--mistakes li{
-  margin:0; padding:14px 18px 14px 50px; position:relative;
-  border-radius:10px; line-height:1.6;
+/* tips / mistakes / technique: one box per point */
+.blk--tips ul, .blk--mistakes ul, .blk--technique ul, .blk--examiner ol, .blk--examiner ul{
+  list-style:none; padding:0; display:flex; flex-direction:column; gap:10px; margin:12px 0;
 }
-.blk--tips li{ background:var(--board-tint); }
-.blk--mistakes li{ background:var(--warn-tint); }
-.blk--tips li::before, .blk--mistakes li::before{
-  position:absolute; left:16px; top:15px; width:22px; height:22px; border-radius:50%;
-  display:grid; place-items:center; font:700 13px "IBM Plex Mono", monospace; color:var(--paper);
+.blk--tips li, .blk--mistakes li, .blk--technique li{
+  margin:0; padding:12px 16px 12px 46px; position:relative; line-height:1.6;
+  border:1px solid var(--line); border-left:5px solid var(--green); border-radius:8px; background:var(--green-bg);
 }
-.blk--tips li::before{ content:"+"; background:var(--board); }
-.blk--mistakes li::before{ content:"!"; background:var(--warn); }
-
-.blk--technique ul{ list-style:none; padding:0; display:flex; flex-direction:column; gap:12px; }
-.blk--technique li{ margin:0; padding:14px 18px 14px 50px; position:relative; border-radius:10px; line-height:1.6; background:var(--board-tint); }
-.blk--technique li::before{
-  content:"+"; position:absolute; left:16px; top:15px; width:22px; height:22px; border-radius:50%;
-  display:grid; place-items:center; font:700 13px "IBM Plex Mono", monospace; color:var(--paper); background:var(--board);
+.blk--mistakes li{ border-left-color:var(--amber); background:var(--amber-bg); }
+.blk--tips li::before, .blk--mistakes li::before, .blk--technique li::before{
+  content:"+"; position:absolute; left:14px; top:14px; width:20px; height:20px; border-radius:50%;
+  display:grid; place-items:center; font:700 13px/1 var(--sans); color:var(--on-ink); background:var(--green);
 }
-.blk--examiner{
-  background:var(--citation-tint); border:1px solid var(--citation-line); border-radius:16px;
-  padding:26px 26px 10px;
-}
-.blk--examiner > h2{ color:var(--citation); }
-.blk--examiner > h2::after{ background:var(--citation-line); }
-.blk--examiner ol, .blk--examiner ul{ list-style:none; padding:0; counter-reset: er; display:flex; flex-direction:column; gap:12px; }
+.blk--mistakes li::before{ content:"!"; background:var(--amber); }
+.blk--examiner{ background:var(--amber-bg); border-left-color:var(--amber); padding:4px 20px 12px; margin-top:56px; }
+.blk--examiner > h2{ border-top:none; padding-top:10px; font-size:22px; }
+.blk--examiner ol, .blk--examiner ul{ counter-reset:er; }
 .blk--examiner li{
-  counter-increment: er; margin:0; padding:12px 16px 12px 48px; position:relative;
-  background:var(--surface-2); border-radius:10px; line-height:1.6;
+  counter-increment:er; margin:0; padding:10px 14px 10px 44px; position:relative;
+  background:var(--paper); border:1px solid var(--line); border-radius:8px; line-height:1.6;
 }
 .blk--examiner li::before{
-  content: counter(er); position:absolute; left:14px; top:13px; width:22px; height:22px; border-radius:50%;
-  display:grid; place-items:center; font:600 12px "IBM Plex Mono", monospace; color:var(--paper); background:var(--citation);
+  content:counter(er); position:absolute; left:12px; top:12px; width:20px; height:20px; border-radius:50%;
+  display:grid; place-items:center; font:700 11.5px/1 var(--sans); color:var(--on-ink); background:var(--ink);
 }
-.blk--examiner > p:last-child, .blk--technique > p:last-child{ font-size:14px; color:var(--ink-soft); }
-.blk--recall > p{ background:var(--citation-tint); border:1px solid var(--citation-line); border-radius:12px; padding:16px 20px; }
+.blk--examiner > p:last-child, .blk--technique > p:last-child{ font-size:14.5px; color:var(--mute); }
 .blk--reading{ font-size:16px; }
-.blk--reading > p:last-child{ color:var(--ink-soft); font-size:14.5px; }
-
-/* cards: concept steps & worked examples */
-.card{ margin:0 0 20px; }
-.card-head{ display:flex; flex-direction:column; align-items:flex-start; gap:6px; margin-bottom:10px; }
-.card-head h3{ margin:0; font-size:1.22rem; }
-.badge{
-  font:600 11.5px "IBM Plex Mono", monospace; letter-spacing:.06em; text-transform:uppercase;
-  padding:3px 9px; border-radius:999px; background:var(--board-tint); color:var(--board-strong);
-}
-.card--step{ padding:24px 0 8px; border-top:1px solid var(--rule-soft); }
-.blk--concepts > .card--step:first-of-type{ border-top:none; padding-top:4px; }
-.card--example{
-  background:var(--surface-2); border:1px solid var(--rule); border-radius:14px;
-  padding:22px 24px 8px; box-shadow:var(--shadow); margin-bottom:24px;
-}
-.card--example .badge{ background:var(--citation-tint); color:var(--citation); }
-
-/* callouts & notes */
-.callout{
-  display:block; margin:18px 0 20px; padding:14px 18px;
-  border-radius:10px; background:var(--board-tint); border:1px solid var(--board-line);
-}
-.callout > p:last-child{ margin-bottom:0; }
-aside.callout{ padding:14px 18px 2px; }
-.callout--plain{ background:var(--surface-2); border-color:var(--rule); font-size:1.02rem; }
-.callout--plain strong:first-child{ color:var(--board-strong); }
-.mini{ font-size:16px; color:var(--ink-soft); }
-.mini strong:first-child{
-  font:600 11.5px "IBM Plex Mono", monospace; letter-spacing:.05em; text-transform:uppercase;
-  color:var(--citation); margin-right:4px;
-}
-.lede{ font-size:1.05rem; }
-.note{ font-size:15px; color:var(--ink-soft); }
+.blk--reading > p:last-child{ color:var(--mute); font-size:14.5px; }
+.mini{ font-size:16.5px; background:var(--paper); border:1px solid var(--line); border-left:5px solid var(--ink); border-radius:8px; padding:10px 14px; }
+.mini strong:first-child{ font:700 12px var(--sans); letter-spacing:.08em; text-transform:uppercase; margin-right:6px; }
+.note{ font-size:15px; color:var(--mute); }
 .workflow-tag{
-  display:inline-block; font-size:14.5px; padding:4px 12px; border-radius:8px;
-  background:var(--surface); border:1px solid var(--rule-soft); color:var(--ink-soft);
+  display:inline-block; font-size:15px; padding:4px 12px; border-radius:999px;
+  background:var(--paper); border:1px solid var(--line); color:var(--mute);
 }
+.workflow-tag strong{ font-family:var(--sans); color:var(--ink); }
 
-/* workflow diagrams: vertical step / decision / answer flows */
-.chapter-body pre.mermaid{
-  background:var(--surface-2); border:1px solid var(--rule); border-radius:12px;
-  padding:18px; margin:12px 0 28px; overflow-x:auto;
+/* ---------- pills: badges and chips ---------- */
+.badge, .chip, .q-num, .a-label, .df-letter, .df-case{
+  display:inline-block; font:700 12px/1.5 var(--sans); padding:1px 9px; border-radius:999px;
+  border:1px solid var(--ink); color:var(--ink); background:transparent; vertical-align:middle; white-space:nowrap;
 }
-.flow{
-  margin:0 0 32px; padding:20px 22px 24px; border:1px solid var(--rule); border-radius:14px;
-  background:var(--surface-2); font-size:15.5px; line-height:1.55;
-}
-.flow figcaption{
-  display:flex; align-items:baseline; gap:10px; margin:0 0 18px;
-  font-family:"Spectral", Georgia, serif; font-weight:600; font-size:1.1rem; color:var(--ink);
-}
-.flow-letter{
-  flex:0 0 auto; font:600 12px "IBM Plex Mono", monospace; letter-spacing:.05em;
-  padding:2px 8px; border-radius:6px; background:var(--board-tint); color:var(--board-strong);
-}
-.flow-body{ display:flex; flex-direction:column; gap:22px; }
-.flow-body > *, .flow-branch > *{ position:relative; }
-/* connector: a short line and arrowhead above every item after the first */
-.flow-body > * + *::before, .flow-branch > * + *::before{
-  content:""; position:absolute; left:22px; top:-22px; height:16px; width:2px; background:var(--rule);
-}
-.flow-body > * + *::after, .flow-branch > * + *::after{
-  content:""; position:absolute; left:18px; top:-8px;
-  border:5px solid transparent; border-top:6px solid var(--rule); border-bottom:0;
-}
-.flow-branch > * + *::before{ left:14px; top:-14px; height:9px; }
-.flow-branch > * + *::after{ left:10px; top:-6px; }
-.flow-start{
-  align-self:flex-start; padding:8px 14px; border-radius:999px;
-  background:var(--surface); border:1px solid var(--rule); font-weight:600;
-}
-.flow-step, .flow-decision{
-  display:flex; align-items:flex-start; gap:12px; padding:12px 16px;
-  border-radius:10px; border:1px solid var(--board-line); background:var(--board-tint);
-}
-.flow-decision{ border-color:var(--citation-line); background:var(--citation-tint); font-weight:600; }
-.flow-n, .flow-q{
-  flex:0 0 24px; height:24px; border-radius:50%; display:grid; place-items:center;
-  font:600 12.5px "IBM Plex Mono", monospace; color:var(--paper); background:var(--board); margin-top:1px;
-}
-.flow-q{ background:var(--citation); }
-.flow-branches{ display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:12px; }
-.flow-branch{
-  display:flex; flex-direction:column; gap:14px; padding:12px 14px 14px;
-  border:1px solid var(--rule); border-radius:10px; background:var(--paper);
-}
-.flow-branch .flow-branches{ grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:8px; }
-.flow-branch .flow-decision{ padding:10px 12px; }
-.flow-chip{
-  align-self:flex-start; font:600 12.5px "IBM Plex Mono", monospace; line-height:1.4;
-  padding:3px 9px; border-radius:6px; background:var(--citation-tint); color:var(--citation);
-  border:1px solid var(--citation-line);
-}
-.flow-out{ color:var(--ink); }
-.flow-cont{ color:var(--ink-faint); font-style:italic; font-size:14.5px; }
+.badge{ letter-spacing:.04em; text-transform:uppercase; font-size:11.5px; }
+.badge--sample, .badge--type, .q-num, .df-letter{ background:var(--ink); color:var(--on-ink); }
+.card--example .badge{ border-color:var(--blue); color:var(--blue); }
+.chip{ border-color:var(--line); color:var(--mute); font-weight:600; background:var(--paper); }
+.chip--paper{ border-color:var(--amber); color:var(--ink); background:var(--amber-bg); }
+.chip--proof{ border-color:var(--blue); color:var(--ink); background:var(--blue-bg); }
+.chip--problem{ border-color:var(--red); color:var(--ink); background:var(--red-bg); }
+.chip--modelling{ border-color:var(--green); color:var(--ink); background:var(--green-bg); }
+.chip--q, .chip--type{ text-decoration:none; }
+.chip--q{ border-color:var(--ink); color:var(--ink); background:var(--paper); }
+.chip--type{ border-color:var(--ink); color:var(--on-ink); background:var(--ink); }
+.chip--q:hover, .chip--type:hover{ box-shadow:0 0 0 2px var(--line); }
+.a-label{ font-size:11.5px; padding:0 7px; margin-right:4px; }
 
-/* question cards */
-.q-card{
-  border:1px solid var(--rule); border-radius:12px; background:var(--surface-2);
-  padding:16px 20px 14px; margin:0 0 14px;
+/* ---------- cards (the handout's .ex block) ---------- */
+.card{ margin:0 0 20px; }
+.card-head{ display:flex; flex-direction:column; align-items:flex-start; gap:6px; margin-bottom:8px; }
+.card-head h3{ margin:0; font-size:19px; }
+.card--step{ padding:20px 0 6px; border-top:1px solid var(--line-soft); }
+.blk--concepts > .card--step:first-of-type{ border-top:none; padding-top:4px; }
+.card--example, .card--sample, .q-card, .type-card, .type-chart, .finder{
+  background:var(--paper); border:1px solid var(--line); border-radius:10px;
 }
-.q-head{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-bottom:8px; }
-.q-num{
-  font:600 13px "IBM Plex Mono", monospace; min-width:36px; text-align:center;
-  padding:2px 8px; border-radius:6px; background:var(--board); color:var(--paper);
-}
-.q-card--exam .q-num{ background:var(--citation); }
-.q-tag{ font-size:13.5px; color:var(--ink-soft); font-style:italic; line-height:1.4; }
+.card--example, .card--sample{ padding:16px 18px 6px; margin:22px 0; }
+.card--sample .card-head h3{ font-size:18px; }
+.sq-meta{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+.wf{ margin:14px 0 6px; padding:10px 16px 4px; border-radius:8px; background:var(--blue-bg); border-left:5px solid var(--blue); }
+.wf-label{ margin:0 0 4px; font:700 12px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--ink); }
+.wf ol{ margin:0 0 8px; padding-left:22px; }
+.wf li{ margin:2px 0; }
+
+/* practice questions */
+.q-card{ padding:14px 18px 12px; margin:0 0 14px; }
+.q-head{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-bottom:6px; }
+.q-num{ min-width:38px; text-align:center; }
+.q-card--exam .q-num{ background:var(--amber); border-color:var(--amber); color:#fff; }
+.q-tag{ font-size:14px; color:var(--mute); font-style:italic; line-height:1.4; }
 .q-body p{ margin:0 0 8px; }
-.q-meta{ margin:10px 0 0; padding-top:10px; border-top:1px dashed var(--rule); display:grid; grid-template-columns:1fr 1fr; gap:10px 20px; font-size:14.5px; line-height:1.55; }
-.q-meta dt{ font:600 11px "IBM Plex Mono", monospace; letter-spacing:.06em; text-transform:uppercase; margin-bottom:2px; }
-.q-meta dd{ margin:0; color:var(--ink-soft); }
-.q-why dt{ color:var(--board); }
-.q-watch dt{ color:var(--warn); }
-
-/* answer keys */
-.chapter-body details{
-  background:var(--surface); border:1px solid var(--rule); border-radius:14px;
-  margin:20px 0 28px; padding:0 22px;
+.q-meta{
+  margin:10px 0 0; padding-top:10px; border-top:1px dashed var(--line);
+  display:grid; grid-template-columns:1fr 1fr; gap:10px 20px; font-size:14.5px; line-height:1.55;
 }
+.q-meta dt{ font:700 11.5px var(--sans); letter-spacing:.08em; text-transform:uppercase; margin-bottom:2px; }
+.q-meta dd{ margin:0; color:var(--mute); }
+.q-why dt{ color:var(--green); }
+.q-watch dt{ color:var(--amber); }
+
+/* ---------- details (answer keys, worked solutions) ---------- */
+.chapter-body details{ background:var(--paper); border:1px solid var(--line); border-radius:8px; margin:12px 0 18px; padding:0 14px; }
+.card--sample details, .chapter-body details details{ background:var(--bg); }
 .chapter-body summary{
-  cursor:pointer; padding:14px 0; list-style:none;
-  font:600 14px "Source Sans 3", sans-serif; color:var(--board-strong);
-  display:flex; align-items:center; gap:10px;
+  cursor:pointer; padding:10px 0; list-style:none; font:600 15px var(--sans); color:var(--ink);
 }
 .chapter-body summary::-webkit-details-marker{ display:none; }
-.chapter-body summary::before{
-  content:"+"; display:grid; place-items:center; width:24px; height:24px; border-radius:6px;
-  background:var(--board); color:var(--paper); font:600 15px "IBM Plex Mono", monospace;
-}
-.chapter-body details[open] summary::before{ content:"\2212"; }
+.chapter-body summary::before{ content:"▸ "; }
+.chapter-body details[open] > summary::before{ content:"▾ "; }
+.chapter-body details[open]{ padding-bottom:12px; border-color:var(--ink); }
+.chapter-body details[open] > summary{ border-bottom:1px solid var(--line); margin-bottom:12px; }
 .sum-open{ display:none; }
-details[open] .sum-open{ display:inline; }
-details[open] .sum-closed{ display:none; }
-.chapter-body details[open]{ padding-bottom:10px; }
-.chapter-body details[open] summary{ border-bottom:1px solid var(--rule); margin-bottom:16px; }
+details[open] > summary .sum-open{ display:inline; }
+details[open] > summary .sum-closed{ display:none; }
 p.ans{ padding-left:0; }
-.a-label{
-  font:600 12px "IBM Plex Mono", monospace; padding:1px 7px; border-radius:5px; margin-right:4px;
-  background:var(--board-tint); color:var(--board-strong); border:1px solid var(--board-line);
+
+/* ---------- question-type workflows (Mechanics) ---------- */
+.finder{ margin:10px 0 22px; padding:14px 16px 6px; }
+.finder-title, .tc-title{ margin:0 0 8px; font:700 17px/1.35 var(--sans); color:var(--ink); }
+.finder td:first-child{ color:var(--mute); }
+.finder .chip--type{ white-space:normal; line-height:1.4; }
+.finder .table-wrap{ margin:8px 0 10px; }
+
+/* single-series bar chart: one hue, thin bars from the baseline, value at the tip in ink */
+.type-chart{ margin:10px 0 24px; padding:16px 18px 10px; }
+.type-chart figcaption{ display:flex; flex-direction:column; gap:2px; margin-bottom:12px; }
+.tc-title{ margin:0; }
+.tc-sub{ font-size:14px; color:var(--mute); }
+.tc-rows{ display:flex; flex-direction:column; gap:2px; }
+.tc-row{
+  display:grid; grid-template-columns:minmax(0, 15rem) minmax(0, 1fr); align-items:center; gap:14px;
+  padding:5px 8px; margin:0 -8px; border-radius:6px; text-decoration:none; color:var(--ink);
+}
+.tc-row:hover, .tc-row:focus-visible{ background:var(--head); }
+.tc-label{ font-size:14.5px; line-height:1.35; color:var(--mute); }
+.tc-label b{ font:700 12.5px var(--sans); color:var(--ink); margin-right:4px; }
+.tc-track{
+  display:flex; align-items:center; gap:8px; min-height:22px;
+  background:linear-gradient(var(--line), var(--line)) left center / 1px 100% no-repeat;
+}
+.tc-bar{ display:block; height:14px; width:calc(var(--w) * (100% - 2.5rem)); min-width:4px; background:var(--mark); border-radius:0 4px 4px 0; }
+.tc-row:hover .tc-bar, .tc-row:focus-visible .tc-bar{ background:var(--mark-strong); }
+.tc-val{ font:700 13px var(--sans); font-variant-numeric:tabular-nums; color:var(--ink); }
+.type-chart .tc-table{ margin:10px 0 4px; background:var(--bg); }
+.type-chart--course{ margin:30px 0 0; }
+.type-chart--course .tc-row{ grid-template-columns:minmax(0, 20rem) minmax(0, 1fr); }
+.type-chart--course .tc-table{ border:1px solid var(--line); border-radius:8px; padding:0 14px; overflow-x:auto; }
+.type-chart--course .tc-table summary{ cursor:pointer; padding:10px 0; list-style:none; font:600 15px var(--sans); }
+.type-chart--course .tc-table summary::-webkit-details-marker{ display:none; }
+.type-chart--course .tc-table summary::before{ content:"▸ "; }
+.type-chart--course .tc-table[open] summary::before{ content:"▾ "; }
+.type-chart--course .tc-table > table{ width:100%; border-collapse:collapse; font-size:14.5px; margin:4px 0 12px; background:var(--paper); }
+.type-chart--course .tc-table th, .type-chart--course .tc-table td{ padding:6px 10px; border:1px solid var(--line); text-align:left; }
+.type-chart--course .tc-table th{ background:var(--head); font:700 13px var(--sans); }
+.chart-tip{
+  position:fixed; z-index:60; pointer-events:none; max-width:300px; padding:8px 11px; border-radius:8px;
+  font:500 13px/1.45 var(--sans); background:var(--paper); color:var(--ink); border:1px solid var(--line); box-shadow:var(--shadow);
 }
 
-/* prev / next */
-.prevnext{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:56px; }
+.type-card{ margin:0 0 22px; padding:16px 18px 14px; }
+.type-head{ display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; margin-bottom:10px; }
+.type-head h3{ margin:0; font-size:19px; flex:1 1 14rem; }
+.type-count{ font:600 13px var(--sans); color:var(--mute); font-variant-numeric:tabular-nums; }
+.type-k{ display:inline-block; margin-right:6px; font:700 11.5px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--mute); }
+.type-spot{ margin:0 0 14px; font-size:16px; }
+.type-trap{ margin:14px 0 10px; font-size:15.5px; padding:10px 14px; border-radius:8px; background:var(--amber-bg); border-left:5px solid var(--amber); }
+.type-trap .type-k{ color:var(--ink); }
+.type-seen{ margin:0; display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+
+/* step kinds: colour + icon + label, never colour alone; labels stay in ink */
+.k-setup{ --k:var(--k-setup); }
+.k-work{ --k:var(--k-work); }
+.k-check{ --k:var(--k-check); }
+.kind-legend{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; margin:8px 0 18px; font:600 13.5px var(--sans); color:var(--mute); }
+.kl{ display:inline-flex; align-items:center; gap:7px; }
+.kl-sw{ width:14px; height:14px; border-radius:4px; background:var(--k); }
+.kl-dia{ width:11px; height:11px; transform:rotate(45deg); border:2px solid var(--ink); border-radius:2px; margin:0 2px; }
+.mstrip{ display:flex; align-items:center; gap:10px; margin:0 0 12px; flex-wrap:wrap; }
+.ms-bar{ display:flex; gap:2px; width:9rem; max-width:40%; height:8px; }
+.ms-seg{ height:100%; background:var(--k); }
+.ms-seg:first-child{ border-radius:4px 0 0 4px; }
+.ms-seg:last-child{ border-radius:0 4px 4px 0; }
+.ms-seg:only-child{ border-radius:4px; }
+.ms-txt{ font:600 13px var(--sans); color:var(--mute); }
+
+/* the type-card step list: numbered, connector leads to the next step */
+ol.flow{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px; max-width:42rem; }
+.flow-step{
+  position:relative; margin:0; padding:9px 14px 11px; border-radius:8px;
+  background:var(--bg); border:1px solid var(--line); border-left:5px solid var(--k);
+  display:grid; grid-template-columns:auto minmax(0, 1fr); align-items:start; gap:0 12px; font-size:16px; line-height:1.5;
+}
+.flow-head{ display:contents; }
+.flow-n{
+  grid-row:1 / span 2; width:26px; height:26px; border-radius:50%; display:grid; place-items:center; margin-top:2px;
+  font:700 12.5px var(--sans); color:var(--ink); background:var(--paper); box-shadow:inset 0 0 0 2px var(--k);
+  position:relative; z-index:0;
+}
+.is-dec .flow-n{ box-shadow:none; background:none; }
+.is-dec .flow-n::before{
+  content:""; position:absolute; inset:3px; z-index:-1; border-radius:3px; transform:rotate(45deg);
+  background:var(--paper); box-shadow:inset 0 0 0 2px var(--k);
+}
+.flow-kind{ font:700 11px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--mute); }
+.flow-t{ grid-column:2; min-width:0; }
+.flow-t mjx-container{ display:inline-block; max-width:100%; overflow-x:auto; overflow-y:hidden; vertical-align:middle; }
+.flow-step:not(:last-child)::after{
+  content:""; position:absolute; left:26px; bottom:-15px; width:2px; height:14px; background:var(--line);
+}
+.flow-step:last-child{ background:var(--paper); border-style:dashed; border-left-style:solid; }
+.flow-step:hover, .flow-step:focus-visible{ border-color:var(--k); }
+
+/* ---------- decision flows (redrawn Mermaid workflows, both pages) ---------- */
+.dflow{ margin:14px 0 28px; padding:16px 18px 20px; border:1px solid var(--line); border-radius:10px; background:var(--paper); font-size:16px; line-height:1.5; }
+.dflow figcaption{ display:flex; align-items:baseline; gap:10px; margin:0 0 16px; font:700 17px/1.35 var(--sans); color:var(--ink); }
+.df-letter{ flex:0 0 auto; }
+.df-body, .df-branch, .df-join{ display:flex; flex-direction:column; gap:20px; }
+.df-body > *, .df-branch > *, .df-join > *{ position:relative; }
+/* connector: a short line and arrowhead above every item after the first */
+.df-body > * + *::before, .df-branch > * + *::before, .df-join > * + *::before{
+  content:""; position:absolute; left:20px; top:-20px; height:14px; width:2px; background:var(--faint);
+}
+.df-body > * + *::after, .df-branch > * + *::after, .df-join > * + *::after{
+  content:""; position:absolute; left:16px; top:-8px; border:5px solid transparent; border-top:6px solid var(--faint); border-bottom:0;
+}
+.df-branch{ gap:14px; }
+.df-branch > * + *::before{ left:14px; top:-14px; height:8px; }
+.df-branch > * + *::after{ left:10px; top:-7px; }
+.df-node{ display:flex; align-items:flex-start; gap:10px; }
+.df-t{ min-width:0; }
+.df-start{
+  align-self:flex-start; padding:7px 16px; border-radius:999px; border:1.5px solid var(--ink);
+  background:var(--paper); font:600 15px/1.45 var(--sans);
+}
+.df-step{ padding:10px 14px; border-radius:8px; border:1px solid var(--line); background:var(--bg); }
+.df-n{
+  flex:0 0 24px; height:24px; border-radius:50%; display:grid; place-items:center; margin-top:1px;
+  font:700 12.5px var(--sans); color:var(--on-ink); background:var(--ink);
+}
+.df-decision{
+  padding:10px 14px; border-radius:8px; background:var(--blue-bg); border:1px solid var(--line);
+  border-left:5px solid var(--blue); font-weight:600;
+}
+.df-mark{ flex:0 0 14px; width:14px; height:14px; margin:4px 2px 0; transform:rotate(45deg); border:2px solid var(--blue); border-radius:2px; background:var(--paper); }
+.df-branches{ display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:10px; align-items:start; }
+.df-branch{ padding:10px 12px 12px; border:1px solid var(--line); border-radius:8px; background:var(--bg); }
+.df-branch .df-branches{ grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:8px; }
+.df-branch .df-branch{ background:var(--paper); }
+.df-branch .df-decision{ padding:8px 12px; }
+.df-group{ gap:14px; }
+/* the condition chip labels its card; no arrow from chip to first node */
+.df-branch > .df-chip + *{ margin-top:-6px; }
+.df-branch > .df-chip + *::before, .df-branch > .df-chip + *::after{ display:none; }
+.df-group > .df-branches{ margin:0; }
+.df-group > .df-branches > .df-branch > .df-cont{ display:none; }  /* the join sits right below */
+.df-chip{
+  align-self:flex-start; font:700 12.5px/1.4 var(--sans); padding:2px 10px; border-radius:999px;
+  color:var(--ink); background:var(--blue-bg); border:1px solid var(--blue);
+}
+.df-out{ color:var(--ink); }
+.df-cont{ color:var(--mute); font:italic 14.5px var(--serif); }
+.df-branch > .df-cont::before{ content:"↓"; position:static; width:auto; height:auto; background:none; margin-right:6px; font-style:normal; color:var(--ink); }
+.df-branch > .df-cont::after{ display:none; }
+.df-tracks{ display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:12px; }
+.df-track{ padding:12px; border:1px dashed var(--line); border-radius:8px; }
+.df-case{ align-self:flex-start; }
+.df-track > .df-case + *::before, .df-track > .df-case + *::after{ display:none; }
+/* two-way chain (differentiate one way, integrate back) */
+.df-ladder{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+.df-rung{ padding:8px 16px; border-radius:999px; border:1.5px solid var(--ink); background:var(--paper); font:600 15px var(--sans); }
+.df-link{ display:flex; flex-direction:column; gap:4px; font:500 13px/1.35 var(--sans); color:var(--mute); }
+.df-op{ display:flex; align-items:center; gap:6px; white-space:nowrap; }
+.df-arr{ font-size:16px; color:var(--ink); }
+.df-op--fwd{ padding-bottom:4px; border-bottom:1px solid var(--line); }
+.df-ladder + *::before, .df-ladder + *::after{ display:none; }
+
+/* ---------- prev / next, back to top ---------- */
+.prevnext{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:56px; padding-top:20px; border-top:2px solid var(--ink); }
 .pn{
-  display:flex; flex-direction:column; gap:2px; padding:14px 18px; border-radius:12px;
-  border:1px solid var(--rule); text-decoration:none; color:var(--ink); background:var(--surface-2);
+  display:flex; flex-direction:column; gap:2px; padding:12px 16px; border-radius:10px;
+  border:1px solid var(--line); text-decoration:none; color:var(--ink); background:var(--paper);
 }
-.pn:hover{ border-color:var(--board-line); background:var(--board-tint); color:var(--ink); }
-.pn span{ font:500 11.5px "IBM Plex Mono", monospace; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint); }
-.pn b{ font-family:"Spectral", Georgia, serif; font-weight:600; }
+.pn:hover{ border-color:var(--ink); }
+.pn span{ font:600 12px var(--sans); letter-spacing:.1em; text-transform:uppercase; color:var(--mute); }
+.pn b{ font:700 16px/1.35 var(--sans); }
 .pn--next{ text-align:right; }
-
-::-webkit-scrollbar{ width:11px; height:11px; }
-::-webkit-scrollbar-thumb{ background:var(--rule); border-radius:8px; border:3px solid var(--paper); }
-
 .back-to-top{
   position:fixed; right:20px; bottom:calc(20px + env(safe-area-inset-bottom, 0px)); z-index:30;
-  background:var(--board); color:var(--paper); border:none; border-radius:999px;
+  background:var(--ink); color:var(--on-ink); border:none; border-radius:999px;
   width:44px; height:44px; font-size:18px; cursor:pointer; box-shadow:var(--shadow);
   opacity:0; pointer-events:none; transition:opacity .2s ease;
 }
 .back-to-top.show{ opacity:1; pointer-events:auto; }
+::-webkit-scrollbar{ width:11px; height:11px; }
+::-webkit-scrollbar-thumb{ background:var(--line); border-radius:8px; border:3px solid var(--bg); }
 
+/* leftover raw Mermaid (the build refuses to write one, so this never shows) */
+.chapter-body pre.mermaid{ background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:14px; overflow-x:auto; }
+
+/* ---------- responsive ---------- */
 @media (max-width: 1100px){
-  .overview{ grid-template-columns:repeat(2, 1fr); }
-  .chapter-toc ol{ grid-template-columns:repeat(2, minmax(0,1fr)); }
+  .howto{ grid-template-columns:1fr; }
 }
 @media (max-width: 900px){
   .sidebar{
-    position:fixed; inset:0 auto 0 0; width:84vw; max-width:320px;
-    transform:translateX(-100%); transition:transform .22s ease; z-index:40;
-    box-shadow: var(--shadow);
+    position:fixed; inset:0 auto 0 0; width:84vw; max-width:320px; z-index:40;
+    transform:translateX(-100%); transition:transform .22s ease; box-shadow:var(--shadow);
     padding-top:calc(24px + env(safe-area-inset-top, 0px));
   }
   .sidebar.open{ transform:translateX(0); }
-  .scrim{ display:none; position:fixed; inset:0; background:rgba(20,20,15,.45); z-index:35; }
+  .scrim{ display:none; position:fixed; inset:0; background:rgba(20,16,8,.45); z-index:35; }
   .scrim.show{ display:block; }
   .topbar{ display:flex; }
   html{ scroll-padding-top:64px; }
-  .intro, .content{ padding-inline:18px; }
-  .intro{ padding-block:36px 8px; }
-  .intro h1{ font-size:1.9rem; }
-  .howto{ grid-template-columns:1fr; }
-  .chapter{ padding-top:48px; }
-  .chapter + .chapter{ margin-top:56px; }
-  .chapter-head h1{ font-size:1.9rem; }
-  .blk{ margin-top:48px; }
-  .blk > h2{ font-size:1.4rem; }
-  .blk--quickref{ padding:20px 16px 6px; margin-inline:-4px; }
-  .blk--examiner{ padding:20px 14px 6px; margin-inline:-4px; }
-  .flow{ padding:16px 14px 18px; margin-inline:-4px; }
-  .card--example{ padding:18px 16px 6px; }
-  .q-card{ padding:14px 16px 12px; }
+  .intro, .content{ padding-inline:16px; }
+  .intro{ padding-block:32px 4px; }
+  .chapter{ padding-top:44px; }
+  .chapter + .chapter{ margin-top:48px; }
+  .blk{ margin-top:44px; }
+  .blk--quickref, .blk--examiner{ padding-inline:14px; }
+  .card--example, .card--sample, .type-card, .type-chart{ padding-inline:14px; }
+  .q-card{ padding:12px 14px 10px; }
   .q-meta{ grid-template-columns:1fr; }
-  .chapter-body details{ padding:0 16px; }
+  .dflow{ padding:14px 12px 16px; }
+  .chapter-body details{ padding:0 12px; }
 }
-@media (max-width: 600px){
+@media (max-width: 640px){
+  body{ font-size:16px; }
+  .blk > h2{ font-size:22px; }
+  .chapter-body h3{ font-size:18px; }
+  .tc-row, .type-chart--course .tc-row{ grid-template-columns:1fr; gap:4px; }
+  .prevnext{ grid-template-columns:1fr; }
+  .pn--next{ text-align:left; }
   .table-wrap.stackable table, .table-wrap.stackable tbody, .table-wrap.stackable tr, .table-wrap.stackable td{ display:block; width:100%; }
   .table-wrap.stackable thead{ display:none; }
-  .table-wrap.stackable tr{ padding:12px 14px; border-bottom:1px solid var(--rule-soft); }
+  .table-wrap.stackable table{ border:1px solid var(--line); }
+  .table-wrap.stackable tr{ padding:10px 12px; border-bottom:1px solid var(--line); }
   .table-wrap.stackable tr:last-child{ border-bottom:none; }
-  .table-wrap.stackable tbody tr:nth-child(even) td{ background:none; }
-  .table-wrap.stackable tbody tr:nth-child(even){ background:var(--zebra); }
   .chapter-body .table-wrap.stackable td{ padding:0; border:none; }
   .chapter-body .table-wrap.stackable td + td{ margin-top:6px; }
   .table-wrap.stackable td::before{
-    content: attr(data-label); display:block; margin-bottom:2px;
-    font:600 10.5px "IBM Plex Mono", monospace; letter-spacing:.06em; text-transform:uppercase; color:var(--board);
+    content:attr(data-label); display:block; margin-bottom:2px;
+    font:700 11px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--mute);
   }
 }
-@media (max-width: 520px){
-  body{ font-size:16.5px; }
-  .overview{ grid-template-columns:1fr 1fr; gap:8px; }
-  .chapter-toc ol{ grid-template-columns:1fr; }
-  .prevnext{ grid-template-columns:1fr; }
-  .pn--next{ text-align:left; }
+@media (forced-colors: active){
+  .tc-bar, .ms-seg, .kl-sw{ forced-color-adjust:none; }
 }
+
 </style>
 
 <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
@@ -1063,9 +1101,9 @@ For example, the roots of $x^2+12x+5=0$ add up to $-12$ and multiply to $5$, wit
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-1-workflow-diagrams" aria-labelledby="topic-1-1-workflow-diagrams-h"><h2 id="topic-1-1-workflow-diagrams-h">Workflow diagrams</h2>
-<figure class="flow" id="topic-1-1-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Quadratic problem in front of you</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What is the question asking for?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Solve = 0</span><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Does it factorise quickly?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Factorise, set each bracket to 0</div></div><div class="flow-branch"><span class="flow-chip">No / not obvious in a few seconds</span><div class="flow-out">Use the quadratic formula</div></div></div></div><div class="flow-branch"><span class="flow-chip">Minimum/maximum value, or the vertex</span><div class="flow-out">Complete the square</div></div><div class="flow-branch"><span class="flow-chip">Nature of roots, or a condition on an unknown constant</span><div class="flow-out">Use the discriminant, b² − 4ac</div></div><div class="flow-branch"><span class="flow-chip">Solve an inequality (&gt;, &lt;, ≥, ≤)</span><div class="flow-out">Find the roots, sketch the parabola, read off the region</div></div><div class="flow-branch"><span class="flow-chip">Does a line meet / touch / miss a curve?</span><div class="flow-out">Substitute line into curve, form a quadratic, apply the discriminant</div></div><div class="flow-branch"><span class="flow-chip">Looks quadratic but not directly in x (x⁴, √x, tan x, sin x, 2^x ...)</span><div class="flow-out">Substitute u = repeating expression, solve for u, check u is achievable, convert back to x</div></div></div></div></figure>
-<figure class="flow" id="topic-1-1-diagram-b" role="group" aria-label="Diagram B: Line vs. curve intersection"><figcaption><span class="flow-letter">B</span><span>Line vs. curve intersection</span></figcaption><div class="flow-body"><div class="flow-start">Line: y = mx + c    Curve: y = ax² + bx + k</div><div class="flow-step"><span class="flow-n">1</span><div>Substitute the line's y into the curve's equation</div></div><div class="flow-step"><span class="flow-n">2</span><div>Rearrange into standard form: Ax² + Bx + C = 0</div></div><div class="flow-step"><span class="flow-n">3</span><div>Compute the discriminant: Δ = B² − 4AC</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Sign of Δ</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Δ &gt; 0</span><div class="flow-out">Two intersection points</div></div><div class="flow-branch"><span class="flow-chip">Δ = 0</span><div class="flow-out">Line is a tangent — exactly one point</div></div><div class="flow-branch"><span class="flow-chip">Δ &lt; 0</span><div class="flow-out">Line does not meet the curve</div></div></div></div></figure>
-<figure class="flow" id="topic-1-1-diagram-c" role="group" aria-label="Diagram C: Quadratic inequalities, the always-correct route"><figcaption><span class="flow-letter">C</span><span>Quadratic inequalities, the always-correct route</span></figcaption><div class="flow-body"><div class="flow-start">Inequality, e.g. x² − 5x + 6 &gt; 0</div><div class="flow-step"><span class="flow-n">1</span><div>Move everything to one side: (expression) &gt;,&lt;,≥,≤ 0</div></div><div class="flow-step"><span class="flow-n">2</span><div>Solve (expression) = 0 to find the critical values</div></div><div class="flow-step"><span class="flow-n">3</span><div>Sketch the parabola: shape from the sign of a, roots marked on the x-axis</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Original inequality direction</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">&gt; 0 or ≥ 0 (curve above the axis)</span><div class="flow-out">Read off the x-region(s) where the sketch sits above the axis</div></div><div class="flow-branch"><span class="flow-chip">&lt; 0 or ≤ 0 (curve below the axis)</span><div class="flow-out">Read off the x-region where the sketch sits below the axis</div></div></div><div class="flow-step"><span class="flow-n">4</span><div>Write the final answer as an inequality, using ≤/≥ if the boundary is included</div></div></div></figure>
+<figure class="dflow" id="topic-1-1-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="df-letter">A</span><span>What method do I actually need?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Quadratic problem in front of you</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What is the question asking for?</div></div><div class="df-branches" data-n="6"><div class="df-branch"><span class="df-chip">Solve = 0</span><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Does it factorise quickly?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out df-end"><div class="df-t">Factorise, set each bracket to 0</div></div></div><div class="df-branch"><span class="df-chip">No / not obvious in a few seconds</span><div class="df-node df-out df-end"><div class="df-t">Use the quadratic formula</div></div></div></div></div><div class="df-branch"><span class="df-chip">Minimum/maximum value, or the vertex</span><div class="df-node df-out df-end"><div class="df-t">Complete the square</div></div></div><div class="df-branch"><span class="df-chip">Nature of roots, or a condition on an unknown constant</span><div class="df-node df-out df-end"><div class="df-t">Use the discriminant, b² − 4ac</div></div></div><div class="df-branch"><span class="df-chip">Solve an inequality (&gt;, &lt;, ≥, ≤)</span><div class="df-node df-out df-end"><div class="df-t">Find the roots, sketch the parabola, read off the region</div></div></div><div class="df-branch"><span class="df-chip">Does a line meet / touch / miss a curve?</span><div class="df-node df-out df-end"><div class="df-t">Substitute line into curve, form a quadratic, apply the discriminant</div></div></div><div class="df-branch"><span class="df-chip">Looks quadratic but not directly in x (x⁴, √x, tan x, sin x, 2^x ...)</span><div class="df-node df-out df-end"><div class="df-t">Substitute u = repeating expression, solve for u, check u is achievable, convert back to x</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-1-diagram-b" role="group" aria-label="Diagram B: Line vs. curve intersection"><figcaption><span class="df-letter">B</span><span>Line vs. curve intersection</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Line: y = mx + c    Curve: y = ax² + bx + k</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Substitute the line's y into the curve's equation</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Rearrange into standard form: Ax² + Bx + C = 0</div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">Compute the discriminant: Δ = B² − 4AC</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Sign of Δ</div></div><div class="df-branches" data-n="3"><div class="df-branch"><span class="df-chip">Δ &gt; 0</span><div class="df-node df-out df-end"><div class="df-t">Two intersection points</div></div></div><div class="df-branch"><span class="df-chip">Δ = 0</span><div class="df-node df-out df-end"><div class="df-t">Line is a tangent — exactly one point</div></div></div><div class="df-branch"><span class="df-chip">Δ &lt; 0</span><div class="df-node df-out df-end"><div class="df-t">Line does not meet the curve</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-1-diagram-c" role="group" aria-label="Diagram C: Quadratic inequalities, the always-correct route"><figcaption><span class="df-letter">C</span><span>Quadratic inequalities, the always-correct route</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Inequality, e.g. x² − 5x + 6 &gt; 0</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Move everything to one side: (expression) &gt;,&lt;,≥,≤ 0</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Solve (expression) = 0 to find the critical values</div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">Sketch the parabola: shape from the sign of a, roots marked on the x-axis</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Original inequality direction</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">&gt; 0 or ≥ 0 (curve above the axis)</span><div class="df-node df-out"><div class="df-t">Read off the x-region(s) where the sketch sits above the axis</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">&lt; 0 or ≤ 0 (curve below the axis)</span><div class="df-node df-out"><div class="df-t">Read off the x-region where the sketch sits below the axis</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-step"><span class="df-n">4</span><div class="df-t">Write the final answer as an inequality, using ≤/≥ if the boundary is included</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-1-worked-examples" aria-labelledby="topic-1-1-worked-examples-h"><h2 id="topic-1-1-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-1-example-1--completing-the-square-to-find-a-range"><header class="card-head"><span class="badge">Example 1</span><h3>Completing the square to find a range</h3></header><div class="card-body">
@@ -1570,9 +1608,9 @@ $$\begin{aligned}2(-12)+5(y_A+y_B)=2 &amp;\implies 5(y_A+y_B)=26 \\ &amp;\implie
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-2-workflow-diagrams" aria-labelledby="topic-1-2-workflow-diagrams-h"><h2 id="topic-1-2-workflow-diagrams-h">Workflow diagrams</h2>
-<figure class="flow" id="topic-1-2-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Functions problem in front of you</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What is being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Find the range</span><div class="flow-out">Track how the output moves as x sweeps across the given domain — check both endpoints and any turning point inside it</div></div><div class="flow-branch"><span class="flow-chip">Is it one-one or many-one?</span><div class="flow-out">Horizontal line test: does any horizontal line cross the graph more than once?</div></div><div class="flow-branch"><span class="flow-chip">Find a composite fg or gf</span><div class="flow-out">Apply the RIGHT-hand function first, feed its output into the LEFT-hand function; check range of the first ⊆ domain of the second</div></div><div class="flow-branch"><span class="flow-chip">Find an inverse</span><div class="flow-out">Swap x and y, rearrange for y, then set domain of f⁻¹ = range of f</div></div><div class="flow-branch"><span class="flow-chip">Describe or apply a transformation</span><div class="flow-out">Identify which building blocks appear: f(x)+a, f(x+a), af(x), f(ax) — describe each one separately</div></div></div></div></figure>
-<figure class="flow" id="topic-1-2-diagram-b" role="group" aria-label="Diagram B: Finding an inverse function"><figcaption><span class="flow-letter">B</span><span>Finding an inverse function</span></figcaption><div class="flow-body"><div class="flow-start">Start: y = f(x), with its domain given</div><div class="flow-step"><span class="flow-n">1</span><div>Confirm f is one-one on this domain</div></div><div class="flow-step"><span class="flow-n">2</span><div>Swap x and y: x = f(y)</div></div><div class="flow-step"><span class="flow-n">3</span><div>Rearrange to make y the subject</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Did a ± appear, e.g. from a square root?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Use the ORIGINAL domain restriction on f to pick the correct sign — reject the other</div></div><div class="flow-branch"><span class="flow-chip">No</span><div class="flow-out">Continue directly</div></div></div><div class="flow-step"><span class="flow-n">4</span><div>State f⁻¹(x); domain of f⁻¹ = range of f (swap domain and range from the original)</div></div></div></figure>
-<figure class="flow" id="topic-1-2-diagram-c" role="group" aria-label="Diagram C: Combined transformations, safely"><figcaption><span class="flow-letter">C</span><span>Combined transformations, safely</span></figcaption><div class="flow-body"><div class="flow-start">Given transformation, e.g. y = a·f(x+c) or y = f(bx)+d</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Do the two parts act on the SAME axis (both x, or both y)?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">No — one x-direction, one y-direction</span><div class="flow-out">Describe each fully and independently — order doesn't matter</div></div><div class="flow-branch"><span class="flow-chip">Yes — both x-direction (or both y-direction)</span><div class="flow-out">Factor the bracket: write bx+c as b(x + c/b)</div><div class="flow-out">Pick ONE order — stretch then translate, or translate then stretch — and quote the number that matches that order</div></div></div><div class="flow-step"><span class="flow-n">1</span><div>Name the type precisely: translation / reflection / stretch, plus vector, axis, or scale factor</div></div></div></figure>
+<figure class="dflow" id="topic-1-2-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="df-letter">A</span><span>What method do I actually need?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Functions problem in front of you</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What is being asked?</div></div><div class="df-branches" data-n="5"><div class="df-branch"><span class="df-chip">Find the range</span><div class="df-node df-out df-end"><div class="df-t">Track how the output moves as x sweeps across the given domain — check both endpoints and any turning point inside it</div></div></div><div class="df-branch"><span class="df-chip">Is it one-one or many-one?</span><div class="df-node df-out df-end"><div class="df-t">Horizontal line test: does any horizontal line cross the graph more than once?</div></div></div><div class="df-branch"><span class="df-chip">Find a composite fg or gf</span><div class="df-node df-out df-end"><div class="df-t">Apply the RIGHT-hand function first, feed its output into the LEFT-hand function; check range of the first ⊆ domain of the second</div></div></div><div class="df-branch"><span class="df-chip">Find an inverse</span><div class="df-node df-out df-end"><div class="df-t">Swap x and y, rearrange for y, then set domain of f⁻¹ = range of f</div></div></div><div class="df-branch"><span class="df-chip">Describe or apply a transformation</span><div class="df-node df-out df-end"><div class="df-t">Identify which building blocks appear: f(x)+a, f(x+a), af(x), f(ax) — describe each one separately</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-2-diagram-b" role="group" aria-label="Diagram B: Finding an inverse function"><figcaption><span class="df-letter">B</span><span>Finding an inverse function</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Start: y = f(x), with its domain given</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Confirm f is one-one on this domain</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Swap x and y: x = f(y)</div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">Rearrange to make y the subject</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Did a ± appear, e.g. from a square root?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out"><div class="df-t">Use the ORIGINAL domain restriction on f to pick the correct sign — reject the other</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">No</span><div class="df-node df-out"><div class="df-t">Continue directly</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-step"><span class="df-n">4</span><div class="df-t">State f⁻¹(x); domain of f⁻¹ = range of f (swap domain and range from the original)</div></div></div></figure>
+<figure class="dflow" id="topic-1-2-diagram-c" role="group" aria-label="Diagram C: Combined transformations, safely"><figcaption><span class="df-letter">C</span><span>Combined transformations, safely</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Given transformation, e.g. y = a·f(x+c) or y = f(bx)+d</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Do the two parts act on the SAME axis (both x, or both y)?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">No — one x-direction, one y-direction</span><div class="df-node df-out"><div class="df-t">Describe each fully and independently — order doesn't matter</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">Yes — both x-direction (or both y-direction)</span><div class="df-node df-out"><div class="df-t">Factor the bracket: write bx+c as b(x + c/b)</div></div><div class="df-node df-out"><div class="df-t">Pick ONE order — stretch then translate, or translate then stretch — and quote the number that matches that order</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Name the type precisely: translation / reflection / stretch, plus vector, axis, or scale factor</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-2-worked-examples" aria-labelledby="topic-1-2-worked-examples-h"><h2 id="topic-1-2-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-2-example-1--range-of-a-restricted-function-syllabus-example"><header class="card-head"><span class="badge">Example 1</span><h3>Range of a restricted function (syllabus example)</h3></header><div class="card-body">
@@ -1983,9 +2021,9 @@ So centre $=(-g,-f)$ (note the <strong>negative</strong> sign — easy to miss, 
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-3-workflow-diagrams" aria-labelledby="topic-1-3-workflow-diagrams-h"><h2 id="topic-1-3-workflow-diagrams-h">Workflow diagrams</h2>
-<figure class="flow" id="topic-1-3-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Coordinate geometry problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's given, and what's asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Two points, want distance/midpoint/gradient</span><div class="flow-out">Apply the Step 1-3 formulas directly</div></div><div class="flow-branch"><span class="flow-chip">Want the equation of a line</span><div class="flow-out">Find the gradient (given, or from 2 points, or from parallel/perpendicular condition), then y-y1=m(x-x1)</div></div><div class="flow-branch"><span class="flow-chip">Want the equation of a circle</span><div class="flow-out">See <a href="#topic-1-3-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Want to know if/where a line meets a circle or curve</span><div class="flow-out">See <a href="#topic-1-3-diagram-c">Diagram C</a></div></div></div></div></figure>
-<figure class="flow" id="topic-1-3-diagram-b" role="group" aria-label="Diagram B: Finding the equation of a circle"><figcaption><span class="flow-letter">B</span><span>Finding the equation of a circle</span></figcaption><div class="flow-body"><div class="flow-start">Need a circle's equation</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What information do you have?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Centre and radius directly</span><div class="flow-out">Write (x-a)² + (y-b)² = r²</div></div><div class="flow-branch"><span class="flow-chip">Endpoints of a diameter</span><div class="flow-out">Centre = midpoint of the two points; radius = half the distance between them</div></div><div class="flow-branch"><span class="flow-chip">Three points on the circumference</span><div class="flow-out">Find perpendicular bisectors of two chords (Steps 2-5), solve simultaneously for the centre, then radius = distance to any one point</div></div><div class="flow-branch"><span class="flow-chip">Expanded form x² + y² + 2gx + 2fy + c = 0</span><div class="flow-out">Complete the square twice: centre = (-g,-f), radius = √(g²+f²-c)</div></div></div></div></figure>
-<figure class="flow" id="topic-1-3-diagram-c" role="group" aria-label="Diagram C: Line meets circle or curve (identical to the Quadratics discriminant workflow)"><figcaption><span class="flow-letter">C</span><span>Line meets circle or curve (identical to the Quadratics discriminant workflow)</span></figcaption><div class="flow-body"><div class="flow-start">Line equation and circle/curve equation</div><div class="flow-step"><span class="flow-n">1</span><div>Substitute the line into the circle/curve equation</div></div><div class="flow-step"><span class="flow-n">2</span><div>Rearrange into standard quadratic form: Ax² + Bx + C = 0</div></div><div class="flow-step"><span class="flow-n">3</span><div>Compute the discriminant: Δ = B² - 4AC</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Sign of Δ</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Δ &gt; 0</span><div class="flow-out">Two intersection points</div><div class="flow-out">Need the midpoint of the chord? x_mid = (sum of roots)/2 = -B/(2A) - don't solve for the individual points, and don't forget to halve the sum</div></div><div class="flow-branch"><span class="flow-chip">Δ = 0</span><div class="flow-out">Line is a tangent - exactly one point</div></div><div class="flow-branch"><span class="flow-chip">Δ &lt; 0</span><div class="flow-out">Line does not meet the circle/curve</div></div></div></div></figure>
+<figure class="dflow" id="topic-1-3-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="df-letter">A</span><span>What method do I actually need?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Coordinate geometry problem</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What's given, and what's asked?</div></div><div class="df-branches" data-n="4"><div class="df-branch"><span class="df-chip">Two points, want distance/midpoint/gradient</span><div class="df-node df-out df-end"><div class="df-t">Apply the Step 1-3 formulas directly</div></div></div><div class="df-branch"><span class="df-chip">Want the equation of a line</span><div class="df-node df-out df-end"><div class="df-t">Find the gradient (given, or from 2 points, or from parallel/perpendicular condition), then y-y1=m(x-x1)</div></div></div><div class="df-branch"><span class="df-chip">Want the equation of a circle</span><div class="df-node df-out df-end"><div class="df-t">See <a href="#topic-1-3-diagram-b">Diagram B</a></div></div></div><div class="df-branch"><span class="df-chip">Want to know if/where a line meets a circle or curve</span><div class="df-node df-out df-end"><div class="df-t">See <a href="#topic-1-3-diagram-c">Diagram C</a></div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-3-diagram-b" role="group" aria-label="Diagram B: Finding the equation of a circle"><figcaption><span class="df-letter">B</span><span>Finding the equation of a circle</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Need a circle's equation</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What information do you have?</div></div><div class="df-branches" data-n="4"><div class="df-branch"><span class="df-chip">Centre and radius directly</span><div class="df-node df-out df-end"><div class="df-t">Write (x-a)² + (y-b)² = r²</div></div></div><div class="df-branch"><span class="df-chip">Endpoints of a diameter</span><div class="df-node df-out df-end"><div class="df-t">Centre = midpoint of the two points; radius = half the distance between them</div></div></div><div class="df-branch"><span class="df-chip">Three points on the circumference</span><div class="df-node df-out df-end"><div class="df-t">Find perpendicular bisectors of two chords (Steps 2-5), solve simultaneously for the centre, then radius = distance to any one point</div></div></div><div class="df-branch"><span class="df-chip">Expanded form x² + y² + 2gx + 2fy + c = 0</span><div class="df-node df-out df-end"><div class="df-t">Complete the square twice: centre = (-g,-f), radius = √(g²+f²-c)</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-3-diagram-c" role="group" aria-label="Diagram C: Line meets circle or curve (identical to the Quadratics discriminant workflow)"><figcaption><span class="df-letter">C</span><span>Line meets circle or curve (identical to the Quadratics discriminant workflow)</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Line equation and circle/curve equation</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Substitute the line into the circle/curve equation</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Rearrange into standard quadratic form: Ax² + Bx + C = 0</div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">Compute the discriminant: Δ = B² − 4AC</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Sign of Δ</div></div><div class="df-branches" data-n="3"><div class="df-branch"><span class="df-chip">Δ &gt; 0</span><div class="df-node df-out"><div class="df-t">Two intersection points</div></div><div class="df-node df-out df-end"><div class="df-t">Need the midpoint of the chord? x_mid = (sum of roots)/2 = -B/(2A) − don't solve for the individual points, and don't forget to halve the sum</div></div></div><div class="df-branch"><span class="df-chip">Δ = 0</span><div class="df-node df-out df-end"><div class="df-t">Line is a tangent − exactly one point</div></div></div><div class="df-branch"><span class="df-chip">Δ &lt; 0</span><div class="df-node df-out df-end"><div class="df-t">Line does not meet the circle/curve</div></div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-3-worked-examples" aria-labelledby="topic-1-3-worked-examples-h"><h2 id="topic-1-3-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-3-example-1--distance-midpoint-gradient"><header class="card-head"><span class="badge">Example 1</span><h3>Distance, midpoint, gradient</h3></header><div class="card-body">
@@ -2352,8 +2390,8 @@ $$\text{Perimeter of segment} = r\theta + 2r\sin\left(\frac\theta2\right)$$</p>
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-4-workflow-diagrams" aria-labelledby="topic-1-4-workflow-diagrams-h"><h2 id="topic-1-4-workflow-diagrams-h">Workflow diagrams</h2>
-<figure class="flow" id="topic-1-4-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Circular measure problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Angle given in degrees?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Convert to radians first: × π/180</div></div><div class="flow-branch"><span class="flow-chip">No, already radians</span><div class="flow-cont">Continue below</div></div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Arc length</span><div class="flow-out">s = rθ</div></div><div class="flow-branch"><span class="flow-chip">Sector area</span><div class="flow-out">A = ½r²θ</div></div><div class="flow-branch"><span class="flow-chip">Perimeter of a sector</span><div class="flow-out">2r + rθ</div></div><div class="flow-branch"><span class="flow-chip">Chord length or triangle area</span><div class="flow-out">Chord: 2r sin(θ/2). Triangle OAB area: ½r²sinθ</div></div><div class="flow-branch"><span class="flow-chip">Segment area or perimeter</span><div class="flow-out">See <a href="#topic-1-4-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Composite/compound shape</span><div class="flow-out">Break into separate sectors/triangles/segments, solve each, then add or subtract</div></div></div></div></figure>
-<figure class="flow" id="topic-1-4-diagram-b" role="group" aria-label="Diagram B: Segment area and perimeter"><figcaption><span class="flow-letter">B</span><span>Segment area and perimeter</span></figcaption><div class="flow-body"><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Segment = region between a chord and its arc</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">then</span><div class="flow-out">Area of sector: ½r²θ</div><div class="flow-out">Segment area = ½r²θ − ½r²sinθ = ½r²(θ − sinθ)</div></div><div class="flow-branch"><span class="flow-chip">then</span><div class="flow-out">Area of triangle OAB: ½r²sinθ</div><div class="flow-out">Segment area = ½r²θ − ½r²sinθ = ½r²(θ − sinθ)</div></div><div class="flow-branch"><span class="flow-chip">then</span><div class="flow-out">Arc length: rθ</div><div class="flow-out">Segment perimeter = rθ + 2r sin(θ/2)</div></div><div class="flow-branch"><span class="flow-chip">then</span><div class="flow-out">Chord length: 2r sin(θ/2)</div><div class="flow-out">Segment perimeter = rθ + 2r sin(θ/2)</div></div></div></div></figure>
+<figure class="dflow" id="topic-1-4-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="df-letter">A</span><span>What method do I actually need?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Circular measure problem</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Angle given in degrees?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out"><div class="df-t">Convert to radians first: × π/180</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">No, already radians</span><div class="df-cont">Continue below</div></div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What's being asked?</div></div><div class="df-branches" data-n="6"><div class="df-branch"><span class="df-chip">Arc length</span><div class="df-node df-out df-end"><div class="df-t">s = rθ</div></div></div><div class="df-branch"><span class="df-chip">Sector area</span><div class="df-node df-out df-end"><div class="df-t">A = ½r²θ</div></div></div><div class="df-branch"><span class="df-chip">Perimeter of a sector</span><div class="df-node df-out df-end"><div class="df-t">2r + rθ</div></div></div><div class="df-branch"><span class="df-chip">Chord length or triangle area</span><div class="df-node df-out df-end"><div class="df-t">Chord: 2r sin(θ/2). Triangle OAB area: ½r²sinθ</div></div></div><div class="df-branch"><span class="df-chip">Segment area or perimeter</span><div class="df-node df-out df-end"><div class="df-t">See <a href="#topic-1-4-diagram-b">Diagram B</a></div></div></div><div class="df-branch"><span class="df-chip">Composite/compound shape</span><div class="df-node df-out df-end"><div class="df-t">Break into separate sectors/triangles/segments, solve each, then add or subtract</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-4-diagram-b" role="group" aria-label="Diagram B: Segment area and perimeter"><figcaption><span class="df-letter">B</span><span>Segment area and perimeter</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Segment = region between a chord and its arc</div></div><div class="df-branches" data-n="2"><div class="df-branch df-group"><div class="df-branches" data-n="2"><div class="df-branch"><div class="df-node df-out"><div class="df-t">Area of sector: ½r²θ</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><div class="df-node df-out"><div class="df-t">Area of triangle OAB: ½r²sinθ</div></div><div class="df-cont">Continue below</div></div></div><div class="df-join"><div class="df-node df-out df-end"><div class="df-t">Segment area = ½r²θ − ½r²sinθ = ½r²(θ − sinθ)</div></div></div></div><div class="df-branch df-group"><div class="df-branches" data-n="2"><div class="df-branch"><div class="df-node df-out"><div class="df-t">Arc length: rθ</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><div class="df-node df-out"><div class="df-t">Chord length: 2r sin(θ/2)</div></div><div class="df-cont">Continue below</div></div></div><div class="df-join"><div class="df-node df-out df-end"><div class="df-t">Segment perimeter = rθ + 2r sin(θ/2)</div></div></div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-4-worked-examples" aria-labelledby="topic-1-4-worked-examples-h"><h2 id="topic-1-4-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-4-example-1--converting-between-degrees-and-radians"><header class="card-head"><span class="badge">Example 1</span><h3>Converting between degrees and radians</h3></header><div class="card-body">
@@ -2808,8 +2846,8 @@ $$\begin{aligned}\sin^2\theta &amp;=1-\cos^2\theta \qquad \qquad \cos^2\theta \\
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-5-workflow-diagrams" aria-labelledby="topic-1-5-workflow-diagrams-h"><h2 id="topic-1-5-workflow-diagrams-h">Workflow diagrams</h2>
-<figure class="flow" id="topic-1-5-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Trigonometry problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Exact value of a 'nice' angle</span><div class="flow-out">Use the 30/45/60 table directly, or CAST + reference angle if outside 0-90</div></div><div class="flow-branch"><span class="flow-chip">Sketch or transform a graph</span><div class="flow-out">Same 4 building blocks as Functions: a sinx, sin(ax), a+sinx, sin(x+a)</div></div><div class="flow-branch"><span class="flow-chip">Evaluate an inverse trig value</span><div class="flow-out">Apply the restricted domain/range table (Step 6) — check the answer lands in the correct range</div></div><div class="flow-branch"><span class="flow-chip">Prove an identity</span><div class="flow-out">Rewrite everything in sin and cos, then use sin²+cos²=1</div></div><div class="flow-branch"><span class="flow-chip">Solve an equation, one trig function, linear-looking</span><div class="flow-out">See <a href="#topic-1-5-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Solve an equation mixing sin² and cos (or similar)</span><div class="flow-out">Hidden quadratic — see Quadratics Step 8, applied via Trigonometry Step 9</div></div></div></div></figure>
-<figure class="flow" id="topic-1-5-diagram-b" role="group" aria-label="Diagram B: Solving $f(\text{argument})=k$ for all solutions in an interval"><figcaption><span class="flow-letter">B</span><span>Solving $f(\text{argument})=k$ for all solutions in an interval</span></figcaption><div class="flow-body"><div class="flow-start">e.g. sin(2x) = k, for x in a given interval</div><div class="flow-step"><span class="flow-n">1</span><div>Substitute u = argument (e.g. u=2x); transform the x-interval into a u-interval</div></div><div class="flow-step"><span class="flow-n">2</span><div>Find the principal value u0 = sin⁻¹k / cos⁻¹k / tan⁻¹k</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Which function?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">sin</span><div class="flow-out">Second family: 180° − u0 (or π − u0)</div></div><div class="flow-branch"><span class="flow-chip">cos</span><div class="flow-out">Second family: −u0 (equivalently 360° − u0)</div></div><div class="flow-branch"><span class="flow-chip">tan</span><div class="flow-out">No second family — only u0 itself repeats each period</div></div></div><div class="flow-step"><span class="flow-n">3</span><div>Add/subtract whole periods to each base solution until the u-interval is covered</div></div><div class="flow-step"><span class="flow-n">4</span><div>Convert back from u to x; check every value lies in the ORIGINAL interval</div></div></div></figure>
+<figure class="dflow" id="topic-1-5-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="df-letter">A</span><span>What method do I actually need?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Trigonometry problem</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What's being asked?</div></div><div class="df-branches" data-n="6"><div class="df-branch"><span class="df-chip">Exact value of a 'nice' angle</span><div class="df-node df-out df-end"><div class="df-t">Use the 30/45/60 table directly, or CAST + reference angle if outside 0-90</div></div></div><div class="df-branch"><span class="df-chip">Sketch or transform a graph</span><div class="df-node df-out df-end"><div class="df-t">Same 4 building blocks as Functions: a sinx, sin(ax), a+sinx, sin(x+a)</div></div></div><div class="df-branch"><span class="df-chip">Evaluate an inverse trig value</span><div class="df-node df-out df-end"><div class="df-t">Apply the restricted domain/range table (Step 6) — check the answer lands in the correct range</div></div></div><div class="df-branch"><span class="df-chip">Prove an identity</span><div class="df-node df-out df-end"><div class="df-t">Rewrite everything in sin and cos, then use sin²+cos²=1</div></div></div><div class="df-branch"><span class="df-chip">Solve an equation, one trig function, linear-looking</span><div class="df-node df-out df-end"><div class="df-t">See <a href="#topic-1-5-diagram-b">Diagram B</a></div></div></div><div class="df-branch"><span class="df-chip">Solve an equation mixing sin² and cos (or similar)</span><div class="df-node df-out df-end"><div class="df-t">Hidden quadratic — see Quadratics Step 8, applied via Trigonometry Step 9</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-5-diagram-b" role="group" aria-label="Diagram B: Solving $f(\text{argument})=k$ for all solutions in an interval"><figcaption><span class="df-letter">B</span><span>Solving $f(\text{argument})=k$ for all solutions in an interval</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">e.g. sin(2x) = k, for x in a given interval</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Substitute u = argument (e.g. u=2x); transform the x-interval into a u-interval</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Find the principal value u0 = sin⁻¹k / cos⁻¹k / tan⁻¹k</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Which function?</div></div><div class="df-branches" data-n="3"><div class="df-branch"><span class="df-chip">sin</span><div class="df-node df-out"><div class="df-t">Second family: 180° − u0 (or π − u0)</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">cos</span><div class="df-node df-out"><div class="df-t">Second family: −u0 (equivalently 360° − u0)</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">tan</span><div class="df-node df-out"><div class="df-t">No second family — only u0 itself repeats each period</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">Add/subtract whole periods to each base solution until the u-interval is covered</div></div><div class="df-node df-step"><span class="df-n">4</span><div class="df-t">Convert back from u to x; check every value lies in the ORIGINAL interval</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-5-worked-examples" aria-labelledby="topic-1-5-worked-examples-h"><h2 id="topic-1-5-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-5-example-1--exact-values-via-cast-and-reference-angle-syllabus-examples"><header class="card-head"><span class="badge">Example 1</span><h3>Exact values via CAST and reference angle (syllabus examples)</h3></header><div class="card-body">
@@ -3151,8 +3189,8 @@ $$S_\infty=\frac{a}{1-r}$$
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-6-workflow-diagrams" aria-labelledby="topic-1-6-workflow-diagrams-h"><h2 id="topic-1-6-workflow-diagrams-h">Workflow diagrams</h2>
-<figure class="flow" id="topic-1-6-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Series problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Expand or find a term of (a+b)^n</span><div class="flow-out">See <a href="#topic-1-6-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Given a sequence with constant DIFFERENCE</span><div class="flow-out">Arithmetic progression — Steps 4-5</div></div><div class="flow-branch"><span class="flow-chip">Given a sequence with constant RATIO</span><div class="flow-out">Geometric progression — Steps 6-7</div></div><div class="flow-branch"><span class="flow-chip">Sum to infinity requested</span><div class="flow-out">Check -1 &lt; r &lt; 1 first, then S∞ = a/(1-r)</div></div><div class="flow-branch"><span class="flow-chip">Three terms given, asked if AP or GP, or to find an unknown</span><div class="flow-out">Set up 2b=a+c (AP) or b²=ac (GP) directly — often becomes a quadratic</div></div></div></div></figure>
-<figure class="flow" id="topic-1-6-diagram-b" role="group" aria-label="Diagram B: Binomial expansion / finding one term"><figcaption><span class="flow-letter">B</span><span>Binomial expansion / finding one term</span></figcaption><div class="flow-body"><div class="flow-start">(a+b)^n, need the whole expansion or one term</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Whole expansion, or just one term?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Whole expansion</span><div class="flow-out">Write out (r+1)th term = C(n,r) a^(n-r) b^r for r = 0,1,...,n</div></div><div class="flow-branch"><span class="flow-chip">One specific term (e.g. term in x^3)</span><div class="flow-out">Identify r from the power needed, substitute directly into C(n,r) a^(n-r) b^r — don't expand everything</div></div></div></div></figure>
+<figure class="dflow" id="topic-1-6-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="df-letter">A</span><span>What method do I actually need?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Series problem</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What's being asked?</div></div><div class="df-branches" data-n="5"><div class="df-branch"><span class="df-chip">Expand or find a term of (a+b)^n</span><div class="df-node df-out df-end"><div class="df-t">See <a href="#topic-1-6-diagram-b">Diagram B</a></div></div></div><div class="df-branch"><span class="df-chip">Given a sequence with constant DIFFERENCE</span><div class="df-node df-out df-end"><div class="df-t">Arithmetic progression — Steps 4-5</div></div></div><div class="df-branch"><span class="df-chip">Given a sequence with constant RATIO</span><div class="df-node df-out df-end"><div class="df-t">Geometric progression — Steps 6-7</div></div></div><div class="df-branch"><span class="df-chip">Sum to infinity requested</span><div class="df-node df-out df-end"><div class="df-t">Check -1 &lt; r &lt; 1 first, then S∞ = a/(1-r)</div></div></div><div class="df-branch"><span class="df-chip">Three terms given, asked if AP or GP, or to find an unknown</span><div class="df-node df-out df-end"><div class="df-t">Set up 2b=a+c (AP) or b²=ac (GP) directly — often becomes a quadratic</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-6-diagram-b" role="group" aria-label="Diagram B: Binomial expansion / finding one term"><figcaption><span class="df-letter">B</span><span>Binomial expansion / finding one term</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">(a+b)^n, need the whole expansion or one term</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Whole expansion, or just one term?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Whole expansion</span><div class="df-node df-out df-end"><div class="df-t">Write out (r+1)th term = C(n,r) a^(n-r) b^r for r = 0,1,...,n</div></div></div><div class="df-branch"><span class="df-chip">One specific term (e.g. term in x^3)</span><div class="df-node df-out df-end"><div class="df-t">Identify r from the power needed, substitute directly into C(n,r) a^(n-r) b^r — don't expand everything</div></div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-6-worked-examples" aria-labelledby="topic-1-6-worked-examples-h"><h2 id="topic-1-6-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-6-example-1--expanding"><header class="card-head"><span class="badge">Example 1</span><h3>Expanding $(1+x)^n$</h3></header><div class="card-body">
@@ -3589,9 +3627,9 @@ $$\frac{dA}{dt}=\frac{dA}{dr}\times\frac{dr}{dt}$$
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-7-workflow-diagrams" aria-labelledby="topic-1-7-workflow-diagrams-h"><h2 id="topic-1-7-workflow-diagrams-h">Workflow diagrams</h2>
-<figure class="flow" id="topic-1-7-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Differentiation problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Just differentiate an expression</span><div class="flow-out">See <a href="#topic-1-7-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Tangent or normal at a point</span><div class="flow-out">Find dy/dx at that point = m, then y - y1 = m(x-x1) [tangent] or y - y1 = -(1/m)(x-x1) [normal]</div></div><div class="flow-branch"><span class="flow-chip">Where is the function increasing/decreasing?</span><div class="flow-out">Solve dy/dx &gt; 0 or &lt; 0 as a Quadratics-style inequality</div></div><div class="flow-branch"><span class="flow-chip">Find and classify stationary points</span><div class="flow-out">Solve dy/dx = 0, then check sign of d²y/dx² at each (Step 8)</div></div><div class="flow-branch"><span class="flow-chip">Rate of change problem, two variables linked</span><div class="flow-out">dA/dt = dA/dr × dr/dt — substitute given rate and value</div></div></div></div></figure>
-<figure class="flow" id="topic-1-7-diagram-b" role="group" aria-label="Diagram B: How to differentiate any expression"><figcaption><span class="flow-letter">B</span><span>How to differentiate any expression</span></figcaption><div class="flow-body"><div class="flow-start">Expression to differentiate</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Any roots, reciprocals, or fractions with x in them?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Rewrite as powers of x first: √x → x^(1/2), 1/x² → x^-2, etc.</div></div><div class="flow-branch"><span class="flow-chip">No</span><div class="flow-cont">Continue below</div></div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Is it a composite function — a bracket/root/fraction raised as a whole to some operation?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes — composite</span><div class="flow-out">Chain rule: let u = inner function, find dy/du and du/dx, multiply</div></div><div class="flow-branch"><span class="flow-chip">No — just powers of x added/subtracted</span><div class="flow-out">Differentiate term by term: power rule + scalar multiple + sum/difference rules</div></div></div></div></figure>
-<figure class="flow" id="topic-1-7-diagram-c" role="group" aria-label="Diagram C: Practical maximum/minimum problems"><figcaption><span class="flow-letter">C</span><span>Practical maximum/minimum problems</span></figcaption><div class="flow-body"><div class="flow-start">Word problem: maximise/minimise some quantity Q</div><div class="flow-step"><span class="flow-n">1</span><div>Define a variable x for what you're free to choose</div></div><div class="flow-step"><span class="flow-n">2</span><div>Write Q as a formula — usually in TWO variables at first</div></div><div class="flow-step"><span class="flow-n">3</span><div>Use the given constraint to write the second variable in terms of x, substitute in</div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Is Q now a product of two expressions in x?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Expand into a single polynomial first — no product rule at this level</div></div><div class="flow-branch"><span class="flow-chip">No</span><div class="flow-cont">Continue below</div></div></div><div class="flow-step"><span class="flow-n">4</span><div>Differentiate term by term directly</div></div><div class="flow-step"><span class="flow-n">5</span><div>Set dQ/dx = 0, solve for x</div></div><div class="flow-step"><span class="flow-n">6</span><div>Check max/min (Step 8) AND check x makes sense in context</div></div></div></figure>
+<figure class="dflow" id="topic-1-7-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="df-letter">A</span><span>What method do I actually need?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Differentiation problem</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What's being asked?</div></div><div class="df-branches" data-n="5"><div class="df-branch"><span class="df-chip">Just differentiate an expression</span><div class="df-node df-out df-end"><div class="df-t">See <a href="#topic-1-7-diagram-b">Diagram B</a></div></div></div><div class="df-branch"><span class="df-chip">Tangent or normal at a point</span><div class="df-node df-out df-end"><div class="df-t">Find dy/dx at that point = m, then y − y1 = m(x-x1) [tangent] or y − y1 = -(1/m)(x-x1) [normal]</div></div></div><div class="df-branch"><span class="df-chip">Where is the function increasing/decreasing?</span><div class="df-node df-out df-end"><div class="df-t">Solve dy/dx &gt; 0 or &lt; 0 as a Quadratics-style inequality</div></div></div><div class="df-branch"><span class="df-chip">Find and classify stationary points</span><div class="df-node df-out df-end"><div class="df-t">Solve dy/dx = 0, then check sign of d²y/dx² at each (Step 8)</div></div></div><div class="df-branch"><span class="df-chip">Rate of change problem, two variables linked</span><div class="df-node df-out df-end"><div class="df-t">dA/dt = dA/dr × dr/dt — substitute given rate and value</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-7-diagram-b" role="group" aria-label="Diagram B: How to differentiate any expression"><figcaption><span class="df-letter">B</span><span>How to differentiate any expression</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Expression to differentiate</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Any roots, reciprocals, or fractions with x in them?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out"><div class="df-t">Rewrite as powers of x first: √x → x^(1/2), 1/x² → x^-2, etc.</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">No</span><div class="df-cont">Continue below</div></div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Is it a composite function — a bracket/root/fraction raised as a whole to some operation?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes — composite</span><div class="df-node df-out df-end"><div class="df-t">Chain rule: let u = inner function, find dy/du and du/dx, multiply</div></div></div><div class="df-branch"><span class="df-chip">No — just powers of x added/subtracted</span><div class="df-node df-out df-end"><div class="df-t">Differentiate term by term: power rule + scalar multiple + sum/difference rules</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-7-diagram-c" role="group" aria-label="Diagram C: Practical maximum/minimum problems"><figcaption><span class="df-letter">C</span><span>Practical maximum/minimum problems</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Word problem: maximise/minimise some quantity Q</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Define a variable x for what you're free to choose</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Write Q as a formula — usually in TWO variables at first</div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">Use the given constraint to write the second variable in terms of x, substitute in</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Is Q now a product of two expressions in x?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out"><div class="df-t">Expand into a single polynomial first — no product rule at this level</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">No</span><div class="df-cont">Continue below</div></div></div><div class="df-node df-step"><span class="df-n">4</span><div class="df-t">Differentiate term by term directly</div></div><div class="df-node df-step"><span class="df-n">5</span><div class="df-t">Set dQ/dx = 0, solve for x</div></div><div class="df-node df-step"><span class="df-n">6</span><div class="df-t">Check max/min (Step 8) AND check x makes sense in context</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-7-worked-examples" aria-labelledby="topic-1-7-worked-examples-h"><h2 id="topic-1-7-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-7-example-1--power-rule-including-negative-and-fractional-indices"><header class="card-head"><span class="badge">Example 1</span><h3>Power rule, including negative and fractional indices</h3></header><div class="card-body">
@@ -4135,9 +4173,9 @@ $$\begin{aligned}V &amp;=\pi\int_a^b(\text{outer})^2\,dx-\pi\int_a^b(\text{inner
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-1-8-workflow-diagrams" aria-labelledby="topic-1-8-workflow-diagrams-h"><h2 id="topic-1-8-workflow-diagrams-h">Workflow diagrams</h2>
-<figure class="flow" id="topic-1-8-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="flow-letter">A</span><span>What method do I actually need?</span></figcaption><div class="flow-body"><div class="flow-start">Integration problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What's being asked?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Just integrate an expression</span><div class="flow-out">Reverse power rule term by term (Step 2), or reverse chain rule for (ax+b)^n (Step 3)</div></div><div class="flow-branch"><span class="flow-chip">Find the equation of a curve from dy/dx</span><div class="flow-out">Integrate, then substitute a known point to find c (Step 4)</div></div><div class="flow-branch"><span class="flow-chip">Evaluate a definite or improper integral</span><div class="flow-out">Find the antiderivative, substitute limits, subtract — no +c needed</div></div><div class="flow-branch"><span class="flow-chip">Find an area</span><div class="flow-out">See <a href="#topic-1-8-diagram-b">Diagram B</a></div></div><div class="flow-branch"><span class="flow-chip">Find a volume of revolution</span><div class="flow-out">See <a href="#topic-1-8-diagram-c">Diagram C</a></div></div></div></div></figure>
-<figure class="flow" id="topic-1-8-diagram-b" role="group" aria-label="Diagram B: Finding an area"><figcaption><span class="flow-letter">B</span><span>Finding an area</span></figcaption><div class="flow-body"><div class="flow-start">Area problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>What bounds the region?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Curve and the x-axis</span><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Does the curve cross the x-axis inside the interval?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Yes</span><div class="flow-out">Split at each crossing point, integrate each piece separately, take |value| of each, add</div></div><div class="flow-branch"><span class="flow-chip">No</span><div class="flow-out">Integrate straight across: ∫y dx</div></div></div></div><div class="flow-branch"><span class="flow-chip">Curve and a line, or two curves</span><div class="flow-out">Find intersection x-values (solve upper = lower), then ∫(upper − lower) dx between them</div></div><div class="flow-branch"><span class="flow-chip">Lines parallel to the axes (not the axes themselves)</span><div class="flow-out">Use those lines as your limits directly, or integrate with respect to y if that's more natural (Step 9)</div></div></div></div></figure>
-<figure class="flow" id="topic-1-8-diagram-c" role="group" aria-label="Diagram C: Finding a volume of revolution"><figcaption><span class="flow-letter">C</span><span>Finding a volume of revolution</span></figcaption><div class="flow-body"><div class="flow-start">Volume of revolution problem</div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Rotating about which axis?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">x-axis</span><div class="flow-out">V = π∫y² dx</div></div><div class="flow-branch"><span class="flow-chip">y-axis</span><div class="flow-out">Rearrange to x = g(y) first, then V = π∫x² dy</div></div></div><div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>Is the region bounded by the axis of rotation itself, or trapped between two curves/lines?</div></div><div class="flow-branches"><div class="flow-branch"><span class="flow-chip">Bounded by the axis</span><div class="flow-out">Use the formula directly with the given limits</div></div><div class="flow-branch"><span class="flow-chip">Trapped between two curves, not touching the axis</span><div class="flow-out">V = π∫(outer)² dx − π∫(inner)² dx, same limits, same axis (Step 12)</div></div></div></div></figure>
+<figure class="dflow" id="topic-1-8-diagram-a" role="group" aria-label="Diagram A: What method do I actually need?"><figcaption><span class="df-letter">A</span><span>What method do I actually need?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Integration problem</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What's being asked?</div></div><div class="df-branches" data-n="5"><div class="df-branch"><span class="df-chip">Just integrate an expression</span><div class="df-node df-out df-end"><div class="df-t">Reverse power rule term by term (Step 2), or reverse chain rule for (ax+b)^n (Step 3)</div></div></div><div class="df-branch"><span class="df-chip">Find the equation of a curve from dy/dx</span><div class="df-node df-out df-end"><div class="df-t">Integrate, then substitute a known point to find c (Step 4)</div></div></div><div class="df-branch"><span class="df-chip">Evaluate a definite or improper integral</span><div class="df-node df-out df-end"><div class="df-t">Find the antiderivative, substitute limits, subtract — no +c needed</div></div></div><div class="df-branch"><span class="df-chip">Find an area</span><div class="df-node df-out df-end"><div class="df-t">See <a href="#topic-1-8-diagram-b">Diagram B</a></div></div></div><div class="df-branch"><span class="df-chip">Find a volume of revolution</span><div class="df-node df-out df-end"><div class="df-t">See <a href="#topic-1-8-diagram-c">Diagram C</a></div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-8-diagram-b" role="group" aria-label="Diagram B: Finding an area"><figcaption><span class="df-letter">B</span><span>Finding an area</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Area problem</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What bounds the region?</div></div><div class="df-branches" data-n="3"><div class="df-branch"><span class="df-chip">Curve and the x-axis</span><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Does the curve cross the x-axis inside the interval?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out df-end"><div class="df-t">Split at each crossing point, integrate each piece separately, take |value| of each, add</div></div></div><div class="df-branch"><span class="df-chip">No</span><div class="df-node df-out df-end"><div class="df-t">Integrate straight across: ∫y dx</div></div></div></div></div><div class="df-branch"><span class="df-chip">Curve and a line, or two curves</span><div class="df-node df-out df-end"><div class="df-t">Find intersection x-values (solve upper = lower), then ∫(upper − lower) dx between them</div></div></div><div class="df-branch"><span class="df-chip">Lines parallel to the axes (not the axes themselves)</span><div class="df-node df-out df-end"><div class="df-t">Use those lines as your limits directly, or integrate with respect to y if that's more natural (Step 9)</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-1-8-diagram-c" role="group" aria-label="Diagram C: Finding a volume of revolution"><figcaption><span class="df-letter">C</span><span>Finding a volume of revolution</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Volume of revolution problem</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Rotating about which axis?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">x-axis</span><div class="df-node df-out"><div class="df-t">V = π∫y² dx</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">y-axis</span><div class="df-node df-out"><div class="df-t">Rearrange to x = g(y) first, then V = π∫x² dy</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Is the region bounded by the axis of rotation itself, or trapped between two curves/lines?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Bounded by the axis</span><div class="df-node df-out df-end"><div class="df-t">Use the formula directly with the given limits</div></div></div><div class="df-branch"><span class="df-chip">Trapped between two curves, not touching the axis</span><div class="df-node df-out df-end"><div class="df-t">V = π∫(outer)² dx − π∫(inner)² dx, same limits, same axis (Step 12)</div></div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-1-8-worked-examples" aria-labelledby="topic-1-8-worked-examples-h"><h2 id="topic-1-8-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-8-example-1--basic-integration-syllabus-example"><header class="card-head"><span class="badge">Example 1</span><h3>Basic integration (syllabus example)</h3></header><div class="card-body">

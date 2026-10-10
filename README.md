@@ -11,7 +11,7 @@ Both pages share one design: a warm cream page, serif body text, ink-ruled callo
 | [`html/pure-math-1.html`](html/pure-math-1.html) — exam technique + all 8 Pure Mathematics 1 topics | `python3 scripts/convert_to_html.py && python3 scripts/assemble_html.py` |
 | [`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all 9 Mechanics chapters | `python3 scripts/convert_mechanics_html.py && python3 scripts/assemble_mechanics_html.py` |
 
-Install the build dependencies once with `pip install -r scripts/requirements.txt`.
+Install the build dependencies once with `pip install -r scripts/requirements.txt`. The shared look lives in `scripts/study_theme.css`; the Set up / Work / Check step colours and the bar colour were checked with a colour-blind-safety validator against the cream page and the dark page.
 
 Pure Mathematics 1 topic files follow this template: syllabus objectives → a quick-reference cheat sheet → why it matters/how it connects to other topics → concept breakdown from the simplest step up → workflow diagrams for "how do I solve this problem type" → worked examples → tips & tricks → common examiner-reported mistakes → a sourced "From the examiner reports" section → a graded practice set with answer key → (where verified) additional citation-backed exam-style questions. Practice questions are original, written in the style of real past papers (never copied verbatim, since Cambridge Assessment holds copyright), each tagged with the real paper it's modeled on and a pointer to where to find that paper for authentic extra practice (CAIE School Support Hub, PapaCambridge, Physics & Maths Tutor, Save My Exams).
 
@@ -71,7 +71,7 @@ Each Mechanics chapter file also carries the coursebook's own **Checklist of lea
 ## How to use this repo
 
 - Each file is fully self-contained — read it top to bottom for that topic, or jump straight to the **quick-reference** box or the **practice set** if you just need to drill.
-- Mermaid diagrams (` ```mermaid ` blocks) render natively on GitHub and in most Markdown viewers; they'll convert directly to interactive diagrams once this is built into HTML.
+- Mermaid diagrams (` ```mermaid ` blocks) render natively on GitHub and in most Markdown viewers; the build redraws each one as an HTML step flow on the study pages (`scripts/flowchart.py`), and refuses to write a page if any chart can't be drawn faithfully.
 - Math is written in LaTeX (`$...$` inline, `$$...$$` for display), which GitHub renders natively and which will feed straight into KaTeX/MathJax for the HTML version.
 - Answer keys are placed in a clearly separated section after each practice set — cover it if you want to attempt questions cold first.
 - Take $g = 10\,\text{m}\,\text{s}^{-2}$ throughout the Mechanics files, per the syllabus's stated convention for this paper.

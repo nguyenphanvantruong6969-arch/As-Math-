@@ -20,6 +20,8 @@ from pathlib import Path
 from markdown_it import MarkdownIt
 from mdit_py_plugins.anchors import anchors_plugin
 
+import flowchart
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SRC_DIR = REPO_ROOT / "Pure-Mathematics-1"
 BUILD_DIR = Path(__file__).resolve().parent / "_build"
@@ -76,7 +78,7 @@ BREAK_OPS = (r"\implies", r"\Rightarrow", r"\iff", "=")
 
 
 def top_level_relations(tex):
-    """Positions of implies/equals signs that sit outside any {...} group or
+    r"""Positions of implies/equals signs that sit outside any {...} group or
     \left...\right pair, as (index, operator) pairs."""
     found, depth, i = [], 0, 0
     while i < len(tex):
@@ -105,7 +107,7 @@ def top_level_relations(tex):
 
 
 def split_inline_math(tex, limit=24):
-    """MathJax never line-breaks inside one inline formula, so a long chain like
+    r"""MathJax never line-breaks inside one inline formula, so a long chain like
     $a=b \implies c=d \implies e$ would run off a phone screen. Split long
     formulas after top-level implies/equals signs into separate formulas the
     browser can wrap between; short formulas are left untouched."""
@@ -128,7 +130,7 @@ def split_inline_math(tex, limit=24):
 
 
 def align_display_math(tex, limit=34):
-    """Long one-line derivations (a = b = c, or p \implies q \implies r) become
+    r"""Long one-line derivations (a = b = c, or p \implies q \implies r) become
     an aligned block with one step per line, which reads like a worked
     solution on paper and fits a phone screen."""
     body = tex.strip()
@@ -150,109 +152,12 @@ def align_display_math(tex, limit=34):
     return "\\begin{aligned}" + " \\\\ ".join(out) + "\\end{aligned}"
 
 
-# ---------- workflow diagrams ----------
-# The Markdown keeps its ```mermaid flowcharts (they render on GitHub). For the
-# study page they are redrawn as a vertical HTML flow: numbered steps, a
-# decision box, then one card per answer with its condition as a chip. Text
-# wraps at full size instead of being shrunk to fit a wide Mermaid fan-out.
-
-FLOW_STATS = {"converted": 0, "fallback": 0}
-
-_NODE = r'([A-Za-z0-9_]+)(?:\[\s*"?(.*?)"?\s*\]|\{\s*"?(.*?)"?\s*\})?'
-
-
-def parse_flowchart(src):
-    lines = [l.strip() for l in src.strip().splitlines()]
-    if not lines or not lines[0].startswith("flowchart"):
-        raise ValueError("not a flowchart")
-    nodes, edges = {}, []
-
-    def node(ident, square, curly):
-        if ident not in nodes:
-            nodes[ident] = {"text": ident, "decision": False}
-        if square is not None:
-            nodes[ident] = {"text": square, "decision": False}
-        if curly is not None:
-            nodes[ident] = {"text": curly, "decision": True}
-        return ident
-
-    edge_re = re.compile(r"^" + _NODE + r'\s*-->\s*(?:\|\s*"?(.*?)"?\s*\|\s*)?' + _NODE + r"$")
-    for line in lines[1:]:
-        if not line:
-            continue
-        m = edge_re.match(line)
-        if not m:
-            raise ValueError(f"unparsed line: {line}")
-        a = node(m.group(1), m.group(2), m.group(3))
-        b = node(m.group(5), m.group(6), m.group(7))
-        edges.append((a, b, m.group(4)))
-    return nodes, edges
-
-
-def render_flow(src):
-    try:
-        nodes, edges = parse_flowchart(src)
-        out = {}
-        for a, b, label in edges:
-            out.setdefault(a, []).append((b, label))
-        targets = {b for _, b, _ in edges}
-        roots = [n for n in nodes if n not in targets]
-        if len(roots) != 1:
-            raise ValueError("expected one start node")
-
-        def reach(start):
-            order, queue = [], [start]
-            while queue:
-                n = queue.pop(0)
-                if n in order:
-                    continue
-                order.append(n)
-                queue.extend(b for b, _ in out.get(n, []))
-            return order
-
-        def text(n):
-            return html.escape(nodes[n]["text"], quote=False)
-
-        def chain(n, stop, top):
-            parts, count = [], [0]
-            while n is not None and n != stop:
-                succ = out.get(n, [])
-                if nodes[n]["decision"] or len(succ) > 1:
-                    parts.append(f'<div class="flow-decision"><span class="flow-q" aria-hidden="true">?</span><div>{text(n)}</div></div>')
-                    reaches = [reach(b) for b, _ in succ]
-                    merge = next((x for x in reaches[0] if all(x in r for r in reaches[1:])), None)
-                    cards = []
-                    for b, label in succ:
-                        chip = html.escape(label or "then", quote=False)
-                        inner = ('<div class="flow-cont">Continue below</div>' if b == merge
-                                 else chain(b, merge, False))
-                        cards.append(f'<div class="flow-branch"><span class="flow-chip">{chip}</span>{inner}</div>')
-                    parts.append('<div class="flow-branches">' + "".join(cards) + "</div>")
-                    n = merge
-                    continue
-                if top and not parts:
-                    parts.append(f'<div class="flow-start">{text(n)}</div>')
-                elif top:
-                    count[0] += 1
-                    parts.append(f'<div class="flow-step"><span class="flow-n">{count[0]}</span><div>{text(n)}</div></div>')
-                else:
-                    parts.append(f'<div class="flow-out">{text(n)}</div>')
-                n = succ[0][0] if succ else None
-            return "".join(parts)
-
-        FLOW_STATS["converted"] += 1
-        return f'<figure class="flow"><div class="flow-body">{chain(roots[0], None, True)}</div></figure>'
-    except ValueError:
-        FLOW_STATS["fallback"] += 1
-        return f'<pre class="mermaid">{html.escape(src, quote=False)}</pre>'
-
-
 def restore_math_and_mermaid(html_text, store):
     for key, content in store.items():
         if key not in html_text:
             continue
         if "TOKMERM" in key:
-            replacement = render_flow(content)
+            replacement = flowchart.safe_render(content)
         elif "TOKDISP" in key:
             replacement = "$$" + html.escape(align_display_math(content), quote=False) + "$$"
         else:  # INL
@@ -390,21 +295,7 @@ def enhance(body_html, chid):
     body_html = re.sub(r'<(h[1-4]) id="([^"]+)"', lambda m: f'<{m.group(1)} id="{chid}-{m.group(2).strip("-")}"', body_html)
     body_html = body_html.replace("<hr />\n", "")
 
-    # Workflow figures: take the bold "A — title" paragraph above each one as
-    # its caption and anchor, then link "See Diagram B" mentions to it.
-    def caption(m):
-        letter, title, fig = m.group(1), m.group(2), m.group(3)
-        title = re.sub(r"^&quot;(.*)&quot;$", r"\1", title.strip())
-        fid = f"{chid}-diagram-{letter.lower()}"
-        plain = re.sub(r"<[^>]+>", "", title).replace('"', "&quot;")
-        return (fig.replace('<figure class="flow">',
-                            f'<figure class="flow" id="{fid}" role="group" aria-label="Diagram {letter}: {plain}">'
-                            f'<figcaption><span class="flow-letter">{letter}</span><span>{title}</span></figcaption>', 1))
-    body_html = re.sub(r'<p><strong>([A-Z]) — (.*?)</strong></p>\s*<p>(<figure class="flow">.*?</figure>)</p>',
-                       caption, body_html, flags=re.DOTALL)
-    body_html = re.sub(r"<p>(<figure class=\"flow\".*?</figure>)</p>", r"\1", body_html, flags=re.DOTALL)
-    body_html = re.sub(r"See Diagram ([A-Z])",
-                       lambda m: f'See <a href="#{chid}-diagram-{m.group(1).lower()}">Diagram {m.group(1)}</a>', body_html)
+    body_html = flowchart.caption_flows(body_html, chid)
 
     # Callouts
     body_html = body_html.replace("<blockquote>", '<aside class="callout callout--key">').replace("</blockquote>", "</aside>")
@@ -462,7 +353,7 @@ def main():
             "counts": counts,
         })
         print(f"converted {fname}: {len(body_html)} chars html, {len(subheads)} subheads")
-    print(f"workflow diagrams: {FLOW_STATS['converted']} drawn as HTML flows, {FLOW_STATS['fallback']} left as Mermaid")
+    flowchart.report()
 
     BUILD_DIR.mkdir(exist_ok=True)
     out_path = BUILD_DIR / "chapters.json"

@@ -20,9 +20,11 @@ from pathlib import Path
 from markdown_it import MarkdownIt
 from mdit_py_plugins.anchors import anchors_plugin
 
+import flowchart
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SRC_DIR = REPO_ROOT / "Mechanics-Paper-4"
-BUILD_DIR = Path(__file__).resolve().parent / "_build"
+BUILD_DIR = Path(__file__).resolve().parent / "_build" / "mechanics"
 
 CHAPTERS = [
     ("01-Velocity-and-Acceleration.md", "M1", "Velocity and acceleration"),
@@ -78,7 +80,7 @@ BREAK_OPS = (r"\implies", r"\Rightarrow", r"\iff", "=")
 
 
 def top_level_relations(tex):
-    """Positions of implies/equals signs that sit outside any {...} group or
+    r"""Positions of implies/equals signs that sit outside any {...} group or
     \left...\right pair, as (index, operator) pairs."""
     found, depth, i = [], 0, 0
     while i < len(tex):
@@ -107,7 +109,7 @@ def top_level_relations(tex):
 
 
 def split_inline_math(tex, limit=24):
-    """MathJax never line-breaks inside one inline formula, so a long chain like
+    r"""MathJax never line-breaks inside one inline formula, so a long chain like
     $a=b \implies c=d \implies e$ would run off a phone screen. Split long
     formulas after top-level implies/equals signs into separate formulas the
     browser can wrap between; short formulas are left untouched."""
@@ -130,7 +132,7 @@ def split_inline_math(tex, limit=24):
 
 
 def align_display_math(tex, limit=34):
-    """Long one-line derivations (a = b = c, or p \implies q \implies r) become
+    r"""Long one-line derivations (a = b = c, or p \implies q \implies r) become
     an aligned block with one step per line, which reads like a worked
     solution on paper and fits a phone screen."""
     body = tex.strip()
@@ -157,7 +159,7 @@ def restore_math_and_mermaid(html_text, store):
         if key not in html_text:
             continue
         if "TOKMERM" in key:
-            replacement = f'<pre class="mermaid">{html.escape(content, quote=False)}</pre>'
+            replacement = flowchart.safe_render(content)
         elif "TOKDISP" in key:
             replacement = "$$" + html.escape(align_display_math(content), quote=False) + "$$"
         else:  # INL
@@ -473,6 +475,7 @@ def enhance(body_html, chid):
     body_html = re.sub(r"-?xqztok[a-z]+\d+zqx", "", body_html)
     body_html = re.sub(r'<(h[1-4]) id="([^"]+)"', lambda m: f'<{m.group(1)} id="{chid}-{m.group(2).strip("-")}"', body_html)
     body_html = body_html.replace("<hr />\n", "")
+    body_html = flowchart.caption_flows(body_html, chid)
 
     # Callouts
     body_html = body_html.replace("<blockquote>", '<aside class="callout callout--key">').replace("</blockquote>", "</aside>")
@@ -538,7 +541,8 @@ def main():
         })
         print(f"converted {fname}: {len(body_html)} chars html, {len(subheads)} subheads")
 
-    BUILD_DIR.mkdir(exist_ok=True)
+    flowchart.report()
+    BUILD_DIR.mkdir(parents=True, exist_ok=True)
     out_path = BUILD_DIR / "chapters.json"
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(chapters_out, f)

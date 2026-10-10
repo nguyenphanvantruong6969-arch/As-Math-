@@ -2,642 +2,571 @@
 <meta name="description" content="Cambridge 9709 Mechanics (Paper 4) study reference: all nine coursebook chapters with checklists, workflows and every end-of-chapter sample question solved.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Be+Vietnam+Pro:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
+/* Shared design for both 9709 study pages (Pure Mathematics 1 and Mechanics).
+   Look: a warm cream page, serif reading text, sans headings and labels, and
+   ink-ruled boxes — taken from the Olympic physics handout the pages are
+   modelled on. assemble_html.py and assemble_mechanics_html.py inline this file. */
 :root{
-  --paper:#faf7ef;
-  --surface:#f2ede0;
-  --surface-2:#fffdf8;
-  --ink:#20242b;
-  --ink-soft:#5c5646;
-  --ink-faint:#857f6a;
-  --board:#2b5a3d;
-  --board-strong:#1e4029;
-  --board-tint:#e4ece1;
-  --board-line:#b9cdb8;
-  --citation:#9a5a1d;
-  --citation-tint:#f5e8d3;
-  --citation-line:#e2c49a;
-  --warn:#a23b2a;
-  --warn-tint:#f7e4dc;
-  --rule:#ddd4bd;
-  --rule-soft:#e9e2cf;
-  --zebra:#f7f3e8;
-  --shadow: 0 1px 2px rgba(30,26,14,0.05), 0 6px 18px rgba(30,26,14,0.05);
-  --measure: 46rem;
-  --mark:#3a8a58;
-  --mark-strong:#2b5a3d;
-  --k-setup:#2a78d6;
-  --k-work:#eb6834;
-  --k-check:#1baf7a;
+  color-scheme: light;
+  --bg:#FBF6E9;          /* page */
+  --paper:#FFFDF6;       /* cards, boxes */
+  --ink:#111111;
+  --mute:#5c5446;
+  --faint:#8a8069;
+  --line:#d9cfb8;
+  --line-soft:#e9e1cc;
+  --head:#f1e9d6;        /* table heads, hover wash */
+  --on-ink:#FFFDF6;      /* text on an ink fill */
+  --amber:#b7791f; --amber-bg:#fbefd5;
+  --green:#2f6b3a; --green-bg:#e7f0e1;
+  --blue:#1f4e79;  --blue-bg:#e6edf3;
+  --red:#9b2c2c;   --red-bg:#f7e5df;
+  /* data colours — validated with the dataviz palette checker on --paper:
+     all-pairs CVD ΔE ≥ 9.4, normal-vision ΔE ≥ 21.6, every slot ≥ 3:1 */
+  --k-setup:#256abf;
+  --k-work:#d95926;
+  --k-check:#199e70;
+  --mark:#256abf;        /* single-series bars = slot 1 */
+  --mark-strong:#1c5cab;
+  --shadow:0 1px 2px rgba(60,48,20,.06), 0 8px 24px rgba(60,48,20,.07);
+  --measure:860px;
+  --sans:"Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --serif:"Noto Serif", Georgia, serif;
 }
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     color-scheme: dark;
-    --paper:#141719;
-    --surface:#1b1f22;
-    --surface-2:#1f2427;
-    --ink:#e9e5d8;
-    --ink-soft:#b0a891;
-    --ink-faint:#7d7763;
-    --board:#7bc39a;
-    --board-strong:#a3dcbc;
-    --board-tint:#1a2820;
-    --board-line:#2f4a39;
-    --citation:#e3a862;
-    --citation-tint:#2a2117;
-    --citation-line:#5a4225;
-    --warn:#f08f78;
-    --warn-tint:#2e1c18;
-    --rule:#33372f;
-    --rule-soft:#2a2e28;
-    --zebra:#1c2124;
-    --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 6px 18px rgba(0,0,0,0.3);
-    --mark:#46a872;
-    --mark-strong:#7bc39a;
-    --k-setup:#3987e5;
-    --k-work:#d95926;
-    --k-check:#199e70;
+    --bg:#17150f; --paper:#211d16; --ink:#efe8d6; --mute:#c2b89f; --faint:#8f8672;
+    --line:#3d3628; --line-soft:#2e291f; --head:#2a251b; --on-ink:#17150f;
+    --amber:#e0a84e; --amber-bg:#2e2415;
+    --green:#8cc79a; --green-bg:#1b2a1d;
+    --blue:#8fb6dc;  --blue-bg:#18222c;
+    --red:#e8968c;   --red-bg:#2e1a17;
+    --k-setup:#3987e5; --k-work:#d95926; --k-check:#199e70;
+    --mark:#3987e5; --mark-strong:#6da7ec;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
   }
 }
 :root[data-theme="dark"]{
   color-scheme: dark;
-  --paper:#141719;
-  --surface:#1b1f22;
-  --surface-2:#1f2427;
-  --ink:#e9e5d8;
-  --ink-soft:#b0a891;
-  --ink-faint:#7d7763;
-  --board:#7bc39a;
-  --board-strong:#a3dcbc;
-  --board-tint:#1a2820;
-  --board-line:#2f4a39;
-  --citation:#e3a862;
-  --citation-tint:#2a2117;
-  --citation-line:#5a4225;
-  --warn:#f08f78;
-  --warn-tint:#2e1c18;
-  --rule:#33372f;
-  --rule-soft:#2a2e28;
-  --zebra:#1c2124;
-  --shadow: 0 1px 2px rgba(0,0,0,0.4), 0 6px 18px rgba(0,0,0,0.3);
-  --mark:#46a872;
-  --mark-strong:#7bc39a;
-  --k-setup:#3987e5;
-  --k-work:#d95926;
-  --k-check:#199e70;
+  --bg:#17150f; --paper:#211d16; --ink:#efe8d6; --mute:#c2b89f; --faint:#8f8672;
+  --line:#3d3628; --line-soft:#2e291f; --head:#2a251b; --on-ink:#17150f;
+  --amber:#e0a84e; --amber-bg:#2e2415;
+  --green:#8cc79a; --green-bg:#1b2a1d;
+  --blue:#8fb6dc;  --blue-bg:#18222c;
+  --red:#e8968c;   --red-bg:#2e1a17;
+  --k-setup:#3987e5; --k-work:#d95926; --k-check:#199e70;
+  --mark:#3987e5; --mark-strong:#6da7ec;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
 }
 
-*{box-sizing:border-box;}
-html{scroll-behavior:smooth; scroll-padding-top:24px;}
-@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto;} *{transition:none!important;} }
+/* ---------- base ---------- */
+*{ box-sizing:border-box; }
+html{ scroll-behavior:smooth; scroll-padding-top:24px; }
+@media (prefers-reduced-motion: reduce){ html{ scroll-behavior:auto; } *{ transition:none !important; } }
 body{
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
-  font-family:"Source Sans 3", "Segoe UI", system-ui, sans-serif;
-  font-size:17.5px;
-  line-height:1.7;
-  -webkit-font-smoothing:antialiased;
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:var(--serif); font-size:17px; line-height:1.7;
+  -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
 }
-::selection{ background: var(--board-tint); color: var(--board-strong); }
-
-a{ color: var(--board); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-a:hover{ color: var(--board-strong); }
-a:focus-visible, button:focus-visible, summary:focus-visible{
-  outline: 2px solid var(--board); outline-offset: 2px; border-radius:4px;
+::selection{ background:var(--amber-bg); color:var(--ink); }
+a{ color:var(--ink); text-decoration-thickness:1px; text-underline-offset:3px; text-decoration-color:var(--faint); }
+a:hover{ text-decoration-color:var(--ink); }
+a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible{
+  outline:2px solid var(--ink); outline-offset:2px; border-radius:4px;
 }
-h1,h2,h3,h4{
-  font-family:"Spectral", Georgia, serif;
-  color:var(--ink);
-  font-weight:600;
-  text-wrap:balance;
-  line-height:1.25;
-}
+h1,h2,h3,h4{ font-family:var(--sans); color:var(--ink); font-weight:700; line-height:1.25; text-wrap:balance; }
 b, strong{ font-weight:700; }
+.kicker, .eyebrow, .ov-label, .toc-label{
+  font-family:var(--sans); font-size:12.5px; font-weight:600; letter-spacing:.12em;
+  text-transform:uppercase; color:var(--mute);
+}
 
 /* ---------- reading progress ---------- */
-.progress{
-  position:fixed; top:0; left:0; right:0; height:3px; z-index:50;
-  background:transparent; pointer-events:none;
-}
-.progress span{ display:block; height:100%; width:0; background:var(--board); }
+.progress{ position:fixed; top:0; left:0; right:0; height:3px; z-index:50; pointer-events:none; }
+.progress span{ display:block; height:100%; width:0; background:var(--ink); }
 
-/* ---------- shell ---------- */
+/* ---------- shell + sidebar ---------- */
 .shell{ display:flex; min-height:100vh; }
-
 .sidebar{
-  width:280px; flex:0 0 280px;
-  background:var(--surface);
-  border-right:1px solid var(--rule);
-  position:sticky; top:0; height:100vh;
-  overflow-y:auto; overscroll-behavior:contain;
-  padding: 24px 0 28px;
+  width:286px; flex:0 0 286px; background:var(--bg); border-right:1px solid var(--line);
+  position:sticky; top:0; height:100vh; overflow-y:auto; overscroll-behavior:contain;
+  padding:28px 0 28px;
 }
-.brand{ padding: 0 24px 20px; border-bottom:1px solid var(--rule); }
-.kicker{
-  font-family:"IBM Plex Mono", monospace; font-size:11.5px; letter-spacing:.08em;
-  text-transform:uppercase; color:var(--citation); font-weight:500;
-}
-.brand h2{ margin:8px 0 4px; font-size:1.3rem; }
-.brand p{ margin:0; font-size:13.5px; color:var(--ink-soft); }
-
-.nav{ list-style:none; margin:14px 0 0; padding:0 12px; display:flex; flex-direction:column; gap:2px; }
+.brand{ padding:0 24px 20px; margin:0 0 6px; border-bottom:2px solid var(--ink); margin-inline:24px; padding-inline:0; }
+.brand .kicker{ font-size:11.5px; }
+.brand h2{ margin:6px 0 2px; font-size:1.45rem; }
+.brand p{ margin:0; font-size:14px; color:var(--mute); }
+.nav{ list-style:none; margin:14px 0 0; padding:0 14px; display:flex; flex-direction:column; gap:2px; }
 .navlink{
-  display:flex; align-items:baseline; gap:12px;
-  padding:9px 12px; border-radius:8px;
-  color:var(--ink); text-decoration:none;
+  display:flex; align-items:center; gap:12px; padding:8px 10px; border-radius:8px;
+  color:var(--ink); text-decoration:none; border-left:3px solid transparent;
 }
-.navlink:hover{ background:var(--board-tint); color:var(--ink); }
-.navitem.active > .navlink{ background:var(--board-tint); color:var(--board-strong); font-weight:600; }
+.navlink:hover{ background:var(--head); }
+.navitem.active > .navlink{ background:var(--paper); border-left-color:var(--ink); box-shadow:0 0 0 1px var(--line); }
 .navcode{
-  font-family:"IBM Plex Mono", monospace; font-size:12px; color:var(--ink-faint);
-  flex:0 0 28px;
+  flex:0 0 auto; min-width:34px; text-align:center; font:700 11.5px/1 var(--sans);
+  padding:4px 7px; border-radius:999px; border:1px solid var(--line); color:var(--mute); background:var(--paper);
 }
-.navitem.active .navcode{ color:var(--board); }
-.navtitle{ font-size:15px; }
-.subnav{ list-style:none; margin:4px 0 8px; padding:0 0 0 52px; display:none; }
+.navitem.active .navcode{ border-color:var(--ink); background:var(--ink); color:var(--on-ink); }
+.navtitle{ font:600 14.5px/1.35 var(--sans); }
+.subnav{ list-style:none; margin:4px 0 10px; padding:0 0 0 58px; display:none; }
 .navitem.active .subnav{ display:block; }
 .sublink{
-  display:block; padding:3px 10px; font-size:13.5px; line-height:1.45;
-  color:var(--ink-soft); text-decoration:none; border-radius:6px;
+  display:block; padding:3px 8px; font-size:14px; line-height:1.45; color:var(--mute);
+  text-decoration:none; border-radius:6px;
 }
-.sublink:hover{ color:var(--board-strong); background:var(--board-tint); }
-.sublink.current{ color:var(--board-strong); font-weight:600; }
-
+.sublink:hover{ color:var(--ink); background:var(--head); }
+.sublink.current{ color:var(--ink); font-weight:700; }
 .sidebar-foot{
-  padding: 18px 24px 0; margin-top:18px; border-top:1px solid var(--rule);
-  font-size:12.5px; color:var(--ink-faint); line-height:1.6;
+  margin:18px 24px 0; padding-top:16px; border-top:1px solid var(--line);
+  font-size:13px; color:var(--mute); line-height:1.6;
 }
-
 .main{ flex:1 1 auto; min-width:0; }
 .topbar{
-  display:none;
-  position:sticky; top:env(safe-area-inset-top, 0px); z-index:20;
-  background:var(--paper); border-bottom:1px solid var(--rule);
+  display:none; position:sticky; top:env(safe-area-inset-top, 0px); z-index:20;
+  background:var(--bg); border-bottom:1px solid var(--line);
   padding:10px 16px; align-items:center; justify-content:space-between; gap:12px;
 }
 .topbar h2{ font-size:1rem; margin:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .menu-btn{
-  border:1px solid var(--rule); background:var(--surface-2); color:var(--ink);
-  border-radius:8px; padding:7px 12px; font-size:14px; cursor:pointer;
-  font-family:inherit; flex:0 0 auto;
+  border:1px solid var(--ink); background:var(--paper); color:var(--ink); border-radius:999px;
+  padding:6px 14px; font:600 14px var(--sans); cursor:pointer; flex:0 0 auto;
 }
 
-/* ---------- intro ---------- */
-.intro, .content{ max-width: calc(var(--measure) + 64px); margin:0 auto; padding-inline:32px; }
-.intro{ padding-block: 64px 24px; }
-.intro .kicker{ display:block; margin-bottom:12px; }
-.intro h1{ font-size:2.5rem; margin:0 0 16px; letter-spacing:-.01em; }
-.intro .lead{ font-size:1.12rem; color:var(--ink-soft); max-width:60ch; margin:0 0 28px; }
-.howto{
-  display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; margin:0 0 36px; padding:0; list-style:none;
-  counter-reset: how;
-}
+/* ---------- intro (hero) ---------- */
+.intro, .content{ max-width:calc(var(--measure) + 64px); margin:0 auto; padding-inline:32px; }
+.intro{ padding-block:56px 8px; }
+.intro > .kicker{ display:block; margin:0 0 10px; }
+.intro h1{ font-size:clamp(30px, 5vw, 44px); margin:0 0 14px; letter-spacing:-.01em; }
+.intro .lead{ font-size:18px; color:var(--mute); margin:0 0 26px; padding-bottom:26px; border-bottom:2px solid var(--ink); }
+.howto{ display:grid; grid-template-columns:repeat(3, 1fr); gap:12px; margin:0 0 34px; padding:0; list-style:none; counter-reset:how; }
 .howto li{
-  background:var(--surface-2); border:1px solid var(--rule-soft); border-radius:12px;
-  padding:14px 16px; font-size:15px; line-height:1.5; color:var(--ink-soft);
-  counter-increment: how;
+  background:var(--paper); border:1px solid var(--line); border-left:5px solid var(--ink); border-radius:8px;
+  padding:12px 14px; font-size:15px; line-height:1.55; color:var(--mute); counter-increment:how;
 }
 .howto li::before{
-  content: counter(how); display:inline-grid; place-items:center;
-  width:22px; height:22px; border-radius:50%; margin-bottom:8px;
-  background:var(--board); color:var(--paper); font:600 12px "IBM Plex Mono", monospace;
+  content:counter(how); display:inline-grid; place-items:center; width:22px; height:22px; border-radius:50%;
+  margin-bottom:6px; background:var(--ink); color:var(--on-ink); font:700 12px var(--sans);
 }
-.howto b{ display:block; color:var(--ink); font-size:15.5px; }
-.ov-label{ font-family:"IBM Plex Mono", monospace; font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint); margin:0 0 12px; }
-.overview{ display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; }
+.howto b{ display:block; color:var(--ink); font:700 15.5px/1.4 var(--sans); margin-bottom:2px; }
+.ov-label{ margin:0 0 10px; }
+.overview{ display:grid; grid-template-columns:repeat(auto-fill, minmax(210px, 1fr)); gap:10px; }
 .ov-card{
-  display:flex; flex-direction:column; gap:2px;
-  padding:14px 14px 12px; border-radius:10px; text-decoration:none;
-  background:var(--surface); border:1px solid var(--rule-soft); color:var(--ink);
-  transition: border-color .15s ease, background .15s ease;
+  display:flex; flex-direction:column; gap:3px; padding:14px 14px 12px; border-radius:10px; text-decoration:none;
+  background:var(--paper); border:1px solid var(--line); color:var(--ink);
+  transition:border-color .15s ease, transform .15s ease;
 }
-.ov-card:hover{ border-color:var(--board-line); background:var(--board-tint); color:var(--ink); }
-.ov-code{ font-family:"IBM Plex Mono", monospace; font-size:12px; color:var(--citation); }
-.ov-title{ font-family:"Spectral", Georgia, serif; font-weight:600; font-size:1.05rem; line-height:1.25; }
-.ov-stats{ font-size:12.5px; color:var(--ink-faint); margin-top:auto; padding-top:6px; }
+.ov-card:hover{ border-color:var(--ink); transform:translateY(-1px); }
+.ov-code{
+  align-self:flex-start; font:700 11.5px var(--sans); padding:1px 8px; border-radius:999px; border:1px solid var(--ink);
+}
+.ov-title{ font:700 16px/1.3 var(--sans); margin-top:4px; }
+.ov-stats{ font-size:13px; color:var(--mute); margin-top:auto; padding-top:6px; }
 
 /* ---------- chapters ---------- */
-.content{ padding-block: 8px 96px; }
-.chapter{ padding-top:72px; }
-.chapter + .chapter{ border-top:2px solid var(--rule); margin-top:72px; }
-.eyebrow{
-  font-family:"IBM Plex Mono", monospace; font-size:12.5px; letter-spacing:.06em;
-  text-transform:uppercase; color:var(--citation); margin:0 0 10px;
+.content{ padding-block:8px 96px; }
+.chapter{ padding-top:64px; }
+.chapter + .chapter{ margin-top:72px; }
+.chapter-head{ padding-bottom:22px; border-bottom:2px solid var(--ink); }
+.eyebrow{ margin:0 0 8px; }
+.chapter-head h1{ font-size:clamp(28px, 5vw, 40px); margin:0 0 10px; letter-spacing:-.01em; }
+.chapter-stats{ display:flex; flex-wrap:wrap; gap:4px 18px; margin:0 0 18px; font-size:15.5px; color:var(--mute); }
+.chapter-stats b{ color:var(--ink); font-family:var(--sans); }
+/* in-chapter contents: the reference handout's pill row */
+.chapter-toc{ margin:0; }
+.toc-label{ margin:0 0 8px; }
+.chapter-toc ol{ margin:0; padding:0; list-style:none; display:flex; flex-wrap:wrap; gap:6px; }
+.chapter-toc li{ margin:0; }
+.chapter-toc a{
+  display:inline-block; font:600 13px/1.3 var(--sans); text-decoration:none; color:var(--ink);
+  padding:6px 11px; border-radius:999px; border:1px solid var(--line); background:var(--paper);
 }
-.chapter-head h1{ font-size:2.4rem; margin:0 0 12px; letter-spacing:-.01em; }
-.chapter-stats{ display:flex; flex-wrap:wrap; gap:6px 20px; margin:0 0 24px; font-size:14.5px; color:var(--ink-soft); }
-.chapter-stats b{ color:var(--board-strong); font-variant-numeric:tabular-nums; }
-.chapter-toc{
-  background:var(--surface); border:1px solid var(--rule-soft); border-radius:12px;
-  padding:16px 20px 18px;
-}
-.toc-label{ font-family:"IBM Plex Mono", monospace; font-size:11.5px; letter-spacing:.07em; text-transform:uppercase; color:var(--ink-faint); margin:0 0 10px; }
-.chapter-toc ol{
-  margin:0; padding:0; list-style:none; counter-reset: toc;
-  display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:4px 18px;
-}
-.chapter-toc li{ counter-increment: toc; font-size:14.5px; line-height:1.45; }
-.chapter-toc a{ display:flex; gap:8px; padding:3px 0; text-decoration:none; color:var(--ink); }
-.chapter-toc a::before{
-  content: counter(toc, decimal-leading-zero); font:500 11.5px "IBM Plex Mono", monospace;
-  color:var(--ink-faint); padding-top:3px;
-}
-.chapter-toc a:hover{ color:var(--board-strong); text-decoration:underline; }
+.chapter-toc a:hover{ border-color:var(--ink); }
 
 /* ---------- body typography ---------- */
-.chapter-body{ margin-top:16px; overflow-wrap:break-word; }
+.chapter-body{ overflow-wrap:break-word; }
 .chapter-body mjx-container.wide{ display:inline-block; max-width:100%; overflow-x:auto; overflow-y:hidden; vertical-align:middle; }
-.chapter-body > .blk:first-child{ margin-top:48px; }
-.blk{ margin-top:64px; }
-.blk > h2{
-  font-size:1.6rem; margin:0 0 20px; color:var(--board-strong);
-  display:flex; align-items:baseline; gap:12px;
-}
-.blk > h2::after{ content:""; flex:1; height:1px; background:var(--rule); transform:translateY(-6px); }
-.chapter-body h3{ font-size:1.18rem; margin:32px 0 12px; }
-.chapter-body p{ margin:0 0 16px; }
-.chapter-body ul, .chapter-body ol{ margin:0 0 18px; padding-left:1.4em; }
-.chapter-body li{ margin:6px 0; }
-.chapter-body li::marker{ color:var(--ink-faint); }
-.chapter-body mjx-container[display="true"]{ margin:18px 0 !important; overflow-x:auto; overflow-y:hidden; padding:2px 0; }
+.blk{ margin-top:56px; }
+.blk > h2{ font-size:26px; line-height:1.3; margin:0 0 14px; padding-top:14px; border-top:1px solid var(--line); }
+.chapter-body > .blk:first-child > h2{ border-top:none; padding-top:0; }
+.chapter-body h3{ font-size:20px; margin:32px 0 8px; }
+.chapter-body h4{ font-size:17px; margin:20px 0 6px; }
+.chapter-body p{ margin:10px 0; }
+.chapter-body ul, .chapter-body ol{ margin:10px 0 14px; padding-left:22px; }
+.chapter-body li{ margin:4px 0; }
+.chapter-body li::marker{ color:var(--mute); }
+.chapter-body mjx-container[display="true"]{ margin:14px 0 !important; overflow-x:auto; overflow-y:hidden; padding:2px 0; }
+.nobr{ white-space:nowrap; }
 
 /* tables */
-.table-wrap{ overflow-x:auto; margin:8px 0 24px; border:1px solid var(--rule); border-radius:10px; background:var(--surface-2); }
-.chapter-body table{ width:100%; border-collapse:collapse; font-size:15.5px; line-height:1.55; }
-.chapter-body th, .chapter-body td{
-  padding:11px 16px; border-bottom:1px solid var(--rule-soft); text-align:left;
-  vertical-align:top; font-variant-numeric:tabular-nums;
-}
-.chapter-body tbody tr:nth-child(even) td{ background:var(--zebra); }
-.chapter-body thead th{
-  background:var(--board-tint); color:var(--board-strong);
-  font-family:"IBM Plex Mono", monospace; font-size:12px;
-  text-transform:uppercase; letter-spacing:.04em; font-weight:600;
-  border-bottom:1px solid var(--board-line);
-}
-.chapter-body tbody tr:last-child td{ border-bottom:none; }
+.table-wrap{ overflow-x:auto; margin:14px 0 18px; }
+.chapter-body table{ width:100%; border-collapse:collapse; background:var(--paper); font-size:15.5px; line-height:1.55; }
+.chapter-body th, .chapter-body td{ border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; }
+.chapter-body thead th, .chapter-body th{ background:var(--head); font:700 14px/1.4 var(--sans); }
+td.num{ text-align:right; font-variant-numeric:tabular-nums; }
 
-/* section-specific treatments */
-.blk--quickref{
-  background:var(--surface); border:1px solid var(--rule); border-radius:16px;
-  padding:28px 28px 12px;
+/* ---------- boxes (the handout's ink-ruled callouts) ---------- */
+.callout, .blk--recall > p, .blk--quickref, .blk--examiner, .blk--checklist > ul{
+  display:block; background:var(--paper); border:1px solid var(--line); border-left:5px solid var(--ink);
+  border-radius:8px; padding:12px 16px; margin:16px 0;
 }
-.blk--quickref > h2::after{ display:none; }
-.blk--why > p:first-of-type{ font-size:1.08rem; }
+.callout > :first-child{ margin-top:0; } .callout > :last-child{ margin-bottom:0; }
+aside.callout > p{ margin:6px 0; }
+.callout--plain{ font-size:17.5px; }
+/* the bold lead ("Key idea:", "In plain words:") becomes the box's small caps tag */
+.callout > strong:first-child, .callout > p:first-child > strong:first-child{
+  display:block; margin-bottom:4px; font:700 12px/1.4 var(--sans); letter-spacing:.08em; text-transform:uppercase;
+}
+.blk--quickref{ background:var(--blue-bg); border-color:var(--line); border-left-color:var(--blue); padding:6px 22px 14px; margin-top:56px; }
+.blk--quickref > h2{ border-top:none; padding-top:10px; font-size:22px; }
+.blk--quickref table{ background:var(--paper); }
+.blk--why > p:first-of-type{ font-size:18px; }
+.lede{ font-size:18px; }
+.blk--recall > p{ font-size:16.5px; }
+.blk--checklist > ul{ padding:12px 18px 12px 36px; }
+.blk--checklist > p:first-of-type em{ font-size:15px; color:var(--mute); }
 
-.blk--tips ul, .blk--mistakes ul{ list-style:none; padding:0; display:flex; flex-direction:column; gap:12px; }
-.blk--tips li, .blk--mistakes li{
-  margin:0; padding:14px 18px 14px 50px; position:relative;
-  border-radius:10px; line-height:1.6;
+/* tips / mistakes / technique: one box per point */
+.blk--tips ul, .blk--mistakes ul, .blk--technique ul, .blk--examiner ol, .blk--examiner ul{
+  list-style:none; padding:0; display:flex; flex-direction:column; gap:10px; margin:12px 0;
 }
-.blk--tips li{ background:var(--board-tint); }
-.blk--mistakes li{ background:var(--warn-tint); }
-.blk--tips li::before, .blk--mistakes li::before{
-  position:absolute; left:16px; top:15px; width:22px; height:22px; border-radius:50%;
-  display:grid; place-items:center; font:700 13px "IBM Plex Mono", monospace; color:var(--paper);
+.blk--tips li, .blk--mistakes li, .blk--technique li{
+  margin:0; padding:12px 16px 12px 46px; position:relative; line-height:1.6;
+  border:1px solid var(--line); border-left:5px solid var(--green); border-radius:8px; background:var(--green-bg);
 }
-.blk--tips li::before{ content:"+"; background:var(--board); }
-.blk--mistakes li::before{ content:"!"; background:var(--warn); }
-
-.blk--technique ul{ list-style:none; padding:0; display:flex; flex-direction:column; gap:12px; }
-.blk--technique li{ margin:0; padding:14px 18px 14px 50px; position:relative; border-radius:10px; line-height:1.6; background:var(--board-tint); }
-.blk--technique li::before{
-  content:"+"; position:absolute; left:16px; top:15px; width:22px; height:22px; border-radius:50%;
-  display:grid; place-items:center; font:700 13px "IBM Plex Mono", monospace; color:var(--paper); background:var(--board);
+.blk--mistakes li{ border-left-color:var(--amber); background:var(--amber-bg); }
+.blk--tips li::before, .blk--mistakes li::before, .blk--technique li::before{
+  content:"+"; position:absolute; left:14px; top:14px; width:20px; height:20px; border-radius:50%;
+  display:grid; place-items:center; font:700 13px/1 var(--sans); color:var(--on-ink); background:var(--green);
 }
-.blk--examiner{
-  background:var(--citation-tint); border:1px solid var(--citation-line); border-radius:16px;
-  padding:26px 26px 10px;
-}
-.blk--examiner > h2{ color:var(--citation); }
-.blk--examiner > h2::after{ background:var(--citation-line); }
-.blk--examiner ol, .blk--examiner ul{ list-style:none; padding:0; counter-reset: er; display:flex; flex-direction:column; gap:12px; }
+.blk--mistakes li::before{ content:"!"; background:var(--amber); }
+.blk--examiner{ background:var(--amber-bg); border-left-color:var(--amber); padding:4px 20px 12px; margin-top:56px; }
+.blk--examiner > h2{ border-top:none; padding-top:10px; font-size:22px; }
+.blk--examiner ol, .blk--examiner ul{ counter-reset:er; }
 .blk--examiner li{
-  counter-increment: er; margin:0; padding:12px 16px 12px 48px; position:relative;
-  background:var(--surface-2); border-radius:10px; line-height:1.6;
+  counter-increment:er; margin:0; padding:10px 14px 10px 44px; position:relative;
+  background:var(--paper); border:1px solid var(--line); border-radius:8px; line-height:1.6;
 }
 .blk--examiner li::before{
-  content: counter(er); position:absolute; left:14px; top:13px; width:22px; height:22px; border-radius:50%;
-  display:grid; place-items:center; font:600 12px "IBM Plex Mono", monospace; color:var(--paper); background:var(--citation);
+  content:counter(er); position:absolute; left:12px; top:12px; width:20px; height:20px; border-radius:50%;
+  display:grid; place-items:center; font:700 11.5px/1 var(--sans); color:var(--on-ink); background:var(--ink);
 }
-.blk--examiner > p:last-child, .blk--technique > p:last-child{ font-size:14px; color:var(--ink-soft); }
-.blk--recall > p{ background:var(--citation-tint); border:1px solid var(--citation-line); border-radius:12px; padding:16px 20px; }
+.blk--examiner > p:last-child, .blk--technique > p:last-child{ font-size:14.5px; color:var(--mute); }
 .blk--reading{ font-size:16px; }
-.blk--reading > p:last-child{ color:var(--ink-soft); font-size:14.5px; }
+.blk--reading > p:last-child{ color:var(--mute); font-size:14.5px; }
+.mini{ font-size:16.5px; background:var(--paper); border:1px solid var(--line); border-left:5px solid var(--ink); border-radius:8px; padding:10px 14px; }
+.mini strong:first-child{ font:700 12px var(--sans); letter-spacing:.08em; text-transform:uppercase; margin-right:6px; }
+.note{ font-size:15px; color:var(--mute); }
+.workflow-tag{
+  display:inline-block; font-size:15px; padding:4px 12px; border-radius:999px;
+  background:var(--paper); border:1px solid var(--line); color:var(--mute);
+}
+.workflow-tag strong{ font-family:var(--sans); color:var(--ink); }
 
-/* cards: concept steps & worked examples */
+/* ---------- pills: badges and chips ---------- */
+.badge, .chip, .q-num, .a-label, .df-letter, .df-case{
+  display:inline-block; font:700 12px/1.5 var(--sans); padding:1px 9px; border-radius:999px;
+  border:1px solid var(--ink); color:var(--ink); background:transparent; vertical-align:middle; white-space:nowrap;
+}
+.badge{ letter-spacing:.04em; text-transform:uppercase; font-size:11.5px; }
+.badge--sample, .badge--type, .q-num, .df-letter{ background:var(--ink); color:var(--on-ink); }
+.card--example .badge{ border-color:var(--blue); color:var(--blue); }
+.chip{ border-color:var(--line); color:var(--mute); font-weight:600; background:var(--paper); }
+.chip--paper{ border-color:var(--amber); color:var(--ink); background:var(--amber-bg); }
+.chip--proof{ border-color:var(--blue); color:var(--ink); background:var(--blue-bg); }
+.chip--problem{ border-color:var(--red); color:var(--ink); background:var(--red-bg); }
+.chip--modelling{ border-color:var(--green); color:var(--ink); background:var(--green-bg); }
+.chip--q, .chip--type{ text-decoration:none; }
+.chip--q{ border-color:var(--ink); color:var(--ink); background:var(--paper); }
+.chip--type{ border-color:var(--ink); color:var(--on-ink); background:var(--ink); }
+.chip--q:hover, .chip--type:hover{ box-shadow:0 0 0 2px var(--line); }
+.a-label{ font-size:11.5px; padding:0 7px; margin-right:4px; }
+
+/* ---------- cards (the handout's .ex block) ---------- */
 .card{ margin:0 0 20px; }
-.card-head{ display:flex; flex-direction:column; align-items:flex-start; gap:6px; margin-bottom:10px; }
-.card-head h3{ margin:0; font-size:1.22rem; }
-.badge{
-  font:600 11.5px "IBM Plex Mono", monospace; letter-spacing:.06em; text-transform:uppercase;
-  padding:3px 9px; border-radius:999px; background:var(--board-tint); color:var(--board-strong);
-}
-.card--step{ padding:24px 0 8px; border-top:1px solid var(--rule-soft); }
+.card-head{ display:flex; flex-direction:column; align-items:flex-start; gap:6px; margin-bottom:8px; }
+.card-head h3{ margin:0; font-size:19px; }
+.card--step{ padding:20px 0 6px; border-top:1px solid var(--line-soft); }
 .blk--concepts > .card--step:first-of-type{ border-top:none; padding-top:4px; }
-.card--example{
-  background:var(--surface-2); border:1px solid var(--rule); border-radius:14px;
-  padding:22px 24px 8px; box-shadow:var(--shadow); margin-bottom:24px;
+.card--example, .card--sample, .q-card, .type-card, .type-chart, .finder{
+  background:var(--paper); border:1px solid var(--line); border-radius:10px;
 }
-.card--example .badge{ background:var(--citation-tint); color:var(--citation); }
-
-/* sample questions */
-.blk--samples > p:first-of-type{ color:var(--ink-soft); }
-.card--sample{
-  background:var(--surface-2); border:1px solid var(--rule); border-radius:14px;
-  padding:22px 24px 6px; margin-bottom:24px;
-}
-.card--sample .card-head h3{ font-size:1.18rem; }
+.card--example, .card--sample{ padding:16px 18px 6px; margin:22px 0; }
+.card--sample .card-head h3{ font-size:18px; }
 .sq-meta{ display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
-.badge--sample{ background:var(--board); color:var(--paper); }
-.chip{
-  font:500 11.5px "IBM Plex Mono", monospace; letter-spacing:.03em;
-  padding:2px 8px; border-radius:999px; border:1px solid var(--rule); color:var(--ink-soft);
-}
-.chip--paper{ background:var(--citation-tint); border-color:var(--citation-line); color:var(--citation); }
-.chip--proof{ border-color:var(--board-line); color:var(--board-strong); }
-.chip--problem{ border-color:var(--warn); color:var(--warn); }
-.wf{
-  margin:16px 0 4px; padding:12px 18px 4px; border-radius:10px;
-  background:var(--board-tint); border:1px solid var(--board-line);
-}
-.wf-label{
-  margin:0 0 4px; font:600 11.5px "IBM Plex Mono", monospace; letter-spacing:.08em;
-  text-transform:uppercase; color:var(--board-strong);
-}
+.wf{ margin:14px 0 6px; padding:10px 16px 4px; border-radius:8px; background:var(--blue-bg); border-left:5px solid var(--blue); }
+.wf-label{ margin:0 0 4px; font:700 12px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--ink); }
 .wf ol{ margin:0 0 8px; padding-left:22px; }
 .wf li{ margin:2px 0; }
-.card--sample details{ margin:14px 0 18px; }
-.blk--checklist > ul{ background:var(--citation-tint); border:1px solid var(--citation-line); border-radius:12px; padding:14px 20px 14px 38px; }
-.blk--checklist > p:first-of-type em{ font-size:14.5px; color:var(--ink-soft); }
 
-/* question-type workflows */
-.type-chart{
-  margin:8px 0 28px; padding:20px 22px 12px; border-radius:14px;
-  background:var(--surface-2); border:1px solid var(--rule);
+/* practice questions */
+.q-card{ padding:14px 18px 12px; margin:0 0 14px; }
+.q-head{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-bottom:6px; }
+.q-num{ min-width:38px; text-align:center; }
+.q-card--exam .q-num{ background:var(--amber); border-color:var(--amber); color:#fff; }
+.q-tag{ font-size:14px; color:var(--mute); font-style:italic; line-height:1.4; }
+.q-body p{ margin:0 0 8px; }
+.q-meta{
+  margin:10px 0 0; padding-top:10px; border-top:1px dashed var(--line);
+  display:grid; grid-template-columns:1fr 1fr; gap:10px 20px; font-size:14.5px; line-height:1.55;
 }
-.type-chart figcaption{ display:flex; flex-direction:column; gap:2px; margin-bottom:14px; }
-.tc-title{ font-family:"Spectral", Georgia, serif; font-weight:600; font-size:1.08rem; color:var(--ink); }
-.tc-sub{ font-size:13.5px; color:var(--ink-faint); }
-.tc-rows{ display:flex; flex-direction:column; gap:6px; }
+.q-meta dt{ font:700 11.5px var(--sans); letter-spacing:.08em; text-transform:uppercase; margin-bottom:2px; }
+.q-meta dd{ margin:0; color:var(--mute); }
+.q-why dt{ color:var(--green); }
+.q-watch dt{ color:var(--amber); }
+
+/* ---------- details (answer keys, worked solutions) ---------- */
+.chapter-body details{ background:var(--paper); border:1px solid var(--line); border-radius:8px; margin:12px 0 18px; padding:0 14px; }
+.card--sample details, .chapter-body details details{ background:var(--bg); }
+.chapter-body summary{
+  cursor:pointer; padding:10px 0; list-style:none; font:600 15px var(--sans); color:var(--ink);
+}
+.chapter-body summary::-webkit-details-marker{ display:none; }
+.chapter-body summary::before{ content:"▸ "; }
+.chapter-body details[open] > summary::before{ content:"▾ "; }
+.chapter-body details[open]{ padding-bottom:12px; border-color:var(--ink); }
+.chapter-body details[open] > summary{ border-bottom:1px solid var(--line); margin-bottom:12px; }
+.sum-open{ display:none; }
+details[open] > summary .sum-open{ display:inline; }
+details[open] > summary .sum-closed{ display:none; }
+p.ans{ padding-left:0; }
+
+/* ---------- question-type workflows (Mechanics) ---------- */
+.finder{ margin:10px 0 22px; padding:14px 16px 6px; }
+.finder-title, .tc-title{ margin:0 0 8px; font:700 17px/1.35 var(--sans); color:var(--ink); }
+.finder td:first-child{ color:var(--mute); }
+.finder .chip--type{ white-space:normal; line-height:1.4; }
+.finder .table-wrap{ margin:8px 0 10px; }
+
+/* single-series bar chart: one hue, thin bars from the baseline, value at the tip in ink */
+.type-chart{ margin:10px 0 24px; padding:16px 18px 10px; }
+.type-chart figcaption{ display:flex; flex-direction:column; gap:2px; margin-bottom:12px; }
+.tc-title{ margin:0; }
+.tc-sub{ font-size:14px; color:var(--mute); }
+.tc-rows{ display:flex; flex-direction:column; gap:2px; }
 .tc-row{
   display:grid; grid-template-columns:minmax(0, 15rem) minmax(0, 1fr); align-items:center; gap:14px;
-  padding:6px 8px; margin:0 -8px; border-radius:8px; text-decoration:none; color:var(--ink);
+  padding:5px 8px; margin:0 -8px; border-radius:6px; text-decoration:none; color:var(--ink);
 }
-.tc-row:hover, .tc-row:focus-visible{ background:var(--zebra); color:var(--ink); }
-.tc-label{ font-size:14.5px; line-height:1.35; color:var(--ink-soft); }
-.tc-label b{ font:600 12px "IBM Plex Mono", monospace; color:var(--ink); margin-right:4px; }
-.tc-track{ display:flex; align-items:center; gap:8px; min-height:24px;
-  background:linear-gradient(var(--rule-soft), var(--rule-soft)) left center / 1px 100% no-repeat; }
-.tc-bar{
-  display:block; height:18px; width:calc(var(--w) * (100% - 2.5rem)); min-width:4px;
-  background:var(--mark); border-radius:0 4px 4px 0;
+.tc-row:hover, .tc-row:focus-visible{ background:var(--head); }
+.tc-label{ font-size:14.5px; line-height:1.35; color:var(--mute); }
+.tc-label b{ font:700 12.5px var(--sans); color:var(--ink); margin-right:4px; }
+.tc-track{
+  display:flex; align-items:center; gap:8px; min-height:22px;
+  background:linear-gradient(var(--line), var(--line)) left center / 1px 100% no-repeat;
 }
+.tc-bar{ display:block; height:14px; width:calc(var(--w) * (100% - 2.5rem)); min-width:4px; background:var(--mark); border-radius:0 4px 4px 0; }
 .tc-row:hover .tc-bar, .tc-row:focus-visible .tc-bar{ background:var(--mark-strong); }
-.tc-val{ font:600 13px "IBM Plex Mono", monospace; font-variant-numeric:tabular-nums; color:var(--ink); }
-.type-chart .tc-table{ margin:12px 0 4px; background:var(--surface); }
-.type-chart td.num{ text-align:right; font-variant-numeric:tabular-nums; }
+.tc-val{ font:700 13px var(--sans); font-variant-numeric:tabular-nums; color:var(--ink); }
+.type-chart .tc-table{ margin:10px 0 4px; background:var(--bg); }
+.type-chart--course{ margin:30px 0 0; }
+.type-chart--course .tc-row{ grid-template-columns:minmax(0, 20rem) minmax(0, 1fr); }
+.type-chart--course .tc-table{ border:1px solid var(--line); border-radius:8px; padding:0 14px; overflow-x:auto; }
+.type-chart--course .tc-table summary{ cursor:pointer; padding:10px 0; list-style:none; font:600 15px var(--sans); }
+.type-chart--course .tc-table summary::-webkit-details-marker{ display:none; }
+.type-chart--course .tc-table summary::before{ content:"▸ "; }
+.type-chart--course .tc-table[open] summary::before{ content:"▾ "; }
+.type-chart--course .tc-table > table{ width:100%; border-collapse:collapse; font-size:14.5px; margin:4px 0 12px; background:var(--paper); }
+.type-chart--course .tc-table th, .type-chart--course .tc-table td{ padding:6px 10px; border:1px solid var(--line); text-align:left; }
+.type-chart--course .tc-table th{ background:var(--head); font:700 13px var(--sans); }
 .chart-tip{
-  position:fixed; z-index:60; pointer-events:none; max-width:280px;
-  padding:8px 11px; border-radius:8px; font-size:13px; line-height:1.45;
-  background:var(--ink); color:var(--paper); box-shadow:var(--shadow);
+  position:fixed; z-index:60; pointer-events:none; max-width:300px; padding:8px 11px; border-radius:8px;
+  font:500 13px/1.45 var(--sans); background:var(--paper); color:var(--ink); border:1px solid var(--line); box-shadow:var(--shadow);
 }
 
-.type-card{
-  margin:0 0 22px; padding:20px 22px 14px; border-radius:14px;
-  background:var(--surface-2); border:1px solid var(--rule);
-}
+.type-card{ margin:0 0 22px; padding:16px 18px 14px; }
 .type-head{ display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 12px; margin-bottom:10px; }
-.type-head h3{ margin:0; font-size:1.18rem; flex:1 1 14rem; }
-.badge--type{ background:var(--mark); color:#fff; }
-.type-count{ font:500 12.5px "IBM Plex Mono", monospace; color:var(--ink-faint); font-variant-numeric:tabular-nums; }
-.type-k{
-  display:inline-block; margin-right:6px; font:600 11px "IBM Plex Mono", monospace;
-  letter-spacing:.07em; text-transform:uppercase; color:var(--ink-faint);
-}
-.type-spot{ margin:0 0 14px; font-size:15.5px; }
-.type-trap{ margin:14px 0 8px; font-size:15px; padding:10px 14px; border-radius:10px; background:var(--warn-tint); }
-.type-trap .type-k{ color:var(--warn); }
+.type-head h3{ margin:0; font-size:19px; flex:1 1 14rem; }
+.type-count{ font:600 13px var(--sans); color:var(--mute); font-variant-numeric:tabular-nums; }
+.type-k{ display:inline-block; margin-right:6px; font:700 11.5px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--mute); }
+.type-spot{ margin:0 0 14px; font-size:16px; }
+.type-trap{ margin:14px 0 10px; font-size:15.5px; padding:10px 14px; border-radius:8px; background:var(--amber-bg); border-left:5px solid var(--amber); }
+.type-trap .type-k{ color:var(--ink); }
 .type-seen{ margin:0; display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
-.chip--q, .chip--type{ text-decoration:none; }
-.chip--q{ color:var(--board-strong); border-color:var(--board-line); background:var(--board-tint); }
-.chip--type{ color:var(--paper); background:var(--mark); border-color:var(--mark); }
-.chip--q:hover, .chip--type:hover{ filter:brightness(1.08); }
 
-/* step kinds: colour + icon + label, never colour alone */
+/* step kinds: colour + icon + label, never colour alone; labels stay in ink */
 .k-setup{ --k:var(--k-setup); }
 .k-work{ --k:var(--k-work); }
 .k-check{ --k:var(--k-check); }
-.kind-legend{
-  display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; margin:6px 0 18px;
-  font-size:13.5px; color:var(--ink-soft);
-}
+.kind-legend{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 18px; margin:8px 0 18px; font:600 13.5px var(--sans); color:var(--mute); }
 .kl{ display:inline-flex; align-items:center; gap:7px; }
 .kl-sw{ width:14px; height:14px; border-radius:4px; background:var(--k); }
-.kl-dia{ width:11px; height:11px; transform:rotate(45deg); border:2px solid var(--ink-soft); border-radius:2px; margin:0 2px; }
+.kl-dia{ width:11px; height:11px; transform:rotate(45deg); border:2px solid var(--ink); border-radius:2px; margin:0 2px; }
 .mstrip{ display:flex; align-items:center; gap:10px; margin:0 0 12px; flex-wrap:wrap; }
 .ms-bar{ display:flex; gap:2px; width:9rem; max-width:40%; height:8px; }
 .ms-seg{ height:100%; background:var(--k); }
 .ms-seg:first-child{ border-radius:4px 0 0 4px; }
 .ms-seg:last-child{ border-radius:0 4px 4px 0; }
 .ms-seg:only-child{ border-radius:4px; }
-.ms-txt{ font:500 12.5px "IBM Plex Mono", monospace; color:var(--ink-faint); }
-.finder{ margin:8px 0 22px; }
-.finder-title{ margin:0 0 8px; font-family:"Spectral", Georgia, serif; font-weight:600; font-size:1.08rem; }
-.finder td:first-child{ color:var(--ink-soft); }
-.finder .chip--type{ white-space:normal; display:inline-block; line-height:1.4; }
-.type-chart--course{ margin-top:28px; }
-.type-chart--course .tc-row{ grid-template-columns:minmax(0, 20rem) minmax(0, 1fr); }
+.ms-txt{ font:600 13px var(--sans); color:var(--mute); }
 
-/* the flow: a vertical list of numbered steps; the connector always leads to the next step */
-.flow{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px; max-width:40rem; }
+/* the type-card step list: numbered, connector leads to the next step */
+ol.flow{ list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px; max-width:42rem; }
 .flow-step{
-  position:relative; margin:0; padding:10px 14px 12px; border-radius:10px;
-  background:var(--surface-2); border:1px solid var(--rule); border-left:3px solid var(--k);
-  display:grid; grid-template-columns:auto minmax(0, 1fr); align-items:start; gap:2px 12px; font-size:15px; line-height:1.5;
+  position:relative; margin:0; padding:9px 14px 11px; border-radius:8px;
+  background:var(--bg); border:1px solid var(--line); border-left:5px solid var(--k);
+  display:grid; grid-template-columns:auto minmax(0, 1fr); align-items:start; gap:0 12px; font-size:16px; line-height:1.5;
 }
 .flow-head{ display:contents; }
 .flow-n{
-  grid-row:1 / span 2; width:26px; height:26px; border-radius:50%; display:grid; place-items:center;
-  font:600 12px "IBM Plex Mono", monospace; background:var(--k); color:#fff; position:relative; z-index:0; margin-top:2px;
+  grid-row:1 / span 2; width:26px; height:26px; border-radius:50%; display:grid; place-items:center; margin-top:2px;
+  font:700 12.5px var(--sans); color:var(--ink); background:var(--paper); box-shadow:inset 0 0 0 2px var(--k);
+  position:relative; z-index:0;
 }
-.is-dec .flow-n{ background:none; }
+.is-dec .flow-n{ box-shadow:none; background:none; }
 .is-dec .flow-n::before{
-  content:""; position:absolute; inset:2px; z-index:-1; border-radius:3px;
-  background:var(--k); transform:rotate(45deg);
+  content:""; position:absolute; inset:3px; z-index:-1; border-radius:3px; transform:rotate(45deg);
+  background:var(--paper); box-shadow:inset 0 0 0 2px var(--k);
 }
-.flow-kind{ font:600 10.5px "IBM Plex Mono", monospace; letter-spacing:.07em; text-transform:uppercase; color:var(--ink-faint); }
+.flow-kind{ font:700 11px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--mute); }
 .flow-t{ grid-column:2; min-width:0; }
-.nobr{ white-space:nowrap; }
 .flow-t mjx-container{ display:inline-block; max-width:100%; overflow-x:auto; overflow-y:hidden; vertical-align:middle; }
-.flow-step:focus-visible{ outline:2px solid var(--k); outline-offset:2px; }
 .flow-step:not(:last-child)::after{
-  content:""; position:absolute; left:26px; bottom:-15px; width:2px; height:14px; background:var(--ink-faint);
+  content:""; position:absolute; left:26px; bottom:-15px; width:2px; height:14px; background:var(--line);
 }
-.flow-step:last-child{ background:var(--surface); border-style:dashed; border-left-style:solid; }
-.type-chart--course .tc-table summary{
-  cursor:pointer; padding:8px 12px; font:600 14px "Source Sans 3", sans-serif; color:var(--board-strong);
-}
-.type-chart--course .tc-table{ border-radius:10px; overflow-x:auto; }
-.type-chart--course .tc-table > table{ width:100%; border-collapse:collapse; font-size:14.5px; margin:4px 0 8px; }
-.type-chart--course .tc-table th, .type-chart--course .tc-table td{ padding:6px 10px; border-bottom:1px solid var(--rule-soft); text-align:left; }
-.type-chart--course .tc-table th{ font:600 11.5px "IBM Plex Mono", monospace; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-faint); }
-@media (max-width: 640px){
-  .tc-row{ grid-template-columns:1fr; gap:4px; }
-  .type-chart--course .tc-row{ grid-template-columns:1fr; }
-}
+.flow-step:last-child{ background:var(--paper); border-style:dashed; border-left-style:solid; }
+.flow-step:hover, .flow-step:focus-visible{ border-color:var(--k); }
 
-/* callouts & notes */
-.callout{
-  display:block; margin:18px 0 20px; padding:14px 18px;
-  border-radius:10px; background:var(--board-tint); border:1px solid var(--board-line);
+/* ---------- decision flows (redrawn Mermaid workflows, both pages) ---------- */
+.dflow{ margin:14px 0 28px; padding:16px 18px 20px; border:1px solid var(--line); border-radius:10px; background:var(--paper); font-size:16px; line-height:1.5; }
+.dflow figcaption{ display:flex; align-items:baseline; gap:10px; margin:0 0 16px; font:700 17px/1.35 var(--sans); color:var(--ink); }
+.df-letter{ flex:0 0 auto; }
+.df-body, .df-branch, .df-join{ display:flex; flex-direction:column; gap:20px; }
+.df-body > *, .df-branch > *, .df-join > *{ position:relative; }
+/* connector: a short line and arrowhead above every item after the first */
+.df-body > * + *::before, .df-branch > * + *::before, .df-join > * + *::before{
+  content:""; position:absolute; left:20px; top:-20px; height:14px; width:2px; background:var(--faint);
 }
-.callout > p:last-child{ margin-bottom:0; }
-aside.callout{ padding:14px 18px 2px; }
-.callout--plain{ background:var(--surface-2); border-color:var(--rule); font-size:1.02rem; }
-.callout--plain strong:first-child{ color:var(--board-strong); }
-.mini{ font-size:16px; color:var(--ink-soft); }
-.mini strong:first-child{
-  font:600 11.5px "IBM Plex Mono", monospace; letter-spacing:.05em; text-transform:uppercase;
-  color:var(--citation); margin-right:4px;
+.df-body > * + *::after, .df-branch > * + *::after, .df-join > * + *::after{
+  content:""; position:absolute; left:16px; top:-8px; border:5px solid transparent; border-top:6px solid var(--faint); border-bottom:0;
 }
-.lede{ font-size:1.05rem; }
-.note{ font-size:15px; color:var(--ink-soft); }
-.workflow-tag{
-  display:inline-block; font-size:14.5px; padding:4px 12px; border-radius:8px;
-  background:var(--surface); border:1px solid var(--rule-soft); color:var(--ink-soft);
+.df-branch{ gap:14px; }
+.df-branch > * + *::before{ left:14px; top:-14px; height:8px; }
+.df-branch > * + *::after{ left:10px; top:-7px; }
+.df-node{ display:flex; align-items:flex-start; gap:10px; }
+.df-t{ min-width:0; }
+.df-start{
+  align-self:flex-start; padding:7px 16px; border-radius:999px; border:1.5px solid var(--ink);
+  background:var(--paper); font:600 15px/1.45 var(--sans);
 }
+.df-step{ padding:10px 14px; border-radius:8px; border:1px solid var(--line); background:var(--bg); }
+.df-n{
+  flex:0 0 24px; height:24px; border-radius:50%; display:grid; place-items:center; margin-top:1px;
+  font:700 12.5px var(--sans); color:var(--on-ink); background:var(--ink);
+}
+.df-decision{
+  padding:10px 14px; border-radius:8px; background:var(--blue-bg); border:1px solid var(--line);
+  border-left:5px solid var(--blue); font-weight:600;
+}
+.df-mark{ flex:0 0 14px; width:14px; height:14px; margin:4px 2px 0; transform:rotate(45deg); border:2px solid var(--blue); border-radius:2px; background:var(--paper); }
+.df-branches{ display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:10px; align-items:start; }
+.df-branch{ padding:10px 12px 12px; border:1px solid var(--line); border-radius:8px; background:var(--bg); }
+.df-branch .df-branches{ grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:8px; }
+.df-branch .df-branch{ background:var(--paper); }
+.df-branch .df-decision{ padding:8px 12px; }
+.df-group{ gap:14px; }
+/* the condition chip labels its card; no arrow from chip to first node */
+.df-branch > .df-chip + *{ margin-top:-6px; }
+.df-branch > .df-chip + *::before, .df-branch > .df-chip + *::after{ display:none; }
+.df-group > .df-branches{ margin:0; }
+.df-group > .df-branches > .df-branch > .df-cont{ display:none; }  /* the join sits right below */
+.df-chip{
+  align-self:flex-start; font:700 12.5px/1.4 var(--sans); padding:2px 10px; border-radius:999px;
+  color:var(--ink); background:var(--blue-bg); border:1px solid var(--blue);
+}
+.df-out{ color:var(--ink); }
+.df-cont{ color:var(--mute); font:italic 14.5px var(--serif); }
+.df-branch > .df-cont::before{ content:"↓"; position:static; width:auto; height:auto; background:none; margin-right:6px; font-style:normal; color:var(--ink); }
+.df-branch > .df-cont::after{ display:none; }
+.df-tracks{ display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:12px; }
+.df-track{ padding:12px; border:1px dashed var(--line); border-radius:8px; }
+.df-case{ align-self:flex-start; }
+.df-track > .df-case + *::before, .df-track > .df-case + *::after{ display:none; }
+/* two-way chain (differentiate one way, integrate back) */
+.df-ladder{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+.df-rung{ padding:8px 16px; border-radius:999px; border:1.5px solid var(--ink); background:var(--paper); font:600 15px var(--sans); }
+.df-link{ display:flex; flex-direction:column; gap:4px; font:500 13px/1.35 var(--sans); color:var(--mute); }
+.df-op{ display:flex; align-items:center; gap:6px; white-space:nowrap; }
+.df-arr{ font-size:16px; color:var(--ink); }
+.df-op--fwd{ padding-bottom:4px; border-bottom:1px solid var(--line); }
+.df-ladder + *::before, .df-ladder + *::after{ display:none; }
 
-/* mermaid */
-.chapter-body pre.mermaid, .chapter-body .mermaid-diagram{
-  background:var(--surface-2); border:1px solid var(--rule); border-radius:12px;
-  padding:18px; margin:12px 0 28px; overflow-x:auto;
-}
-.blk--workflow > p > strong:only-child{ font-family:"Spectral", Georgia, serif; font-size:1.08rem; }
-
-/* question cards */
-.q-card{
-  border:1px solid var(--rule); border-radius:12px; background:var(--surface-2);
-  padding:16px 20px 14px; margin:0 0 14px;
-}
-.q-head{ display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-bottom:8px; }
-.q-num{
-  font:600 13px "IBM Plex Mono", monospace; min-width:36px; text-align:center;
-  padding:2px 8px; border-radius:6px; background:var(--board); color:var(--paper);
-}
-.q-card--exam .q-num{ background:var(--citation); }
-.q-tag{ font-size:13.5px; color:var(--ink-soft); font-style:italic; line-height:1.4; }
-.q-body p{ margin:0 0 8px; }
-.q-meta{ margin:10px 0 0; padding-top:10px; border-top:1px dashed var(--rule); display:grid; grid-template-columns:1fr 1fr; gap:10px 20px; font-size:14.5px; line-height:1.55; }
-.q-meta dt{ font:600 11px "IBM Plex Mono", monospace; letter-spacing:.06em; text-transform:uppercase; margin-bottom:2px; }
-.q-meta dd{ margin:0; color:var(--ink-soft); }
-.q-why dt{ color:var(--board); }
-.q-watch dt{ color:var(--warn); }
-
-/* answer keys */
-.chapter-body details{
-  background:var(--surface); border:1px solid var(--rule); border-radius:14px;
-  margin:20px 0 28px; padding:0 22px;
-}
-.chapter-body summary{
-  cursor:pointer; padding:14px 0; list-style:none;
-  font:600 14px "Source Sans 3", sans-serif; color:var(--board-strong);
-  display:flex; align-items:center; gap:10px;
-}
-.chapter-body summary::-webkit-details-marker{ display:none; }
-.chapter-body summary::before{
-  content:"+"; display:grid; place-items:center; width:24px; height:24px; border-radius:6px;
-  background:var(--board); color:var(--paper); font:600 15px "IBM Plex Mono", monospace;
-}
-.chapter-body details[open] summary::before{ content:"\2212"; }
-.sum-open{ display:none; }
-details[open] .sum-open{ display:inline; }
-details[open] .sum-closed{ display:none; }
-.chapter-body details[open]{ padding-bottom:10px; }
-.chapter-body details[open] summary{ border-bottom:1px solid var(--rule); margin-bottom:16px; }
-p.ans{ padding-left:0; }
-.a-label{
-  font:600 12px "IBM Plex Mono", monospace; padding:1px 7px; border-radius:5px; margin-right:4px;
-  background:var(--board-tint); color:var(--board-strong); border:1px solid var(--board-line);
-}
-
-/* prev / next */
-.prevnext{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:56px; }
+/* ---------- prev / next, back to top ---------- */
+.prevnext{ display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:56px; padding-top:20px; border-top:2px solid var(--ink); }
 .pn{
-  display:flex; flex-direction:column; gap:2px; padding:14px 18px; border-radius:12px;
-  border:1px solid var(--rule); text-decoration:none; color:var(--ink); background:var(--surface-2);
+  display:flex; flex-direction:column; gap:2px; padding:12px 16px; border-radius:10px;
+  border:1px solid var(--line); text-decoration:none; color:var(--ink); background:var(--paper);
 }
-.pn:hover{ border-color:var(--board-line); background:var(--board-tint); color:var(--ink); }
-.pn span{ font:500 11.5px "IBM Plex Mono", monospace; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint); }
-.pn b{ font-family:"Spectral", Georgia, serif; font-weight:600; }
+.pn:hover{ border-color:var(--ink); }
+.pn span{ font:600 12px var(--sans); letter-spacing:.1em; text-transform:uppercase; color:var(--mute); }
+.pn b{ font:700 16px/1.35 var(--sans); }
 .pn--next{ text-align:right; }
-
-::-webkit-scrollbar{ width:11px; height:11px; }
-::-webkit-scrollbar-thumb{ background:var(--rule); border-radius:8px; border:3px solid var(--paper); }
-
 .back-to-top{
   position:fixed; right:20px; bottom:calc(20px + env(safe-area-inset-bottom, 0px)); z-index:30;
-  background:var(--board); color:var(--paper); border:none; border-radius:999px;
+  background:var(--ink); color:var(--on-ink); border:none; border-radius:999px;
   width:44px; height:44px; font-size:18px; cursor:pointer; box-shadow:var(--shadow);
   opacity:0; pointer-events:none; transition:opacity .2s ease;
 }
 .back-to-top.show{ opacity:1; pointer-events:auto; }
+::-webkit-scrollbar{ width:11px; height:11px; }
+::-webkit-scrollbar-thumb{ background:var(--line); border-radius:8px; border:3px solid var(--bg); }
 
+/* leftover raw Mermaid (the build refuses to write one, so this never shows) */
+.chapter-body pre.mermaid{ background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:14px; overflow-x:auto; }
+
+/* ---------- responsive ---------- */
 @media (max-width: 1100px){
-  .overview{ grid-template-columns:repeat(3, 1fr); }
-  .chapter-toc ol{ grid-template-columns:repeat(2, minmax(0,1fr)); }
+  .howto{ grid-template-columns:1fr; }
 }
 @media (max-width: 900px){
   .sidebar{
-    position:fixed; inset:0 auto 0 0; width:84vw; max-width:320px;
-    transform:translateX(-100%); transition:transform .22s ease; z-index:40;
-    box-shadow: var(--shadow);
+    position:fixed; inset:0 auto 0 0; width:84vw; max-width:320px; z-index:40;
+    transform:translateX(-100%); transition:transform .22s ease; box-shadow:var(--shadow);
     padding-top:calc(24px + env(safe-area-inset-top, 0px));
   }
   .sidebar.open{ transform:translateX(0); }
-  .scrim{ display:none; position:fixed; inset:0; background:rgba(20,20,15,.45); z-index:35; }
+  .scrim{ display:none; position:fixed; inset:0; background:rgba(20,16,8,.45); z-index:35; }
   .scrim.show{ display:block; }
   .topbar{ display:flex; }
   html{ scroll-padding-top:64px; }
-  .intro, .content{ padding-inline:18px; }
-  .intro{ padding-block:36px 8px; }
-  .intro h1{ font-size:1.9rem; }
-  .howto{ grid-template-columns:1fr; }
-  .chapter{ padding-top:48px; }
-  .chapter + .chapter{ margin-top:56px; }
-  .chapter-head h1{ font-size:1.9rem; }
-  .blk{ margin-top:48px; }
-  .blk > h2{ font-size:1.4rem; }
-  .blk--quickref{ padding:20px 16px 6px; margin-inline:-4px; }
-  .blk--examiner{ padding:20px 14px 6px; margin-inline:-4px; }
-  .card--example{ padding:18px 16px 6px; }
-  .q-card{ padding:14px 16px 12px; }
+  .intro, .content{ padding-inline:16px; }
+  .intro{ padding-block:32px 4px; }
+  .chapter{ padding-top:44px; }
+  .chapter + .chapter{ margin-top:48px; }
+  .blk{ margin-top:44px; }
+  .blk--quickref, .blk--examiner{ padding-inline:14px; }
+  .card--example, .card--sample, .type-card, .type-chart{ padding-inline:14px; }
+  .q-card{ padding:12px 14px 10px; }
   .q-meta{ grid-template-columns:1fr; }
-  .chapter-body details{ padding:0 16px; }
+  .dflow{ padding:14px 12px 16px; }
+  .chapter-body details{ padding:0 12px; }
 }
-@media (max-width: 600px){
+@media (max-width: 640px){
+  body{ font-size:16px; }
+  .blk > h2{ font-size:22px; }
+  .chapter-body h3{ font-size:18px; }
+  .tc-row, .type-chart--course .tc-row{ grid-template-columns:1fr; gap:4px; }
+  .prevnext{ grid-template-columns:1fr; }
+  .pn--next{ text-align:left; }
   .table-wrap.stackable table, .table-wrap.stackable tbody, .table-wrap.stackable tr, .table-wrap.stackable td{ display:block; width:100%; }
   .table-wrap.stackable thead{ display:none; }
-  .table-wrap.stackable tr{ padding:12px 14px; border-bottom:1px solid var(--rule-soft); }
+  .table-wrap.stackable table{ border:1px solid var(--line); }
+  .table-wrap.stackable tr{ padding:10px 12px; border-bottom:1px solid var(--line); }
   .table-wrap.stackable tr:last-child{ border-bottom:none; }
-  .table-wrap.stackable tbody tr:nth-child(even) td{ background:none; }
-  .table-wrap.stackable tbody tr:nth-child(even){ background:var(--zebra); }
   .chapter-body .table-wrap.stackable td{ padding:0; border:none; }
   .chapter-body .table-wrap.stackable td + td{ margin-top:6px; }
   .table-wrap.stackable td::before{
-    content: attr(data-label); display:block; margin-bottom:2px;
-    font:600 10.5px "IBM Plex Mono", monospace; letter-spacing:.06em; text-transform:uppercase; color:var(--board);
+    content:attr(data-label); display:block; margin-bottom:2px;
+    font:700 11px var(--sans); letter-spacing:.08em; text-transform:uppercase; color:var(--mute);
   }
 }
-@media (max-width: 520px){
-  body{ font-size:16.5px; }
-  .overview{ grid-template-columns:1fr; gap:8px; }
-  .chapter-toc ol{ grid-template-columns:1fr; }
-  .prevnext{ grid-template-columns:1fr; }
-  .pn--next{ text-align:left; }
+@media (forced-colors: active){
+  .tc-bar, .ms-seg, .kl-sw{ forced-color-adjust:none; }
 }
+
 </style>
 
 <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
@@ -839,29 +768,9 @@ Each equation leaves out one of the five quantities. When you know three of them
 <p>To find displacement or distance across a jump, treat it as a multi-stage problem. Split the motion at the jump and work out each stage. The jump itself lasts no time, so it adds no area.</p>
 </section>
 <section class="blk blk--workflow" id="topic-M1-workflow-diagrams" aria-labelledby="topic-M1-workflow-diagrams-h"><h2 id="topic-M1-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — Which method does a Chapter 1 problem need?</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Motion problem"] --&gt; B{"What are you given?"}
-    B --&gt;|"A displacement–time graph"| C["Gradient of each stage = velocity (§1.4)"]
-    B --&gt;|"A velocity–time graph"| D["Gradient = acceleration, area = displacement. See diagram B (§1.5)"]
-    B --&gt;|"Values of u, v, a, s, t with constant acceleration"| E["Pick the SUVAT equation that leaves out the quantity you don't need (§1.3)"]
-    B --&gt;|"A journey in several stages"| F["Work out each stage on its own, then combine (§1.4, §1.5)"]
-    D --&gt; G{"Does the graph jump suddenly?"}
-    G --&gt;|Yes| H["See diagram C (§1.6)"]</pre></p>
-<p><strong>B — Reading a velocity–time graph</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Velocity–time graph"] --&gt; B{"What is asked?"}
-    B --&gt;|"Acceleration"| C["Find the gradient of that part of the graph"]
-    B --&gt;|"Displacement"| D["Find the area. Area below the axis counts as negative"]
-    B --&gt;|"Total distance"| E{"Does the graph cross the time axis?"}
-    E --&gt;|Yes| F["Split at each crossing, add the sizes of the areas"]
-    E --&gt;|No| G["Distance = displacement, no split needed"]</pre></p>
-<p><strong>C — A sudden change of velocity</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Velocity changes instantly, e.g. a bounce"] --&gt; B["Split the motion into stages at that moment"]
-    B --&gt; C["Work out each stage as normal"]
-    C --&gt; D["The jump lasts no time, so it adds no area"]
-    D --&gt; E["On the s–t graph draw a sharp corner, never a jump"]</pre></p>
+<figure class="dflow" id="topic-M1-diagram-a" role="group" aria-label="Diagram A: Which method does a Chapter 1 problem need?"><figcaption><span class="df-letter">A</span><span>Which method does a Chapter 1 problem need?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Motion problem</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What are you given?</div></div><div class="df-branches" data-n="4"><div class="df-branch"><span class="df-chip">A displacement–time graph</span><div class="df-node df-out df-end"><div class="df-t">Gradient of each stage = velocity (§1.4)</div></div></div><div class="df-branch"><span class="df-chip">A velocity–time graph</span><div class="df-node df-out"><div class="df-t">Gradient = acceleration, area = displacement. See diagram B (§1.5)</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Does the graph jump suddenly?</div></div><div class="df-branches" data-n="1"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out df-end"><div class="df-t">See diagram C (§1.6)</div></div></div></div></div><div class="df-branch"><span class="df-chip">Values of u, v, a, s, t with constant acceleration</span><div class="df-node df-out df-end"><div class="df-t">Pick the SUVAT equation that leaves out the quantity you don't need (§1.3)</div></div></div><div class="df-branch"><span class="df-chip">A journey in several stages</span><div class="df-node df-out df-end"><div class="df-t">Work out each stage on its own, then combine (§1.4, §1.5)</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-M1-diagram-b" role="group" aria-label="Diagram B: Reading a velocity–time graph"><figcaption><span class="df-letter">B</span><span>Reading a velocity–time graph</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Velocity–time graph</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What is asked?</div></div><div class="df-branches" data-n="3"><div class="df-branch"><span class="df-chip">Acceleration</span><div class="df-node df-out df-end"><div class="df-t">Find the gradient of that part of the graph</div></div></div><div class="df-branch"><span class="df-chip">Displacement</span><div class="df-node df-out df-end"><div class="df-t">Find the area. Area below the axis counts as negative</div></div></div><div class="df-branch"><span class="df-chip">Total distance</span><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Does the graph cross the time axis?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out df-end"><div class="df-t">Split at each crossing, add the sizes of the areas</div></div></div><div class="df-branch"><span class="df-chip">No</span><div class="df-node df-out df-end"><div class="df-t">Distance = displacement, no split needed</div></div></div></div></div></div></div></figure>
+<figure class="dflow" id="topic-M1-diagram-c" role="group" aria-label="Diagram C: A sudden change of velocity"><figcaption><span class="df-letter">C</span><span>A sudden change of velocity</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Velocity changes instantly, e.g. a bounce</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Split the motion into stages at that moment</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Work out each stage as normal</div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">The jump lasts no time, so it adds no area</div></div><div class="df-node df-step"><span class="df-n">4</span><div class="df-t">On the s–t graph draw a sharp corner, never a jump</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-M1-worked-examples" aria-labelledby="topic-M1-worked-examples-h"><h2 id="topic-M1-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M1-example-1--distance-vs-displacement-11"><header class="card-head"><span class="badge">Example 1</span><h3>Distance vs. displacement (§1.1)</h3></header><div class="card-body">
@@ -1016,18 +925,7 @@ Total distance $=18+0+|6-18|=$ $18+0+12=$ <span class="nobr">$30\,\text{m}$.</sp
 </section>
 <section class="blk blk--samples" id="topic-M1-sample-questions-coursebook-end-of-chapter-set" aria-labelledby="topic-M1-sample-questions-coursebook-end-of-chapter-set-h"><h2 id="topic-M1-sample-questions-coursebook-end-of-chapter-set-h">Sample questions (coursebook end-of-chapter set)</h2>
 <p>Transcribed from the coursebook's chapter-end exercise in the original order (17 questions). Each has a <strong>Workflow</strong> (the decision steps an examiner rewards) and a hidden <strong>Worked solution</strong> — attempt the question from the workflow alone first.</p>
-<p><pre class="mermaid">flowchart TD
-    A[Read the question] --&gt; B{Is acceleration constant in each phase?}
-    B -- yes --&gt; C[Split into phases; list s u v a t for each]
-    B -- no --&gt; Z[Calculus — Chapter 6]
-    C --&gt; D{Graph given or asked?}
-    D -- v–t graph --&gt; E[Gradient = a, area = s]
-    D -- no graph --&gt; F[Pick the SUVAT equation missing the unwanted quantity]
-    E --&gt; G{Two moving bodies?}
-    F --&gt; G
-    G -- yes --&gt; H[Positions from ONE origin, same t; equate or subtract]
-    G -- no --&gt; I[Combine phase results; check units and sign]
-    H --&gt; I</pre></p>
+<figure class="dflow"><div class="df-body"><div class="df-node df-start"><div class="df-t">Read the question</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Is acceleration constant in each phase?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">yes</span><div class="df-node df-out"><div class="df-t">Split into phases; list s u v a t for each</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Graph given or asked?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">v–t graph</span><div class="df-node df-out"><div class="df-t">Gradient = a, area = s</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">no graph</span><div class="df-node df-out"><div class="df-t">Pick the SUVAT equation missing the unwanted quantity</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Two moving bodies?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">yes</span><div class="df-node df-out"><div class="df-t">Positions from ONE origin, same t; equate or subtract</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">no</span><div class="df-cont">Continue below</div></div></div><div class="df-node df-out df-end"><div class="df-t">Combine phase results; check units and sign</div></div></div><div class="df-branch"><span class="df-chip">no</span><div class="df-node df-out df-end"><div class="df-t">Calculus — Chapter 6</div></div></div></div></div></figure>
 <article class="card card--sample" id="topic-M1-sample-q1--ball-and-boy-two-phase-motion"><header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="topic-M1-sq1">Q1</span><a class="chip chip--type" href="#topic-M1-type-b" title="Multi-stage journey">Type B · workflow</a></div><h3>Ball and boy (two-phase motion)</h3></header><div class="card-body">
 <p>A man and his young son play a game. The man rolls a ball along the ground. His son runs after the ball to fetch it.</p>
 <p><strong>a.</strong> The ball starts rolling at $10\,\text{m}\,\text{s}^{-1}$ but decelerates at a constant rate of <span class="nobr">$2\,\text{m}\,\text{s}^{-2}$.</span> Find the distance covered when it comes to rest.</p>
@@ -1432,19 +1330,8 @@ $$F_{\text{net}}=ma$$</li>
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-M2-workflow-diagrams" aria-labelledby="topic-M2-workflow-diagrams-h"><h2 id="topic-M2-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — Setting up the equation of motion</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Forces along one straight line"] --&gt; B["Draw every force acting along the line"]
-    B --&gt; C["Choose ONE positive direction and use it for every force"]
-    C --&gt; D["Resultant force = sum of the forces, each with its sign"]
-    D --&gt; E["Write F = ma and solve for the unknown"]</pre></p>
-<p><strong>B — Vertical motion: which sign for which force?</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Vertical motion, 'up' is positive"] --&gt; B["Tension or upward push: positive"]
-    A --&gt; C["Weight mg: negative (it acts down)"]
-    A --&gt; D{"Which way is the object moving?"}
-    D --&gt;|Up| E["Air resistance acts down: negative"]
-    D --&gt;|Down| F["Air resistance acts up: positive"]</pre></p>
+<figure class="dflow" id="topic-M2-diagram-a" role="group" aria-label="Diagram A: Setting up the equation of motion"><figcaption><span class="df-letter">A</span><span>Setting up the equation of motion</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Forces along one straight line</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Draw every force acting along the line</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Choose ONE positive direction and use it for every force</div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">Resultant force = sum of the forces, each with its sign</div></div><div class="df-node df-step"><span class="df-n">4</span><div class="df-t">Write F = ma and solve for the unknown</div></div></div></figure>
+<figure class="dflow" id="topic-M2-diagram-b" role="group" aria-label="Diagram B: Vertical motion: which sign for which force?"><figcaption><span class="df-letter">B</span><span>Vertical motion: which sign for which force?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Vertical motion, 'up' is positive</div></div><div class="df-branches" data-n="3"><div class="df-branch"><div class="df-node df-out df-end"><div class="df-t">Tension or upward push: positive</div></div></div><div class="df-branch"><div class="df-node df-out df-end"><div class="df-t">Weight mg: negative (it acts down)</div></div></div><div class="df-branch"><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Which way is the object moving?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Up</span><div class="df-node df-out df-end"><div class="df-t">Air resistance acts down: negative</div></div></div><div class="df-branch"><span class="df-chip">Down</span><div class="df-node df-out df-end"><div class="df-t">Air resistance acts up: positive</div></div></div></div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-M2-worked-examples" aria-labelledby="topic-M2-worked-examples-h"><h2 id="topic-M2-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M2-example-1--newtons-third-law-a-common-mix-up"><header class="card-head"><span class="badge">Example 1</span><h3>Newton's third law: a common mix-up</h3></header><div class="card-body">
@@ -1581,18 +1468,7 @@ $$F_{\text{net}}=ma$$</li>
 </section>
 <section class="blk blk--samples" id="topic-M2-sample-questions-coursebook-end-of-chapter-set" aria-labelledby="topic-M2-sample-questions-coursebook-end-of-chapter-set-h"><h2 id="topic-M2-sample-questions-coursebook-end-of-chapter-set-h">Sample questions (coursebook end-of-chapter set)</h2>
 <p>Transcribed from the coursebook's chapter-end exercise in the original order (17 questions). Each has a <strong>Workflow</strong> and a hidden <strong>Worked solution</strong>. Take <span class="nobr">$g= 10\,\text{m}\,\text{s}^{-2}$.</span></p>
-<p><pre class="mermaid">flowchart TD
-    A[Force diagram: weight, driving force, resistance, reaction] --&gt; B[Choose + direction = direction of motion]
-    B --&gt; C{Which is known?}
-    C -- forces --&gt; D[F_net = ma gives a]
-    D --&gt; E[SUVAT gives s, v or t]
-    C -- motion data --&gt; F[SUVAT gives a]
-    F --&gt; G[F_net = ma gives the unknown force]
-    E --&gt; H{Forces change part-way?}
-    G --&gt; H
-    H -- yes --&gt; I[New phase: new F_net, new a; carry v across the boundary]
-    H -- no --&gt; J[Answer with units]
-    I --&gt; J</pre></p>
+<figure class="dflow"><div class="df-body"><div class="df-node df-start"><div class="df-t">Force diagram: weight, driving force, resistance, reaction</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Choose + direction = direction of motion</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Which is known?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">forces</span><div class="df-node df-out"><div class="df-t">F<sub>net</sub> = ma gives a</div></div><div class="df-node df-out"><div class="df-t">SUVAT gives s, v or t</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">motion data</span><div class="df-node df-out"><div class="df-t">SUVAT gives a</div></div><div class="df-node df-out"><div class="df-t">F<sub>net</sub> = ma gives the unknown force</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Forces change part-way?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">yes</span><div class="df-node df-out"><div class="df-t">New phase: new F<sub>net</sub>, new a; carry v across the boundary</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">no</span><div class="df-cont">Continue below</div></div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Answer with units</div></div></div></figure>
 <article class="card card--sample" id="topic-M2-sample-q1--cyclist"><header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="topic-M2-sq1">Q1</span><a class="chip chip--type" href="#topic-M2-type-a" title="Forces known → find the motion">Type A · workflow</a></div><h3>Cyclist</h3></header><div class="card-body">
 <p>A cyclist travelling on a horizontal road produces a constant horizontal force of <span class="nobr">$40\,\text{N}$.</span> The total mass of the cyclist and the bicycle is <span class="nobr">$80\,\text{kg}$.</span> Considering other forces to be negligible, find the distance covered as the cyclist increases her speed from $10\,\text{m}\,\text{s}^{-1}$ to <span class="nobr">$12\,\text{m}\,\text{s}^{-1}$.</span></p>
 <div class="wf"><p class="wf-label">Workflow</p><ol>
@@ -1981,22 +1857,8 @@ The mass cancels, so every particle slides down a smooth slope with the same acc
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-M3-workflow-diagrams" aria-labelledby="topic-M3-workflow-diagrams-h"><h2 id="topic-M3-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — Equilibrium or motion?</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Forces at angles"] --&gt; B["Draw the full force diagram"]
-    B --&gt; C{"Is the particle still, or accelerating?"}
-    C --&gt;|"Still (equilibrium)"| D["Resolve in two directions at right angles. Each total = 0"]
-    C --&gt;|"Accelerating"| E["Resolve along the motion: total = ma. At right angles: total = 0"]
-    D --&gt; F{"Is it on a slope?"}
-    E --&gt; F
-    F --&gt;|Yes| G["See diagram B"]</pre></p>
-<p><strong>B — Resolving on a slope</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Slope at angle θ"] --&gt; B["Resolve at right angles to the slope to find R"]
-    A --&gt; C["Resolve along the slope for equilibrium or F = ma"]
-    B --&gt; D{"Is the extra force parallel to the slope?"}
-    D --&gt;|"Yes"| E["All of it acts along the slope. Weight: W sinθ along, W cosθ into the slope"]
-    D --&gt;|"No, e.g. horizontal"| F["Split that force too: P cosθ along the slope, P sinθ into it"]</pre></p>
+<figure class="dflow" id="topic-M3-diagram-a" role="group" aria-label="Diagram A: Equilibrium or motion?"><figcaption><span class="df-letter">A</span><span>Equilibrium or motion?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Forces at angles</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Draw the full force diagram</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Is the particle still, or accelerating?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Still (equilibrium)</span><div class="df-node df-out"><div class="df-t">Resolve in two directions at right angles. Each total = 0</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">Accelerating</span><div class="df-node df-out"><div class="df-t">Resolve along the motion: total = ma. At right angles: total = 0</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Is it on a slope?</div></div><div class="df-branches" data-n="1"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out df-end"><div class="df-t">See diagram B</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-M3-diagram-b" role="group" aria-label="Diagram B: Resolving on a slope"><figcaption><span class="df-letter">B</span><span>Resolving on a slope</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Slope at angle θ</div></div><div class="df-branches" data-n="2"><div class="df-branch"><div class="df-node df-out"><div class="df-t">Resolve at right angles to the slope to find R</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Is the extra force parallel to the slope?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out df-end"><div class="df-t">All of it acts along the slope. Weight: W sinθ along, W cosθ into the slope</div></div></div><div class="df-branch"><span class="df-chip">No, e.g. horizontal</span><div class="df-node df-out df-end"><div class="df-t">Split that force too: P cosθ along the slope, P sinθ into it</div></div></div></div></div><div class="df-branch"><div class="df-node df-out df-end"><div class="df-t">Resolve along the slope for equilibrium or F = ma</div></div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-M3-worked-examples" aria-labelledby="topic-M3-worked-examples-h"><h2 id="topic-M3-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M3-example-1--resolving-a-single-force"><header class="card-head"><span class="badge">Example 1</span><h3>Resolving a single force</h3></header><div class="card-body">
@@ -2139,17 +2001,7 @@ From the first: <span class="nobr">$T_2=\sqrt3T_1$.</span> Substituting: $2T_1= 
 </section>
 <section class="blk blk--samples" id="topic-M3-sample-questions-coursebook-end-of-chapter-set" aria-labelledby="topic-M3-sample-questions-coursebook-end-of-chapter-set-h"><h2 id="topic-M3-sample-questions-coursebook-end-of-chapter-set-h">Sample questions (coursebook end-of-chapter set)</h2>
 <p>Transcribed from the coursebook's chapter-end exercise in the original order (16 questions). Each has a <strong>Workflow</strong> and a hidden <strong>Worked solution</strong>. Take <span class="nobr">$g= 10\,\text{m}\,\text{s}^{-2}$.</span></p>
-<p><pre class="mermaid">flowchart TD
-    A[Force diagram with every angle marked] --&gt; B{Setting?}
-    B -- level surface --&gt; C[Resolve horizontally and vertically]
-    B -- slope --&gt; D[Resolve parallel and perpendicular to the slope]
-    B -- bearings / plane --&gt; E[Resolve east and north]
-    C --&gt; F{Equilibrium or motion?}
-    D --&gt; F
-    E --&gt; F
-    F -- equilibrium --&gt; G[Each component sum = 0; resolve perpendicular to an unwanted unknown]
-    F -- motion, direction known --&gt; H[Along motion: F_net = ma; perpendicular: sum = 0]
-    F -- motion, direction unknown --&gt; I[Resultant R = sqrt X^2+Y^2, angle = arctan Y/X, a = R/m]</pre></p>
+<figure class="dflow"><div class="df-body"><div class="df-node df-start"><div class="df-t">Force diagram with every angle marked</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Setting?</div></div><div class="df-branches" data-n="3"><div class="df-branch"><span class="df-chip">level surface</span><div class="df-node df-out"><div class="df-t">Resolve horizontally and vertically</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">slope</span><div class="df-node df-out"><div class="df-t">Resolve parallel and perpendicular to the slope</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">bearings / plane</span><div class="df-node df-out"><div class="df-t">Resolve east and north</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Equilibrium or motion?</div></div><div class="df-branches" data-n="3"><div class="df-branch"><span class="df-chip">equilibrium</span><div class="df-node df-out df-end"><div class="df-t">Each component sum = 0; resolve perpendicular to an unwanted unknown</div></div></div><div class="df-branch"><span class="df-chip">motion, direction known</span><div class="df-node df-out df-end"><div class="df-t">Along motion: F<sub>net</sub> = ma; perpendicular: sum = 0</div></div></div><div class="df-branch"><span class="df-chip">motion, direction unknown</span><div class="df-node df-out df-end"><div class="df-t">Resultant R = √(X² + Y²), angle = arctan Y/X, a = R/m</div></div></div></div></div></figure>
 <article class="card card--sample" id="topic-M3-sample-q1--three-forces-in-equilibrium"><header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="topic-M3-sq1">Q1</span><a class="chip chip--type" href="#topic-M3-type-a" title="Equilibrium of concurrent forces">Type A · workflow</a></div><h3>Three forces in equilibrium</h3></header><div class="card-body">
 <p>Three forces act on a particle in equilibrium in the horizontal plane, as shown in the diagram: $11\,\text{N}$ acting to the left, $F$ acting vertically downwards (on the diagram) and $15\,\text{N}$ acting up and to the right at angle $\theta$ above the line of the $11\,\text{N}$ force. Find the size of the unknown force $F$ and the angle <span class="nobr">$\theta$.</span></p>
 <div class="wf"><p class="wf-label">Workflow</p><ol>
@@ -2519,21 +2371,8 @@ If a force holds the object on the slope, use the method of <a href="03-Forces-i
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-M4-workflow-diagrams" aria-labelledby="topic-M4-workflow-diagrams-h"><h2 id="topic-M4-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — Is friction at its maximum?</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Rough surface in the question"] --&gt; B{"What is the object doing?"}
-    B --&gt;|"About to slip, 'limiting'"| C["Friction is at its maximum: F = μR"]
-    B --&gt;|"At rest, not said to be limiting"| D["Find F from the equilibrium equation"]
-    D --&gt; E{"Asked to show it stays at rest?"}
-    E --&gt;|Yes| F["Check that F ≤ μR"]
-    B --&gt;|"Sliding"| G["F = μR, acting against the motion"]</pre></p>
-<p><strong>B — Rough slope: does it stay, slide or stop?</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Object on a rough slope, no other force"] --&gt; B{"Compare μ with tanθ"}
-    B --&gt;|"μ ≥ tanθ"| C["It stays still: friction is big enough"]
-    B --&gt;|"μ &lt; tanθ"| D["It slides down with a = g sinθ − μg cosθ"]
-    E["Object moving UP the slope"] --&gt; F["Friction acts DOWN: deceleration = g sinθ + μg cosθ"]
-    F --&gt; G["When it stops, compare μ with tanθ again to see if it slides back"]</pre></p>
+<figure class="dflow" id="topic-M4-diagram-a" role="group" aria-label="Diagram A: Is friction at its maximum?"><figcaption><span class="df-letter">A</span><span>Is friction at its maximum?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Rough surface in the question</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What is the object doing?</div></div><div class="df-branches" data-n="3"><div class="df-branch"><span class="df-chip">About to slip, 'limiting'</span><div class="df-node df-out df-end"><div class="df-t">Friction is at its maximum: F = μR</div></div></div><div class="df-branch"><span class="df-chip">At rest, not said to be limiting</span><div class="df-node df-out"><div class="df-t">Find F from the equilibrium equation</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Asked to show it stays at rest?</div></div><div class="df-branches" data-n="1"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out df-end"><div class="df-t">Check that F ≤ μR</div></div></div></div></div><div class="df-branch"><span class="df-chip">Sliding</span><div class="df-node df-out df-end"><div class="df-t">F = μR, acting against the motion</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-M4-diagram-b" role="group" aria-label="Diagram B: Rough slope: does it stay, slide or stop?"><figcaption><span class="df-letter">B</span><span>Rough slope: does it stay, slide or stop?</span></figcaption><div class="df-tracks"><div class="df-body df-track"><span class="df-case">Case 1</span><div class="df-node df-start"><div class="df-t">Object on a rough slope, no other force</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Compare μ with tanθ</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">μ ≥ tanθ</span><div class="df-node df-out df-end"><div class="df-t">It stays still: friction is big enough</div></div></div><div class="df-branch"><span class="df-chip">μ &lt; tanθ</span><div class="df-node df-out df-end"><div class="df-t">It slides down with a = g sinθ − μg cosθ</div></div></div></div></div><div class="df-body df-track"><span class="df-case">Case 2</span><div class="df-node df-start"><div class="df-t">Object moving UP the slope</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Friction acts DOWN: deceleration = g sinθ + μg cosθ</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">When it stops, compare μ with tanθ again to see if it slides back</div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-M4-worked-examples" aria-labelledby="topic-M4-worked-examples-h"><h2 id="topic-M4-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M4-example-1--horizontal-plane-limiting-equilibrium"><header class="card-head"><span class="badge">Example 1</span><h3>Horizontal plane, limiting equilibrium</h3></header><div class="card-body">
@@ -2685,17 +2524,7 @@ $$\begin{aligned}a &amp;=\frac{18\cos20°-5.96}3 \\ &amp;=\frac{16.92-5.96}3\app
 </section>
 <section class="blk blk--samples" id="topic-M4-sample-questions-coursebook-end-of-chapter-set" aria-labelledby="topic-M4-sample-questions-coursebook-end-of-chapter-set-h"><h2 id="topic-M4-sample-questions-coursebook-end-of-chapter-set-h">Sample questions (coursebook end-of-chapter set)</h2>
 <p>Transcribed from the coursebook's chapter-end exercise in the original order (17 questions — Q16 and Q17 were found at the start of the chapter 5 screenshot folder and belong to this friction set). Each has a <strong>Workflow</strong> and a hidden <strong>Worked solution</strong>. Take <span class="nobr">$g= 10\,\text{m}\,\text{s}^{-2}$.</span></p>
-<p><pre class="mermaid">flowchart TD
-    A[New situation = new force diagram] --&gt; B[Resolve perpendicular to the surface: find R]
-    B --&gt; C[F_max = mu R]
-    C --&gt; D{Moving, or on the point of moving?}
-    D -- yes --&gt; E[F = mu R, opposing the motion]
-    D -- at rest, unknown --&gt; F[Find friction needed for equilibrium]
-    F --&gt; G{Needed &lt;= mu R?}
-    G -- yes --&gt; H[Stays at rest; friction = needed value]
-    G -- no --&gt; I[Moves; F = mu R]
-    E --&gt; J[Parallel to surface: F_net = ma, then SUVAT]
-    I --&gt; J</pre></p>
+<figure class="dflow"><div class="df-body"><div class="df-node df-start"><div class="df-t">New situation = new force diagram</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Resolve perpendicular to the surface: find R</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">F<sub>max</sub> = μ R</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Moving, or on the point of moving?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">yes</span><div class="df-node df-out"><div class="df-t">F = μ R, opposing the motion</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">at rest, unknown</span><div class="df-node df-out"><div class="df-t">Find friction needed for equilibrium</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Needed ≤ μ R?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">yes</span><div class="df-node df-out df-end"><div class="df-t">Stays at rest; friction = needed value</div></div></div><div class="df-branch"><span class="df-chip">no</span><div class="df-node df-out"><div class="df-t">Moves; F = μ R</div></div><div class="df-cont">Continue below</div></div></div></div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">Parallel to surface: F<sub>net</sub> = ma, then SUVAT</div></div></div></figure>
 <article class="card card--sample" id="topic-M4-sample-q1--on-the-point-of-slipping"><header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="topic-M4-sq1">Q1</span><a class="chip chip--type" href="#topic-M4-type-a" title="Limiting equilibrium / point of slipping">Type A · workflow</a></div><h3>On the point of slipping</h3></header><div class="card-body">
 <p>A horizontal force, <span class="nobr">$T$,</span> acts on a particle of mass <span class="nobr">$12\,\text{kg}$,</span> which is on a rough horizontal plane. Given that the particle is on the point of slipping and that the coefficient of friction is <span class="nobr">$0.35$,</span> find the size of <span class="nobr">$T$.</span></p>
 <div class="wf"><p class="wf-label">Workflow</p><ol>
@@ -3059,18 +2888,7 @@ Lower: <span class="nobr">$P=2.536-1.958=0.578$;</span> upper: <span class="nobr
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-M5-workflow-diagrams" aria-labelledby="topic-M5-workflow-diagrams-h"><h2 id="topic-M5-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — Connected particles: setting up the equations</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Connected particles"] --&gt; B{"Pulley, or towing in a line?"}
-    B --&gt;|"Pulley"| C["Compare the pulls on each side to see which way it moves"]
-    C --&gt; D["Take that direction as positive for EACH particle. Same a, same T"]
-    D --&gt; E["Write F = ma for each particle. Friction acts against the motion"]
-    E --&gt; F["Solve the two equations together for a and T"]
-    B --&gt;|"Towing"| G["Whole system: a = (total driving − total resistance) ÷ total mass"]
-    G --&gt; H["Take ONE vehicle alone to find the connecting force"]
-    H --&gt; I{"Rope or rigid tow-bar?"}
-    I --&gt;|Rope| J["The answer must be ≥ 0 (tension). Negative means the rope would go slack"]
-    I --&gt;|"Rigid tow-bar"| K["Positive = tension (pull). Negative = thrust (push)"]</pre></p>
+<figure class="dflow" id="topic-M5-diagram-a" role="group" aria-label="Diagram A: Connected particles: setting up the equations"><figcaption><span class="df-letter">A</span><span>Connected particles: setting up the equations</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Connected particles</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Pulley, or towing in a line?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Pulley</span><div class="df-node df-out"><div class="df-t">Compare the pulls on each side to see which way it moves</div></div><div class="df-node df-out"><div class="df-t">Take that direction as positive for EACH particle. Same a, same T</div></div><div class="df-node df-out"><div class="df-t">Write F = ma for each particle. Friction acts against the motion</div></div><div class="df-node df-out df-end"><div class="df-t">Solve the two equations together for a and T</div></div></div><div class="df-branch"><span class="df-chip">Towing</span><div class="df-node df-out"><div class="df-t">Whole system: a = (total driving − total resistance) ÷ total mass</div></div><div class="df-node df-out"><div class="df-t">Take ONE vehicle alone to find the connecting force</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Rope or rigid tow-bar?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Rope</span><div class="df-node df-out df-end"><div class="df-t">The answer must be ≥ 0 (tension). Negative means the rope would go slack</div></div></div><div class="df-branch"><span class="df-chip">Rigid tow-bar</span><div class="df-node df-out df-end"><div class="df-t">Positive = tension (pull). Negative = thrust (push)</div></div></div></div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-M5-worked-examples" aria-labelledby="topic-M5-worked-examples-h"><h2 id="topic-M5-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M5-example-1--two-hanging-masses-atwood-machine"><header class="card-head"><span class="badge">Example 1</span><h3>Two hanging masses (Atwood machine)</h3></header><div class="card-body">
@@ -3216,16 +3034,7 @@ Adding: $50-40.39=$ $11a \implies$ <span class="nobr">$a\approx0.874\,\text{m}\,
 </section>
 <section class="blk blk--samples" id="topic-M5-sample-questions-coursebook-end-of-chapter-set" aria-labelledby="topic-M5-sample-questions-coursebook-end-of-chapter-set-h"><h2 id="topic-M5-sample-questions-coursebook-end-of-chapter-set-h">Sample questions (coursebook end-of-chapter set)</h2>
 <p>Transcribed from the coursebook's chapter-end exercise in the original order (13 questions; Q13 is printed identically to Q11 in the source). The first screenshot in the chapter 5 folder actually showed friction Q16–Q17, which are filed under <a href="#topic-M4">Chapter 4</a>. Each question has a <strong>Workflow</strong> and a hidden <strong>Worked solution</strong>. Take <span class="nobr">$g= 10\,\text{m}\,\text{s}^{-2}$.</span></p>
-<p><pre class="mermaid">flowchart TD
-    A[Separate force diagram for each particle] --&gt; B[Choose + direction for each along its own motion]
-    B --&gt; C[Whole system: driving weight - resisting forces = total mass x a]
-    C --&gt; D[One particle: F = ma gives T or R]
-    D --&gt; E{Does something change? string breaks, particle lands}
-    E -- yes --&gt; F[Speed at that instant from SUVAT]
-    F --&gt; G[New diagrams: slack string, new a for each particle]
-    G --&gt; H[SUVAT again: extra distance, time, final speed]
-    E -- no --&gt; I[Answer]
-    H --&gt; I</pre></p>
+<figure class="dflow"><div class="df-body"><div class="df-node df-start"><div class="df-t">Separate force diagram for each particle</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Choose + direction for each along its own motion</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Whole system: driving weight − resisting forces = total mass × a</div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">One particle: F = ma gives T or R</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Does something change? string breaks, particle lands</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">yes</span><div class="df-node df-out"><div class="df-t">Speed at that instant from SUVAT</div></div><div class="df-node df-out"><div class="df-t">New diagrams: slack string, new a for each particle</div></div><div class="df-node df-out"><div class="df-t">SUVAT again: extra distance, time, final speed</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">no</span><div class="df-cont">Continue below</div></div></div><div class="df-node df-step"><span class="df-n">4</span><div class="df-t">Answer</div></div></div></figure>
 <article class="card card--sample" id="topic-M5-sample-q1--box-on-a-rough-slope-and-hanging-ball"><header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="topic-M5-sq1">Q1</span><a class="chip chip--type" href="#topic-M5-type-a" title="Pulley system: find a and T">Type A · workflow</a></div><h3>Box on a rough slope and hanging ball</h3></header><div class="card-body">
 <p>A $10\,\text{m}$ long slope makes an angle $30^\circ$ with the horizontal. A box of mass $8\,\text{kg}$ is pulled up the slope by a rope that is parallel to the slope. The coefficient of friction between the box and the slope is <span class="nobr">$\tfrac1{\sqrt{12}}$.</span> At the top of the slope, the rope passes over a smooth pulley. A ball of mass $12\,\text{kg}$ hangs from the other end of the rope. The ball is initially $2\,\text{m}$ above the ground. The system is released from rest.</p>
 <p><strong>a.</strong> Find how long it will take for the box to travel $1.5\,\text{m}$ up the slope. <strong>[3]</strong></p>
@@ -3545,17 +3354,7 @@ Each integration adds a <strong>constant</strong>, <span class="nobr">$+c$.</spa
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-M6-workflow-diagrams" aria-labelledby="topic-M6-workflow-diagrams-h"><h2 id="topic-M6-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — Differentiate or integrate?</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Motion with changing acceleration"] --&gt; B{"What is given?"}
-    B --&gt;|"s as a formula in t"| C["Differentiate once for v, again for a"]
-    B --&gt;|"a or v as a formula in t"| D["Integrate. Find the constant from the starting values"]
-    C --&gt; E{"Asked for the maximum or minimum velocity?"}
-    D --&gt; E
-    E --&gt;|Yes| F["Solve a = 0, then check max or min"]
-    E --&gt;|No| G{"Displacement or total distance?"}
-    G --&gt;|"Displacement"| H["Integrate v over the time interval"]
-    G --&gt;|"Total distance"| I["Split where v = 0, integrate each piece, add the sizes"]</pre></p>
+<figure class="dflow" id="topic-M6-diagram-a" role="group" aria-label="Diagram A: Differentiate or integrate?"><figcaption><span class="df-letter">A</span><span>Differentiate or integrate?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Motion with changing acceleration</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What is given?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">s as a formula in t</span><div class="df-node df-out"><div class="df-t">Differentiate once for v, again for a</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">a or v as a formula in t</span><div class="df-node df-out"><div class="df-t">Integrate. Find the constant from the starting values</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Asked for the maximum or minimum velocity?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out df-end"><div class="df-t">Solve a = 0, then check max or min</div></div></div><div class="df-branch"><span class="df-chip">No</span><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Displacement or total distance?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Displacement</span><div class="df-node df-out df-end"><div class="df-t">Integrate v over the time interval</div></div></div><div class="df-branch"><span class="df-chip">Total distance</span><div class="df-node df-out df-end"><div class="df-t">Split where v = 0, integrate each piece, add the sizes</div></div></div></div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-M6-worked-examples" aria-labelledby="topic-M6-worked-examples-h"><h2 id="topic-M6-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M6-example-1--differentiation-velocity-acceleration-and-rest-points"><header class="card-head"><span class="badge">Example 1</span><h3>Differentiation: velocity, acceleration, and rest points</h3></header><div class="card-body">
@@ -3628,11 +3427,7 @@ Distances between consecutive instants: <span class="nobr">$|4-0|=4$,</span> <sp
 <li><em>(Diagram)</em> displacement $s$ → velocity $v$ → acceleration <span class="nobr">$a$:</span> <strong>differentiate with respect to $t$</strong> going right; <strong>integrate with respect to $t$</strong> going left.</li>
 <li>You may be able to check numerical differentiation and numerical integrals on your calculator. If you have an equation solver on your calculator, you may also find this helpful. However, you will need to show full working in the examination.</li>
 </ul>
-<p><pre class="mermaid">flowchart LR
-    S[displacement s] -- differentiate w.r.t. t --&gt; V[velocity v]
-    V -- differentiate w.r.t. t --&gt; A[acceleration a]
-    A -- integrate w.r.t. t, + c --&gt; V
-    V -- integrate w.r.t. t, + c --&gt; S</pre></p>
+<figure class="dflow"><div class="df-body"><div class="df-ladder"><div class="df-node df-rung"><div class="df-t">displacement s</div></div><div class="df-link"><span class="df-op df-op--fwd"><span class="df-arr" aria-hidden="true">→</span>differentiate w.r.t. t</span><span class="df-op df-op--back"><span class="df-arr" aria-hidden="true">←</span>integrate w.r.t. t, + c</span></div><div class="df-node df-rung"><div class="df-t">velocity v</div></div><div class="df-link"><span class="df-op df-op--fwd"><span class="df-arr" aria-hidden="true">→</span>differentiate w.r.t. t</span><span class="df-op df-op--back"><span class="df-arr" aria-hidden="true">←</span>integrate w.r.t. t, + c</span></div><div class="df-node df-rung"><div class="df-t">acceleration a</div></div></div></div></figure>
 <h3 id="topic-M6-knowledge-summary">Knowledge summary</h3>
 <table>
 <thead>
@@ -3713,18 +3508,7 @@ Distances: <span class="nobr">$|32-0|=32$,</span> <span class="nobr">$|0-32|=32$
 </section>
 <section class="blk blk--samples" id="topic-M6-sample-questions-coursebook-end-of-chapter-set" aria-labelledby="topic-M6-sample-questions-coursebook-end-of-chapter-set-h"><h2 id="topic-M6-sample-questions-coursebook-end-of-chapter-set-h">Sample questions (coursebook end-of-chapter set)</h2>
 <p>Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a <strong>Workflow</strong> and a hidden <strong>Worked solution</strong>.</p>
-<p><pre class="mermaid">flowchart TD
-    A[What is given as a function of t?] --&gt; B{s, v or a?}
-    B -- s --&gt; C[Differentiate: v = ds/dt, a = dv/dt]
-    B -- a --&gt; D[Integrate: v = integral a dt + c; use the initial speed for c]
-    B -- v --&gt; E[Differentiate for a; integrate for s]
-    D --&gt; F{Question asks for...}
-    C --&gt; F
-    E --&gt; F
-    F -- max/min v --&gt; G[Set a = 0]
-    F -- comes to rest --&gt; H[Set v = 0, solve]
-    F -- distance --&gt; I[Definite integral of v; split where v = 0]
-    F -- several stages --&gt; J[Match v and s at each join]</pre></p>
+<figure class="dflow"><div class="df-body"><div class="df-node df-start"><div class="df-t">What is given as a function of t?</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">s, v or a?</div></div><div class="df-branches" data-n="3"><div class="df-branch"><span class="df-chip">s</span><div class="df-node df-out"><div class="df-t">Differentiate: v = ds/dt, a = dv/dt</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">a</span><div class="df-node df-out"><div class="df-t">Integrate: v = integral a dt + c; use the initial speed for c</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">v</span><div class="df-node df-out"><div class="df-t">Differentiate for a; integrate for s</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Question asks for...</div></div><div class="df-branches" data-n="4"><div class="df-branch"><span class="df-chip">max/min v</span><div class="df-node df-out df-end"><div class="df-t">Set a = 0</div></div></div><div class="df-branch"><span class="df-chip">comes to rest</span><div class="df-node df-out df-end"><div class="df-t">Set v = 0, solve</div></div></div><div class="df-branch"><span class="df-chip">distance</span><div class="df-node df-out df-end"><div class="df-t">Definite integral of v; split where v = 0</div></div></div><div class="df-branch"><span class="df-chip">several stages</span><div class="df-node df-out df-end"><div class="df-t">Match v and s at each join</div></div></div></div></div></figure>
 <article class="card card--sample" id="topic-M6-sample-q1--sledge-on-ice"><header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="topic-M6-sq1">Q1</span><a class="chip chip--type" href="#topic-M6-type-a" title="Acceleration given as a(t)">Type A · workflow</a></div><h3>Sledge on ice</h3></header><div class="card-body">
 <p>A woman on a sledge moves in a straight line across horizontal ice. Her initial velocity is <span class="nobr">$2\,\text{m}\,\text{s}^{-1}$.</span> Throughout the journey her acceleration is given by <span class="nobr">$a= -0.01t\,\text{m}\,\text{s}^{-2}$,</span> where $t$ is the time from the start, in seconds. Find the distance that she travels before coming to rest. <strong>[4]</strong></p>
 <div class="wf"><p class="wf-label">Workflow</p><ol>
@@ -4041,17 +3825,7 @@ There is only one unknown, so you can always solve it.</p>
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-M7-workflow-diagrams" aria-labelledby="topic-M7-workflow-diagrams-h"><h2 id="topic-M7-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — Solving a collision problem</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Two bodies collide in a straight line"] --&gt; B["Choose a positive direction. Write every velocity with its sign"]
-    B --&gt; C{"Do they stick together?"}
-    C --&gt;|Yes| D["m1u1 + m2u2 = (m1 + m2)v. One unknown: solve"]
-    C --&gt;|"No, they separate"| E["m1u1 + m2u2 = m1v1 + m2v2. Two unknowns"]
-    E --&gt; F["Use the extra fact in the question to leave one unknown"]
-    F --&gt; G["Solve for the remaining velocity"]
-    D --&gt; H["Read each sign: negative means that body now moves the other way"]
-    G --&gt; H
-    H --&gt; I["Check the bodies do not pass through each other"]</pre></p>
+<figure class="dflow" id="topic-M7-diagram-a" role="group" aria-label="Diagram A: Solving a collision problem"><figcaption><span class="df-letter">A</span><span>Solving a collision problem</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Two bodies collide in a straight line</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Choose a positive direction. Write every velocity with its sign</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Do they stick together?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out"><div class="df-t">m1u1 + m2u2 = (m1 + m2)v. One unknown: solve</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">No, they separate</span><div class="df-node df-out"><div class="df-t">m1u1 + m2u2 = m1v1 + m2v2. Two unknowns</div></div><div class="df-node df-out"><div class="df-t">Use the extra fact in the question to leave one unknown</div></div><div class="df-node df-out"><div class="df-t">Solve for the remaining velocity</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Read each sign: negative means that body now moves the other way</div></div><div class="df-node df-step"><span class="df-n">3</span><div class="df-t">Check the bodies do not pass through each other</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-M7-worked-examples" aria-labelledby="topic-M7-worked-examples-h"><h2 id="topic-M7-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M7-example-1--the-definition-and-vector-nature-of-momentum"><header class="card-head"><span class="badge">Example 1</span><h3>The definition and vector nature of momentum</h3></header><div class="card-body">
@@ -4195,18 +3969,7 @@ $Q$'s velocity changed from $-5$ to <span class="nobr">$+0.25\,\text{m}\,\text{s
 </section>
 <section class="blk blk--samples" id="topic-M7-sample-questions-coursebook-end-of-chapter-set" aria-labelledby="topic-M7-sample-questions-coursebook-end-of-chapter-set-h"><h2 id="topic-M7-sample-questions-coursebook-end-of-chapter-set-h">Sample questions (coursebook end-of-chapter set)</h2>
 <p>Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a <strong>Workflow</strong> and a hidden <strong>Worked solution</strong>. Take <span class="nobr">$g= 10\,\text{m}\,\text{s}^{-2}$.</span></p>
-<p><pre class="mermaid">flowchart TD
-    A[Sketch before and after; fix + direction] --&gt; B[Write every velocity with its sign; unknowns as +v]
-    B --&gt; C[Total momentum before = total momentum after]
-    C --&gt; D{Extra condition given?}
-    D -- coalesce --&gt; E[One common velocity after]
-    D -- speed ratio / same speed --&gt; F[Decide directions; test each sign case]
-    D -- none --&gt; G[Solve for the unknown]
-    E --&gt; H{Further motion?}
-    F --&gt; H
-    G --&gt; H
-    H -- yes --&gt; I[SUVAT / F = ma between impacts]
-    H -- no more impacts? --&gt; J[Check ordering: rear particle not faster than the one ahead]</pre></p>
+<figure class="dflow"><div class="df-body"><div class="df-node df-start"><div class="df-t">Sketch before and after; fix + direction</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Write every velocity with its sign; unknowns as +v</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Total momentum before = total momentum after</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Extra condition given?</div></div><div class="df-branches" data-n="3"><div class="df-branch"><span class="df-chip">coalesce</span><div class="df-node df-out"><div class="df-t">One common velocity after</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">speed ratio / same speed</span><div class="df-node df-out"><div class="df-t">Decide directions; test each sign case</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">none</span><div class="df-node df-out"><div class="df-t">Solve for the unknown</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Further motion?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">yes</span><div class="df-node df-out df-end"><div class="df-t">SUVAT / F = ma between impacts</div></div></div><div class="df-branch"><span class="df-chip">no more impacts?</span><div class="df-node df-out df-end"><div class="df-t">Check ordering: rear particle not faster than the one ahead</div></div></div></div></div></figure>
 <article class="card card--sample" id="topic-M7-sample-q1--simple-collision"><header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="topic-M7-sq1">Q1</span><a class="chip chip--type" href="#topic-M7-type-a" title="Single collision, one unknown">Type A · workflow</a></div><h3>Simple collision</h3></header><div class="card-body">
 <p>Particle $A$ moves across a smooth horizontal surface in a straight line. Particle $A$ has mass $4\,\text{kg}$ and speed <span class="nobr">$3\,\text{m}\,\text{s}^{-1}$.</span> Particle <span class="nobr">$B$,</span> which has mass <span class="nobr">$6\,\text{kg}$,</span> is at rest on the surface. Particle $A$ collides with particle <span class="nobr">$B$.</span> After the collision $A$ is at rest and $B$ moves away from $A$ with speed <span class="nobr">$u\,\text{m}\,\text{s}^{-1}$.</span> Find the value of <span class="nobr">$u$.</span> <strong>[3]</strong></p>
 <div class="wf"><p class="wf-label">Workflow</p><p>conservation of momentum, one unknown.</p></div><details>
@@ -4480,17 +4243,8 @@ $$\text{starting KE}+\text{GPE}=\text{final KE}+\text{GPE}+\text{work done again
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-M8-workflow-diagrams" aria-labelledby="topic-M8-workflow-diagrams-h"><h2 id="topic-M8-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — Work or energy?</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Work or energy question"] --&gt; B{"What is asked?"}
-    B --&gt;|"Work done by ONE force"| C["W = Fd cosθ, with θ the angle between that force and the motion"]
-    B --&gt;|"A speed, distance or energy change"| D["Use an energy equation. See diagram B"]</pre></p>
-<p><strong>B — Is energy conserved?</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Energy question"] --&gt; B{"Does friction or resistance act?"}
-    B --&gt;|"No, smooth everywhere (even if curved)"| C["KE + GPE stays the same: loss in GPE = gain in KE"]
-    B --&gt;|Yes| D["Starting energy = final energy + work done against resistance"]
-    D --&gt; E["Work against resistance = resistance × distance along the path"]</pre></p>
+<figure class="dflow" id="topic-M8-diagram-a" role="group" aria-label="Diagram A: Work or energy?"><figcaption><span class="df-letter">A</span><span>Work or energy?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Work or energy question</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What is asked?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Work done by ONE force</span><div class="df-node df-out df-end"><div class="df-t">W = Fd cosθ, with θ the angle between that force and the motion</div></div></div><div class="df-branch"><span class="df-chip">A speed, distance or energy change</span><div class="df-node df-out df-end"><div class="df-t">Use an energy equation. See diagram B</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-M8-diagram-b" role="group" aria-label="Diagram B: Is energy conserved?"><figcaption><span class="df-letter">B</span><span>Is energy conserved?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Energy question</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Does friction or resistance act?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">No, smooth everywhere (even if curved)</span><div class="df-node df-out df-end"><div class="df-t">KE + GPE stays the same: loss in GPE = gain in KE</div></div></div><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out"><div class="df-t">Starting energy = final energy + work done against resistance</div></div><div class="df-node df-out df-end"><div class="df-t">Work against resistance = resistance × distance along the path</div></div></div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-M8-worked-examples" aria-labelledby="topic-M8-worked-examples-h"><h2 id="topic-M8-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M8-example-1--basic-work-done-force-parallel-to-displacement"><header class="card-head"><span class="badge">Example 1</span><h3>Basic work done, force parallel to displacement</h3></header><div class="card-body">
@@ -4628,14 +4382,7 @@ $$64=10d+5d=15d \implies d=\frac{64}{15}\approx4.27\,\text{m}$$</p>
 </section>
 <section class="blk blk--samples" id="topic-M8-sample-questions-coursebook-end-of-chapter-set" aria-labelledby="topic-M8-sample-questions-coursebook-end-of-chapter-set-h"><h2 id="topic-M8-sample-questions-coursebook-end-of-chapter-set-h">Sample questions (coursebook end-of-chapter set)</h2>
 <p>Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a <strong>Workflow</strong> and a hidden <strong>Worked solution</strong>. Take <span class="nobr">$g= 10\,\text{m}\,\text{s}^{-2}$.</span></p>
-<p><pre class="mermaid">flowchart TD
-    A[List the energy stores at start and end] --&gt; B[KE = 1/2 m v^2 at each end]
-    A --&gt; C[GPE = m g h, h vertical; slope: h = d sin theta]
-    A --&gt; D[Work terms: driving force x d, resistance x d, F d cos theta]
-    B --&gt; E[Energy equation: WD by driving + KE start + GPE start = KE end + GPE end + WD against resistance]
-    C --&gt; E
-    D --&gt; E
-    E --&gt; F[Solve for the unknown: force, distance, speed or angle]</pre></p>
+<figure class="dflow"><div class="df-body"><div class="df-node df-start"><div class="df-t">List the energy stores at start and end</div></div><div class="df-branches" data-n="3"><div class="df-branch"><div class="df-node df-out"><div class="df-t">KE = 1/2 m v² at each end</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><div class="df-node df-out"><div class="df-t">GPE = m g h, h vertical; slope: h = d sin θ</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><div class="df-node df-out"><div class="df-t">Work terms: driving force × d, resistance × d, F d cos θ</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Energy equation: WD by driving + KE start + GPE start = KE end + GPE end + WD against resistance</div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Solve for the unknown: force, distance, speed or angle</div></div></div></figure>
 <article class="card card--sample" id="topic-M8-sample-q1--rope-at-an-angle-970943mj11-q1"><header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="topic-M8-sq1">Q1</span><span class="chip chip--paper">9709/43/M/J/11 Q1</span><a class="chip chip--type" href="#topic-M8-type-a" title="Work done by a force">Type A · workflow</a></div><h3>Rope at an angle</h3></header><div class="card-body">
 <p>A block is pulled for a distance of $50\,\text{m}$ along a horizontal floor, by a rope that is inclined at an angle of $\alpha^\circ$ to the floor. The tension in the rope is $180\,\text{N}$ and the work done by the tension is <span class="nobr">$8200\,\text{J}$.</span> Find the value of <span class="nobr">$\alpha$.</span> <strong>[3]</strong></p>
 <p><em>Cambridge International AS &amp; A Level Mathematics 9709 Paper 43 Q1 June 2011</em></p>
@@ -4923,23 +4670,8 @@ Put this into the energy equation from <a href="#topic-M8">Chapter 8</a>. For ex
 </div></article>
 </section>
 <section class="blk blk--workflow" id="topic-M9-workflow-diagrams" aria-labelledby="topic-M9-workflow-diagrams-h"><h2 id="topic-M9-workflow-diagrams-h">Workflow diagrams</h2>
-<p><strong>A — Energy or power?</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Energy or power question"] --&gt; B{"What is asked?"}
-    B --&gt;|"How fast work is done"| C{"Given work and time, or force and speed?"}
-    C --&gt;|"Work and time"| D["Average power P = work done ÷ time"]
-    C --&gt;|"Force and speed"| E["Power at that moment P = Fv"]
-    B --&gt;|"Work done over a known time"| F["W = Pt, then use the Chapter 8 energy equation"]
-    E --&gt; G{"Also asked for the acceleration?"}
-    G --&gt;|Yes| H["See diagram B"]</pre></p>
-<p><strong>B — A car on a hill against a resistance</strong></p>
-<p><pre class="mermaid">flowchart TD
-    A["Car with power P at speed v on a hill"] --&gt; B["Driving force F = P ÷ v"]
-    B --&gt; C{"Going up or down the hill?"}
-    C --&gt;|Up| D["F − resistance − mg sinθ = ma"]
-    C --&gt;|Down| E["F − resistance + mg sinθ = ma"]
-    D --&gt; F["Solve for a. Constant speed means a = 0"]
-    E --&gt; F</pre></p>
+<figure class="dflow" id="topic-M9-diagram-a" role="group" aria-label="Diagram A: Energy or power?"><figcaption><span class="df-letter">A</span><span>Energy or power?</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Energy or power question</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What is asked?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">How fast work is done</span><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Given work and time, or force and speed?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Work and time</span><div class="df-node df-out df-end"><div class="df-t">Average power P = work done ÷ time</div></div></div><div class="df-branch"><span class="df-chip">Force and speed</span><div class="df-node df-out"><div class="df-t">Power at that moment P = Fv</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Also asked for the acceleration?</div></div><div class="df-branches" data-n="1"><div class="df-branch"><span class="df-chip">Yes</span><div class="df-node df-out df-end"><div class="df-t">See diagram B</div></div></div></div></div></div></div><div class="df-branch"><span class="df-chip">Work done over a known time</span><div class="df-node df-out df-end"><div class="df-t">W = Pt, then use the Chapter 8 energy equation</div></div></div></div></div></figure>
+<figure class="dflow" id="topic-M9-diagram-b" role="group" aria-label="Diagram B: A car on a hill against a resistance"><figcaption><span class="df-letter">B</span><span>A car on a hill against a resistance</span></figcaption><div class="df-body"><div class="df-node df-start"><div class="df-t">Car with power P at speed v on a hill</div></div><div class="df-node df-step"><span class="df-n">1</span><div class="df-t">Driving force F = P ÷ v</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Going up or down the hill?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">Up</span><div class="df-node df-out"><div class="df-t">F − resistance − mg sinθ = ma</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">Down</span><div class="df-node df-out"><div class="df-t">F − resistance + mg sinθ = ma</div></div><div class="df-cont">Continue below</div></div></div><div class="df-node df-step"><span class="df-n">2</span><div class="df-t">Solve for a. Constant speed means a = 0</div></div></div></figure>
 </section>
 <section class="blk blk--examples" id="topic-M9-worked-examples" aria-labelledby="topic-M9-worked-examples-h"><h2 id="topic-M9-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M9-example-1--average-power"><header class="card-head"><span class="badge">Example 1</span><h3>Average power</h3></header><div class="card-body">
@@ -5089,16 +4821,7 @@ $$1750+525-320=1955\,\text{N} \implies a=\frac{1955}{1050}\approx1.86\,\text{m}\
 </section>
 <section class="blk blk--samples" id="topic-M9-sample-questions-coursebook-end-of-chapter-set" aria-labelledby="topic-M9-sample-questions-coursebook-end-of-chapter-set-h"><h2 id="topic-M9-sample-questions-coursebook-end-of-chapter-set-h">Sample questions (coursebook end-of-chapter set)</h2>
 <p>Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a <strong>Workflow</strong> and a hidden <strong>Worked solution</strong>. Take <span class="nobr">$g= 10\,\text{m}\,\text{s}^{-2}$.</span></p>
-<p><pre class="mermaid">flowchart TD
-    A{What is given?} -- power P and speed v --&gt; B[Driving force F = P / v]
-    B --&gt; C[F - resistance - m g sin alpha = m a]
-    C --&gt; D{Max speed?}
-    D -- yes --&gt; E[Set a = 0, solve for v]
-    A -- forces and distances --&gt; F[Work-energy: gain in KE + gain in GPE = WD by driving - WD against resistance]
-    F --&gt; G{Connected particles?}
-    G -- yes --&gt; H[Use the whole system: tension does no net work]
-    G -- no --&gt; I[Solve for v, x, angle or force]
-    H --&gt; I</pre></p>
+<figure class="dflow"><div class="df-body"><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">What is given?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">power P and speed v</span><div class="df-node df-out"><div class="df-t">Driving force F = P / v</div></div><div class="df-node df-out"><div class="df-t">F − resistance − m g sin alpha = m a</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Max speed?</div></div><div class="df-branches" data-n="1"><div class="df-branch"><span class="df-chip">yes</span><div class="df-node df-out df-end"><div class="df-t">Set a = 0, solve for v</div></div></div></div></div><div class="df-branch"><span class="df-chip">forces and distances</span><div class="df-node df-out"><div class="df-t">Work-energy: gain in KE + gain in GPE = WD by driving − WD against resistance</div></div><div class="df-node df-decision"><span class="df-mark" aria-hidden="true"></span><div class="df-t">Connected particles?</div></div><div class="df-branches" data-n="2"><div class="df-branch"><span class="df-chip">yes</span><div class="df-node df-out"><div class="df-t">Use the whole system: tension does no net work</div></div><div class="df-cont">Continue below</div></div><div class="df-branch"><span class="df-chip">no</span><div class="df-cont">Continue below</div></div></div><div class="df-node df-out df-end"><div class="df-t">Solve for v, x, angle or force</div></div></div></div></div></figure>
 <article class="card card--sample" id="topic-M9-sample-q1--two-accelerations-find-and-970943mj11-q2"><header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="topic-M9-sq1">Q1</span><span class="chip chip--paper">9709/43/M/J/11 Q2</span><a class="chip chip--type" href="#topic-M9-type-a" title="Power and driving force">Type A · workflow</a></div><h3>Two accelerations, find $P$ and $R$</h3></header><div class="card-body">
 <p>A car of mass $1250\,\text{kg}$ is travelling along a straight horizontal road with its engine working at a constant rate of <span class="nobr">$P\,\text{W}$.</span> The resistance to the car's motion is constant and equal to <span class="nobr">$R\,\text{N}$.</span> When the speed of the car is $19\,\text{m}\,\text{s}^{-1}$ its acceleration is <span class="nobr">$0.6\,\text{m}\,\text{s}^{-2}$,</span> and when the speed of the car is $30\,\text{m}\,\text{s}^{-1}$ its acceleration is <span class="nobr">$0.16\,\text{m}\,\text{s}^{-2}$.</span> Find the values of $P$ and <span class="nobr">$R$.</span> <strong>[6]</strong></p>
 <p><em>Cambridge International AS &amp; A Level Mathematics 9709 Paper 43 Q2 June 2011</em></p>
