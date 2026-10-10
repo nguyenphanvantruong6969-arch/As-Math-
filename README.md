@@ -4,14 +4,14 @@ Personal self-study notes for **Cambridge International AS & A Level Mathematics
 
 ## HTML study references
 
-Both pages share one design: a warm cream page, serif body text, ink-ruled callout boxes (key idea, watch out, tip, formula), a chapter sidebar, MathJax maths, and light and dark themes. Every "how do I solve this" workflow is drawn as an HTML step flow — numbered steps, decision points with their answers as branches — so no Mermaid library is needed.
+Both pages share one design: a warm cream page, serif body text, ink-ruled callout boxes (key idea, watch out, tip, formula), a chapter sidebar and MathJax maths. The pages stay cream with dark ink even when the device is in dark mode. Every "how do I solve this" workflow is drawn as an HTML step flow — numbered steps, decision points with their answers as branches — so no Mermaid library is needed.
 
 | Page | Rebuild after editing |
 |---|---|
 | [`html/pure-math-1.html`](html/pure-math-1.html) — exam technique + all 8 Pure Mathematics 1 topics | `python3 scripts/convert_to_html.py && python3 scripts/assemble_html.py` |
 | [`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all 9 Mechanics chapters | `python3 scripts/convert_mechanics_html.py && python3 scripts/assemble_mechanics_html.py` |
 
-Install the build dependencies once with `pip install -r scripts/requirements.txt`. The shared look lives in `scripts/study_theme.css`; the Set up / Work / Check step colours and the bar colour were checked with a colour-blind-safety validator against the cream page and the dark page.
+Install the build dependencies once with `pip install -r scripts/requirements.txt`. The shared look lives in `scripts/study_theme.css`; the Set up / Work / Check step colours and the bar colour were checked with a colour-blind-safety validator against the cream page.
 
 Pure Mathematics 1 topic files follow this template: syllabus objectives → a quick-reference cheat sheet → why it matters/how it connects to other topics → concept breakdown from the simplest step up → workflow diagrams for "how do I solve this problem type" → worked examples → tips & tricks → common examiner-reported mistakes → a sourced "From the examiner reports" section → a graded practice set with answer key → (where verified) additional citation-backed exam-style questions. Practice questions are original, written in the style of real past papers (never copied verbatim, since Cambridge Assessment holds copyright), each tagged with the real paper it's modeled on and a pointer to where to find that paper for authentic extra practice (CAIE School Support Hub, PapaCambridge, Physics & Maths Tutor, Save My Exams).
 
@@ -66,7 +66,7 @@ Each Mechanics chapter file also carries the coursebook's own **Checklist of lea
 
 ### Mechanics HTML study reference
 
-[`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all nine chapters on one page with sidebar navigation, rendered maths (MathJax), in light and dark themes. Each chapter has a "Which type is this question?" finder, a chart of how many sample questions fall into each type, and a step diagram for every workflow. Steps are colour-coded and labelled as Set up, Work or Check, and decision points are marked with a diamond. The intro charts the most common question types across the whole course. Each Mermaid flowchart in the chapter files is redrawn as an HTML step flow; the build fails if one cannot be converted.
+[`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all nine chapters on one page with sidebar navigation, rendered maths (MathJax), on a cream page. Each chapter has a "Which type is this question?" finder, a chart of how many sample questions fall into each type, and a step diagram for every workflow. Steps are colour-coded and labelled as Set up, Work or Check, and decision points are marked with a diamond. The intro charts the most common question types across the whole course. Each Mermaid flowchart in the chapter files is redrawn as an HTML step flow; the build fails if one cannot be converted.
 
 ## How to use this repo
 

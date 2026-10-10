@@ -7,7 +7,7 @@
 /* Shared design for both 9709 study pages (Pure Mathematics 1 and Mechanics).
    Look: a warm cream page, serif reading text, sans headings and labels, and
    ink-ruled boxes — taken from the Olympic physics handout the pages are
-   modelled on. assemble_html.py and assemble_mechanics_html.py inline this file. */
+   modelled on. Always cream with dark ink, whatever the device's theme. assemble_html.py and assemble_mechanics_html.py inline this file. */
 :root{
   color-scheme: light;
   --bg:#FBF6E9;          /* page */
@@ -23,7 +23,7 @@
   --green:#2f6b3a; --green-bg:#e7f0e1;
   --blue:#1f4e79;  --blue-bg:#e6edf3;
   --red:#9b2c2c;   --red-bg:#f7e5df;
-  /* data colours — validated with the dataviz palette checker on --paper:
+  /* data colours — validated with the dataviz palette checker on the cream --paper:
      all-pairs CVD ΔE ≥ 9.4, normal-vision ΔE ≥ 21.6, every slot ≥ 3:1 */
   --k-setup:#256abf;
   --k-work:#d95926;
@@ -35,33 +35,6 @@
   --sans:"Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", sans-serif;
   --serif:"Noto Serif", Georgia, serif;
 }
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    color-scheme: dark;
-    --bg:#17150f; --paper:#211d16; --ink:#efe8d6; --mute:#c2b89f; --faint:#8f8672;
-    --line:#3d3628; --line-soft:#2e291f; --head:#2a251b; --on-ink:#17150f;
-    --amber:#e0a84e; --amber-bg:#2e2415;
-    --green:#8cc79a; --green-bg:#1b2a1d;
-    --blue:#8fb6dc;  --blue-bg:#18222c;
-    --red:#e8968c;   --red-bg:#2e1a17;
-    --k-setup:#3987e5; --k-work:#d95926; --k-check:#199e70;
-    --mark:#3987e5; --mark-strong:#6da7ec;
-    --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
-  }
-}
-:root[data-theme="dark"]{
-  color-scheme: dark;
-  --bg:#17150f; --paper:#211d16; --ink:#efe8d6; --mute:#c2b89f; --faint:#8f8672;
-  --line:#3d3628; --line-soft:#2e291f; --head:#2a251b; --on-ink:#17150f;
-  --amber:#e0a84e; --amber-bg:#2e2415;
-  --green:#8cc79a; --green-bg:#1b2a1d;
-  --blue:#8fb6dc;  --blue-bg:#18222c;
-  --red:#e8968c;   --red-bg:#2e1a17;
-  --k-setup:#3987e5; --k-work:#d95926; --k-check:#199e70;
-  --mark:#3987e5; --mark-strong:#6da7ec;
-  --shadow:0 1px 2px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.3);
-}
-
 /* ---------- base ---------- */
 *{ box-sizing:border-box; }
 html{ scroll-behavior:smooth; scroll-padding-top:24px; }
