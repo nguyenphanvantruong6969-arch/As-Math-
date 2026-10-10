@@ -1,20 +1,19 @@
 # As-Math- — Cambridge 9709 Study Notes
 
-Personal self-study notes for **Cambridge International AS & A Level Mathematics (9709)** — Pure Mathematics 1 and Mechanics (Paper 4). Written as Markdown theory files first, with a single-page HTML study reference generated from them for visual study (see below).
+Personal self-study notes for **Cambridge International AS & A Level Mathematics (9709)** — Pure Mathematics 1 and Mechanics (Paper 4). Written as Markdown theory files first, then built into two single-page HTML study references (see below).
 
-## HTML study reference
+## HTML study references
 
-An exam-technique page plus all eight Pure Mathematics 1 topics, converted from the Markdown files below into one navigable page — sidebar chapter navigation, LaTeX rendered with MathJax, native Mermaid diagrams, and collapsible answer keys.
+Both pages share one design: a warm cream page, serif body text, ink-ruled callout boxes (key idea, watch out, tip, formula), a chapter sidebar, MathJax maths, and light and dark themes. Every "how do I solve this" workflow is drawn as an HTML step flow — numbered steps, decision points with their answers as branches — so no Mermaid library is needed.
 
-Regenerate it after editing any `Pure-Mathematics-1/*.md` file:
-```
-pip install -r scripts/requirements.txt
-python3 scripts/convert_to_html.py
-python3 scripts/assemble_html.py
-```
-This writes `html/pure-math-1.html`. It's meant to be published as a Claude Artifact, which renders Mermaid diagrams natively; opened directly in a plain browser instead, the math (MathJax, loaded from a CDN) and fonts still render, but the workflow-diagram blocks show as raw text since no Mermaid library is loaded.
+| Page | Rebuild after editing |
+|---|---|
+| [`html/pure-math-1.html`](html/pure-math-1.html) — exam technique + all 8 Pure Mathematics 1 topics | `python3 scripts/convert_to_html.py && python3 scripts/assemble_html.py` |
+| [`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all 9 Mechanics chapters | `python3 scripts/convert_mechanics_html.py && python3 scripts/assemble_mechanics_html.py` |
 
-Every topic file follows the same template: syllabus objectives → a quick-reference cheat sheet → why it matters/how it connects to other topics → concept breakdown from the simplest step up → Mermaid workflow diagrams for "how do I solve this problem type" → worked examples → tips & tricks → common examiner-reported mistakes → a sourced "From the examiner reports" section → a graded practice set with answer key → (where a real end-of-chapter set has been verified) additional citation-backed exam-style questions. Practice questions are original, written in the style of real past papers (never copied verbatim, since Cambridge Assessment holds copyright), each tagged with the real paper it's modeled on and a pointer to where to find that paper for authentic extra practice (CAIE School Support Hub, PapaCambridge, Physics & Maths Tutor, Save My Exams).
+Install the build dependencies once with `pip install -r scripts/requirements.txt`.
+
+Pure Mathematics 1 topic files follow this template: syllabus objectives → a quick-reference cheat sheet → why it matters/how it connects to other topics → concept breakdown from the simplest step up → workflow diagrams for "how do I solve this problem type" → worked examples → tips & tricks → common examiner-reported mistakes → a sourced "From the examiner reports" section → a graded practice set with answer key → (where verified) additional citation-backed exam-style questions. Practice questions are original, written in the style of real past papers (never copied verbatim, since Cambridge Assessment holds copyright), each tagged with the real paper it's modeled on and a pointer to where to find that paper for authentic extra practice (CAIE School Support Hub, PapaCambridge, Physics & Maths Tutor, Save My Exams).
 
 ## Study order
 
@@ -34,15 +33,40 @@ Every topic file follows the same template: syllabus objectives → a quick-refe
 
 ### Mechanics (Paper 4)
 
-| # | Topic | File | Status |
-|---|-------|------|--------|
-| 4.1 | Kinematics of motion in a straight line | `Mechanics-Paper-4/01-Kinematics.md` | ⏳ |
-| 4.2 | Forces and equilibrium | `Mechanics-Paper-4/02-Forces-and-Equilibrium.md` | ⏳ |
-| 4.3 | Newton's laws of motion | `Mechanics-Paper-4/03-Newtons-Laws-of-Motion.md` | ⏳ |
-| 4.4 | Momentum | `Mechanics-Paper-4/04-Momentum.md` | ⏳ |
-| 4.5 | Energy, work and power | `Mechanics-Paper-4/05-Energy-Work-and-Power.md` | ⏳ |
+Organised by **chapter**, following the chapter breakdown of the *Cambridge International AS & A Level Mathematics: Mechanics* coursebook (a finer-grained split of the same Cambridge 9709 syllabus Section 4 objectives than a bare 4.1–4.5 listing) — each file still states exactly which syllabus sub-objective(s) it covers.
 
-Files are built one at a time, in this order, with a review checkpoint after each.
+| Ch. | Topic | File | Status |
+|---|-------|------|--------|
+| 1 | Velocity and acceleration | [`Mechanics-Paper-4/01-Velocity-and-Acceleration.md`](Mechanics-Paper-4/01-Velocity-and-Acceleration.md) | ✅ |
+| 2 | Force and motion in one dimension | [`Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md`](Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md) | ✅ |
+| 3 | Forces in two dimensions | [`Mechanics-Paper-4/03-Forces-in-Two-Dimensions.md`](Mechanics-Paper-4/03-Forces-in-Two-Dimensions.md) | ✅ |
+| — | *Cross-topic review exercise 1* | *(covers Ch. 1–3 — drill using each chapter's own practice set for now)* | — |
+| 4 | Friction | [`Mechanics-Paper-4/04-Friction.md`](Mechanics-Paper-4/04-Friction.md) | ✅ |
+| 5 | Connected particles | [`Mechanics-Paper-4/05-Connected-Particles.md`](Mechanics-Paper-4/05-Connected-Particles.md) | ✅ |
+| 6 | General motion in a straight line | [`Mechanics-Paper-4/06-General-Motion-in-a-Straight-Line.md`](Mechanics-Paper-4/06-General-Motion-in-a-Straight-Line.md) | ✅ |
+| — | *Cross-topic review exercise 2* | *(covers Ch. 4–6 — drill using each chapter's own practice set for now)* | — |
+| 7 | Momentum | [`Mechanics-Paper-4/07-Momentum.md`](Mechanics-Paper-4/07-Momentum.md) | ✅ |
+| 8 | Work and energy | [`Mechanics-Paper-4/08-Work-and-Energy.md`](Mechanics-Paper-4/08-Work-and-Energy.md) | ✅ |
+| 9 | The work–energy principle and power | [`Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md`](Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md) | ✅ |
+| — | *Cross-topic review exercise 3 / practice exam-style paper* | *(covers Ch. 7–9, then the whole coursebook — drill using each chapter's own practice set for now)* | — |
+
+**How the 9 chapters map onto the 5 Cambridge 9709 syllabus sub-sections:**
+
+| Syllabus section | Covered by chapter(s) |
+|---|---|
+| 4.1 Forces and equilibrium | Ch. 3 (Forces in two dimensions) + Ch. 4 (Friction) |
+| 4.2 Kinematics of motion in a straight line | Ch. 1 (Velocity and acceleration) + Ch. 6 (General motion in a straight line) |
+| 4.3 Momentum | Ch. 7 (Momentum) |
+| 4.4 Newton's laws of motion | Ch. 2 (Force and motion in one dimension) + Ch. 4 (Friction) + Ch. 5 (Connected particles) |
+| 4.5 Energy, work and power | Ch. 8 (Work and energy) + Ch. 9 (The work–energy principle and power) |
+
+Files are built one at a time, in chapter order, with a review checkpoint after each.
+
+Each Mechanics chapter file also carries the coursebook's own **Checklist of learning and understanding** (transcribed verbatim, with a knowledge summary) and the full **Sample questions** bank from the chapter-end exercise — 128 questions in total, each with a step-by-step workflow and a collapsible worked solution. A **Question-type workflows** section before the bank sorts those questions into 3–5 types per chapter (37 in all), each with how to spot it, a numbered workflow and the most common trap.
+
+### Mechanics HTML study reference
+
+[`html/mechanics-paper-4.html`](html/mechanics-paper-4.html) — all nine chapters on one page with sidebar navigation, rendered maths (MathJax), in light and dark themes. Each chapter has a "Which type is this question?" finder, a chart of how many sample questions fall into each type, and a step diagram for every workflow. Steps are colour-coded and labelled as Set up, Work or Check, and decision points are marked with a diamond. The intro charts the most common question types across the whole course. Each Mermaid flowchart in the chapter files is redrawn as an HTML step flow; the build fails if one cannot be converted.
 
 ## How to use this repo
 
@@ -50,6 +74,7 @@ Files are built one at a time, in this order, with a review checkpoint after eac
 - Mermaid diagrams (` ```mermaid ` blocks) render natively on GitHub and in most Markdown viewers; they'll convert directly to interactive diagrams once this is built into HTML.
 - Math is written in LaTeX (`$...$` inline, `$$...$$` for display), which GitHub renders natively and which will feed straight into KaTeX/MathJax for the HTML version.
 - Answer keys are placed in a clearly separated section after each practice set — cover it if you want to attempt questions cold first.
+- Take $g = 10\,\text{m}\,\text{s}^{-2}$ throughout the Mechanics files, per the syllabus's stated convention for this paper.
 
 ## Primary sources
 
