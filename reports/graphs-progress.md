@@ -20,4 +20,4 @@ One row per loop iteration, done top to bottom. Status: todo / done / blocked (w
 | M6 | Mechanics-Paper-4/06-General-Motion-in-a-Straight-Line.md | kinematics-of-motion-in-a-straight-line | mech | done | 7 | 173/173 |
 | M7 | Mechanics-Paper-4/07-Momentum.md | momentum-and-collisions | mech | done | 8 | 106/106 |
 | M8 | Mechanics-Paper-4/08-Work-and-Energy.md | energy-work-and-power | mech | done | 7 | 92/92 |
-| M9 | Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md | energy-work-and-power | mech | todo | | |
+| M9 | Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md | energy-work-and-power | mech | done | 6 | 94/94 |
