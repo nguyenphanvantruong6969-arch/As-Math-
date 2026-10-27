@@ -190,6 +190,14 @@ def rational_curve(fr, a, b, c, d, xa=None, xb=None, cls="curve", n=900):
 
 
 
+def circle(fr, h, k, r2, cls="curve", n=360):
+    """The circle (x - h)^2 + (y - k)^2 = r2 as a polyline, broken where it leaves the window.
+    data-fn is `circ:h,k,r2` (r2 is the squared radius, so hand values stay exact). Needs equal x and y scales."""
+    r = math.sqrt(r2)
+    pts = [(h + r * math.cos(2 * math.pi * i / n), k + r * math.sin(2 * math.pi * i / n)) for i in range(n + 1)]
+    return f'<path class="{cls}" data-fn="{_fn_attr("circ", [h, k, r2])}" d="{_polyline(fr, pts)}"/>'
+
+
 def line_curve(fr, m, c, xa=None, xb=None, cls="curve-2"):
     """The straight line y = mx + c, clipped to the window."""
     return curve(fr, [m, c], xa, xb, cls)

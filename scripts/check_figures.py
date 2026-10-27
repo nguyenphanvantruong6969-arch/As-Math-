@@ -51,6 +51,9 @@ def on_fn(spec, x, y):
     """Residual of (x, y) against the function: 0 when the point lies on it."""
     if fn_kind(spec) == "inv":
         return ev(parse_fn(spec), y) - x
+    if fn_kind(spec) == "circ":
+        h, k, r2 = parse_fn(spec)
+        return (x - h) ** 2 + (y - k) ** 2 - r2
     return fval(spec, x) - y
 
 
@@ -152,6 +155,11 @@ def check_figure(fid, block, expect, rep):
             pts = sample_curve(e.get("d"))
             worst = 0.0
             for px, py in pts:
+                if fn_kind(spec) == "circ":  # distance from the centre, in pixels (square frames only)
+                    h0, k0, r2 = coefs
+                    x, y = fr.dx(px), fr.dy(py)
+                    worst = max(worst, abs(((x - h0) ** 2 + (y - k0) ** 2) ** 0.5 - r2 ** 0.5) * fr.w / (fr.x1 - fr.x0))
+                    continue
                 if fn_kind(spec) == "inv":  # p(y) = x: measure the horizontal miss, scaled by the slope dx/dy in pixels
                     y = fr.dy(py)
                     h = 1e-6
