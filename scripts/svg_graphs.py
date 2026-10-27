@@ -213,6 +213,46 @@ def region(fr, pts, cls="shade"):
     return f'<polygon class="{cls}" points="' + " ".join(f"{fr.X(x):.1f},{fr.Y(y):.1f}" for x, y in pts) + '"/>'
 
 
+def func_curve(fr, spec, f, xa=None, xb=None, cls="curve", n=720):
+    """Any function y = f(x) sampled finely and broken where it leaves the window (asymptotes, domain ends).
+    `spec` is the data-fn string check_figures.py understands, e.g. "sin:2,1,0,0" or "asin:1"."""
+    xa = fr.x0 if xa is None else xa
+    xb = fr.x1 if xb is None else xb
+    pts = []
+    for i in range(n + 1):
+        x = xa + (xb - xa) * i / n
+        try:
+            y = f(x)
+        except (ValueError, ZeroDivisionError):
+            y = 1e9
+        pts.append((x, y))
+    return f'<path class="{cls}" data-fn="{spec}" d="{_polyline(fr, pts)}"/>'
+
+
+def trig_curve(fr, kind, a, b, c, d, xa=None, xb=None, cls="curve", deg=True):
+    """y = a * kind(b x + c) + d for kind in sin, cos, tan; angles in degrees (deg=True) or radians.
+    data-fn is `sin:a,b,c,d` (degrees) or `rsin:a,b,c,d` (radians)."""
+    fn = {"sin": math.sin, "cos": math.cos, "tan": math.tan}[kind]
+    conv = math.radians if deg else (lambda v: v)
+    return func_curve(fr, _fn_attr(("" if deg else "r") + kind, [a, b, c, d]),
+                      lambda x: a * fn(conv(b * x + c)) + d, xa, xb, cls)
+
+
+def tick_labels(fr, xs=(), ys=()):
+    """Ticks with their own text, e.g. [(1.5708, "π/2")], on axes drawn by axes() with no numeric ticks."""
+    ax = 0 if fr.x0 <= 0 <= fr.x1 else fr.x0
+    ay = 0 if fr.y0 <= 0 <= fr.y1 else fr.y0
+    px, py = fr.X(ax), fr.Y(ay)
+    out = []
+    for v, t in xs:
+        out.append(f'<path class="tick" d="M{num(fr.X(v))} {num(py - 3.5)}V{num(py + 3.5)}"/>')
+        out.append(f'<text class="tick-num" x="{num(fr.X(v))}" y="{num(py + 18)}" text-anchor="middle">{escape(t)}</text>')
+    for v, t in ys:
+        out.append(f'<path class="tick" d="M{num(px - 3.5)} {num(fr.Y(v))}H{num(px + 3.5)}"/>')
+        out.append(f'<text class="tick-num" x="{num(px - 11)}" y="{num(fr.Y(v) + 4)}" text-anchor="end">{escape(t)}</text>')
+    return "\n".join(out)
+
+
 def line_curve(fr, m, c, xa=None, xb=None, cls="curve-2"):
     """The straight line y = mx + c, clipped to the window."""
     return curve(fr, [m, c], xa, xb, cls)

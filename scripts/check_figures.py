@@ -22,6 +22,7 @@ panel with keys "curves" (list of fn strings in drawing order), "points"
 Exit status is 1 if any check fails.
 """
 import importlib.util
+import math
 import re
 import sys
 import xml.etree.ElementTree as ET
@@ -42,7 +43,14 @@ def fn_kind(spec):
 def fval(spec, x):
     """y of a `poly`/`line`/`rat` function at x (the `inv` kind is a relation, see on_fn)."""
     c = parse_fn(spec)
-    if fn_kind(spec) == "rat":
+    kind = fn_kind(spec)
+    if kind in ("sin", "cos", "tan", "rsin", "rcos", "rtan"):  # a * f(b x + c) + d, degrees unless prefixed r
+        arg = c[1] * x + c[2]
+        arg = arg if kind.startswith("r") else math.radians(arg)
+        return c[0] * getattr(math, kind.lstrip("r"))(arg) + c[3]
+    if kind in ("asin", "acos", "atan"):  # y = arcsin x etc. in radians (arguments clamped for the slope estimate)
+        return getattr(math, kind)(max(-1.0, min(1.0, x)) if kind != "atan" else x)
+    if kind == "rat":
         return (c[0] * x + c[1]) / (c[2] * x + c[3])
     return ev(c, x)
 
