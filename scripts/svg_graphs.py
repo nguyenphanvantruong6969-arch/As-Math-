@@ -198,6 +198,21 @@ def circle(fr, h, k, r2, cls="curve", n=360):
     return f'<path class="{cls}" data-fn="{_fn_attr("circ", [h, k, r2])}" d="{_polyline(fr, pts)}"/>'
 
 
+def arc_pts(h, k, r, a0, a1, n=120):
+    """Points on the circle of radius r about (h, k) from angle a0 to a1 (radians, anticlockwise)."""
+    return [(h + r * math.cos(a0 + (a1 - a0) * i / n), k + r * math.sin(a0 + (a1 - a0) * i / n)) for i in range(n + 1)]
+
+
+def arc(fr, h, k, r2, a0, a1, cls="curve", n=120):
+    """An arc of (x - h)^2 + (y - k)^2 = r2 between angles a0 and a1 (radians). data-fn is the full circle."""
+    return f'<path class="{cls}" data-fn="{_fn_attr("circ", [h, k, r2])}" d="{_polyline(fr, arc_pts(h, k, math.sqrt(r2), a0, a1, n))}"/>'
+
+
+def region(fr, pts, cls="shade"):
+    """Filled polygon through data points (a sector, segment, ring piece or lens)."""
+    return f'<polygon class="{cls}" points="' + " ".join(f"{fr.X(x):.1f},{fr.Y(y):.1f}" for x, y in pts) + '"/>'
+
+
 def line_curve(fr, m, c, xa=None, xb=None, cls="curve-2"):
     """The straight line y = mx + c, clipped to the window."""
     return curve(fr, [m, c], xa, xb, cls)
