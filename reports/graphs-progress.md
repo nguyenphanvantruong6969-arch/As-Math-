@@ -13,7 +13,7 @@ One row per loop iteration, done top to bottom. Status: todo / done / blocked (w
 | P1.7 | Pure-Mathematics-1/07-Differentiation.md | differentiation-and-applications | pure | done | 8 | 172/172 |
 | P1.8 | Pure-Mathematics-1/08-Integration.md | integration-and-applications | pure | done | 9 | 170/170 |
 | M1 | Mechanics-Paper-4/01-Velocity-and-Acceleration.md | kinematics-of-motion-in-a-straight-line | mech | done | 9 | 176/176 |
-| M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | newton-s-laws-and-connected-particles | mech | todo | | |
+| M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | newton-s-laws-and-connected-particles | mech | done | 8 | 123/123 |
 | M3 | Mechanics-Paper-4/03-Forces-in-Two-Dimensions.md | forces-and-equilibrium | mech | todo | | |
 | M4 | Mechanics-Paper-4/04-Friction.md | forces-and-equilibrium | mech | todo | | |
 | M5 | Mechanics-Paper-4/05-Connected-Particles.md | newton-s-laws-and-connected-particles | mech | todo | | |

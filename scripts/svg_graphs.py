@@ -323,6 +323,23 @@ def arrow(fr, x0, y0, x1, y1, cls="guide-arrow", head=9):
             f'<path class="{cls}-head" d="M{num(bx)} {num(by)}L{num(hx[0])} {num(hy[0])}L{num(hx[1])} {num(hy[1])}Z"/>')
 
 
+def force_arrow(fr, x0, y0, x1, y1, cls="guide-arrow", head=9):
+    """Force or velocity arrow from (x0, y0) to (x1, y1): a shaft that runs exactly to the tip (so check_figures.py
+    can read both ends back from the path) and a filled head. The length is the force on the figure's stated scale."""
+    ax, ay, bx, by = fr.X(x0), fr.Y(y0), fr.X(x1), fr.Y(y1)
+    ang = math.atan2(by - ay, bx - ax)
+    hx = [bx - head * math.cos(ang - 0.4), bx - head * math.cos(ang + 0.4)]
+    hy = [by - head * math.sin(ang - 0.4), by - head * math.sin(ang + 0.4)]
+    return (f'<path class="{cls}" d="M{num(ax)} {num(ay)}L{num(bx)} {num(by)}"/>\n'
+            f'<path class="{cls}-head" d="M{num(bx)} {num(by)}L{num(hx[0])} {num(hy[0])}L{num(hx[1])} {num(hy[1])}Z"/>')
+
+
+def box(fr, x0, y0, x1, y1, cls="dim"):
+    """Outline of a rectangle (a block, lift or table) from four straight segments."""
+    return "\n".join([guide(fr, x0, y0, x1, y0, cls), guide(fr, x1, y0, x1, y1, cls),
+                       guide(fr, x1, y1, x0, y1, cls), guide(fr, x0, y1, x0, y0, cls)])
+
+
 def point(fr, x, y, cls="point", pid=None, r=4.6):
     ident = f' data-id="{pid}"' if pid else ""
     return f'<circle class="{cls}"{ident} cx="{num(fr.X(x))}" cy="{num(fr.Y(y))}" r="{r}"/>'

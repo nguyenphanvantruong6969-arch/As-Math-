@@ -206,6 +206,16 @@ def check_figure(fid, block, expect, rep):
             err = max(abs(px - fr.px(x)), abs(py - fr.py(y)))
             rep.add(tag, f"point {pid} drawn at ({x:.4g}, {y:.4g})", err <= PX_TOL,
                     f"drawn at ({fr.dx(px):.4f}, {fr.dy(py):.4f}); offset {err:.2f} px")
+        if "arrows" in exp:  # force/velocity arrows: shaft ends read back from the path and compared with the hand-worked vectors
+            got = []
+            for e in g.iter():
+                if e.tag.split("}")[-1] == "path" and e.get("class") == "guide-arrow":
+                    (ax, ay), (bx, by) = path_pieces(e.get("d"))[0][1][0], path_pieces(e.get("d"))[1][1][0]
+                    got.append((fr.dx(ax), fr.dy(ay), fr.dx(bx), fr.dy(by)))
+            want_a = exp["arrows"]
+            ok = len(got) == len(want_a) and all(max(abs(a - b) for a, b in zip(g1, w1)) < 0.02 for g1, w1 in zip(got, want_a))
+            rep.add(tag, "arrows run between the hand-worked end points", ok,
+                    f"drawn {[tuple(round(v, 3) for v in x) for x in got]} vs {want_a}")
         shades = [e for e in g.iter() if e.tag.split("}")[-1] == "polygon"]
         spans = []
         for e in shades:
