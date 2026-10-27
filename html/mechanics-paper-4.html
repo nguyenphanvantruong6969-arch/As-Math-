@@ -487,6 +487,62 @@ ol.flow{ list-style:none; margin:0; padding:0; display:flex; flex-direction:colu
 ::-webkit-scrollbar{ width:11px; height:11px; }
 ::-webkit-scrollbar-thumb{ background:var(--line); border-radius:8px; border:3px solid var(--bg); }
 
+/* ---------- graphs (inline SVG drawn by scripts/svg_graphs.py, both pages) ----------
+   Styled by class only, so every figure follows the cream theme. Colours reuse the Set up / Work /
+   Check data colours; each series also differs in line style (solid / dashed), never by colour alone.
+   .curve ink solid · .curve-2 blue solid (the second graph, usually a line) · .curve-3 orange dashed
+   .guide dashed grey (axis of symmetry, drop lines) · .shade blue wash (solution region) · .shade-2 orange wash (excluded)
+   .point filled · .point-open hollow (excluded endpoint, mirror point) · .point-key orange (the feature being taught) */
+.graph{
+  --g-set:var(--k-setup); --g-work:var(--k-work); --g-check:var(--k-check);
+  --g-set-text:#1c5cab; --g-work-text:#a8411a; --g-check-text:#0d6f4f;   /* AA on the cream paper */
+  margin:18px auto 28px; padding:14px 16px 12px; max-width:600px; overflow-x:auto;
+  border:1px solid var(--line); border-radius:10px; background:var(--paper);
+}
+.graph--wide{ max-width:760px; }
+.graph svg{ display:block; width:100%; height:auto; min-width:430px; }
+.graph--wide svg{ min-width:620px; }
+.graph figcaption{ margin:10px 2px 0; font:500 14px/1.5 var(--sans); color:var(--mute); }
+.graph figcaption strong{ color:var(--ink); }
+.graph .axis{ fill:none; stroke:var(--ink); stroke-width:1.4; stroke-linecap:round; }
+.graph .axis-head{ fill:var(--ink); stroke:none; }
+.graph .tick{ fill:none; stroke:var(--ink); stroke-width:1; }
+.graph .tick-num{ font:12.5px var(--serif); fill:var(--mute); paint-order:stroke; stroke:var(--paper); stroke-width:3px; stroke-linejoin:round; }
+.graph .curve, .graph .curve-2, .graph .curve-3{ fill:none; stroke-linecap:round; stroke-linejoin:round; }
+.graph .curve{ stroke:var(--ink); stroke-width:2.6; }
+.graph .curve-2{ stroke:var(--g-set); stroke-width:2.4; }
+.graph .curve-3{ stroke:var(--g-work); stroke-width:2.4; stroke-dasharray:7 5; }
+.graph .guide, .graph .guide-arrow{ fill:none; stroke:var(--mute); stroke-width:1.3; stroke-dasharray:5 4; }
+.graph .guide-arrow{ stroke-dasharray:none; stroke:var(--g-work-text); stroke-width:1.8; }
+.graph .guide-arrow-head{ fill:var(--g-work-text); stroke:none; }
+.graph .dim{ fill:none; stroke:var(--g-work-text); stroke-width:1.6; }
+.graph .shade{ fill:var(--g-set); fill-opacity:.17; stroke:none; }
+.graph .shade-2{ fill:var(--g-work); fill-opacity:.18; stroke:none; }
+.graph .solution{ fill:none; stroke:var(--g-set); stroke-width:6; stroke-linecap:butt; }
+.graph .point{ fill:var(--ink); stroke:var(--paper); stroke-width:1.5; }
+.graph .point-open{ fill:var(--paper); stroke:var(--ink); stroke-width:2.2; }
+.graph .point-key{ fill:var(--g-work); stroke:var(--ink); stroke-width:1.5; }
+.graph .point-ok{ fill:var(--g-check); stroke:var(--ink); stroke-width:1.5; }
+.graph .cross{ fill:none; stroke:var(--g-work-text); stroke-width:2.6; stroke-linecap:round; }
+.graph .label{
+  font:15px var(--serif); fill:var(--ink);
+  paint-order:stroke; stroke:var(--paper); stroke-width:4px; stroke-linejoin:round;
+}
+.graph .label-sm{ font-size:13.5px; }
+.graph .label-set{ fill:var(--g-set-text); }
+.graph .label-work{ fill:var(--g-work-text); }
+.graph .label-check{ fill:var(--g-check-text); }
+.graph .label-mute{ fill:var(--mute); font-style:italic; }
+.graph .tag{ fill:var(--ink); stroke:none; }
+.graph .tag-num{ font:700 12.5px var(--sans); fill:var(--paper); }
+.graph .graph-key{ margin:6px 0 0; padding-left:22px; }
+.graph .graph-key li{ margin:3px 0; }
+.graph .panel-title{ font:700 14px var(--sans); fill:var(--ink); }
+@media (forced-colors: active){
+  .graph .shade, .graph .shade-2{ fill:Highlight; fill-opacity:.25; }
+  .graph .curve, .graph .curve-2, .graph .curve-3{ stroke:CanvasText; }
+}
+
 /* leftover raw Mermaid (the build refuses to write one, so this never shows) */
 .chapter-body pre.mermaid{ background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:14px; overflow-x:auto; }
 
