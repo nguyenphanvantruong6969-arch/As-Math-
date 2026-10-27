@@ -9,7 +9,7 @@ One row per loop iteration, done top to bottom. Status: todo / done / blocked (w
 | P1.3 | Pure-Mathematics-1/03-Coordinate-Geometry.md | coordinate-geometry | pure | done | 9 | 183/183 |
 | P1.4 | Pure-Mathematics-1/04-Circular-Measure.md | circular-measure | pure | done | 8 | 150/150 |
 | P1.5 | Pure-Mathematics-1/05-Trigonometry.md | trigonometry | pure | done | 10 | 219/219 |
-| P1.6 | Pure-Mathematics-1/06-Series.md | series-and-binomial-expansion | pure | todo | | |
+| P1.6 | Pure-Mathematics-1/06-Series.md | series-and-binomial-expansion | pure | done | 7 | 182/182 |
 | P1.7 | Pure-Mathematics-1/07-Differentiation.md | differentiation-and-applications | pure | todo | | |
 | P1.8 | Pure-Mathematics-1/08-Integration.md | integration-and-applications | pure | todo | | |
 | M1 | Mechanics-Paper-4/01-Velocity-and-Acceleration.md | kinematics-of-motion-in-a-straight-line | mech | todo | | |
