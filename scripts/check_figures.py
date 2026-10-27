@@ -50,6 +50,8 @@ def fval(spec, x):
         return c[0] * getattr(math, kind.lstrip("r"))(arg) + c[3]
     if kind in ("asin", "acos", "atan"):  # y = arcsin x etc. in radians (arguments clamped for the slope estimate)
         return getattr(math, kind)(max(-1.0, min(1.0, x)) if kind != "atan" else x)
+    if kind == "pow":  # a * x^n for x > 0 (reciprocal-type curves in improper integrals)
+        return c[0] * x ** c[1]
     if kind == "exp":  # a * r^x + c (sequences and partial sums drawn against n)
         return c[0] * c[1] ** x + c[2]
     if kind == "rat":
