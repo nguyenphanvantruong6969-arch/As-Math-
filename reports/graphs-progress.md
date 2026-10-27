@@ -10,7 +10,7 @@ One row per loop iteration, done top to bottom. Status: todo / done / blocked (w
 | P1.4 | Pure-Mathematics-1/04-Circular-Measure.md | circular-measure | pure | done | 8 | 150/150 |
 | P1.5 | Pure-Mathematics-1/05-Trigonometry.md | trigonometry | pure | done | 10 | 219/219 |
 | P1.6 | Pure-Mathematics-1/06-Series.md | series-and-binomial-expansion | pure | done | 7 | 182/182 |
-| P1.7 | Pure-Mathematics-1/07-Differentiation.md | differentiation-and-applications | pure | todo | | |
+| P1.7 | Pure-Mathematics-1/07-Differentiation.md | differentiation-and-applications | pure | done | 8 | 172/172 |
 | P1.8 | Pure-Mathematics-1/08-Integration.md | integration-and-applications | pure | todo | | |
 | M1 | Mechanics-Paper-4/01-Velocity-and-Acceleration.md | kinematics-of-motion-in-a-straight-line | mech | todo | | |
 | M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | newton-s-laws-and-connected-particles | mech | todo | | |
