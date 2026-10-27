@@ -16,7 +16,7 @@ One row per loop iteration, done top to bottom. Status: todo / done / blocked (w
 | M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | newton-s-laws-and-connected-particles | mech | done | 8 | 123/123 |
 | M3 | Mechanics-Paper-4/03-Forces-in-Two-Dimensions.md | forces-and-equilibrium | mech | done | 7 | 85/85 |
 | M4 | Mechanics-Paper-4/04-Friction.md | forces-and-equilibrium | mech | done | 8 | 117/117 |
-| M5 | Mechanics-Paper-4/05-Connected-Particles.md | newton-s-laws-and-connected-particles | mech | todo | | |
+| M5 | Mechanics-Paper-4/05-Connected-Particles.md | newton-s-laws-and-connected-particles | mech | done | 7 | 88/88 |
 | M6 | Mechanics-Paper-4/06-General-Motion-in-a-Straight-Line.md | kinematics-of-motion-in-a-straight-line | mech | todo | | |
 | M7 | Mechanics-Paper-4/07-Momentum.md | momentum-and-collisions | mech | todo | | |
 | M8 | Mechanics-Paper-4/08-Work-and-Energy.md | energy-work-and-power | mech | todo | | |
