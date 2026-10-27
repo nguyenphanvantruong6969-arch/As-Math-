@@ -157,6 +157,38 @@ def curve(fr, coefs, xa=None, xb=None, cls="curve"):
     kind = "line" if len(coefs) == 2 else "poly"
     return f'<path class="{cls}" data-fn="{_fn_attr(kind, coefs)}" d="{d}"/>'
 
+def _polyline(fr, pts):
+    """Polyline through data points, broken wherever a point leaves the window."""
+    d, pen = [], False
+    for x, y in pts:
+        ok = fr.x0 - 1e-9 <= x <= fr.x1 + 1e-9 and fr.inside(y)
+        if ok:
+            d.append(("L" if pen else "M") + f"{num(fr.X(x))} {num(fr.Y(y))}")
+            pen = True
+        else:
+            pen = False
+    return "".join(d)
+
+
+def inverse_curve(fr, coefs, ta, tb, cls="curve-2", n=300):
+    """The reflection in y = x of the polynomial y = p(t) for ta <= t <= tb: points (p(t), t).
+    data-fn is `inv:` + coefficients, meaning every drawn point satisfies p(y) = x."""
+    pts = [(poly_eval(coefs, ta + (tb - ta) * i / n), ta + (tb - ta) * i / n) for i in range(n + 1)]
+    return f'<path class="{cls}" data-fn="{_fn_attr("inv", coefs)}" d="{_polyline(fr, pts)}"/>'
+
+
+def rational_curve(fr, a, b, c, d, xa=None, xb=None, cls="curve", n=900):
+    """y = (a x + b) / (c x + d), broken at the vertical asymptote and wherever it leaves the window."""
+    xa = fr.x0 if xa is None else xa
+    xb = fr.x1 if xb is None else xb
+    pts = []
+    for i in range(n + 1):
+        x = xa + (xb - xa) * i / n
+        den = c * x + d
+        pts.append((x, (a * x + b) / den if abs(den) > 1e-9 else 1e9))
+    return f'<path class="{cls}" data-fn="{_fn_attr("rat", [a, b, c, d])}" d="{_polyline(fr, pts)}"/>'
+
+
 
 def line_curve(fr, m, c, xa=None, xb=None, cls="curve-2"):
     """The straight line y = mx + c, clipped to the window."""

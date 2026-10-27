@@ -5,7 +5,7 @@ One row per loop iteration, done top to bottom. Status: todo / done / blocked (w
 | # | Note | Site slug | Page | Status | Figures | Checks |
 |---|---|---|---|---|---|---|
 | P1.1 | Pure-Mathematics-1/01-Quadratics.md | quadratics | pure | done (pilot) | 11 | 254/254 |
-| P1.2 | Pure-Mathematics-1/02-Functions.md | functions-and-transformations | pure | todo | | |
+| P1.2 | Pure-Mathematics-1/02-Functions.md | functions-and-transformations | pure | done | 9 | 229/229 |
 | P1.3 | Pure-Mathematics-1/03-Coordinate-Geometry.md | coordinate-geometry | pure | todo | | |
 | P1.4 | Pure-Mathematics-1/04-Circular-Measure.md | circular-measure | pure | todo | | |
 | P1.5 | Pure-Mathematics-1/05-Trigonometry.md | trigonometry | pure | todo | | |

@@ -35,6 +35,25 @@ def parse_fn(spec):
     return [float(v) for v in nums.split(",")]
 
 
+def fn_kind(spec):
+    return spec.split(":")[0]
+
+
+def fval(spec, x):
+    """y of a `poly`/`line`/`rat` function at x (the `inv` kind is a relation, see on_fn)."""
+    c = parse_fn(spec)
+    if fn_kind(spec) == "rat":
+        return (c[0] * x + c[1]) / (c[2] * x + c[3])
+    return ev(c, x)
+
+
+def on_fn(spec, x, y):
+    """Residual of (x, y) against the function: 0 when the point lies on it."""
+    if fn_kind(spec) == "inv":
+        return ev(parse_fn(spec), y) - x
+    return fval(spec, x) - y
+
+
 def ev(coefs, x):
     r = 0.0
     for c in coefs:
@@ -128,16 +147,23 @@ def check_figure(fid, block, expect, rep):
         declared = [e.get("data-fn") for e in curves]
         rep.add(tag, "curve equations as expected", declared == exp["curves"], f"{declared} vs {exp['curves']}")
         for e in curves:
-            coefs = parse_fn(e.get("data-fn"))
+            spec = e.get("data-fn")
+            coefs = parse_fn(spec)
             pts = sample_curve(e.get("d"))
             worst = 0.0
             for px, py in pts:
+                if fn_kind(spec) == "inv":  # p(y) = x: measure the horizontal miss, scaled by the slope dx/dy in pixels
+                    y = fr.dy(py)
+                    h = 1e-6
+                    slope = (fr.px(ev(coefs, y + h)) - fr.px(ev(coefs, y - h))) / (fr.py(y + h) - fr.py(y - h))
+                    worst = max(worst, abs(fr.px(ev(coefs, y)) - px) / (1 + slope * slope) ** 0.5)
+                    continue
                 # perpendicular distance in pixels: a vertical offset is amplified where the curve is steep,
                 # and coordinates are rounded to 0.1 px, so divide by sqrt(1 + slope^2)
                 x = fr.dx(px)
                 h = 1e-6
-                slope = (fr.py(ev(coefs, x + h)) - fr.py(ev(coefs, x - h))) / (fr.px(x + h) - fr.px(x - h))
-                worst = max(worst, abs(fr.py(ev(coefs, x)) - py) / (1 + slope * slope) ** 0.5)
+                slope = (fr.py(fval(spec, x + h)) - fr.py(fval(spec, x - h))) / (fr.px(x + h) - fr.px(x - h))
+                worst = max(worst, abs(fr.py(fval(spec, x)) - py) / (1 + slope * slope) ** 0.5)
             rep.add(tag, f"path {e.get('data-fn')} lies on its equation ({len(pts)} sampled points)",
                     worst <= PX_TOL, f"worst perpendicular deviation {worst:.2f} px")
             rep.add(tag, f"path {e.get('data-fn')} stays inside the panel", all(fr.inside_box(px, py) for px, py in pts))
@@ -151,8 +177,8 @@ def check_figure(fid, block, expect, rep):
             if e is None:
                 continue
             for spec in fns:
-                val = ev(parse_fn(spec), x)
-                rep.add(tag, f"hand value: ({x:g}, {y:g}) satisfies {spec}", abs(val - y) < 1e-9, f"{spec} gives {val:.6f}")
+                val = on_fn(spec, x, y)
+                rep.add(tag, f"hand value: ({x:g}, {y:g}) satisfies {spec}", abs(val) < 1e-9, f"{spec} misses by {val:.6f}")
             if e.get("cx") is not None:
                 px, py = float(e.get("cx")), float(e.get("cy"))
             else:
