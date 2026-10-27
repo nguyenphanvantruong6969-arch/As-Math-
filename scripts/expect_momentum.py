@@ -9,7 +9,7 @@ LN = lambda m, c: f"line:{m:g},{c:g}"
 RAT = lambda a, b, c, d: f"rat:{a:g},{b:g},{c:g},{d:g}"
 
 EXPECT = {
-    "fig-m7-signed": [{"curves": [], "points": {}, "arrows": [(-2, 1.2, 0, 1.2), (2, 1.2, -0.5, 1.2), (-5.5, -1.2, -3.5, -1.2)]}],
+    "fig-m7-signed": [{"curves": [], "points": {}, "arrows": [(-2, 1.2, 0, 1.2), (2, 2, -0.5, 2), (-5.5, -1.2, -3.5, -1.2)]}],
     "fig-m7-coalesce": [
         {"curves": [], "points": {}, "arrows": [(-4, 1.2, -1, 1.2)]},
         {"curves": [], "points": {}, "arrows": [(1, 1.2, 3, 1.2)]},

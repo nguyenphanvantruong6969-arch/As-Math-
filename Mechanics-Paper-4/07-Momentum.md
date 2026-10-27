@@ -68,14 +68,14 @@ Velocity has a direction, so momentum does too. In a straight line this just mea
 <path class="dim" d="M380 156L380 196"/>
 <path class="guide-arrow" d="M220 128L300 128"/>
 <path class="guide-arrow-head" d="M300 128L291.7 131.5L291.7 124.5Z"/>
-<path class="guide-arrow" d="M380 128L280 128"/>
-<path class="guide-arrow-head" d="M280 128L288.3 124.5L288.3 131.5Z"/>
+<path class="guide-arrow" d="M380 96L280 96"/>
+<path class="guide-arrow-head" d="M280 96L288.3 92.5L288.3 99.5Z"/>
 <path class="guide-arrow" d="M80 224L160 224"/>
 <path class="guide-arrow-head" d="M160 224L151.7 227.5L151.7 220.5Z"/>
 <text class="label label-sm" x="180" y="180" text-anchor="middle">A  3 kg</text>
 <text class="label label-sm" x="420" y="180" text-anchor="middle">B  2 kg</text>
-<text class="label label-sm" x="260" y="120" text-anchor="middle">+4 m/s</text>
-<text class="label label-sm" x="332" y="120" text-anchor="middle">−5 m/s</text>
+<text class="label label-sm" x="260" y="146" text-anchor="middle">+4 m/s</text>
+<text class="label label-sm" x="332" y="88" text-anchor="middle">−5 m/s</text>
 <text class="label label-sm label-work" x="128" y="242" text-anchor="start">positive →</text>
 </g>
 </svg>
@@ -327,7 +327,7 @@ If a body's final velocity has the opposite sign to its starting velocity, that 
 <circle class="point" data-id="mid" cx="248.6" cy="211.4" r="4.6"/>
 <circle class="point-key" data-id="stop" cx="374.3" cy="297.1" r="4.6"/>
 <text class="label label-sm" x="156" y="117.7" text-anchor="start">4 m/s straight after impact</text>
-<text class="label label-sm label-work" x="192" y="250" text-anchor="start">area = ½ × 2 × 4 = 4 m</text>
+<text class="label label-sm label-work" x="141.7" y="275.7" text-anchor="start">area = ½ × 2 × 4 = 4 m</text>
 <text class="label label-sm" x="267.1" y="160" text-anchor="start">a = −μg = −2</text>
 </g>
 </svg>
@@ -349,8 +349,6 @@ If a body's final velocity has the opposite sign to its starting velocity, that 
 <text class="tick-num" x="271.9" y="338" text-anchor="middle">6</text>
 <path class="tick" d="M369.6 316.5V323.5"/>
 <text class="tick-num" x="369.6" y="338" text-anchor="middle">9</text>
-<path class="tick" d="M467.4 316.5V323.5"/>
-<text class="tick-num" x="467.4" y="338" text-anchor="middle">12</text>
 <path class="tick" d="M72.8 240H79.8"/>
 <text class="tick-num" x="65.3" y="244" text-anchor="end">2</text>
 <path class="tick" d="M72.8 140H79.8"/>

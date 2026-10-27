@@ -26,10 +26,10 @@ def f_signed():
     fr = Frame((-6, 6), (-1.5, 3), (60, 56, 480, 180))
     body = "\n".join([
         box(fr, -4, -0.5, -2, 0.5), box(fr, 2, -0.5, 4, 0.5),
-        force_arrow(fr, -2, 1.2, 0, 1.2), force_arrow(fr, 2, 1.2, -0.5, 1.2),
+        force_arrow(fr, -2, 1.2, 0, 1.2), force_arrow(fr, 2, 2.0, -0.5, 2.0),
         force_arrow(fr, -5.5, -1.2, -3.5, -1.2),
         label(fr, -3, 0, "A  3 kg", SM, "middle", 0, 4), label(fr, 3, 0, "B  2 kg", SM, "middle", 0, 4),
-        label(fr, -1, 1.2, "+4 m/s", SM, "middle", 0, -8), label(fr, 0.8, 1.2, "−5 m/s", SM, "middle", 0, -8),
+        label(fr, -1, 1.2, "+4 m/s", SM, "middle", 0, 18), label(fr, 0.8, 2.0, "−5 m/s", SM, "middle", 0, -8),
         label(fr, -4.5, -1.2, "positive →", WK, "start", 8, 18)])
     return figure(
         "fig-m7-signed", (600, 320),
@@ -152,7 +152,7 @@ def f_stop():
     body = "\n".join([
         region(fr, [(0, 0), (0, 4), (2, 0)]), axes(fr, xticks=[1, 2], yticks=[2, 4], xlabel="t (s)", ylabel="v (m/s)"), line_curve(fr, -2, 4, 0, 2),
         point(fr, 0, 4, "point", "start"), point(fr, 1, 2, "point", "mid"), point(fr, 2, 0, "point-key", "stop"),
-        label(fr, 0.2, 4, "4 m/s straight after impact", SM, "start", 8, -8), label(fr, 0.55, 1.1, "area = ½ × 2 × 4 = 4 m", WK, "start", 0, 0),
+        label(fr, 0.2, 4, "4 m/s straight after impact", SM, "start", 8, -8), label(fr, 0.15, 0.5, "area = ½ × 2 × 4 = 4 m", WK, "start", 0, 0),
         label(fr, 1.1, 3.2, "a = −μg = −2", SM, "start", 6, 0)])
     return figure(
         "fig-m7-stop", (560, 400),
@@ -167,7 +167,7 @@ def f_inverse():
     """m kg at 6 m/s hits 3 kg at rest and joins it: v = 6m/(m + 3); v = 2 gives m = 1.5, a loss of 18 J."""
     fr = Frame((-0.5, 13), (-0.5, 7), (60, 40, 440, 300))
     body = "\n".join([
-        axes(fr, xticks=[3, 6, 9, 12], yticks=[2, 4.5, 6], xlabel="m (kg)", ylabel="v after (m/s)"), guide(fr, 0, 6, 13, 6),
+        axes(fr, xticks=[3, 6, 9], yticks=[2, 4.5, 6], xlabel="m (kg)", ylabel="v after (m/s)"), guide(fr, 0, 6, 13, 6),
         guide(fr, 1.5, 0, 1.5, 2), guide(fr, 0, 2, 1.5, 2),
         rational_curve(fr, 6, 0, 1, 3, 0, 13),
         point(fr, 1.5, 2, "point-key", "given"), point(fr, 3, 3, "point", "equal"), point(fr, 9, 4.5, "point", "heavy"),
