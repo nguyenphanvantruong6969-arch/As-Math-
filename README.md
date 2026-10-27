@@ -15,6 +15,19 @@ Install the build dependencies once with `pip install -r scripts/requirements.tx
 
 Pure Mathematics 1 topic files follow this template: syllabus objectives → a quick-reference cheat sheet → why it matters/how it connects to other topics → concept breakdown from the simplest step up → workflow diagrams for "how do I solve this problem type" → worked examples → tips & tricks → common examiner-reported mistakes → a sourced "From the examiner reports" section → a graded practice set with answer key → (where verified) additional citation-backed exam-style questions. Practice questions are original, written in the style of real past papers (never copied verbatim, since Cambridge Assessment holds copyright), each tagged with the real paper it's modeled on and a pointer to where to find that paper for authentic extra practice (CAIE School Support Hub, PapaCambridge, Physics & Maths Tutor, Save My Exams).
 
+### Graphs in the notes
+
+Topic files can carry original inline SVG graphs, written as `<figure class="graph">` blocks directly in the Markdown (they show on the built HTML pages; GitHub's Markdown view strips inline SVG). They are styled by class only (`.axis`, `.curve`, `.curve-2`, `.curve-3`, `.guide`, `.point`, `.shade` and friends in `scripts/study_theme.css`), so they follow the cream theme. Never copy another site's diagrams: draw each one from its own equation.
+
+| Tool | What it does |
+|---|---|
+| `scripts/svg_graphs.py` | drawing toolkit: exact parabola paths, clipped curves, axes, shading, labels |
+| `scripts/figures_quadratics.py` | the figure definitions for 1.1 Quadratics (copy it as the pattern for another topic); `--apply NOTE` re-splices redrawn figures into the note |
+| `scripts/check_figures.py NOTE EXPECT` | reads the published figures back from the Markdown and checks every curve, point and shaded interval against hand-worked values in `scripts/expect_*.py` |
+| `scripts/verify_quadratics_facts.py` | numerical cross-check of the formulas and worked values used in the Quadratics note |
+
+Markdown pitfalls: no blank line inside a figure (CommonMark would end the HTML block) and no dollar sign in SVG text (the converter treats it as maths).
+
 ## Study order
 
 ### Pure Mathematics 1 (Paper 1)

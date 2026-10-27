@@ -1,0 +1,256 @@
+PASS  note: 11 expected figures all present, none extra  [present ['fig-quad-complete-square', 'fig-quad-discriminant', 'fig-quad-formula', 'fig-quad-hidden', 'fig-quad-inequality-shape', 'fig-quad-line-vs-curve', 'fig-quad-method-map', 'fig-quad-reconstruct', 'fig-quad-simultaneous', 'fig-quad-sketch', 'fig-quad-strict']]
+PASS  fig-quad-complete-square: block has no blank line
+PASS  fig-quad-complete-square: block has no dollar sign
+PASS  fig-quad-complete-square: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-complete-square: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-complete-square: 1 panel(s) found  [found 1]
+PASS  fig-quad-complete-square panel 1: curve equations as expected  [['poly:2,0,0', 'poly:2,-12,7'] vs ['poly:2,0,0', 'poly:2,-12,7']]
+PASS  fig-quad-complete-square panel 1: path poly:2,0,0 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.02 px]
+PASS  fig-quad-complete-square panel 1: path poly:2,0,0 stays inside the panel
+PASS  fig-quad-complete-square panel 1: path poly:2,-12,7 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.04 px]
+PASS  fig-quad-complete-square panel 1: path poly:2,-12,7 stays inside the panel
+PASS  fig-quad-complete-square panel 1: marked points as expected  [['parent-vertex', 'root-left', 'root-right', 'vertex', 'y-intercept'] vs ['parent-vertex', 'root-left', 'root-right', 'vertex', 'y-intercept']]
+PASS  fig-quad-complete-square panel 1: hand value: (0, 0) satisfies poly:2,0,0  [poly:2,0,0 gives 0.000000]
+PASS  fig-quad-complete-square panel 1: point parent-vertex drawn at (0, 0)  [drawn at (0.0009, 0.0000); offset 0.05 px]
+PASS  fig-quad-complete-square panel 1: hand value: (0, 7) satisfies poly:2,-12,7  [poly:2,-12,7 gives 7.000000]
+PASS  fig-quad-complete-square panel 1: point y-intercept drawn at (0, 7)  [drawn at (0.0009, 7.0000); offset 0.05 px]
+PASS  fig-quad-complete-square panel 1: hand value: (0.654792, 0) satisfies poly:2,-12,7  [poly:2,-12,7 gives 0.000000]
+PASS  fig-quad-complete-square panel 1: point root-left drawn at (0.6548, 0)  [drawn at (0.6545, 0.0000); offset 0.02 px]
+PASS  fig-quad-complete-square panel 1: hand value: (5.34521, 0) satisfies poly:2,-12,7  [poly:2,-12,7 gives 0.000000]
+PASS  fig-quad-complete-square panel 1: point root-right drawn at (5.345, 0)  [drawn at (5.3455, 0.0000); offset 0.02 px]
+PASS  fig-quad-complete-square panel 1: hand value: (3, -11) satisfies poly:2,-12,7  [poly:2,-12,7 gives -11.000000]
+PASS  fig-quad-complete-square panel 1: point vertex drawn at (3, -11)  [drawn at (3.0000, -11.0000); offset 0.00 px]
+PASS  fig-quad-formula: block has no blank line
+PASS  fig-quad-formula: block has no dollar sign
+PASS  fig-quad-formula: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-formula: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-formula: 1 panel(s) found  [found 1]
+PASS  fig-quad-formula panel 1: curve equations as expected  [['poly:1,-6,7'] vs ['poly:1,-6,7']]
+PASS  fig-quad-formula panel 1: path poly:1,-6,7 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.02 px]
+PASS  fig-quad-formula panel 1: path poly:1,-6,7 stays inside the panel
+PASS  fig-quad-formula panel 1: marked points as expected  [['root-left', 'root-right', 'vertex'] vs ['root-left', 'root-right', 'vertex']]
+PASS  fig-quad-formula panel 1: hand value: (1.58579, 0) satisfies poly:1,-6,7  [poly:1,-6,7 gives 0.000000]
+PASS  fig-quad-formula panel 1: point root-left drawn at (1.586, 0)  [drawn at (1.5855, -0.0018); offset 0.05 px]
+PASS  fig-quad-formula panel 1: hand value: (4.41421, 0) satisfies poly:1,-6,7  [poly:1,-6,7 gives 0.000000]
+PASS  fig-quad-formula panel 1: point root-right drawn at (4.414, 0)  [drawn at (4.4145, -0.0018); offset 0.05 px]
+PASS  fig-quad-formula panel 1: hand value: (3, -2) satisfies poly:1,-6,7  [poly:1,-6,7 gives -2.000000]
+PASS  fig-quad-formula panel 1: point vertex drawn at (3, -2)  [drawn at (3.0000, -1.9990); offset 0.03 px]
+PASS  fig-quad-discriminant: block has no blank line
+PASS  fig-quad-discriminant: block has no dollar sign
+PASS  fig-quad-discriminant: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-discriminant: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-discriminant: 3 panel(s) found  [found 3]
+PASS  fig-quad-discriminant panel 1: curve equations as expected  [['poly:1,-4,1'] vs ['poly:1,-4,1']]
+PASS  fig-quad-discriminant panel 1: path poly:1,-4,1 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.02 px]
+PASS  fig-quad-discriminant panel 1: path poly:1,-4,1 stays inside the panel
+PASS  fig-quad-discriminant panel 1: marked points as expected  [['root-left', 'root-right', 'vertex'] vs ['root-left', 'root-right', 'vertex']]
+PASS  fig-quad-discriminant panel 1: hand value: (0.267949, 0) satisfies poly:1,-4,1  [poly:1,-4,1 gives -0.000000]
+PASS  fig-quad-discriminant panel 1: point root-left drawn at (0.2679, 0)  [drawn at (0.2675, -0.0019); offset 0.03 px]
+PASS  fig-quad-discriminant panel 1: hand value: (3.73205, 0) satisfies poly:1,-4,1  [poly:1,-4,1 gives -0.000000]
+PASS  fig-quad-discriminant panel 1: point root-right drawn at (3.732, 0)  [drawn at (3.7325, -0.0019); offset 0.03 px]
+PASS  fig-quad-discriminant panel 1: hand value: (2, -3) satisfies poly:1,-4,1  [poly:1,-4,1 gives -3.000000]
+PASS  fig-quad-discriminant panel 1: point vertex drawn at (2, -3)  [drawn at (2.0000, -2.9972); offset 0.04 px]
+PASS  fig-quad-discriminant panel 2: curve equations as expected  [['poly:1,-4,4'] vs ['poly:1,-4,4']]
+PASS  fig-quad-discriminant panel 2: path poly:1,-4,4 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.03 px]
+PASS  fig-quad-discriminant panel 2: path poly:1,-4,4 stays inside the panel
+PASS  fig-quad-discriminant panel 2: marked points as expected  [['vertex'] vs ['vertex']]
+PASS  fig-quad-discriminant panel 2: hand value: (2, 0) satisfies poly:1,-4,4  [poly:1,-4,4 gives 0.000000]
+PASS  fig-quad-discriminant panel 2: point vertex drawn at (2, 0)  [drawn at (2.0000, -0.0019); offset 0.03 px]
+PASS  fig-quad-discriminant panel 3: curve equations as expected  [['poly:1,-4,7'] vs ['poly:1,-4,7']]
+PASS  fig-quad-discriminant panel 3: path poly:1,-4,7 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.01 px]
+PASS  fig-quad-discriminant panel 3: path poly:1,-4,7 stays inside the panel
+PASS  fig-quad-discriminant panel 3: marked points as expected  [['vertex'] vs ['vertex']]
+PASS  fig-quad-discriminant panel 3: hand value: (2, 3) satisfies poly:1,-4,7  [poly:1,-4,7 gives 3.000000]
+PASS  fig-quad-discriminant panel 3: point vertex drawn at (2, 3)  [drawn at (2.0000, 3.0000); offset 0.00 px]
+PASS  fig-quad-sketch: block has no blank line
+PASS  fig-quad-sketch: block has no dollar sign
+PASS  fig-quad-sketch: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-sketch: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-sketch: 1 panel(s) found  [found 1]
+PASS  fig-quad-sketch panel 1: curve equations as expected  [['poly:1,-2,-3'] vs ['poly:1,-2,-3']]
+PASS  fig-quad-sketch panel 1: path poly:1,-2,-3 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.02 px]
+PASS  fig-quad-sketch panel 1: path poly:1,-2,-3 stays inside the panel
+PASS  fig-quad-sketch panel 1: marked points as expected  [['mirror', 'root-left', 'root-right', 'vertex', 'y-intercept'] vs ['mirror', 'root-left', 'root-right', 'vertex', 'y-intercept']]
+PASS  fig-quad-sketch panel 1: hand value: (-1, 0) satisfies poly:1,-2,-3  [poly:1,-2,-3 gives 0.000000]
+PASS  fig-quad-sketch panel 1: point root-left drawn at (-1, 0)  [drawn at (-1.0002, 0.0017); offset 0.04 px]
+PASS  fig-quad-sketch panel 1: hand value: (3, 0) satisfies poly:1,-2,-3  [poly:1,-2,-3 gives 0.000000]
+PASS  fig-quad-sketch panel 1: point root-right drawn at (3, 0)  [drawn at (3.0002, 0.0017); offset 0.04 px]
+PASS  fig-quad-sketch panel 1: hand value: (1, -4) satisfies poly:1,-2,-3  [poly:1,-2,-3 gives -4.000000]
+PASS  fig-quad-sketch panel 1: point vertex drawn at (1, -4)  [drawn at (1.0000, -3.9985); offset 0.04 px]
+PASS  fig-quad-sketch panel 1: hand value: (0, -3) satisfies poly:1,-2,-3  [poly:1,-2,-3 gives -3.000000]
+PASS  fig-quad-sketch panel 1: point y-intercept drawn at (0, -3)  [drawn at (0.0006, -3.0014); offset 0.04 px]
+PASS  fig-quad-sketch panel 1: hand value: (2, -3) satisfies poly:1,-2,-3  [poly:1,-2,-3 gives -3.000000]
+PASS  fig-quad-sketch panel 1: point mirror drawn at (2, -3)  [drawn at (1.9994, -3.0014); offset 0.04 px]
+PASS  fig-quad-inequality-shape: block has no blank line
+PASS  fig-quad-inequality-shape: block has no dollar sign
+PASS  fig-quad-inequality-shape: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-inequality-shape: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-inequality-shape: 2 panel(s) found  [found 2]
+PASS  fig-quad-inequality-shape panel 1: curve equations as expected  [['poly:1,-1,-12'] vs ['poly:1,-1,-12']]
+PASS  fig-quad-inequality-shape panel 1: path poly:1,-1,-12 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.01 px]
+PASS  fig-quad-inequality-shape panel 1: path poly:1,-1,-12 stays inside the panel
+PASS  fig-quad-inequality-shape panel 1: marked points as expected  [['root-left', 'root-right'] vs ['root-left', 'root-right']]
+PASS  fig-quad-inequality-shape panel 1: hand value: (-3, 0) satisfies poly:1,-1,-12  [poly:1,-1,-12 gives 0.000000]
+PASS  fig-quad-inequality-shape panel 1: point root-left drawn at (-3, 0)  [drawn at (-3.0004, 0.0000); offset 0.01 px]
+PASS  fig-quad-inequality-shape panel 1: hand value: (4, 0) satisfies poly:1,-1,-12  [poly:1,-1,-12 gives 0.000000]
+PASS  fig-quad-inequality-shape panel 1: point root-right drawn at (4, 0)  [drawn at (4.0004, 0.0000); offset 0.01 px]
+PASS  fig-quad-inequality-shape panel 1: shaded regions span the expected x-intervals  [drawn [(-5.0, -3.0), (4.0, 6.0)] vs [(-5, -3), (4, 6)]]
+PASS  fig-quad-inequality-shape panel 1: solution stretches lie on y = 0 over the expected intervals  [drawn [(-5.0, -3.0), (4.0, 6.0)] vs [(-5, -3), (4, 6)]]
+PASS  fig-quad-inequality-shape panel 2: curve equations as expected  [['poly:-1,1,12'] vs ['poly:-1,1,12']]
+PASS  fig-quad-inequality-shape panel 2: path poly:-1,1,12 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.01 px]
+PASS  fig-quad-inequality-shape panel 2: path poly:-1,1,12 stays inside the panel
+PASS  fig-quad-inequality-shape panel 2: marked points as expected  [['root-left', 'root-right'] vs ['root-left', 'root-right']]
+PASS  fig-quad-inequality-shape panel 2: hand value: (-3, 0) satisfies poly:-1,1,12  [poly:-1,1,12 gives 0.000000]
+PASS  fig-quad-inequality-shape panel 2: point root-left drawn at (-3, 0)  [drawn at (-3.0004, 0.0000); offset 0.01 px]
+PASS  fig-quad-inequality-shape panel 2: hand value: (4, 0) satisfies poly:-1,1,12  [poly:-1,1,12 gives 0.000000]
+PASS  fig-quad-inequality-shape panel 2: point root-right drawn at (4, 0)  [drawn at (4.0004, 0.0000); offset 0.01 px]
+PASS  fig-quad-inequality-shape panel 2: shaded regions span the expected x-intervals  [drawn [(-3.0, 4.0)] vs [(-3, 4)]]
+PASS  fig-quad-inequality-shape panel 2: solution stretches lie on y = 0 over the expected intervals  [drawn [(-3.0, 4.0)] vs [(-3, 4)]]
+PASS  fig-quad-simultaneous: block has no blank line
+PASS  fig-quad-simultaneous: block has no dollar sign
+PASS  fig-quad-simultaneous: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-simultaneous: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-simultaneous: 1 panel(s) found  [found 1]
+PASS  fig-quad-simultaneous panel 1: curve equations as expected  [['poly:1,0,-1', 'line:1,1'] vs ['poly:1,0,-1', 'line:1,1']]
+PASS  fig-quad-simultaneous panel 1: path poly:1,0,-1 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.03 px]
+PASS  fig-quad-simultaneous panel 1: path poly:1,0,-1 stays inside the panel
+PASS  fig-quad-simultaneous panel 1: path line:1,1 lies on its equation (241 sampled points)  [worst perpendicular deviation 0.06 px]
+PASS  fig-quad-simultaneous panel 1: path line:1,1 stays inside the panel
+PASS  fig-quad-simultaneous panel 1: marked points as expected  [['A', 'B'] vs ['A', 'B']]
+PASS  fig-quad-simultaneous panel 1: hand value: (-1, 0) satisfies poly:1,0,-1  [poly:1,0,-1 gives 0.000000]
+PASS  fig-quad-simultaneous panel 1: hand value: (-1, 0) satisfies line:1,1  [line:1,1 gives 0.000000]
+PASS  fig-quad-simultaneous panel 1: point A drawn at (-1, 0)  [drawn at (-1.0000, -0.0007); offset 0.02 px]
+PASS  fig-quad-simultaneous panel 1: hand value: (2, 3) satisfies poly:1,0,-1  [poly:1,0,-1 gives 3.000000]
+PASS  fig-quad-simultaneous panel 1: hand value: (2, 3) satisfies line:1,1  [line:1,1 gives 3.000000]
+PASS  fig-quad-simultaneous panel 1: point B drawn at (2, 3)  [drawn at (2.0000, 2.9987); offset 0.04 px]
+PASS  fig-quad-simultaneous panel 1: shaded regions span the expected x-intervals  [drawn [(-1.0, 2.0)] vs [(-1, 2)]]
+PASS  fig-quad-hidden: block has no blank line
+PASS  fig-quad-hidden: block has no dollar sign
+PASS  fig-quad-hidden: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-hidden: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-hidden: 2 panel(s) found  [found 2]
+PASS  fig-quad-hidden panel 1: curve equations as expected  [['poly:6,1,-1'] vs ['poly:6,1,-1']]
+PASS  fig-quad-hidden panel 1: path poly:6,1,-1 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.01 px]
+PASS  fig-quad-hidden panel 1: path poly:6,1,-1 stays inside the panel
+PASS  fig-quad-hidden panel 1: marked points as expected  [['accept', 'reject'] vs ['accept', 'reject']]
+PASS  fig-quad-hidden panel 1: hand value: (-0.5, 0) satisfies poly:6,1,-1  [poly:6,1,-1 gives 0.000000]
+PASS  fig-quad-hidden panel 1: point reject drawn at (-0.5, 0)  [drawn at (-0.5000, 0.0009); offset 0.03 px]
+PASS  fig-quad-hidden panel 1: hand value: (0.333333, 0) satisfies poly:6,1,-1  [poly:6,1,-1 gives 0.000000]
+PASS  fig-quad-hidden panel 1: point accept drawn at (0.3333, 0)  [drawn at (0.3333, 0.0009); offset 0.03 px]
+PASS  fig-quad-hidden panel 1: shaded regions span the expected x-intervals  [drawn [(-1.0, 0.0)] vs [(-1, 0)]]
+PASS  fig-quad-hidden panel 2: curve equations as expected  [['poly:1,0,-5,0,4'] vs ['poly:1,0,-5,0,4']]
+PASS  fig-quad-hidden panel 2: path poly:1,0,-5,0,4 lies on its equation (215 sampled points)  [worst perpendicular deviation 0.07 px]
+PASS  fig-quad-hidden panel 2: path poly:1,0,-5,0,4 stays inside the panel
+PASS  fig-quad-hidden panel 2: marked points as expected  [['x-1', 'x-2', 'x1', 'x2'] vs ['x-1', 'x-2', 'x1', 'x2']]
+PASS  fig-quad-hidden panel 2: hand value: (-2, 0) satisfies poly:1,0,-5,0,4  [poly:1,0,-5,0,4 gives 0.000000]
+PASS  fig-quad-hidden panel 2: point x-2 drawn at (-2, 0)  [drawn at (-2.0003, 0.0014); offset 0.03 px]
+PASS  fig-quad-hidden panel 2: hand value: (-1, 0) satisfies poly:1,0,-5,0,4  [poly:1,0,-5,0,4 gives 0.000000]
+PASS  fig-quad-hidden panel 2: point x-1 drawn at (-1, 0)  [drawn at (-1.0001, 0.0014); offset 0.03 px]
+PASS  fig-quad-hidden panel 2: hand value: (1, 0) satisfies poly:1,0,-5,0,4  [poly:1,0,-5,0,4 gives 0.000000]
+PASS  fig-quad-hidden panel 2: point x1 drawn at (1, 0)  [drawn at (1.0001, 0.0014); offset 0.03 px]
+PASS  fig-quad-hidden panel 2: hand value: (2, 0) satisfies poly:1,0,-5,0,4  [poly:1,0,-5,0,4 gives 0.000000]
+PASS  fig-quad-hidden panel 2: point x2 drawn at (2, 0)  [drawn at (2.0003, 0.0014); offset 0.03 px]
+PASS  fig-quad-method-map: block has no blank line
+PASS  fig-quad-method-map: block has no dollar sign
+PASS  fig-quad-method-map: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-method-map: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-method-map: 1 panel(s) found  [found 1]
+PASS  fig-quad-method-map panel 1: curve equations as expected  [['line:0,-2', 'poly:1,-6,5'] vs ['line:0,-2', 'poly:1,-6,5']]
+PASS  fig-quad-method-map panel 1: path line:0,-2 lies on its equation (241 sampled points)  [worst perpendicular deviation 0.03 px]
+PASS  fig-quad-method-map panel 1: path line:0,-2 stays inside the panel
+PASS  fig-quad-method-map panel 1: path poly:1,-6,5 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.01 px]
+PASS  fig-quad-method-map panel 1: path poly:1,-6,5 stays inside the panel
+PASS  fig-quad-method-map panel 1: marked points as expected  [['hit-left', 'hit-right', 'root-left', 'root-right', 'vertex'] vs ['hit-left', 'hit-right', 'root-left', 'root-right', 'vertex']]
+PASS  fig-quad-method-map panel 1: hand value: (1, 0) satisfies poly:1,-6,5  [poly:1,-6,5 gives 0.000000]
+PASS  fig-quad-method-map panel 1: point root-left drawn at (1, 0)  [drawn at (1.0000, 0.0019); offset 0.04 px]
+PASS  fig-quad-method-map panel 1: hand value: (5, 0) satisfies poly:1,-6,5  [poly:1,-6,5 gives 0.000000]
+PASS  fig-quad-method-map panel 1: point root-right drawn at (5, 0)  [drawn at (5.0000, 0.0019); offset 0.04 px]
+PASS  fig-quad-method-map panel 1: hand value: (3, -4) satisfies poly:1,-6,5  [poly:1,-6,5 gives -4.000000]
+PASS  fig-quad-method-map panel 1: point vertex drawn at (3, -4)  [drawn at (3.0000, -3.9994); offset 0.01 px]
+PASS  fig-quad-method-map panel 1: hand value: (1.58579, -2) satisfies poly:1,-6,5  [poly:1,-6,5 gives -2.000000]
+PASS  fig-quad-method-map panel 1: hand value: (1.58579, -2) satisfies line:0,-2  [line:0,-2 gives -2.000000]
+PASS  fig-quad-method-map panel 1: point hit-left drawn at (1.586, -2)  [drawn at (1.5855, -1.9987); offset 0.03 px]
+PASS  fig-quad-method-map panel 1: hand value: (4.41421, -2) satisfies poly:1,-6,5  [poly:1,-6,5 gives -2.000000]
+PASS  fig-quad-method-map panel 1: hand value: (4.41421, -2) satisfies line:0,-2  [line:0,-2 gives -2.000000]
+PASS  fig-quad-method-map panel 1: point hit-right drawn at (4.414, -2)  [drawn at (4.4145, -1.9987); offset 0.03 px]
+PASS  fig-quad-method-map panel 1: shaded regions span the expected x-intervals  [drawn [(1.0, 5.0)] vs [(1, 5)]]
+PASS  fig-quad-line-vs-curve: block has no blank line
+PASS  fig-quad-line-vs-curve: block has no dollar sign
+PASS  fig-quad-line-vs-curve: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-line-vs-curve: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-line-vs-curve: 3 panel(s) found  [found 3]
+PASS  fig-quad-line-vs-curve panel 1: curve equations as expected  [['poly:1,0,0', 'line:2,1'] vs ['poly:1,0,0', 'line:2,1']]
+PASS  fig-quad-line-vs-curve panel 1: path poly:1,0,0 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.02 px]
+PASS  fig-quad-line-vs-curve panel 1: path poly:1,0,0 stays inside the panel
+PASS  fig-quad-line-vs-curve panel 1: path line:2,1 lies on its equation (241 sampled points)  [worst perpendicular deviation 0.06 px]
+PASS  fig-quad-line-vs-curve panel 1: path line:2,1 stays inside the panel
+PASS  fig-quad-line-vs-curve panel 1: marked points as expected  [['A', 'B'] vs ['A', 'B']]
+PASS  fig-quad-line-vs-curve panel 1: hand value: (-0.414214, 0.171573) satisfies poly:1,0,0  [poly:1,0,0 gives 0.171573]
+PASS  fig-quad-line-vs-curve panel 1: hand value: (-0.414214, 0.171573) satisfies line:2,1  [line:2,1 gives 0.171573]
+PASS  fig-quad-line-vs-curve panel 1: point A drawn at (-0.4142, 0.1716)  [drawn at (-0.4140, 0.1721); offset 0.01 px]
+PASS  fig-quad-line-vs-curve panel 1: hand value: (2.41421, 5.82843) satisfies poly:1,0,0  [poly:1,0,0 gives 5.828427]
+PASS  fig-quad-line-vs-curve panel 1: hand value: (2.41421, 5.82843) satisfies line:2,1  [line:2,1 gives 5.828427]
+PASS  fig-quad-line-vs-curve panel 1: point B drawn at (2.414, 5.828)  [drawn at (2.4148, 5.8256); offset 0.05 px]
+PASS  fig-quad-line-vs-curve panel 2: curve equations as expected  [['poly:1,0,0', 'line:2,-1'] vs ['poly:1,0,0', 'line:2,-1']]
+PASS  fig-quad-line-vs-curve panel 2: path poly:1,0,0 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.02 px]
+PASS  fig-quad-line-vs-curve panel 2: path poly:1,0,0 stays inside the panel
+PASS  fig-quad-line-vs-curve panel 2: path line:2,-1 lies on its equation (218 sampled points)  [worst perpendicular deviation 0.06 px]
+PASS  fig-quad-line-vs-curve panel 2: path line:2,-1 stays inside the panel
+PASS  fig-quad-line-vs-curve panel 2: marked points as expected  [['tangent'] vs ['tangent']]
+PASS  fig-quad-line-vs-curve panel 2: hand value: (1, 1) satisfies poly:1,0,0  [poly:1,0,0 gives 1.000000]
+PASS  fig-quad-line-vs-curve panel 2: hand value: (1, 1) satisfies line:2,-1  [line:2,-1 gives 1.000000]
+PASS  fig-quad-line-vs-curve panel 2: point tangent drawn at (1, 1)  [drawn at (1.0004, 1.0005); offset 0.02 px]
+PASS  fig-quad-line-vs-curve panel 3: curve equations as expected  [['poly:1,0,0', 'line:2,-3'] vs ['poly:1,0,0', 'line:2,-3']]
+PASS  fig-quad-line-vs-curve panel 3: path poly:1,0,0 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.02 px]
+PASS  fig-quad-line-vs-curve panel 3: path poly:1,0,0 stays inside the panel
+PASS  fig-quad-line-vs-curve panel 3: path line:2,-3 lies on its equation (172 sampled points)  [worst perpendicular deviation 0.06 px]
+PASS  fig-quad-line-vs-curve panel 3: path line:2,-3 stays inside the panel
+PASS  fig-quad-line-vs-curve panel 3: marked points as expected  [[] vs []]
+PASS  fig-quad-strict: block has no blank line
+PASS  fig-quad-strict: block has no dollar sign
+PASS  fig-quad-strict: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-strict: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-strict: 2 panel(s) found  [found 2]
+PASS  fig-quad-strict panel 1: curve equations as expected  [['poly:1,-5,6'] vs ['poly:1,-5,6']]
+PASS  fig-quad-strict panel 1: path poly:1,-5,6 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.00 px]
+PASS  fig-quad-strict panel 1: path poly:1,-5,6 stays inside the panel
+PASS  fig-quad-strict panel 1: marked points as expected  [['root-left', 'root-right'] vs ['root-left', 'root-right']]
+PASS  fig-quad-strict panel 1: hand value: (2, 0) satisfies poly:1,-5,6  [poly:1,-5,6 gives 0.000000]
+PASS  fig-quad-strict panel 1: point root-left drawn at (2, 0)  [drawn at (2.0000, 0.0000); offset 0.00 px]
+PASS  fig-quad-strict panel 1: hand value: (3, 0) satisfies poly:1,-5,6  [poly:1,-5,6 gives 0.000000]
+PASS  fig-quad-strict panel 1: point root-right drawn at (3, 0)  [drawn at (3.0000, 0.0000); offset 0.00 px]
+PASS  fig-quad-strict panel 1: shaded regions span the expected x-intervals  [drawn [(0.5, 2.0), (3.0, 4.5)] vs [(0.5, 2), (3, 4.5)]]
+PASS  fig-quad-strict panel 1: solution stretches lie on y = 0 over the expected intervals  [drawn [(0.5, 2.0), (3.0, 4.5)] vs [(0.5, 2), (3, 4.5)]]
+PASS  fig-quad-strict panel 2: curve equations as expected  [['poly:1,-5,6'] vs ['poly:1,-5,6']]
+PASS  fig-quad-strict panel 2: path poly:1,-5,6 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.00 px]
+PASS  fig-quad-strict panel 2: path poly:1,-5,6 stays inside the panel
+PASS  fig-quad-strict panel 2: marked points as expected  [['root-left', 'root-right'] vs ['root-left', 'root-right']]
+PASS  fig-quad-strict panel 2: hand value: (2, 0) satisfies poly:1,-5,6  [poly:1,-5,6 gives 0.000000]
+PASS  fig-quad-strict panel 2: point root-left drawn at (2, 0)  [drawn at (2.0000, 0.0000); offset 0.00 px]
+PASS  fig-quad-strict panel 2: hand value: (3, 0) satisfies poly:1,-5,6  [poly:1,-5,6 gives 0.000000]
+PASS  fig-quad-strict panel 2: point root-right drawn at (3, 0)  [drawn at (3.0000, 0.0000); offset 0.00 px]
+PASS  fig-quad-strict panel 2: shaded regions span the expected x-intervals  [drawn [(2.0, 3.0)] vs [(2, 3)]]
+PASS  fig-quad-strict panel 2: solution stretches lie on y = 0 over the expected intervals  [drawn [(2.0, 3.0)] vs [(2, 3)]]
+PASS  fig-quad-reconstruct: block has no blank line
+PASS  fig-quad-reconstruct: block has no dollar sign
+PASS  fig-quad-reconstruct: svg has viewBox, width="100%", role="img", aria-label
+PASS  fig-quad-reconstruct: no inline colours or fixed pixel width (class styling only)
+PASS  fig-quad-reconstruct: 1 panel(s) found  [found 1]
+PASS  fig-quad-reconstruct panel 1: curve equations as expected  [['poly:1,-4,-1', 'poly:3,-12,7', 'poly:2,-8,3'] vs ['poly:1,-4,-1', 'poly:3,-12,7', 'poly:2,-8,3']]
+PASS  fig-quad-reconstruct panel 1: path poly:1,-4,-1 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.03 px]
+PASS  fig-quad-reconstruct panel 1: path poly:1,-4,-1 stays inside the panel
+PASS  fig-quad-reconstruct panel 1: path poly:3,-12,7 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.04 px]
+PASS  fig-quad-reconstruct panel 1: path poly:3,-12,7 stays inside the panel
+PASS  fig-quad-reconstruct panel 1: path poly:2,-8,3 lies on its equation (11 sampled points)  [worst perpendicular deviation 0.02 px]
+PASS  fig-quad-reconstruct panel 1: path poly:2,-8,3 stays inside the panel
+PASS  fig-quad-reconstruct panel 1: marked points as expected  [['given', 'mirror', 'vertex'] vs ['given', 'mirror', 'vertex']]
+PASS  fig-quad-reconstruct panel 1: hand value: (2, -5) satisfies poly:1,-4,-1  [poly:1,-4,-1 gives -5.000000]
+PASS  fig-quad-reconstruct panel 1: hand value: (2, -5) satisfies poly:3,-12,7  [poly:3,-12,7 gives -5.000000]
+PASS  fig-quad-reconstruct panel 1: hand value: (2, -5) satisfies poly:2,-8,3  [poly:2,-8,3 gives -5.000000]
+PASS  fig-quad-reconstruct panel 1: point vertex drawn at (2, -5)  [drawn at (2.0000, -5.0010); offset 0.02 px]
+PASS  fig-quad-reconstruct panel 1: hand value: (0, 3) satisfies poly:2,-8,3  [poly:2,-8,3 gives 3.000000]
+PASS  fig-quad-reconstruct panel 1: point given drawn at (0, 3)  [drawn at (-0.0004, 3.0007); offset 0.03 px]
+PASS  fig-quad-reconstruct panel 1: hand value: (4, 3) satisfies poly:2,-8,3  [poly:2,-8,3 gives 3.000000]
+PASS  fig-quad-reconstruct panel 1: point mirror drawn at (4, 3)  [drawn at (4.0004, 3.0007); offset 0.03 px]
+
+254 of 254 checks passed

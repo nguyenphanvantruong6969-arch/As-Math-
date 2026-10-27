@@ -1,0 +1,77 @@
+PASS  A1 q = 2x^2-12x+10 factorises as 2(x-1)(x-5)
+PASS  A2 q has roots 1 and 5, vertex (3,-8), y-intercept (0,10)
+PASS  A3 2x^2-9x+7 splits via -7 and -2 (product 14, sum -9); roots 1 and 7/2
+PASS  A4 completed square 2(x-3)^2-8 equals q for all x
+PASS  A5 q(x)=3 gives x = 3 +- sqrt(22)/2 = 0.655, 5.35 (3 s.f.)
+PASS  A6 discriminant 144-56 = 88 and sqrt(88) = 2 sqrt(22)
+PASS  A7 q(x)=2x-2 has x = 1 and 6, points (1,0), (6,10)
+PASS  A8 4x^2+y^2=4 with y=2x-2: solutions (0,-2) and (1,0)
+PASS  A9 x^(2/3)-6x^(1/3)-7=0 (real cube root): x = 343 and -1
+PASS  A10 x^3-28x*sqrt(x)... i.e. u=x^(3/2): u^2-28u+27=0 gives x = 1 and 9
+PASS  A11 2x^2-12-14/x^2=0: u=x^2, 2u^2-12u-14=0 gives u=7 or -1; x = +-sqrt7
+PASS  A12 2x^8-12x^4-14=0: x^4=7, so x = +-7^(1/4)
+PASS  A13 q(x)>=0 outside (1,5), q<0 inside
+PASS  A14 2x-2 >= q(x) iff 1 <= x <= 6
+PASS  A15 q(x)=k: discriminant 64+8k; two roots k>-8, one k=-8, none k<-8
+PASS  A16 px^2-6x+p+2=0: Delta = 36-4p^2-8p; zero at p = -1 +- sqrt10
+PASS  A17 Delta>=0 iff -1-sqrt10 <= p <= -1+sqrt10 (checked at sample p)
+PASS  A18 line y=2x+c tangent to y=q(x) at c = -29/2; contact (7/2, -15/2)
+PASS  A19 vertex (3,-8) and point (0,10) give a = 2
+PASS  A20 y=2x^2-12x+d tangent to y=2x-2: d = 45/2, contact (7/2, 5)
+PASS  A21 tan^2 x = 1 + tan x is quadratic in u = tan x: u^2-u-1=0
+PASS  A22 sum of roots -b/a and product c/a (our Step 3)
+PASS  B1 5+4x-x^2 = 9-(x-2)^2; greatest value 9 at x=2
+PASS  B2 2(x-3)^2-11 = 0 gives x = 3 +- sqrt(11/2); equals formula roots
+PASS  B3 x^2-4x+1: roots 2+-sqrt3 = 0.268, 3.73 (3 s.f.)
+PASS  B4 x^2-6x+7: Delta=8, roots 3+-sqrt2, sqrt(Delta)/2a = sqrt2
+PASS  B5 kx^2-4x+(k+3): Delta>=0 iff -4<=k<=1 (grid of 1000 values); k=0 excluded because linear
+PASS  B6 k=1 gives (x-2)^2 (repeated root); k=-4 gives -4x^2-4x-1 = -(2x+1)^2 (repeated root)
+PASS  B7 x^2-6x+k > 0 for all x iff k > 9 (completed square and Delta agree)
+PASS  B8 x+1 >= x^2-1 iff -1 <= x <= 2; meets at (-1,0) and (2,3)
+PASS  B9 x^4-5x^2+4: roots +-1, +-2 and four sign changes
+PASS  B10 6x+sqrt(x)-1=0: only x = 1/9 (u = -1/2 rejected)
+PASS  B11 x^(2/3)-2x^(1/3)-8=0: x = 64 and -8 (Example 9)
+PASS  B12 3x^2-5=2/x^2: u = 2 only; x = +-sqrt2; u = -1/3 rejected
+PASS  B13 y=x^2-6x+5 vs y=k: Delta=16+4k; two solutions iff k>-4 (vertex (3,-4))
+PASS  B14 y=x^2 vs y=2x+k: Delta = 4+4k; k=1 two points, k=-1 tangent at (1,1), k=-3 none
+PASS  B15 vertex (2,-5) through (0,3): a=2, y=2x^2-8x+3; a=1 and a=3 miss (0,3)
+PASS  B16 y=2x-4 tangent to y=2x^2-8x+d at d=17/2; contact (5/2, 1)
+PASS  B17 Q16: vertex (-1,4), through (1,-4): y=-2x^2-4x+2
+PASS  B18 Q17: y=x+3 tangent to y=x^2-3x+d at d=7; contact (2,5)
+PASS  B19 x^2-5x+6>0 iff x<2 or x>3; <=0 iff 2<=x<=3
+PASS  B20 x^2-x-12 >0 iff x<-3 or x>4; -x^2+x+12>0 iff -3<x<4
+PASS  C1 Ex1: x^2+6x-10 = (x+3)^2-19, range f >= -19
+PASS  C2 Ex2: g - f = 6x+8 for f=x^2-2x+5, g=x^2+4x+13
+PASS  C3 Ex3: 2x^2-mx+8=0 has no root iff -8<m<8
+PASS  C4 Ex4: 2x^2-3x-9 <= 0 iff -1.5 <= x <= 3
+PASS  C5 Ex5: x+y+1=0, x^2+y^2=25: (-4,3) and (3,-4)
+PASS  C6 Ex6: 6x+sqrt x-1=0 only x=1/9
+PASS  C7 Ex7: 2^(2x)-3*2^x+2=0: x=0 and 1
+PASS  C8 Ex8: x^2+12x+5=0 from y=2/x+5 and 2x+5y=1; midpoint (-6, 2.6)
+PASS  C9 A1/A3/A10: (x-4)^2-13; (x-2)^2+7; 2(x-3)^2+5
+PASS  C10 A2: discriminant of 3x^2-7x+5 is -11
+PASS  C11 A4: f=(x+1)^2+6, g=(x-3)^2+7, g = f - 8x + 9
+PASS  C12 A5: 3x^2-kx-2=0 has Delta = k^2+24 > 0 for all k
+PASS  C13 A6: 6-x-x^2 >= 0 iff -3 <= x <= 2
+PASS  C14 A7: y=2x-1, x^2+y^2=29: (2.8,4.6) and (-2,-5)
+PASS  C15 A8: x^4-13x^2+36=0: x = -3,-2,2,3
+PASS  C16 A9: tan^2 t = 1+tan t at 58.3, 148.3, 238.3, 328.3 deg (1 d.p.)
+PASS  C17 A11: 3x^2+5x-2=(3x-1)(x+2)
+PASS  C18 A12: 2x^2+kx+8 repeated root iff k=+-8; roots -2 and 2
+PASS  C19 A13: x(x+2)>15 iff x<-5 or x>3
+PASS  C20 A14: y=3x+1 and y=x^2+x-2: x=-1,3; A(-1,-2), B(3,10); midpoint (1,4)
+PASS  C21 A15: kx^2+4x+k>0 for all x iff k>2 (grid in k)
+PASS  C22 R2: 9x^2-15x = (3x-5/2)^2-25/4; 9x^2-15x<6 iff -1/3<x<2
+PASS  C23 R3: 36/x^4+4=25/x^2 has roots +-3/2, +-2
+PASS  C24 R4: x^2-(9+k)x+3=0 has two roots iff k>-9+2sqrt3 or k<-9-2sqrt3
+PASS  C25 R5: x^2+(2-2k)x+(k-1)=0 has two roots iff k<1 or k>2
+PASS  C26 R6: vertex of 4x^2-12x+7 is (3/2,-2); tangent y=kx+3 at k=-4, -20
+PASS  C27 R7: B=(6,29), k=17; tangent k=1 at C=(2,5)
+PASS  C28 R8: x^2-5x+7 > 0 always; meets y=2x-3 at (2,1), (5,7); x^2-5x+7<2x-3 iff 2<x<5
+PASS  C29 R9: 10x-x^2 = 25-(x-5)^2; y<=9 iff x<=1 or x>=9
+PASS  C30 R10: k=2: A(-2,2), B(1,8), AB=3sqrt5, midpoint (-0.5,5); tangent k=3, 11
+PASS  C31 R11: m=1: (1,1),(4,4), midpoint (2.5,2.5); tangent m=-8 at (-2,16)
+PASS  C32 Quick ref: sum of roots -b/a, product c/a, vertex (-b/2a, c-b^2/4a), 2x^2-12x+7 vertex (3,-11)
+PASS  B21 x^8-17x^4+16=0: u=x^4 gives 1, 16; x = +-1, +-2
+
+75 of 75 facts verified
