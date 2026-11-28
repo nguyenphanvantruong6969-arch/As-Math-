@@ -824,7 +824,22 @@ The end-of-chapter review set for textbook Chapter 9 (which matches syllabus sec
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q6, Q7, Q9, Q10, Q11, Q12, and R9, R12, R13, R14 cold (the constant of integration, an improper integral at each of the four possible "problem" positions, the area sign-splitting trap, area between a curve and a line, the outer-minus-inner volume method, area computed via $\int x\,dy$ for a curve with two branches, a hidden-quadratic stationary-point problem embedded in integration, and the trapezium-decomposition trick for "show equal areas" — the question types most likely to appear as the hardest questions on the real Paper 1) before moving on.
+Revisit this topic after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q5, Q6, Q7, Q9, Q10, Q11, Q12, R9, R12, R13, R14**.
+
+They cover:
+
+- the constant of integration
+- improper integrals
+- the sign trap when finding an area
+- the area between a curve and a line
+- volume by outer minus inner
+- area using $\int x\,dy$ for a curve with two branches
+- a hidden-quadratic stationary-point problem inside an integration question
+- the trapezium trick for "show that the areas are equal"
+
+These question types are among the hardest on the real Paper 1, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

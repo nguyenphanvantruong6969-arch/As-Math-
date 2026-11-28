@@ -661,7 +661,19 @@ $$\text{Total}=\frac{4\pi}3+(2\sqrt3-2)+\pi=\frac{7\pi}3+2\sqrt3-2$$
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q5, Q7, Q9, and R4/R5 cold (chord/triangle-area, segment area, the simultaneous-equations sector problem, recognising a non-algebraic equation, and the sector-plus-right-triangle construction — the question types most likely to reappear embedded inside Trigonometry) before moving on.
+Revisit this topic after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q4, Q5, Q7, Q9, R4, R5**.
+
+They cover:
+
+- chord length and triangle area
+- segment area
+- a sector problem that needs simultaneous equations
+- recognising an equation that cannot be solved algebraically
+- a sector plus a right-angled triangle
+
+These question types are likely to reappear inside Trigonometry, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

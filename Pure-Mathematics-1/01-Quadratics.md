@@ -891,7 +891,7 @@ $$x^2+6x-10 = (x+3)^2 - 9 - 10 = (x+3)^2-19$$
 
 Since $(x+3)^2 \geq 0$ for all real $x$, the least value of $f(x)$ is $-19$, occurring at $x=-3$. So $f(x) \geq -19$.
 
-*(Style note: this mirrors the structure of 9709/13/M/J/24, which asked exactly this kind of "find the range by completing the square" question.)*
+*(Modelled on 9709/13/M/J/24: find the range by completing the square.)*
 
 ### Example 2 — Comparing two completed squares
 
@@ -901,7 +901,7 @@ $$f(x) = (x-1)^2+4 \qquad g(x)=(x+2)^2+9$$
 
 To write $g(x)$ in terms of $f(x)$: $g(x)-f(x) = (x^2+4x+13)-(x^2-2x+5) = 6x+8$, so $g(x)=f(x)+6x+8$.
 
-*(Style note: modeled on the comparison-of-two-quadratics structure used in 9709/13/M/J/21.)*
+*(Modelled on 9709/13/M/J/21: compare two quadratics.)*
 
 ### Example 3 — Line meets curve (discriminant condition on a parameter)
 
@@ -915,7 +915,7 @@ For the line **not** to meet the curve, this quadratic must have **no real roots
 $$\Delta = (-m)^2-4(2)(8) = m^2-64$$
 $$m^2-64<0 \implies m^2<64 \implies -8<m<8$$
 
-*(Style note: this is the actual structure of 9709/11/O/N/20 Q1 — a superb template for "does a line meet a curve" questions.)*
+*(Modelled on 9709/11/O/N/20 Q1: does a line meet a curve?)*
 
 ### Example 4 — Quadratic inequality
 
@@ -1215,7 +1215,18 @@ An end-of-chapter review set for this topic, taken from the textbook. Two questi
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q8, Q9, Q15 and R10/R11 cold (completing the square, line-meets-curve, the two hidden-quadratic variants, and the full "intersect → distance/midpoint → tangent" real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.
+Revisit this topic after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q5, Q8, Q9, Q15, R10, R11**.
+
+They cover:
+
+- completing the square
+- a line meeting a curve
+- the two "hidden quadratic" types
+- the full pattern: intersect, then distance or midpoint, then tangent
+
+These question types are likely to reappear inside later topics, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

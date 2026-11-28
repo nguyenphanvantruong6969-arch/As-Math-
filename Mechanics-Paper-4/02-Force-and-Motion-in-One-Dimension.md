@@ -977,7 +977,17 @@ Sketch: straight line from $(0,0)$ to $(1,10)$, then a shallower straight line t
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q1, Q4, and Q7 cold (correctly identifying a Newton's third-law pair, the vertical-motion sign convention, and multiple same-direction forces — the question types most likely to catch out a sign or conceptual error on the real Paper 4) before moving on.
+Revisit this chapter after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q1, Q4, Q7**.
+
+They cover:
+
+- spotting a Newton's third-law pair
+- the sign convention in vertical motion
+- several forces acting in the same direction
+
+These question types are where sign and concept errors are most common, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

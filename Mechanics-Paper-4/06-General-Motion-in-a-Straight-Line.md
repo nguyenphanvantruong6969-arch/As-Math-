@@ -1013,7 +1013,18 @@ Two walkers, $P$ and $Q$, travel along a straight track $ABC$. Both walkers star
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q6, and Q8 cold (the maximum-velocity method, sign-splitting via integration, the reverse-chain-rule pattern, and the full capstone total-distance calculation — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q5, Q6, Q8**.
+
+They cover:
+
+- finding the maximum velocity
+- splitting the distance where velocity is zero
+- the reverse chain rule
+- a full total-distance calculation
+
+These question types are among the hardest on the real Paper 4, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

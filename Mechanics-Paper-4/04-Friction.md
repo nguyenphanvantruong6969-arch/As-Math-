@@ -1006,7 +1006,18 @@ Lower: $P=2.536-1.958=0.578$; upper: $P=2.536+1.958=4.49$. So $0.578\le P\le4.49
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, and Q8 cold (kinetic friction during motion, an "about to slide up" case, the combined deceleration-then-slide-back question, and correctly ruling out a slide-back — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q6, Q7, Q8**.
+
+They cover:
+
+- kinetic friction while moving
+- an object "about to slide up"
+- slowing down, then sliding back
+- showing that an object does not slide back
+
+These question types are among the hardest on the real Paper 4, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

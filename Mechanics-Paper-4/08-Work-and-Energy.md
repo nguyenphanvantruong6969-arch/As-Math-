@@ -838,7 +838,17 @@ Jack has mass $70\,\text{kg}$. He works as a 'human cannon ball'. Jack is projec
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, and Q7 cold (the combined GPE/KE calculation, energy loss to resistance on an incline, and the full energy-balance verification — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q6, Q7**.
+
+They cover:
+
+- gravitational and kinetic energy together
+- energy lost to resistance on an incline
+- checking a full energy balance
+
+These question types are among the hardest on the real Paper 4, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

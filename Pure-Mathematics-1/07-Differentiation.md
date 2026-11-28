@@ -969,7 +969,23 @@ The end-of-chapter review set for textbook Chapter 8: twelve questions, eight ca
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, Q8, Q10, Q13, R9/R11, and S3, S6, S8, S10, S12 cold (the chain rule, stationary-point classification, connected rates of change, the second-derivative-inconclusive alternative, finding where two tangents meet, the "known root" trick for a normal meeting its curve again, and — from Chapter 8 — deriving a constraint/area formula from a busy diagram, optimisation with an explicit verification step, and interpreting a stationary result back in the original variable) before moving on.
+Revisit this topic after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q6, Q7, Q8, Q10, Q13, R9, R11, S3, S6, S8, S10, S12**.
+
+They cover:
+
+- the chain rule
+- classifying stationary points
+- connected rates of change
+- what to do when the second derivative is inconclusive
+- finding where two tangents meet
+- using a known root when a normal meets its curve again
+- building an area or constraint formula from a busy diagram
+- optimisation, including the verification step
+- interpreting a stationary result in the original variable
+
+These question types are among the hardest on the real Paper 1, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

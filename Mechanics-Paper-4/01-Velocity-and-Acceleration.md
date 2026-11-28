@@ -1147,7 +1147,18 @@ The diagram shows the velocity–time graph for a particle $P$ which travels on 
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q2, Q5, Q7, and Q8 cold (the deceleration sign nuance, the multi-stage graph method, the sign-splitting trap, and handling a discontinuity — the question types most likely to trip you up on the real Paper 4) before moving on.
+Revisit this chapter after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q2, Q5, Q7, Q8**.
+
+They cover:
+
+- the sign of deceleration
+- multi-stage velocity–time graphs
+- splitting the motion where velocity changes sign
+- a sudden jump in velocity
+
+These question types are most likely to catch you out, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

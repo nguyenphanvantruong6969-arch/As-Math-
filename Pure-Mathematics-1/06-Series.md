@@ -780,7 +780,20 @@ An end-of-chapter review set for this topic, taken from the textbook. Two questi
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q7, Q8, Q9, and R10(b)/R19 cold (solving for an unknown binomial coefficient, working backwards from $S_\infty$, the mixed-progression technique including recognising a "no non-zero solution" outcome, a binomial-coefficient ratio question, the product-of-two-expansions technique, and an AP/GP question dressed in trig identities) before moving on.
+Revisit this topic after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q7, Q8, Q9, R10(b), R19**.
+
+They cover:
+
+- finding an unknown binomial coefficient
+- working backwards from $S_\infty$
+- mixed AP/GP problems, including when no non-zero solution exists
+- a ratio of binomial coefficients
+- multiplying two expansions
+- an AP/GP question disguised with trig identities
+
+These question types are likely to reappear inside later topics, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

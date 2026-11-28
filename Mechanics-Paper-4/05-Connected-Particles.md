@@ -887,7 +887,17 @@ The source screenshot for Question 13 prints exactly the same question as Q11 (9
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q7, and Q8 cold (friction inside a connected-particle system, correctly identifying a thrust, and the full incline-plus-pulley synthesis — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q5, Q7, Q8**.
+
+They cover:
+
+- friction in a connected-particle system
+- recognising a thrust (a push in a tow-bar)
+- an incline combined with a pulley
+
+These question types are among the hardest on the real Paper 4, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

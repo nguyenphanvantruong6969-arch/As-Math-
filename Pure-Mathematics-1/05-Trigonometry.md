@@ -887,7 +887,18 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q6, Q7, Q8, Q9, and R6/R10/R14 cold (the compound-argument interval expansion, three variations of the hidden-quadratic trig equation, clearing trig fractions before substituting identities, and a "hence" question that narrows rather than widens the interval — the question types most likely to reappear embedded inside Series, Differentiation, and Integration) before moving on.
+Revisit this topic after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q6, Q7, Q8, Q9, R6, R10, R14**.
+
+They cover:
+
+- expanding the interval when the angle is $ax+b$
+- three variations of the hidden-quadratic trig equation
+- clearing trig fractions before using identities
+- a "hence" question that narrows the interval instead of widening it
+
+These question types are likely to reappear inside Series, Differentiation and Integration, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

@@ -791,7 +791,17 @@ Particle $W$, of mass $3\,\text{kg}$, and particle $X$, of mass $5\,\text{kg}$, 
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q7, and Q8 cold (constant power vs. constant force, the combined power-and-resistance energy balance, and both directions of the car-on-a-hill synthesis — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q5, Q7, Q8**.
+
+They cover:
+
+- constant power versus constant force
+- power and resistance in one energy balance
+- a car going both up and down a hill
+
+These question types are among the hardest on the real Paper 4, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

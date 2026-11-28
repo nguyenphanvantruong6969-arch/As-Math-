@@ -1037,7 +1037,18 @@ So $a=\dfrac{25}{4},\ b=9,\ c=\dfrac76$.
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q4, Q8, Q12, Q15 and R5/R6 cold (the composite existence-check, the restricted-quadratic inverse, the same-axis combined transformation, and the full "complete the square → smallest $m$ for one-one → inverse in terms of a parameter" real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.
+Revisit this topic after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q4, Q8, Q12, Q15, R5, R6**.
+
+They cover:
+
+- checking that a composite function exists
+- the inverse of a restricted quadratic
+- a combined transformation on the same axis
+- the full pattern: complete the square, find the smallest $m$ for a one-one function, then find the inverse in terms of a parameter
+
+These question types are likely to reappear inside later topics, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

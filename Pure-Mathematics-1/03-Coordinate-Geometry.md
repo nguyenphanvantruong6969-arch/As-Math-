@@ -594,7 +594,7 @@ $$A=(-2+\sqrt5,\ 1+2\sqrt5), \qquad B=(-2-\sqrt5,\ 1-2\sqrt5)$$
 
 Chord length: $\Delta x=2\sqrt5$, $\Delta y=4\sqrt5$. $AB=\sqrt{(2\sqrt5)^2+(4\sqrt5)^2}=\sqrt{20+80}=\sqrt{100}=10$.
 
-*(Style note: this mirrors the real recurring 9709 question type of "line meets circle, coordinates in surd form, exact chord length" — confirmed via multiple independent sources referencing session 9709/13/O/N/21, though without an exact question number.)*
+*(Modelled on a common 9709 question type — a line meets a circle, with exact surd answers and a chord length. A similar question appeared in 9709/13/O/N/21; the question number is not confirmed.)*
 
 **Faster alternative, skipping the individual points entirely:** for a quadratic $Ax^2+Bx+C=0$ with roots $x_1,x_2$, squaring the difference of the sum-of-roots and product-of-roots identities gives $(x_2-x_1)^2=(x_1+x_2)^2-4x_1x_2=\left(\frac{B}{A}\right)^2-\frac{4C}{A}=\frac{B^2-4AC}{A^2}=\frac{\Delta}{A^2}$. So $|x_2-x_1|=\dfrac{\sqrt\Delta}{|A|}$ — the discriminant hands you the horizontal spread directly. Combined with the line's gradient $m$ (since $\Delta y = m\,\Delta x$ for any two points on the line), the **whole chord length** follows without ever finding $A$ or $B$ individually:
 $$AB=\sqrt{(\Delta x)^2+(\Delta y)^2}=|\Delta x|\sqrt{1+m^2}=\frac{\sqrt\Delta}{|A|}\sqrt{1+m^2}$$
@@ -612,7 +612,7 @@ Tangent line: $y-4=-\dfrac43(x-6) \implies 3y-12=-4x+24 \implies 4x+3y=36$.
 
 $x$-intercept ($y=0$): $x=9$. $y$-intercept ($x=0$): $y=12$. Area of the right-angled triangle formed with the origin: $\dfrac12\times9\times12=54$.
 
-*(Style note: mirrors a real recurring 9709 question type — tangent at a given point, then intercepts/area — confirmed via sources referencing session 9709/11/O/N/21.)*
+*(Modelled on a common 9709 question type — a tangent at a given point, then intercepts and area. A similar question appeared in 9709/11/O/N/21.)*
 
 ### Example 8 — Tangent from a point *not* on the circle
 
@@ -792,7 +792,19 @@ An end-of-chapter review set for this topic, taken from the textbook. Three ques
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, Q8, Q9, and R1/R4 cold (completing the square for a circle, spotting the semicircle-theorem shortcut, tangent-at-a-known-point, tangent-from-an-external-point, and line-meets-a-general-curve — the question types most likely to reappear embedded inside later topics, and the two tangent methods most often confused with each other) before moving on.
+Revisit this topic after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q4, Q6, Q8, Q9, R1, R4**.
+
+They cover:
+
+- completing the square for a circle
+- the semicircle-theorem shortcut
+- a tangent at a known point
+- a tangent from an external point (do not mix this up with the previous method)
+- a line meeting a general curve
+
+These question types are likely to reappear inside later topics, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

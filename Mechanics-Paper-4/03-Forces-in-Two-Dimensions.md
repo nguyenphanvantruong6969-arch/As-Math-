@@ -915,7 +915,18 @@ $\tfrac5{13}T_A+\tfrac45\cdot\tfrac{20}{13}T_A=\tfrac{21}{13}T_A=10.5 \Rightarro
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, and Q8 cold (the non-symmetric two-string case, combining an incline's acceleration with SUVAT, a non-parallel holding force, and an applied force plus gravity together — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q3, Q6, Q7, Q8**.
+
+They cover:
+
+- two strings at different angles
+- acceleration on an incline combined with SUVAT
+- a holding force that is not parallel to the slope
+- an applied force together with gravity
+
+These question types are among the hardest on the real Paper 4, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 

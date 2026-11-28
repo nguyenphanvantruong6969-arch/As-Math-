@@ -859,7 +859,17 @@ Final: $X=0.1$, $Y=0.2$, $Z=0.8$ (all positive). Each ball is faster than the on
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, and Q7 cold (coalescing bodies approaching from opposite directions, a direction-reversal after separating, and correctly judging whether a reversal has occurred — the question types most likely to catch out a sign error on the real Paper 4) before moving on.
+Revisit this chapter after **1 day**, **3 days** and **7 days**.
+
+Each time, redo these questions from memory, without looking at the notes: **Q4, Q6, Q7**.
+
+They cover:
+
+- bodies that stick together after approaching from opposite directions
+- a body that reverses direction after separating
+- checking whether a reversal has really happened
+
+These question types are where sign errors are most common, so they repay repeated practice.
 
 ## Further reading / real past-paper practice
 
