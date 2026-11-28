@@ -34,6 +34,18 @@ Energy gives you a second way to solve many motion problems, often faster than $
 - **Chapter 3:** a force at right angles to the motion, like a normal reaction, does **no** work, because $\cos90°=0$. This is why energy is conserved on a smooth curved slide.
 - **Chapter 9:** adds power, $P=Fv$, for problems such as a car climbing a hill.
 
+**Key words in this chapter:**
+
+| Word | What it means |
+|---|---|
+| **Work done** | Force times distance moved in the direction of the force, in joules (J). |
+| **Joule (J)** | The unit of work and energy. |
+| **Kinetic energy (KE)** | Energy an object has because it is moving: $\tfrac12mv^2$. |
+| **Gravitational potential energy (GPE)** | Energy an object has because of its height: $mgh$. |
+| **Conservation of energy** | With no resistance, the total of KE and GPE stays the same. |
+| **Work against resistance** | Energy lost (usually as heat) when friction or resistance acts. |
+| **Mechanical energy** | KE and GPE added together. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -413,7 +425,7 @@ $$\text{gain in KE}=68.4-24=44.4\,\text{J}=\tfrac12(5)v^2=2.5v^2 \implies v^2=17
 
 ## Checklist of learning and understanding
 
-*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+*The coursebook's own end-of-chapter checklist, copied word for word:*
 
 - The work done, in joules, by a force of magnitude $F\,\text{N}$ in moving a body a distance $d\,\text{m}$ in the direction of the force is: $W=Fd$
 - The work done, in joules, by a force of magnitude $F\,\text{N}$ in moving a body a distance $d\,\text{m}$ at an angle $\theta$ to the direction of the force is: $W=Fd\cos\theta$
@@ -551,14 +563,16 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 ## Sample questions (coursebook end-of-chapter set)
 
-Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+These are the coursebook's end-of-chapter questions, in the original order (12 questions). Each has a **Workflow** (the steps to follow) and a hidden **Worked solution**. Try the question yourself before you open the solution. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+
+*Exam codes:* a code such as 9709/41/M/J/15 means syllabus 9709, paper 41, the May/June exams, 2015. O/N means October/November, and F/M means February/March.
 
 ```mermaid
 flowchart TD
     A[List the energy stores at start and end] --> B[KE = 1/2 m v^2 at each end]
     A --> C[GPE = m g h, h vertical; slope: h = d sin theta]
     A --> D[Work terms: driving force x d, resistance x d, F d cos theta]
-    B --> E[Energy equation: WD by driving + KE start + GPE start = KE end + GPE end + WD against resistance]
+    B --> E[Energy equation: work done by driving + KE start + GPE start = KE end + GPE end + work done against resistance]
     C --> E
     D --> E
     E --> F[Solve for the unknown: force, distance, speed or angle]
@@ -606,7 +620,7 @@ A car of mass $1600\,\text{kg}$ is driven $200\,\text{m}$ along a straight horiz
 
 **Workflow**
 1. $v^2=u^2+2as$.
-2. WD by driving force $=\Delta\text{KE}+$ WD against resistance.
+2. work done by driving force $=\Delta\text{KE}+$ work done against resistance.
 
 <details>
 <summary>Worked solution</summary>
@@ -654,13 +668,13 @@ $A$ and $B$ are two points $50$ metres apart on a straight path inclined at an a
 
 **Workflow**
 1. Height drop $=50(0.05)=2.5\,\text{m}$ → GPE loss.
-2. Pull WD $+$ GPE loss $=$ KE gain $+$ WD against resistance.
-3. (b) Pull WD $-$ resistance WD $-$ GPE gain $=\Delta$KE.
+2. Pull work done $+$ GPE loss $=$ KE gain $+$ work done against resistance.
+3. (b) Pull work done $-$ resistance work done $-$ GPE gain $=\Delta$KE.
 
 <details>
 <summary>Worked solution</summary>
 
-**a.** GPE loss $=16(10)(2.5)=400\,\text{J}$; KE gain $=800\,\text{J}$. WD against resistance $=1150+400-800=750\,\text{J}$.
+**a.** GPE loss $=16(10)(2.5)=400\,\text{J}$; KE gain $=800\,\text{J}$. work done against resistance $=1150+400-800=750\,\text{J}$.
 
 **b.** $\Delta\text{KE}=1150-750-400=0$, so the speed is unchanged. ✓
 
@@ -700,8 +714,8 @@ A lorry of mass $16\,000\,\text{kg}$ moves on a straight hill inclined at angle 
 *Cambridge International AS & A Level Mathematics 9709 Paper 43 Q5 June 2012*
 
 **Workflow**
-1. Constant speed, so $\Delta\text{KE}=0$: driving WD $=$ resistance WD $+$ GPE gain.
-2. Down: KE bottom $=$ KE top $+$ driving WD $+$ GPE loss $-$ resistance WD.
+1. Constant speed, so $\Delta\text{KE}=0$: driving work done $=$ resistance work done $+$ GPE gain.
+2. Down: KE bottom $=$ KE top $+$ driving work done $+$ GPE loss $-$ resistance work done.
 
 <details>
 <summary>Worked solution</summary>
@@ -722,7 +736,7 @@ A box of mass $20\,\text{kg}$ moves across a horizontal floor. The coefficient o
 
 **c.** Find the work done against friction. **[3]**
 
-**Workflow** — $F=\mu mg$, $a=F/m$; $v^2=u^2+2as$; WD $=Fd$ (check: equals the initial KE).
+**Workflow** — $F=\mu mg$, $a=F/m$; $v^2=u^2+2as$; work done $=Fd$ (check: equals the initial KE).
 
 <details>
 <summary>Worked solution</summary>
@@ -765,7 +779,7 @@ Kiera climbs up a ladder to sit at the top of a slide $2\,\text{m}$ above the gr
 
 **d.** Find Kiera's speed when she reaches the bottom of the slide. **[4]**
 
-**Workflow** — $mg=\text{GPE}/h$; length $=$ WD$/F$; $\sin\theta=h/L$; KE $=$ GPE $-$ WD against resistance.
+**Workflow** — $mg=\text{GPE}/h$; length $=$ work done$/F$; $\sin\theta=h/L$; KE $=$ GPE $-$ work done against resistance.
 
 <details>
 <summary>Worked solution</summary>
@@ -790,7 +804,7 @@ A ramp is inclined at an angle $\sin^{-1}0.1$ to the horizontal. A box of mass $
 **Workflow**
 1. $\cos\theta=\sqrt{0.99}$; friction and weight component both act down the slope.
 2. $s=u^2/(2|a|)$; GPE $=mgs\sin\theta$.
-3. Loss $=$ initial KE $-$ final GPE (equals WD against friction).
+3. Loss $=$ initial KE $-$ final GPE (equals work done against friction).
 
 <details>
 <summary>Worked solution</summary>

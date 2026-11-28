@@ -48,6 +48,20 @@ Here the acceleration is **constant**, or constant within each stage of a journe
 - **Chapter 6:** the same ideas (displacement, velocity, graphs) without the "constant acceleration" rule. Differentiation and integration replace SUVAT.
 - **Chapter 9:** multiply $v^2=u^2+2as$ by $\tfrac12m$ and you get the work–energy principle.
 
+**Key words in this chapter:**
+
+| Word | What it means |
+|---|---|
+| **Particle** | An object treated as a single point, so its size and shape can be ignored. |
+| **Displacement** | Distance in a given direction from a fixed point. It can be negative. |
+| **Distance** | How far something has travelled in total. It is never negative. |
+| **Velocity** | Speed in a given direction. It can be negative. |
+| **Acceleration** | How quickly velocity changes, in m s$^{-2}$. |
+| **Deceleration** | Acceleration that slows an object down. |
+| **SUVAT** | The five quantities in constant-acceleration problems: $s$ (displacement), $u$ (starting velocity), $v$ (final velocity), $a$ (acceleration), $t$ (time). |
+| **$v$–$t$ graph** | A velocity–time graph. Its gradient is the acceleration and the area under it is the displacement. |
+| **$s$–$t$ graph** | A displacement–time graph. Its gradient is the velocity. |
+
 ---
 
 ## Concept breakdown
@@ -588,7 +602,7 @@ On the **displacement–time** graph: the line rises with gradient $6$ to $s=24\
 
 ## Checklist of learning and understanding
 
-*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+*The coursebook's own end-of-chapter checklist, copied word for word:*
 
 - The equations of constant acceleration are:
 $$v=u+at \qquad s=\tfrac12(u+v)t \qquad s=ut+\tfrac12at^2 \qquad s=vt-\tfrac12at^2 \qquad v^2=u^2+2as$$
@@ -738,7 +752,9 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 ## Sample questions (coursebook end-of-chapter set)
 
-Transcribed from the coursebook's chapter-end exercise in the original order (17 questions). Each has a **Workflow** (the decision steps an examiner rewards) and a hidden **Worked solution** — attempt the question from the workflow alone first.
+These are the coursebook's end-of-chapter questions, in the original order (17 questions). Each has a **Workflow** (the decision steps an examiner rewards) and a hidden **Worked solution** — attempt the question from the workflow alone first.
+
+*Exam codes:* a code such as 9709/41/M/J/15 means syllabus 9709, paper 41, the May/June exams, 2015. O/N means October/November, and F/M means February/March.
 
 ```mermaid
 flowchart TD
@@ -835,7 +851,7 @@ A jet aeroplane coming in to land at $100\,\text{m}\,\text{s}^{-1}$ needs $800\,
 
 **a.** Find the deceleration, assumed constant, the aeroplane can produce.
 
-*(Any further part of this question was cut off in the source screenshot.)*
+*(Any further part of this question is missing from the copy of the book used here.)*
 
 **Workflow**
 1. $u=100$, $v=0$, $s=800$; want $a$, no $t$ → $v^2=u^2+2as$.
@@ -918,7 +934,7 @@ An entrant enters a model car into a race. The car accelerates from rest at a co
 
 **a.** Find the length of the course.
 
-*(Any further part of this question was cut off in the source screenshot.)*
+*(Any further part of this question is missing from the copy of the book used here.)*
 
 **Workflow**
 1. Let the course be $L$. Car time: $L=\tfrac12(2)t_1^2 \Rightarrow t_1=\sqrt L$.

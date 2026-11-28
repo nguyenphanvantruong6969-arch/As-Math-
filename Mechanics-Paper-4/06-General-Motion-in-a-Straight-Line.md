@@ -31,6 +31,18 @@ In [Chapter 1](01-Velocity-and-Acceleration.md) the acceleration was constant. H
 - **Chapter 1:** the ideas are the same (displacement, velocity, acceleration, splitting for distance). Only the method changes: calculus replaces SUVAT and graph reading.
 - **Pure Mathematics 1 (Differentiation and Integration):** the same rules, with $t$ in place of $x$.
 
+**Key words in this chapter:**
+
+| Word | What it means |
+|---|---|
+| **Variable acceleration** | Acceleration that changes with time, so SUVAT cannot be used. |
+| **Differentiate** | Find the rate of change. $v=\dfrac{ds}{dt}$ and $a=\dfrac{dv}{dt}$. |
+| **Integrate** | The reverse of differentiating. $s=\int v\,dt$ and $v=\int a\,dt$. |
+| **Constant of integration, $c$** | The unknown number you add when you integrate. Find it from a starting value. |
+| **Instantaneous rest** | The velocity is $0$ for a single instant, often where the particle turns round. |
+| **Displacement** | The change in position. It can be negative. |
+| **Total distance** | How far the particle actually travels. Split the motion where $v=0$ and add the sizes. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -562,7 +574,7 @@ Distances between consecutive instants: $|4-0|=4$, $|0-4|=4$, $|20-0|=20$. **Tot
 
 ## Checklist of learning and understanding
 
-*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+*The coursebook's own end-of-chapter checklist, copied word for word:*
 
 - $v=\dfrac{\mathrm ds}{\mathrm dt}$
 - $a=\dfrac{\mathrm dv}{\mathrm dt}=\dfrac{\mathrm d^2s}{\mathrm dt^2}$
@@ -718,7 +730,9 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 ## Sample questions (coursebook end-of-chapter set)
 
-Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**.
+These are the coursebook's end-of-chapter questions, in the original order (12 questions). Each has a **Workflow** (the steps to follow) and a hidden **Worked solution**. Try the question yourself before you open the solution.
+
+*Exam codes:* a code such as 9709/41/M/J/15 means syllabus 9709, paper 41, the May/June exams, 2015. O/N means October/November, and F/M means February/March.
 
 ```mermaid
 flowchart TD
@@ -855,7 +869,7 @@ A car is moving in a straight line. The acceleration, $a\,\text{m}\,\text{s}^{-2
 
 **a.** Show that $A=4B$. **[2]**
 
-**b.** At $t=5$ the velocity of the car is $31\,\text{m}\,\text{s}^{-1}$ *(the screenshot reads "31.8" — see the note in the solution)*. Show that $A=1$. **[2]**
+**b.** At $t=5$ the velocity of the car is $31\,\text{m}\,\text{s}^{-1}$ *(the book prints "31.8" — see the note in the solution)*. Show that $A=1$. **[2]**
 
 **c.** Work out the distance travelled in the time interval $0\le t\le5$. **[2]**
 

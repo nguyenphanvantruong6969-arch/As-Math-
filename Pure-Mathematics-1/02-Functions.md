@@ -67,6 +67,21 @@ Make these automatic now, and every later topic gets easier.
 - **Coordinate geometry / graphs generally** — sketching *any* transformed curve (not just named functions) uses exactly the four building blocks in Step 6.
 - **Differentiation** — later, "is this function one-one" can be answered instantly from the sign of $f'(x)$ (strictly increasing/decreasing ⟹ one-one); until then, use the tests in Step 2.
 
+**Key words in this topic:**
+
+| Word | What it means |
+|---|---|
+| **Function** | A rule that gives exactly one output for each input. |
+| **Domain** | The set of inputs ($x$-values) the function is allowed to take. |
+| **Range** | The set of outputs ($y$-values) the function actually gives. |
+| **One-one** | Each output comes from only one input. The graph passes the horizontal line test. |
+| **Many-one** | At least one output comes from two or more inputs, such as $x^2$ for $x=2$ and $x=-2$. |
+| **Inverse, $f^{-1}$** | The function that undoes $f$. Its graph is the reflection of $f$ in the line $y=x$. |
+| **Composite, $fg$** | "Do $g$ first, then $f$." So $fg(x)=f(g(x))$. |
+| **Translation** | Moving a graph without changing its shape. It is described by a vector, such as $\binom{2}{0}$. |
+| **Stretch** | Making a graph taller or wider by a scale factor, parallel to one axis. |
+| **Reflection** | Flipping a graph in a line, such as the $x$-axis. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -1008,6 +1023,8 @@ Q10–Q15 go round the same skills again, also in increasing difficulty. Use the
 ## Verified real exam-style questions
 
 An end-of-chapter review set for this topic, taken from the textbook. Three questions carry exact Cambridge past-paper citations. Full worked solutions follow the questions.
+
+*How to read this section:* the questions are numbered R1, R2, and so on ("R" stands for review). A label such as *Paper 11 Q5, November 2011* tells you the real Cambridge exam the question first appeared in. Try each question first, then check the full solution below.
 
 **R1.** $f:x\mapsto 3x-1$ and $g:x\mapsto 5x-x^2$ for $x\in\mathbb{R}$. Express $gf(x)$ in the form $a-b(x-c)^2$.
 

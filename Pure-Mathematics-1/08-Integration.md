@@ -64,6 +64,19 @@ This is the last Pure 1 topic, and it is the reverse of the one before it. Every
 - **Quadratics** — you need to find where a curve crosses the $x$-axis (to split an area) or where two curves meet (for the limits). This is the same factorising and discriminant work as in that file.
 - **Coordinate geometry** — "area between a curve and a line" needs the line's equation, often found the same way as in that file.
 
+**Key words in this topic:**
+
+| Word | What it means |
+|---|---|
+| **Integrate** | The reverse of differentiating. |
+| **Indefinite integral** | An integral with no limits. The answer needs $+c$. |
+| **Constant of integration, $c$** | The unknown number you add, because any constant differentiates to $0$. |
+| **Definite integral** | An integral with limits, such as $\displaystyle\int_1^3$. The answer is a number, with no $+c$. |
+| **Limits** | The two numbers at the bottom and top of the integral sign. |
+| **Improper integral** | A definite integral where one limit is infinite, or the function is undefined at one end. |
+| **Area under a curve** | The area between a curve and the $x$-axis, found with a definite integral. |
+| **Volume of revolution** | The volume of the solid made when a region is spun $360°$ around an axis. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -764,11 +777,13 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 The end-of-chapter review set for textbook Chapter 9 (which matches syllabus section 1.8): fifteen questions, seven carrying exact Cambridge past-paper citations. Full worked solutions follow the questions.
 
+*How to read this section:* the questions are numbered R1, R2, and so on ("R" stands for review). A label such as *Paper 11 Q5, November 2011* tells you the real Cambridge exam the question first appeared in. Try each question first, then check the full solution below.
+
 **R1.** The function $f$ is such that $f'(x)=12x^2+10x$ and $f(-1)=1$. Find $f(x)$.
 
 **R2.** Find $\displaystyle\int\left(5x-\dfrac2x\right)^2dx$.
 
-**R3.** A curve is such that $\dfrac{dy}{dx}=\dfrac6{x^2}-6x$ and the point $(3,5.5)$ lies on the curve. Find the equation of the curve. *(The $y$-coordinate $5.5$ was transcribed from a photo of the question; check it against the original.)*
+**R3.** A curve is such that $\dfrac{dy}{dx}=\dfrac6{x^2}-6x$ and the point $(3,5.5)$ lies on the curve. Find the equation of the curve. *(The $y$-coordinate $5.5$ may have been copied wrongly from the book; check it against the original if you can.)*
 
 **R4.** A curve has equation $y=f(x)$. It is given that $f'(x)=\dfrac3{\sqrt{x+2}}-\dfrac8{x^3}$ and that $f(2)=3$. Find $f(x)$.
 
@@ -786,7 +801,7 @@ The end-of-chapter review set for textbook Chapter 9 (which matches syllabus sec
 
 **R11. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q11, June 2012.*** The diagram shows the line $y=1$ and part of the curve $y=\dfrac2{\sqrt{x+1}}$. (a) Show that the equation $y=\dfrac2{\sqrt{x+1}}$ can be written in the form $x=\dfrac4{y^2}-1$. (b) Find $\displaystyle\int_1^2\left(\dfrac4{y^2}-1\right)dy$. Hence find the area of the shaded region.
 
-**R12. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q9, June 2013.*** A curve has equation $y=f(x)$ and is such that $f'(x)=3x^{2/3}+3x^{-2/3}-10$. (a) By using the substitution $u=x^{1/3}$, or otherwise, find the values of $x$ for which the curve $y=f(x)$ has stationary points. (b) Find $f''(x)$ and hence, or otherwise, determine the nature of each stationary point. (c) It is given that the curve $y=f(x)$ passes through the point $(4,-7)$. Find $f(x)$. *(The point $(4,-7)$ in part (c) was transcribed from a photo of the question; check it against the original paper.)*
+**R12. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q9, June 2013.*** A curve has equation $y=f(x)$ and is such that $f'(x)=3x^{2/3}+3x^{-2/3}-10$. (a) By using the substitution $u=x^{1/3}$, or otherwise, find the values of $x$ for which the curve $y=f(x)$ has stationary points. (b) Find $f''(x)$ and hence, or otherwise, determine the nature of each stationary point. (c) It is given that the curve $y=f(x)$ passes through the point $(4,-7)$. Find $f(x)$. *(The point $(4,-7)$ in part (c) may have been copied wrongly from the book; check it against the original paper if you can.)*
 
 **R13. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q10, June 2015.*** The diagram shows part of the curve $y=\dfrac8{\sqrt{3x+4}}$. The curve intersects the $y$-axis at $A(0,4)$. The normal to the curve at $A$ intersects the line $x=4$ at the point $B$. (a) Find the coordinates of $B$. (b) Show, with all necessary working, that the areas of the regions $P$ and $Q$ are equal.
 

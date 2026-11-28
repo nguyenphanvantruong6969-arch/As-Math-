@@ -60,6 +60,20 @@ Differentiation is the payoff for almost everything so far. The chain rule is **
 - **Coordinate geometry** — tangent/normal equations use $y-y_1=m(x-x_1)$ directly, and the normal's gradient uses the perpendicular condition $m_1m_2=-1$ verbatim.
 - **Quadratics** — for a cubic, $\dfrac{dy}{dx}=0$ gives a quadratic to solve. "Increasing" and "decreasing" regions come from a quadratic inequality. The discriminant even tells you whether a cubic has any stationary points at all.
 
+**Key words in this topic:**
+
+| Word | What it means |
+|---|---|
+| **Derivative, $\dfrac{dy}{dx}$ or $f'(x)$** | A formula for the gradient of a curve at any point. |
+| **Differentiate** | To find the derivative. |
+| **Chain rule** | The rule for differentiating a whole bracket raised to a power, such as $(3x+1)^5$. |
+| **Stationary point** | A point where the gradient is $0$, so the curve is flat. |
+| **Maximum / minimum** | A stationary point at the top of a hill / bottom of a valley. |
+| **Second derivative, $\dfrac{d^2y}{dx^2}$** | The derivative of the derivative. Its sign tells you whether a stationary point is a max or a min. |
+| **Increasing / decreasing** | The curve goes up / down as $x$ gets bigger. |
+| **Rate of change** | How fast one quantity changes compared with another, often with time. |
+| **Optimisation** | Finding the largest or smallest possible value of something, such as an area. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -813,6 +827,8 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 An end-of-chapter review set for textbook Chapter 7, taken from the textbook. Three questions carry exact Cambridge past-paper citations. Tangents and normals dominate this set; R11 and R14(c) reuse the "known root" trick from Example 8, while the rest are single tangent/normal-plus-intercept questions.
 
+*How to read this section:* the questions are numbered R1, R2, and so on ("R" stands for review). A label such as *Paper 11 Q5, November 2011* tells you the real Cambridge exam the question first appeared in. Try each question first, then check the full solution below.
+
 **R1.** Differentiate $\dfrac{3x^5-7}{4x}$ with respect to $x$.
 
 **R2.** Find the gradient of the curve $y=\dfrac{8}{4x-5}$ at the point where $x=2$.
@@ -894,6 +910,8 @@ An end-of-chapter review set for textbook Chapter 7, taken from the textbook. Th
 ## Verified real exam-style questions — Chapter 8 (practical maximum/minimum & connected rates of change)
 
 This is the end-of-chapter review set for textbook Chapter 8: twelve questions, eight of them with exact Cambridge past-paper citations. The set focuses on **connected rates of change** and **optimisation from a busy diagram**. It led to several exam tips, now added to the Tips and Common mistakes sections above:
+
+*How to read this section:* the questions are numbered S1, S2, and so on ("S" stands for second review set). A label such as *Paper 11 Q5, November 2011* tells you the real Cambridge exam the question first appeared in. Try each question first, then check the full solution below.
 
 - check whether verification is required;
 - count every inside fence-line in a diagram with several compartments;

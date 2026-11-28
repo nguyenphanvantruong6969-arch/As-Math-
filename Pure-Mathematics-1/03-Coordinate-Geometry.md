@@ -60,6 +60,20 @@ If Quadratics felt solid, most of this topic is the same method applied to a new
 - **Circular measure & trigonometry** — the circle equation and its centre/radius return there in a different guise (parametrising a circle with $\cos\theta,\sin\theta$).
 - **Vectors (A2)** — gradients, midpoints, and perpendicularity here are the 2D warm-up for vector geometry later.
 
+**Key words in this topic:**
+
+| Word | What it means |
+|---|---|
+| **Gradient** | How steep a line is: the change in $y$ divided by the change in $x$. |
+| **Midpoint** | The point exactly halfway between two points. |
+| **Parallel** | Lines with the same gradient. They never meet. |
+| **Perpendicular** | Lines that meet at a right angle. Their gradients multiply to $-1$. |
+| **Perpendicular bisector** | The line that cuts a line segment in half at a right angle. |
+| **Chord** | A straight line joining two points on a circle. |
+| **Tangent** | A line that touches a curve or circle at one point. For a circle, it is at right angles to the radius there. |
+| **Normal** | The line at right angles to the tangent, at the same point. |
+| **Intercept** | Where a line or curve crosses an axis. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -548,6 +562,8 @@ flowchart TD
 
 ## Worked examples
 
+*Exam codes:* a code such as 9709/13/M/J/21 means syllabus 9709, paper 13, the May/June exams, 2021. O/N means October/November, and F/M means February/March.
+
 ### Example 1 — Distance, midpoint, gradient
 
 *Points $A(-1,4)$ and $B(5,-2)$. Find the distance $AB$, the midpoint of $AB$, and the gradient of $AB$.*
@@ -745,6 +761,8 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 ## Verified real exam-style questions
 
 An end-of-chapter review set for this topic, taken from the textbook. Three questions carry exact Cambridge past-paper citations. Full worked solutions follow the questions.
+
+*How to read this section:* the questions are numbered R1, R2, and so on ("R" stands for review). A label such as *Paper 11 Q5, November 2011* tells you the real Cambridge exam the question first appeared in. Try each question first, then check the full solution below.
 
 **R1.** A line has equation $2x+y=20$ and a curve has equation $y=a+\dfrac{18}{x-3}$, where $a$ is a constant. Find the set of values of $a$ for which the line does not intersect the curve.
 

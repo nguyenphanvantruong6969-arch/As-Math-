@@ -36,6 +36,19 @@ In [Chapter 2](02-Force-and-Motion-in-One-Dimension.md) every force acted along 
 - **Chapter 4:** friction problems use exactly the same resolving, plus the friction rule $F\leq\mu R$.
 - **Pure Mathematics 1 (Trigonometry):** $F\cos\theta$, $F\sin\theta$, Pythagoras and $\arctan$ are the same skills you use there.
 
+**Key words in this chapter:**
+
+| Word | What it means |
+|---|---|
+| **Component** | The part of a force that acts in one direction. |
+| **Resolve** | Split a force into two components at right angles to each other. |
+| **Resultant** | The single force that has the same effect as all the forces together. |
+| **Equilibrium** | The forces balance, so the components in every direction add up to $0$. |
+| **Normal reaction, $R$** | The push of a surface on an object, at right angles to the surface. |
+| **Smooth** | There is no friction. |
+| **Inclined plane** | A slope. |
+| **Tension, $T$** | The pulling force in a string or rope. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -452,7 +465,7 @@ $$25-mg\sin20°=ma \implies 25-6(10)(0.342)=6a \implies 25-20.5=6a \implies a=\f
 
 ## Checklist of learning and understanding
 
-*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+*The coursebook's own end-of-chapter checklist, copied word for word:*
 
 - A force can be split into components using the idea that force is a vector and can be written as the sum of other vectors.
 - The components are usually found in two perpendicular directions with the force as the hypotenuse of a right-angled triangle and the other two sides as components.
@@ -597,7 +610,9 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 ## Sample questions (coursebook end-of-chapter set)
 
-Transcribed from the coursebook's chapter-end exercise in the original order (16 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+These are the coursebook's end-of-chapter questions, in the original order (16 questions). Each has a **Workflow** (the steps to follow) and a hidden **Worked solution**. Try the question yourself before you open the solution. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+
+*Exam codes:* a code such as 9709/41/M/J/15 means syllabus 9709, paper 41, the May/June exams, 2015. O/N means October/November, and F/M means February/March.
 
 ```mermaid
 flowchart TD

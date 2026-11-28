@@ -37,6 +37,18 @@ In [Chapter 3](03-Forces-in-Two-Dimensions.md) every surface was smooth. Now sur
 - **Chapter 2:** a resistance used to be given as a number. Now you can work it out as $\mu R$.
 - **Chapter 5:** connected particles often have one particle on a rough surface.
 
+**Key words in this chapter:**
+
+| Word | What it means |
+|---|---|
+| **Friction, $F$** | A force along a surface that acts against sliding. |
+| **Rough** | The surface has friction. |
+| **Coefficient of friction, $\mu$** | A number that measures how rough a surface is. The larger it is, the rougher the surface. |
+| **Limiting friction** | Friction at its maximum value, $F=\mu R$. |
+| **Limiting equilibrium** | The object is still at rest, but about to slip. |
+| **Contact force** | The total force from a surface: the normal reaction and friction together. |
+| **Normal reaction, $R$** | The push of a surface on an object, at right angles to the surface. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -492,7 +504,7 @@ $\tan15°\approx0.268<\mu=0.5$. The maximum friction is bigger than the weight's
 
 ## Checklist of learning and understanding
 
-*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+*The coursebook's own end-of-chapter checklist, copied word for word:*
 
 - Friction can take any value up to the limiting value, which depends on the normal contact force, $R$, and the coefficient of friction, $\mu$.
 - $F\leqslant\mu R$
@@ -656,7 +668,9 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 
 ## Sample questions (coursebook end-of-chapter set)
 
-These questions are copied from the coursebook's chapter-end exercise, in the original order. There are 17 questions. (Q16 and Q17 were found at the start of the Chapter 5 screenshots, but they belong to this friction set.) Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+These are the coursebook's end-of-chapter questions, in the original order (17 questions). Each has a **Workflow** (the steps to follow) and a hidden **Worked solution**. Try the question yourself before you open the solution. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+
+*Exam codes:* a code such as 9709/41/M/J/15 means syllabus 9709, paper 41, the May/June exams, 2015. O/N means October/November, and F/M means February/March.
 
 ```mermaid
 flowchart TD

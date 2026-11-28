@@ -43,6 +43,17 @@ Momentum is a short topic, but it rests on ideas you already have:
 - **Chapter 2:** Newton's third law is the reason momentum is conserved.
 - **Chapters 2, 4 and 5:** those chapters apply $F=ma$ to one body at a time. Momentum looks at both colliding bodies together, so the forces between them cancel.
 
+**Key words in this chapter:**
+
+| Word | What it means |
+|---|---|
+| **Momentum** | Mass times velocity, $mv$, in kg m s$^{-1}$ (or N s). It has a direction. |
+| **Conservation of momentum** | In a collision, the total momentum before equals the total momentum after. |
+| **Collision (impact)** | Two objects hitting each other. |
+| **Direct impact** | The objects move along the same straight line before and after the collision. |
+| **Coalesce** | Stick together after the collision and move as one object. |
+| **Impulse** | The change in momentum, in N s. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -470,7 +481,7 @@ $B$'s velocity changed from $-4$ to $+2\,\text{m}\,\text{s}^{-1}$. The sign has 
 
 ## Checklist of learning and understanding
 
-*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+*The coursebook's own end-of-chapter checklist, copied word for word:*
 
 - A body of mass $m\,\text{kg}$ moving with speed $v\,\text{m}\,\text{s}^{-1}$ has momentum given by $mv$.
 - Momentum is conserved in impacts. The total momentum is constant.
@@ -627,7 +638,9 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 
 ## Sample questions (coursebook end-of-chapter set)
 
-Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+These are the coursebook's end-of-chapter questions, in the original order (12 questions). Each has a **Workflow** (the steps to follow) and a hidden **Worked solution**. Try the question yourself before you open the solution. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+
+*Exam codes:* a code such as 9709/41/M/J/15 means syllabus 9709, paper 41, the May/June exams, 2015. O/N means October/November, and F/M means February/March.
 
 ```mermaid
 flowchart TD

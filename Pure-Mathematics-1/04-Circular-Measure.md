@@ -52,6 +52,19 @@ This is a short topic — really just two formulas. But it is the one place in P
 - **Trigonometry (next topic)** — Trigonometry itself does **not** re-derive the cosine rule or the $\frac12ab\sin C$ area formula; both are assumed prior knowledge (from IGCSE). Circular measure is where you'll actually *use* them, for chords and segments — make sure they're solid now.
 - **Quadratics** — occasionally a segment or composite-area question ends in an equation you solve exactly like a quadratic (for example, solving for $r$ or $\theta$).
 
+**Key words in this topic:**
+
+| Word | What it means |
+|---|---|
+| **Radian** | A unit for measuring angles. One radian is the angle made at the centre by an arc as long as the radius. A full turn is $2\pi$ radians. |
+| **Arc** | A part of the edge of a circle. |
+| **Sector** | A "pizza slice" of a circle: the region between two radii and an arc. |
+| **Chord** | A straight line joining two points on a circle. |
+| **Segment** | The region between a chord and its arc. |
+| **Subtend** | An arc "subtends" an angle at the centre: the angle made by lines from the centre to the two ends of the arc. |
+| **Perimeter** | The total length around the edge of a shape. |
+| **Exact answer** | An answer left in terms of $\pi$ or surds, not rounded. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -615,6 +628,8 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 ## Verified real exam-style questions
 
 This is an end-of-chapter review set from the textbook. Four questions have exact Cambridge past-paper codes. They are clearly harder than the practice set above. They use combined shapes with tangent arcs, dropped perpendiculars, and the sector-plus-right-triangle shape from Step 8. Try them once the practice set feels easy.
+
+*How to read this section:* the questions are numbered R1, R2, and so on ("R" stands for review). A label such as *Paper 11 Q5, November 2011* tells you the real Cambridge exam the question first appeared in. Try each question first, then check the full solution below.
 
 **R1.** The diagram shows an equilateral triangle $PQR$ with side length $5$ cm. $M$ is the midpoint of $QR$. An arc of a circle, centre $P$, touches $QR$ at $M$ and meets $PQ$ at $X$ and $PR$ at $Y$. Find, in terms of $\pi$ and $\sqrt3$: (a) the total perimeter of the shaded region; (b) the total area of the shaded region.
 

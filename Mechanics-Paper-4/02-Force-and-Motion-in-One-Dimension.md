@@ -35,6 +35,19 @@ This chapter introduces Newton's second law, $F=ma$. Almost every later calculat
 - **Chapters 4 and 5:** the same $F=ma$, with friction added (Chapter 4) and with several connected objects (Chapter 5).
 - **Chapter 9:** multiply $F=ma$ by the distance moved and you get the work–energy principle.
 
+**Key words in this chapter:**
+
+| Word | What it means |
+|---|---|
+| **Force** | A push or a pull, measured in newtons (N). |
+| **Mass** | How much matter an object has, in kilograms (kg). |
+| **Weight** | The force of gravity on an object: $W=mg$. |
+| **Resultant force** | The single force that has the same effect as all the forces together. |
+| **Driving force** | The force that pushes an object forward, such as from an engine. |
+| **Resistance** | A force that acts against the motion, such as air resistance. |
+| **Equilibrium** | All the forces balance, so the resultant force is $0$. |
+| **Newton's third law pair** | Two forces of equal size and opposite direction, acting on two *different* objects that push or pull on each other. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -475,7 +488,7 @@ $$a=\frac{20-8-2}3=\frac{10}3\approx3.33\,\text{m}\,\text{s}^{-2}$$
 
 ## Checklist of learning and understanding
 
-*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+*The coursebook's own end-of-chapter checklist, copied word for word:*
 
 - A force is something that influences the motion of an object. Its size is measured in newtons (N).
 - Force is related to acceleration by the equation: net force $=$ mass $\times$ acceleration.
@@ -617,7 +630,9 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 ## Sample questions (coursebook end-of-chapter set)
 
-Transcribed from the coursebook's chapter-end exercise in the original order (17 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+These are the coursebook's end-of-chapter questions, in the original order (17 questions). Each has a **Workflow** (the steps to follow) and a hidden **Worked solution**. Try the question yourself before you open the solution. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+
+*Exam codes:* a code such as 9709/41/M/J/15 means syllabus 9709, paper 41, the May/June exams, 2015. O/N means October/November, and F/M means February/March.
 
 ```mermaid
 flowchart TD
@@ -755,7 +770,7 @@ A diver of mass $60\,\text{kg}$ dives from a height of $10\,\text{m}$ into a swi
 
 **a.** Find the speed at which the diver enters the water.
 
-*(Any further part of this question was cut off in the source screenshot.)*
+*(Any further part of this question is missing from the copy of the book used here.)*
 
 **Workflow**
 1. Downward positive: $600-50=60a$.
@@ -829,7 +844,7 @@ A firework of mass $0.3\,\text{kg}$ has a charge that provides an upward force o
 
 **a.** Assuming no air resistance, find the maximum height reached by the firework.
 
-**b.** The explosive for the firework has a fuse that burns at a rate of $12\,\text{mm}$ per second. Find how long the fuse … *(the rest of this part was cut off in the source screenshot; the natural reading is "…needs to be for the firework to explode at its maximum height")*.
+**b.** The explosive for the firework has a fuse that burns at a rate of $12\,\text{mm}$ per second. Find how long the fuse … *(the rest of this part is missing from the copy of the book used here; it most likely asks "…needs to be for the firework to explode at its maximum height")*.
 
 **Workflow**
 1. Powered phase: $7-3=0.3a$; speed and height after $3\,\text{s}$.

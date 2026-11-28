@@ -61,6 +61,20 @@ The two skills do not depend on each other, but exam papers often test them toge
 - **Quadratics** — the AP/GP conditions frequently produce a quadratic to solve (see Example 9), and binomial coefficient equations sometimes do too.
 - **Differentiation & Integration (later)** — these topics do not use the binomial expansion directly. But you will need the same habit of expanding a bracket into separate powers of $x$. You must do this before differentiating or integrating a product such as $x(20-2x)^2$.
 
+**Key words in this topic:**
+
+| Word | What it means |
+|---|---|
+| **Binomial expansion** | Multiplying out a bracket to a power, such as $(1+x)^5$, term by term. |
+| **$n!$ ("$n$ factorial")** | $n\times(n-1)\times\dots\times2\times1$. For example, $4!=24$. |
+| **$\dbinom nr$** | The binomial coefficient: the number in front of a term in the expansion. |
+| **Sequence** | A list of numbers in order, such as $3, 7, 11, \dots$ |
+| **Arithmetic progression (AP)** | A sequence where you **add** the same number each time. That number is the common difference, $d$. |
+| **Geometric progression (GP)** | A sequence where you **multiply** by the same number each time. That number is the common ratio, $r$. |
+| **$S_n$** | The sum of the first $n$ terms. |
+| **Sum to infinity, $S_\infty$** | What the sum of a GP gets closer to as you add more and more terms. It exists only if $-1<r<1$. |
+| **Converge** | Get closer and closer to a fixed value. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -721,6 +735,8 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 ## Verified real exam-style questions
 
 An end-of-chapter review set for this topic, taken from the textbook. Two questions carry exact Cambridge past-paper citations. R10(b) and R19 are the standout additions here.
+
+*How to read this section:* the questions are numbered R1, R2, and so on ("R" stands for review). A label such as *Paper 11 Q5, November 2011* tells you the real Cambridge exam the question first appeared in. Try each question first, then check the full solution below.
 
 **R4.** Find the term independent of $x$ in the expansion of $\left(3x-\dfrac2{5x}\right)^6$.
 

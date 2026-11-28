@@ -31,6 +31,20 @@ This chapter brings the earlier chapters together. You use $F=ma$ from [Chapter 
 - **Chapters 2–4:** each particle's equation is one you already know. The new idea is writing **two** equations and solving them together.
 - **Chapter 7:** the pull in a string is a Newton's third-law pair that lasts a long time. In a collision the forces last only an instant.
 
+**Key words in this chapter:**
+
+| Word | What it means |
+|---|---|
+| **Connected particles** | Two or more objects joined together, for example by a string, so they move together. |
+| **Light** | Its mass can be ignored. |
+| **Inextensible** | It does not stretch, so both ends move with the same speed and acceleration. |
+| **Smooth pulley** | A pulley with no friction, so the tension is the same on both sides. |
+| **Tension, $T$** | The pulling force in a string, rope or rod. |
+| **Thrust** | The pushing force in a rigid rod or tow-bar. |
+| **Tow-bar** | A rigid bar joining a car and a trailer. It can pull or push. |
+| **Slack** | A string that has gone loose, so its tension is $0$. |
+| **System** | All the connected objects treated together as one object. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -437,7 +451,7 @@ Adding: $50-40.39=11a \implies a\approx0.874\,\text{m}\,\text{s}^{-2}$; $T=50-5(
 
 ## Checklist of learning and understanding
 
-*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+*The coursebook's own end-of-chapter checklist, copied word for word:*
 
 - Newton's third law states that for every action there is an equal and opposite reaction. This means that in every interaction there is a pair of forces that have the same magnitude, but which act in opposing directions.
 - When a string passes over a *smooth* pulley, the magnitude of the tension is unchanged but the direction can change.
@@ -580,7 +594,9 @@ Every sample question in this chapter falls into one of 4 types. Learn the type'
 
 ## Sample questions (coursebook end-of-chapter set)
 
-Transcribed from the coursebook's chapter-end exercise in the original order (13 questions; Q13 is printed identically to Q11 in the source). The first screenshot in the chapter 5 folder actually showed friction Q16–Q17, which are filed under [Chapter 4](04-Friction.md). Each question has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+These are the coursebook's end-of-chapter questions, in the original order (13 questions). In the book, Q13 is exactly the same as Q11. Each has a **Workflow** (the steps to follow) and a hidden **Worked solution**. Try the question yourself before you open the solution. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+
+*Exam codes:* a code such as 9709/41/M/J/15 means syllabus 9709, paper 41, the May/June exams, 2015. O/N means October/November, and F/M means February/March.
 
 ```mermaid
 flowchart TD
@@ -688,7 +704,7 @@ Particle $B$ hits the ground after $1.2\,\text{s}$. It then stays on the ground 
 
 **a.** Find the acceleration of particle $A$ up the slope. **[3]**
 
-**b.** *(Wording partly cut off in the source screenshot — it asks for a distance travelled by $A$; the natural reading is the total distance $A$ moves up the slope.)*
+**b.** *(Part of the wording is missing from the copy of the book used here. It asks for a distance travelled by $A$ — most likely the total distance $A$ moves up the slope.)*
 
 **Workflow**
 1. System: $0.5g-0.5g\sin30^\circ=1.0a$.

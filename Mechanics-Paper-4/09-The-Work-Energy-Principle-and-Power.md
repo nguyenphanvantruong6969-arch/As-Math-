@@ -32,6 +32,18 @@ This chapter finishes the course. It takes the work–energy principle from [Cha
 - **Chapter 8:** the work–energy principle is unchanged. Power gives you a new way to find the work done ($W=Pt$) or the driving force ($F=P/v$).
 - **Chapters 2–4:** for a car on a hill, once you have $F=P/v$, the rest is the usual $F=ma$ along a slope.
 
+**Key words in this chapter:**
+
+| Word | What it means |
+|---|---|
+| **Power** | How fast work is done: work done divided by time. |
+| **Watt (W), kilowatt (kW)** | The units of power. $1$ W $=1$ J per second, and $1$ kW $=1000$ W. (Do not confuse this W with weight.) |
+| **$P=Fv$** | Power equals driving force times speed. |
+| **Work–energy principle** | The change in energy equals the total work done by the forces. |
+| **Driving force** | The force from the engine that pushes the vehicle forward. |
+| **Maximum (steady) speed** | The speed where the driving force equals the resistance, so the acceleration is $0$. |
+| **Constant power** | The engine works at the same power, so the driving force falls as the speed rises. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -407,7 +419,7 @@ $$1500+1200(10)(0.04)-350=1500+480-350=1630\,\text{N} \implies a=\frac{1630}{120
 
 ## Checklist of learning and understanding
 
-*Coursebook checklist — transcribed verbatim from the chapter-end box:*
+*The coursebook's own end-of-chapter checklist, copied word for word:*
 
 - The work–energy principle states that for *any* motion: increase in kinetic energy $=$ total work done by all forces
 $$\tfrac12mv^2-\tfrac12mu^2=\textstyle\sum Fs$$
@@ -423,7 +435,7 @@ where the 'total work done' is the sum of the work done by forces with a compone
 | Checklist point | What you must be able to do | Where in this file |
 |---|---|---|
 | $\Delta\text{KE}=\sum Fs$ | Replace a SUVAT + $F=ma$ calculation by a single energy equation, for example, to get $v$ in terms of distance | Sample Q3, Q5, Q7 |
-| Mechanical-energy form | $\Delta(\text{KE}+\text{GPE})=$ WD by driving force $-$ WD against resistance (weight handled through GPE, not as a work term) | Sample Q9, Q11, Q12 |
+| Mechanical-energy form | $\Delta(\text{KE}+\text{GPE})=$ work done by driving force $-$ work done against resistance (weight handled through GPE, not as a work term) | Sample Q9, Q11, Q12 |
 | Mechanical vs non-mechanical energy | "Loss of mechanical energy" $=$ work done against friction/resistance (becomes heat, sound…) | Sample Q10 |
 | Conservation of mechanical energy | No resistance/driving force, so KE $+$ GPE constant | Sample Q2(b) |
 | $P=W/t$ | Average power from work and time | Quick-reference box |
@@ -541,7 +553,9 @@ Every sample question in this chapter falls into one of 3 types. Learn the type'
 
 ## Sample questions (coursebook end-of-chapter set)
 
-Transcribed from the coursebook's chapter-end exercise in the original order (12 questions). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+These are the coursebook's end-of-chapter questions, in the original order (12 questions). Each has a **Workflow** (the steps to follow) and a hidden **Worked solution**. Try the question yourself before you open the solution. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+
+*Exam codes:* a code such as 9709/41/M/J/15 means syllabus 9709, paper 41, the May/June exams, 2015. O/N means October/November, and F/M means February/March.
 
 ```mermaid
 flowchart TD
@@ -549,7 +563,7 @@ flowchart TD
     B --> C[F - resistance - m g sin alpha = m a]
     C --> D{Max speed?}
     D -- yes --> E[Set a = 0, solve for v]
-    A -- forces and distances --> F[Work-energy: gain in KE + gain in GPE = WD by driving - WD against resistance]
+    A -- forces and distances --> F[Work-energy: gain in KE + gain in GPE = work done by driving - work done against resistance]
     F --> G{Connected particles?}
     G -- yes --> H[Use the whole system: tension does no net work]
     G -- no --> I[Solve for v, x, angle or force]
@@ -598,7 +612,7 @@ Closest distance $=1.8-\dfrac{1.2(m-2)}{m+2}=\dfrac{0.6m+6}{m+2}\,\text{m}$ (for
 
 A van of mass $1500\,\text{kg}$ starts from rest. It is driven in a straight line up a slope inclined at angle $\alpha$ to the horizontal, where $\sin\alpha=\tfrac1{10}$. The driving force of the engine is $2000\,\text{N}$ and the non-gravitational resistances total $350\,\text{N}$ throughout the motion. The speed of the van is $v\,\text{m}\,\text{s}^{-1}$ when it has travelled $x\,\text{m}$ from the start. Use the work–energy principle to find $v$ in terms of $x$. **[6]**
 
-**Workflow** — KE gain $=$ driving WD $-$ resistance WD $-$ GPE gain ($mgx\sin\alpha$).
+**Workflow** — KE gain $=$ driving work done $-$ resistance work done $-$ GPE gain ($mgx\sin\alpha$).
 
 <details>
 <summary>Worked solution</summary>
@@ -666,7 +680,7 @@ A car of mass $1200\,\text{kg}$ is driven along a straight horizontal road again
 
 A box of mass $2\,\text{kg}$ is pulled up a rough slope by a rope. The rope passes over a smooth pulley and is attached, at the other end, to a block of mass $4\,\text{kg}$ with that end of the rope hanging vertically. The slope is inclined at $20^\circ$ to the horizontal and the coefficient of friction between the slope and the box is $0.3$. The system is released from rest. Use the work–energy principle to find the speed of the box when it has moved $1\,\text{m}$ up the slope. **[6]**
 
-**Workflow** — system KE gain $=$ GPE loss of block $-$ GPE gain of box $-$ WD against friction.
+**Workflow** — system KE gain $=$ GPE loss of block $-$ GPE gain of box $-$ work done against friction.
 
 <details>
 <summary>Worked solution</summary>
@@ -724,7 +738,7 @@ A block of mass $25\,\text{kg}$ is dragged across a rough horizontal floor, usin
 **b.** Use the work–energy principle to find, in terms of $T$, the average of the initial and final speeds. **[4]**
 
 **Workflow**
-1. $R=250-T\sin30^\circ$; friction $=0.25R$; WD $=5\times$ friction.
+1. $R=250-T\sin30^\circ$; friction $=0.25R$; work done $=5\times$ friction.
 2. $\tfrac12m(v^2-u^2)=\tfrac12m(v-u)(v+u)$ with $v-u=2$, so brings in the average $\tfrac{u+v}2$.
 
 <details>
@@ -777,7 +791,7 @@ Particle $W$, of mass $3\,\text{kg}$, and particle $X$, of mass $5\,\text{kg}$, 
 1. Geometry: $AB=BC=3\,\text{m}$; $W$'s part of the string is $3\,\text{m}$, so $X$ starts $1\,\text{m}$ from $B$, that is, $2\,\text{m}$ from $C$.
 2. Friction on $X$: $\mu(50\cos45^\circ)$.
 3. GPE: $X$ loses $50x\sin45^\circ$, $W$ gains $30x\sin45^\circ$.
-4. System KE at $x=2$ $=$ net GPE loss $-$ WD against friction.
+4. System KE at $x=2$ $=$ net GPE loss $-$ work done against friction.
 
 <details>
 <summary>Worked solution</summary>

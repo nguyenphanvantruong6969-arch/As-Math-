@@ -81,6 +81,20 @@ So make completing the square and the discriminant automatic. This pays off acro
 - **Trigonometry** — equations quadratic in $\sin x$, $\cos x$, or $\tan x$ are solved with the "hidden quadratic" method (Step 8).
 - **Differentiation** — turning points of cubics and the second-derivative test frequently require you to solve a quadratic you get from $f'(x)=0$.
 
+**Key words in this topic:**
+
+| Word | What it means |
+|---|---|
+| **Quadratic** | An expression where the highest power of $x$ is $x^2$, such as $2x^2-3x+1$. |
+| **Coefficient** | The number in front of a term. In $2x^2-3x+1$, the coefficient of $x$ is $-3$. |
+| **Root** | A value of $x$ that makes the quadratic equal to $0$. On the graph, it is where the curve crosses the $x$-axis. |
+| **Completing the square** | Rewriting $ax^2+bx+c$ as $a(x+p)^2+q$, so that $x$ appears only once. |
+| **Vertex (turning point)** | The lowest point of a u-shaped curve, or the highest point of an n-shaped curve. |
+| **Discriminant, $\Delta$** | The number $b^2-4ac$. Its sign tells you how many roots there are. |
+| **Tangent** | A line that touches a curve at exactly one point without crossing it there. |
+| **Critical values** | The roots you find first when solving an inequality. They split the number line into regions. |
+| **Surd** | An exact answer that keeps a square root, such as $2+\sqrt3$. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -905,6 +919,8 @@ flowchart TD
 
 ## Worked examples
 
+*Exam codes:* a code such as 9709/13/M/J/21 means syllabus 9709, paper 13, the May/June exams, 2021. O/N means October/November, and F/M means February/March.
+
 ### Example 1 — Completing the square to find a range
 
 *Find the range of values taken by $f(x)=x^2+6x-10$ for all real $x$.*
@@ -1178,6 +1194,8 @@ Full solution set: $\theta\approx 58.3°,\ 148.3°,\ 238.3°,\ 328.3°$.
 ## Verified real exam-style questions
 
 An end-of-chapter review set for this topic, taken from the textbook. Two questions carry exact Cambridge past-paper citations. Full worked solutions follow the questions.
+
+*How to read this section:* the questions are numbered R1, R2, and so on ("R" stands for review). A label such as *Paper 11 Q5, November 2011* tells you the real Cambridge exam the question first appeared in. Try each question first, then check the full solution below.
 
 **R1.** A curve has equation $y=\dfrac2x+5$ and a line has equation $2x+5y=1$. The curve and the line intersect at points $A$ and $B$. Find the coordinates of the midpoint of $AB$. *(Solved in full as Example 8 above.)*
 

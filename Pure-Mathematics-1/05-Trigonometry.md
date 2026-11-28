@@ -67,6 +67,20 @@ This topic brings together three earlier files.
 - **Quadratics** — "further" trig equations (Step 9) are hidden quadratics in disguise, solved with the identical substitute-solve-check-reject method.
 - **Circular measure** — radians, and the exact values table, are used constantly here; if $30°,45°,60°$ and their radian equivalents aren't automatic yet, that's worth a quick pass first.
 
+**Key words in this topic:**
+
+| Word | What it means |
+|---|---|
+| **Period** | The length of one full cycle of a graph before it repeats. For $\sin x$ and $\cos x$ it is $360°$ ($2\pi$). |
+| **Amplitude** | The height of a wave above its middle line. |
+| **Quadrant** | One of the four quarters of the plane, numbered anticlockwise from the top right. |
+| **CAST** | A memory aid for which ratios are positive in each quadrant. |
+| **Reference angle** | The acute angle between the line and the $x$-axis. It is used to find related angles. |
+| **Principal value** | The single answer your calculator gives for $\sin^{-1}$, $\cos^{-1}$ or $\tan^{-1}$. |
+| **Identity** | An equation that is true for every value of the angle, such as $\sin^2\theta+\cos^2\theta=1$. |
+| **Interval** | The range of angles in which you must give all solutions, such as $0°\leq x\leq360°$. |
+| **Exact value** | A value written with surds and fractions, such as $\sin60°=\dfrac{\sqrt3}{2}$. |
+
 ---
 
 ## Concept breakdown — smallest step first
@@ -826,6 +840,8 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 ## Verified real exam-style questions
 
 An end-of-chapter review set for this topic, taken from the textbook. Eight questions carry exact Cambridge past-paper citations. These are real finals-level questions, several multi-part — treat this as the "final boss" set for the topic, to attempt once the practice set above feels comfortable.
+
+*How to read this section:* the questions are numbered R1, R2, and so on ("R" stands for review). A label such as *Paper 11 Q5, November 2011* tells you the real Cambridge exam the question first appeared in. Try each question first, then check the full solution below.
 
 **R1. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q1, June 2014.*** The diagram shows part of the graph of $y=a+b\sin x$. State the values of the constants $a$ and $b$.
 
