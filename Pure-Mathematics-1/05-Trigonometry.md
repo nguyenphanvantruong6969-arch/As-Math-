@@ -57,7 +57,10 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-This topic is where three earlier files converge. Sketching and transforming trig graphs is the **Functions** toolkit (Step 6/7 there) applied to a new family of curves. Inverse trig functions are literally **Functions Step 4** again — $\sin^{-1}$, $\cos^{-1}$, $\tan^{-1}$ exist *only* because the domain of $\sin$, $\cos$, $\tan$ has been restricted to make each one one-one, exactly the same move as restricting a quadratic's domain. And solving harder trig equations reuses the **hidden-quadratic** substitution from [Quadratics Step 8](01-Quadratics.md) directly — an equation like $3\sin^2\theta-5\cos\theta-1=0$ *is* a quadratic once you substitute $\sin^2\theta=1-\cos^2\theta$.
+This topic brings together three earlier files.
+- Sketching and transforming trig graphs uses the **Functions** toolkit (Steps 6 and 7 there) on new curves.
+- Inverse trig functions are **Functions Step 4** again. $\sin^{-1}$, $\cos^{-1}$ and $\tan^{-1}$ exist *only* because we limit the domain of $\sin$, $\cos$ and $\tan$ to make each one one-one. This is the same move as limiting the domain of a quadratic.
+- Harder trig equations use the **hidden-quadratic** substitution from [Quadratics Step 8](01-Quadratics.md). For example, $3\sin^2\theta-5\cos\theta-1=0$ *is* a quadratic once you replace $\sin^2\theta$ with $1-\cos^2\theta$.
 
 **Connections to other topics:**
 - **Functions** — transformations of $y=\sin x$/$y=\cos x$/$y=\tan x$ use exactly the four building blocks from that file; inverse trig functions are that file's domain-restriction idea applied to trig functions specifically.
@@ -261,7 +264,7 @@ $\sin$ and $\cos$ are the *same* curve, shifted by $90°$ relative to each other
 | $y=a+\sin x$ | translation, vector $\binom0a$ |
 | $y=\sin(x+a)$ | translation, vector $\binom{-a}{0}$ (a **phase shift**) |
 
-Combined transformations follow exactly the same axis-order-matters rules as in Functions — $y=1-\cos2x$, for instance, combines an $x$-direction stretch (period $\to180°$), a reflection in the $x$-axis, and a $y$-translation (see Example 4).
+Combined transformations follow the same "order matters on the same axis" rules as in Functions. For example, $y=1-\cos2x$ combines a stretch in the $x$-direction (period becomes $180°$), a reflection in the $x$-axis, and a translation in the $y$-direction (see Example 4).
 
 <figure class="graph graph--wide" id="fig-tr-transformed">
 <svg viewBox="0 0 740 290" width="100%" role="img" aria-label="Four copies of the graph of sin x for 0 to 360 degrees with the original dashed. 2 sin x has maximum 2 at 90 degrees; sin 2x has maximum 1 at 45 degrees and period 180; sin of x minus 60 has its maximum at 150 degrees; sin x plus 1 has maximum 2 at 90 degrees and minimum 0 at 270 degrees.">
@@ -335,7 +338,7 @@ Combined transformations follow exactly the same axis-order-matters rules as in 
 
 ### Step 6 — Inverse trigonometric functions (direct reuse of [Functions](02-Functions.md) Step 4)
 
-$\sin x$, $\cos x$, $\tan x$ are all **many-one** over their full domain (they fail the horizontal line test — see Step 4's graphs) — so, exactly as in Functions, the domain must be **restricted** before an inverse can exist. Cambridge fixes a standard restriction for each:
+Over all angles, $\sin x$, $\cos x$ and $\tan x$ are **many-one**. They fail the horizontal line test (see the graphs in Step 4). So, as in Functions, the domain must be **limited** before an inverse can exist. Cambridge sets a standard limit for each:
 
 | Function | Restricted (one-one) domain | Inverse | Domain of inverse | Range of inverse |
 |---|---|---|---|---|
@@ -343,9 +346,9 @@ $\sin x$, $\cos x$, $\tan x$ are all **many-one** over their full domain (they f
 | $\cos x$ | $0\leq x\leq\pi$ | $\cos^{-1}x$ | $-1\leq x\leq1$ | $0\leq\cos^{-1}x\leq\pi$ |
 | $\tan x$ | $-\dfrac\pi2<x<\dfrac\pi2$ | $\tan^{-1}x$ | $x\in\mathbb R$ | $-\dfrac\pi2<\tan^{-1}x<\dfrac\pi2$ |
 
-The syllabus explicitly says no deeper theory is expected here beyond recognising these as ordinary inverse functions — the domain/range swap rule from Functions applies unchanged (domain of the inverse $=$ range of the restricted original, and vice versa).
+The syllabus says you only need to treat these as ordinary inverse functions. The domain/range swap rule from Functions still works: the domain of the inverse is the range of the limited original, and the other way round.
 
-**The value your calculator gives you for $\sin^{-1},\cos^{-1},\tan^{-1}$ is always this one "principal value"** — for equations, it is only the *starting point*, not necessarily the answer the question wants (see Step 8).
+**Your calculator always gives this one "principal value" for $\sin^{-1}$, $\cos^{-1}$ and $\tan^{-1}$.** For equations, it is only the *starting point*. It may not be the answer the question wants (see Step 8).
 
 <figure class="graph" id="fig-tr-inverse">
 <svg viewBox="0 0 460 400" width="100%" role="img" aria-label="The graph of y equals sin x restricted to x between minus pi over 2 and pi over 2, with its inverse y equals the inverse sine of x for x between minus 1 and 1. The two curves are mirror images in the dashed line y equals x; the point (pi over 6, one half) becomes (one half, pi over 6).">
@@ -396,18 +399,20 @@ The second follows directly from Pythagoras on the unit circle (Step 3): the poi
 **Two rearrangements worth having ready**, since they're the key to Step 9:
 $$\sin^2\theta=1-\cos^2\theta \qquad \qquad \cos^2\theta=1-\sin^2\theta$$
 
-Identities are used to **simplify expressions** (replace $\tan\theta\cos\theta$ with $\sin\theta$, for instance) and to **prove other identities** (manipulate one side until it matches the other, usually by converting everything to $\sin$ and $\cos$ first).
+Identities have two uses:
+- to **simplify expressions** (for example, replace $\tan\theta\cos\theta$ with $\sin\theta$);
+- to **prove other identities** (change one side until it matches the other, usually by writing everything in $\sin$ and $\cos$ first).
 
 ### Step 8 — Solving trigonometric equations, finding *all* solutions in a range
 
 1. **Isolate** the trig function: get the equation into the form $\sin(\dots)=k$, $\cos(\dots)=k$, or $\tan(\dots)=k$.
-2. If the argument isn't just $x$ (e.g. it's $2x$ or $x+30°$), **substitute** $u=$ that argument, and transform the given $x$-interval into the matching $u$-interval by applying the same operation to its endpoints.
+2. If the angle is not just $x$ (for example $2x$ or $x+30°$), **substitute** $u=$ that angle. Then change the $x$-interval into a $u$-interval: do the same thing to both ends.
 3. Find the **principal value** $u_0$ using $\sin^{-1}k$, $\cos^{-1}k$, or $\tan^{-1}k$.
 4. Find the **second family** of solutions within one period, using symmetry:
    - $\sin$: the other solution is $180°-u_0$ (or $\pi-u_0$).
-   - $\cos$: the other solution is $-u_0$, equivalently $360°-u_0$ — or, in radians, $-u_0$ or $2\pi-u_0$.
+   - $\cos$: the other solution is $-u_0$, which is the same as $360°-u_0$ — or, in radians, $-u_0$ or $2\pi-u_0$.
    - $\tan$: there is no second family — $\tan$ is one-one over each $180°$ ($\pi$) stretch, so only $u_0$ itself repeats.
-5. **Generate the full family** by adding/subtracting whole periods ($360°$/$2\pi$ for sin & cos; $180°$/$\pi$ for tan) to each base solution from step 4, until you've covered the transformed $u$-interval from step 2.
+5. **Find all the other solutions.** Add or subtract whole periods to each base solution from step 4: $360°$ (or $2\pi$) for sin and cos, $180°$ (or $\pi$) for tan. Keep going until you have covered the $u$-interval from step 2.
 6. **Convert back** from $u$ to $x$, and double-check every value actually lies in the *original* interval given in the question.
 
 <figure class="graph graph--wide" id="fig-tr-equation">
@@ -450,7 +455,7 @@ Identities are used to **simplify expressions** (replace $\tan\theta\cos\theta$ 
 
 ### Step 9 — Further trigonometric equations (the hidden-quadratic method, reused from [Quadratics](01-Quadratics.md))
 
-An equation mixing $\sin^2\theta$ (or $\cos^2\theta$) with $\cos\theta$ (or $\sin\theta$) is solved by using Step 7's identity to rewrite everything in terms of **one** trig function, turning it into an ordinary quadratic:
+Some equations mix $\sin^2\theta$ (or $\cos^2\theta$) with $\cos\theta$ (or $\sin\theta$). Use Step 7's identity to write everything in terms of **one** trig function. This turns it into an ordinary quadratic:
 1. Use $\sin^2\theta=1-\cos^2\theta$ (or $\cos^2\theta=1-\sin^2\theta$) to eliminate whichever function appears only squared.
 2. Let $u=\cos\theta$ (or $\sin\theta$, or $\tan\theta$) and solve the resulting quadratic in $u$ exactly as in [Quadratics Step 8](01-Quadratics.md).
 3. **Reject any root of $u$ outside $[-1,1]$** for $\sin$/$\cos$ (no restriction for $\tan$, which can be any real number) — the same domain-check discipline as every hidden-quadratic question.
@@ -690,7 +695,7 @@ which is the right-hand side, as required.
 
 *Solve $\cos\theta=-\dfrac12$ for $0°\leq\theta\leq360°$.*
 
-Principal value: $\cos^{-1}\left(-\dfrac12\right)=120°$. Second family (cos): $-120°$, equivalently $360°-120°=240°$ within this range.
+Principal value: $\cos^{-1}\left(-\dfrac12\right)=120°$. Second family (cos): $-120°$, which is the same as $360°-120°=240°$ within this range.
 
 Both lie in $[0°,360°]$: $$\theta=120° \text{ or } 240°$$
 
@@ -729,21 +734,21 @@ $$\theta\approx70.53° \text{ or } 289.47°$$
 - **Know the exact-values table cold, both directions** — given the angle, state the ratio, *and* given the ratio, recognise the angle. Half of this topic's marks are free once this is automatic.
 - **Draw the CAST diagram every time you need a general angle**, even mentally — trying to remember signs without it is where errors creep in.
 - **A quick self-check for the second family of solutions:** the two base solutions from Step 8.4 should add up to $180°$ (for sin) or to $0°$ or $360°$ (for cos). This check only tests the formula step. It is always true, even if the principal value is wrong. So it catches a slip in the "subtract from $180°$" step, but not a wrong principal value.
-- **Substitute for compound arguments *before* finding solutions, not after.** Trying to solve $\sin(2x)=k$ directly in terms of $x$ skips the crucial step of doubling the interval — always convert to $u$ first (Example 7).
+- **For angles like $2x$, substitute *before* you find solutions, not after.** If you solve $\sin(2x)=k$ directly for $x$, you skip doubling the interval. Always change to $u$ first (Example 7).
 - **For "further" equations, check which function appears squared** — that's the one to eliminate using the identity, converting to a quadratic in the *other* function.
-- **$\tan$ only ever has one family of solutions per period** — don't go looking for a "second angle" the way you would for sin or cos; just add/subtract $180°$ ($\pi$).
-- **$\cos^{-1}(y)=0$ or $\pi$, and $\sin^{-1}(y)=\pm\dfrac\pi2$, are boundary shortcuts.** If an equation says $\cos^{-1}(\text{expression})=\pi$, that means the expression itself must equal $\cos\pi=-1$ — no need to think about inverse functions further, just solve expression $=-1$ directly (see Verified R4).
-- **Clear any trig fractions *before* reaching for $\sin^2+\cos^2=1$.** If $\sin\theta$ or $\cos\theta$ sits in a denominator, multiply through first to get a polynomial equation in $\sin\theta$/$\cos\theta$ — only then substitute the identity (see Verified R6, R11, R15, R16).
-- **A "hence" part can *narrow* the interval, not just widen it.** Example 7 widened the search interval (compound argument $2x$ needs double the range). But a "hence solve for $\frac\theta2$" question does the opposite: reuse the wider equation's full solution set, then keep only the ones that fall inside the *narrower* transformed interval (see Verified R10).
+- **$\tan$ has only one solution in each period.** Do not look for a "second angle" as you would for sin or cos. Just add or subtract $180°$ ($\pi$).
+- **$\cos^{-1}(y)=0$ or $\pi$, and $\sin^{-1}(y)=\pm\dfrac\pi2$, are edge-value shortcuts.** If an equation says $\cos^{-1}(\text{expression})=\pi$, then the expression must equal $\cos\pi=-1$. So just solve expression $=-1$ (see Verified R4).
+- **Clear any trig fractions *before* you use $\sin^2+\cos^2=1$.** If $\sin\theta$ or $\cos\theta$ is on the bottom of a fraction, multiply through first. This gives an equation without fractions. Only then use the identity (see Verified R6, R11, R15, R16).
+- **A "hence" part can make the interval *smaller*, not just bigger.** In Example 7, the angle $2x$ needed a wider interval. But "hence solve for $\frac\theta2$" does the opposite. Take all the solutions of the earlier equation. Then keep only the ones inside the *smaller* new interval (see Verified R10).
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
 - **Forgetting solutions outside the "obvious" range** — stopping after finding the principal value and not generating the full family across the given interval (Step 8.5).
 - **Sign errors from skipping the CAST diagram** — guessing a sign for a general angle instead of checking the quadrant.
-- **Confusing degrees and radians mid-question** — especially when a question gives the interval in one unit but the natural working feels like the other; fix the unit before starting and stay in it throughout.
-- **Not rejecting an impossible root when solving a hidden quadratic** — e.g. accepting $\cos\theta=-2$ or $\sin\theta=3$ as if they had real solutions.
-- **Losing solutions by dividing an equation by a trig function that could be zero** — e.g. dividing $\sin\theta\cos\theta=\sin\theta$ by $\sin\theta$ loses the solutions where $\sin\theta=0$; factorise instead ($\sin\theta(\cos\theta-1)=0$).
-- **Giving the calculator's principal value as the *only* answer** when the question asks for all solutions in a range — the principal value is a starting point, not the final answer.
+- **Mixing degrees and radians in one question.** This happens most when the interval is given in one unit but the working feels natural in the other. Choose the unit before you start, and keep it all the way through.
+- **Not rejecting an impossible root when solving a hidden quadratic** — for example, accepting $\cos\theta=-2$ or $\sin\theta=3$ as if they had real solutions.
+- **Losing solutions by dividing an equation by a trig function that could be zero** — for example, dividing $\sin\theta\cos\theta=\sin\theta$ by $\sin\theta$ loses the solutions where $\sin\theta=0$; factorise instead ($\sin\theta(\cos\theta-1)=0$).
+- **Giving the calculator's principal value as the *only* answer** when the question asks for all solutions in a range. The principal value is where you start, not the final answer.
 
 ## From the examiner reports
 
@@ -806,7 +811,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A5.** Principal value: $\sin^{-1}\left(-\dfrac{\sqrt3}2\right)=-60°$ (outside $[0°,360°]$, used only to find the reference angle $60°$). Since sine is negative, solutions are in Q3 and Q4: $\theta=180°+60°=240°$ or $\theta=360°-60°=300°$.
 
-**A6.** $\cos3x=\dfrac12$. Let $u=3x$; since $0<x<\pi$, $0<u<3\pi$. Principal value $u_0=\dfrac\pi3$. Second family (cos): $-\dfrac\pi3$ (out of range) or equivalently $2\pi-\dfrac\pi3=\dfrac{5\pi}3$. Generating within $(0,3\pi)$: from $\dfrac\pi3$: also $\dfrac\pi3+2\pi=\dfrac{7\pi}3$ (in range, since $3\pi\approx9.42$ and $\frac{7\pi}3\approx7.33$). From $\dfrac{5\pi}3$: also $\dfrac{5\pi}3+2\pi=\dfrac{11\pi}3$ (out of range, $>3\pi$). So $u\in\left\{\dfrac\pi3,\dfrac{5\pi}3,\dfrac{7\pi}3\right\}$, giving $x=\dfrac u3 \in\left\{\dfrac\pi9,\dfrac{5\pi}9,\dfrac{7\pi}9\right\}$.
+**A6.** $\cos3x=\dfrac12$. Let $u=3x$; since $0<x<\pi$, $0<u<3\pi$. Principal value $u_0=\dfrac\pi3$. Second family (cos): $-\dfrac\pi3$ (out of range) or $2\pi-\dfrac\pi3=\dfrac{5\pi}3$. Generating within $(0,3\pi)$: from $\dfrac\pi3$: also $\dfrac\pi3+2\pi=\dfrac{7\pi}3$ (in range, since $3\pi\approx9.42$ and $\frac{7\pi}3\approx7.33$). From $\dfrac{5\pi}3$: also $\dfrac{5\pi}3+2\pi=\dfrac{11\pi}3$ (out of range, $>3\pi$). So $u\in\left\{\dfrac\pi3,\dfrac{5\pi}3,\dfrac{7\pi}3\right\}$, giving $x=\dfrac u3 \in\left\{\dfrac\pi9,\dfrac{5\pi}9,\dfrac{7\pi}9\right\}$.
 
 **A7.** $2(1-\cos^2\theta)+3\cos\theta=0 \implies -2\cos^2\theta+3\cos\theta+2=0 \implies 2\cos^2\theta-3\cos\theta-2=0 \implies (2\cos\theta+1)(\cos\theta-2)=0$. $\cos\theta=2$ is impossible — reject. $\cos\theta=-\dfrac12$: principal value $120°$; second family $360°-120°=240°$. $$\theta=120° \text{ or } 240°$$
 
@@ -869,7 +874,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 
 **Solution R7.** Using $\cos^2x=1-\sin^2x$: $2(1-\sin^2x)=5\sin x-1 \implies 2\sin^2x+5\sin x-3=0 \implies (2\sin x-1)(\sin x+3)=0$. Reject $\sin x=-3$. $\sin x=\dfrac12$: $x=30°$ or $150°$.
 
-**Solution R8.** (a) $y=\cos2\theta$ completes two full oscillations between $-1$ and $1$ over $[0,2\pi]$ (period $\pi$); $y=\frac12$ is a horizontal line crossing it. (b) $\cos2\theta=\dfrac12$. Let $u=2\theta\in[0,4\pi]$. General solution $u=\pm\dfrac\pi3+2k\pi$, giving within $[0,4\pi]$: $\dfrac\pi3,\dfrac{5\pi}3,\dfrac{7\pi}3,\dfrac{11\pi}3$ — **4 roots**. (c) The equation has period $\pi$ in $\theta$ (since $\cos(2(\theta+\pi))=\cos(2\theta+2\pi)=\cos2\theta$), so every interval of length $2\pi$ contains exactly $4$ roots (by periodicity, same count as $[0,2\pi]$). The interval $[10\pi,20\pi]$ has length $10\pi$, i.e. $5$ times $2\pi$: **$5\times4=20$ roots**.
+**Solution R8.** (a) $y=\cos2\theta$ completes two full oscillations between $-1$ and $1$ over $[0,2\pi]$ (period $\pi$); $y=\frac12$ is a horizontal line crossing it. (b) $\cos2\theta=\dfrac12$. Let $u=2\theta\in[0,4\pi]$. General solution $u=\pm\dfrac\pi3+2k\pi$, giving within $[0,4\pi]$: $\dfrac\pi3,\dfrac{5\pi}3,\dfrac{7\pi}3,\dfrac{11\pi}3$ — **4 roots**. (c) The equation has period $\pi$ in $\theta$ (since $\cos(2(\theta+\pi))=\cos(2\theta+2\pi)=\cos2\theta$), so every interval of length $2\pi$ contains exactly $4$ roots (by periodicity, same count as $[0,2\pi]$). The interval $[10\pi,20\pi]$ has length $10\pi$, that is, $5$ times $2\pi$: **$5\times4=20$ roots**.
 
 **Solution R9.** (a) $2\tan^2\theta\sin^2\theta=\dfrac{2\sin^2\theta}{\cos^2\theta}\cdot\sin^2\theta=\dfrac{2\sin^4\theta}{\cos^2\theta}$. Setting $=1$: $2\sin^4\theta=\cos^2\theta=1-\sin^2\theta \implies 2\sin^4\theta+\sin^2\theta-1=0$ ✓.
 (b) Let $u=\sin^2\theta$: $2u^2+u-1=0 \implies (2u-1)(u+1)=0 \implies u=\dfrac12$ (rejecting $u=-1$, impossible). $\sin^2\theta=\dfrac12 \implies \sin\theta=\pm\dfrac{1}{\sqrt2}$. $\sin\theta=\dfrac1{\sqrt2}$: $\theta=45°$ or $135°$. $\sin\theta=-\dfrac1{\sqrt2}$: $\theta=225°$ or $315°$. *(All four avoid $\theta=90°,270°$ where $\tan\theta$ is undefined, so all are valid.)* $$\theta=45°,\ 135°,\ 225°,\ 315°$$
@@ -885,7 +890,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 **Solution R15.** (a) Combine over the common denominator $(\sin\theta+\cos\theta)(\sin\theta-\cos\theta)=\sin^2\theta-\cos^2\theta$: numerator $=\sin\theta(\sin\theta-\cos\theta)+\cos\theta(\sin\theta+\cos\theta)=\sin^2\theta-\sin\theta\cos\theta+\sin\theta\cos\theta+\cos^2\theta=\sin^2\theta+\cos^2\theta=1$ — the cross-terms cancel, leaving $\dfrac{1}{\sin^2\theta-\cos^2\theta}$ ✓.
 (b) Using (a): $\dfrac{1}{\sin^2\theta-\cos^2\theta}=3 \implies \sin^2\theta-\cos^2\theta=\dfrac13$. Using $\sin^2\theta=1-\cos^2\theta$ (staying within the Pure 1 toolkit, without invoking the double-angle identity from later papers): $(1-\cos^2\theta)-\cos^2\theta=\dfrac13 \implies 1-2\cos^2\theta=\dfrac13 \implies \cos^2\theta=\dfrac13 \implies \cos\theta=\pm\dfrac{1}{\sqrt3}$. $\cos\theta=\dfrac1{\sqrt3}$: $\theta\approx54.7°$ or $305.3°$. $\cos\theta=-\dfrac1{\sqrt3}$: $\theta\approx125.3°$ or $234.7°$. *(None of these coincide with the excluded values $45°,135°,225°,315°$ where the original denominators vanish, so all four are valid.)* $$\theta\approx54.7°,\ 125.3°,\ 234.7°,\ 305.3°$$
 
-**Solution R16.** $\dfrac{4\cos\theta}{\tan\theta}=4\cos\theta\cdot\dfrac{\cos\theta}{\sin\theta}=\dfrac{4\cos^2\theta}{\sin\theta}$. Equation: $\dfrac{4\cos^2\theta}{\sin\theta}+15=0$. Multiply by $\sin\theta$ (nonzero, since $\tan\theta$ appearing in the original already requires $\sin\theta\neq0$ implicitly through $\cos\theta\ne0$... more directly, $\sin\theta=0$ would make the original fraction undefined, so it's excluded from the domain regardless): $4\cos^2\theta+15\sin\theta=0$. Using $\cos^2\theta=1-\sin^2\theta$: $4(1-\sin^2\theta)+15\sin\theta=0 \implies -4\sin^2\theta+15\sin\theta+4=0 \implies 4\sin^2\theta-15\sin\theta-4=0$ ✓ (multiplying through by $-1$).
+**Solution R16.** $\dfrac{4\cos\theta}{\tan\theta}=4\cos\theta\cdot\dfrac{\cos\theta}{\sin\theta}=\dfrac{4\cos^2\theta}{\sin\theta}$. The equation becomes $\dfrac{4\cos^2\theta}{\sin\theta}+15=0$. Multiply by $\sin\theta$. (This is allowed: $\sin\theta=0$ would make the original fraction undefined, so $\sin\theta\neq0$.) This gives $4\cos^2\theta+15\sin\theta=0$. Using $\cos^2\theta=1-\sin^2\theta$: $4(1-\sin^2\theta)+15\sin\theta=0 \implies -4\sin^2\theta+15\sin\theta+4=0 \implies 4\sin^2\theta-15\sin\theta-4=0$ ✓ (multiplying through by $-1$).
 
 </details>
 
@@ -915,4 +920,4 @@ These question types are likely to reappear inside Series, Differentiation and I
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for identities and equation-solving.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**About the sources:** the theory and the original practice set are based on the syllabus's own examples (Cambridge's public teaching guidance) and the official Cambridge syllabus. In the verified set, R1, R2, R6, R8, R9, R10, R14 and R15 have exact Cambridge citations (Paper 11: June 2014 Q1, November 2014 Q2 and Q3, November 2011 Q3, June 2011 Q5, November 2013 Q4, November 2012 Q7, June 2013 Q5). R3, R4, R5, R7, R11 and R16 come from the same end-of-chapter review set, which gave no citation for them.
+**About the sources:** the theory and the original practice set are based on the syllabus's own examples (Cambridge's public teaching guidance) and the official Cambridge syllabus. In the verified set, these have exact Cambridge codes: R1, R2, R6, R8, R9, R10, R14 and R15 (Paper 11: June 2014 Q1, November 2014 Q2 and Q3, November 2011 Q3, June 2011 Q5, November 2013 Q4, November 2012 Q7, June 2013 Q5). R3, R4, R5, R7, R11 and R16 come from the same end-of-chapter review set, which gave no codes for them.

@@ -180,11 +180,13 @@ A car towing a trailer is two connected particles moving in a straight line. The
 
 **Choosing the system, and recovering friction.** When two particles are joined by a string over a pulley, the tension acts inside the pair. So you can write one equation for the whole system along the string: (driving weight) − (friction and other resistances) $=(m_1+m_2)a$. Use it first when you want $a$ or a friction force. Then take one particle alone to find $T$. Example: $A$ ($5$ kg) is on a rough table, $B$ ($3$ kg) hangs, and $a=2$. Then $30-F=8\times2$ gives $F=14$ N. With $R=50$ N, the coefficient is $\mu=\dfrac{14}{50}=0.28$.
 
-**Rope or rod: tension or thrust.** A light rope can only pull ($T\geq0$); it goes slack rather than push. A rigid light rod can pull or push. Take "forward on the rear body" as positive: a positive answer is a tension, a negative one a thrust. Example: $A$ ($2$ kg) is pushed by $20$ N through a rod to $B$ ($3$ kg) on a smooth surface: $20=5a$, $a=4$, and the rod pushes $B$ with $3\times4=12$ N, a thrust.
+**Rope or rod: tension or thrust.** A light rope can only pull ($T\geq0$). It goes slack instead of pushing. A rigid light rod can pull or push. Take "forward on the back object" as positive. Then a positive answer is a tension (a pull), and a negative answer is a thrust (a push). Example: $A$ ($2$ kg) is pushed with $20$ N. A rod joins it to $B$ ($3$ kg), on a smooth surface. Then $20=5a$, so $a=4$. The rod pushes $B$ with $3\times4=12$ N, so it is a thrust.
 
-**Towing numbers.** A car of mass $1200$ kg (driving force $2000$ N, resistance $300$ N) tows a $400$ kg trailer (resistance $100$ N) on a rope. Whole system: $2000-400=1600a$, $a=1$. Trailer: $T-100=400$, so $T=500$ N. If the car brakes instead and a rod joins them, the rod force can become negative, i.e. the trailer pushes the car.
+**Towing numbers.** A car of mass $1200$ kg (driving force $2000$ N, resistance $300$ N) tows a $400$ kg trailer (resistance $100$ N) on a rope. Whole system: $2000-400=1600a$, $a=1$. Trailer: $T-100=400$, so $T=500$ N. If the car brakes instead and a rod joins them, the rod force can become negative, that is, the trailer pushes the car.
 
-**A cut string or a landing particle.** When the hanging particle lands (or the string is cut) the string goes slack, so the tension is $0$ and the other particle is no longer connected: re-start the equations for each stage. Example: $A$ (4 kg, on a table with $\mu=0.25$) is joined to $B$ (4 kg, hanging). While $B$ falls $1.2$ m: $40-10=8a$, $a=3.75$, giving $v^2=2\times3.75\times1.2=9$, $v=3$ m/s. After $B$ lands only friction acts on $A$: $-10=4a$, $a=-2.5$, so $A$ slides a further $\dfrac{3^2}{2\times2.5}=1.8$ m.
+**A cut string or a landing particle.** When the hanging particle lands (or the string is cut), the string goes slack. The tension becomes $0$, and the particles are no longer connected. So start new equations for each stage. Example: $A$ (4 kg) is on a table with $\mu=0.25$. It is joined to $B$ (4 kg), which hangs.
+- While $B$ falls $1.2$ m: $40-10=8a$, so $a=3.75$. Then $v^2=2\times3.75\times1.2=9$, so $v=3$ m/s.
+- After $B$ lands, only friction acts on $A$: $-10=4a$, so $a=-2.5$. $A$ slides a further $\dfrac{3^2}{2\times2.5}=1.8$ m.
 
 **A pulley at the top of a smooth slope.** Resolve along the slope for the particle on it and along the vertical for the hanging one. Example: $A$ ($5$ kg) on a smooth slope with $\sin\theta=0.6$ and $B$ ($5$ kg) hanging: $B$: $50-T=5a$; $A$: $T-30=5a$. Adding gives $20=10a$, $a=2$ and $T=40$ N. Check the direction first: $B$'s weight $50$ N exceeds $A$'s down-slope part $30$ N, so the system moves with $B$ falling.
 
@@ -872,7 +874,7 @@ The distance from the bottom of the slope to $A$ is $1\,\text{m}$ and the distan
 
 ### Sample Q13 — (repeat of Q11 in the source)
 
-The source screenshot for Question 13 prints exactly the same question as Q11 (9709/41/M/J/15 Q7: $A$ $0.3\,\text{kg}$ on a table with $\mu=0.2$, $B$ $0.7\,\text{kg}$ hanging $0.5\,\text{m}$ above the floor, string breaks after $0.25\,\text{s}$). Use it as a **timed re-attempt**: cover Q11's solution and aim to finish both parts in under 9 minutes.
+The source prints Question 13 exactly the same as Q11 (9709/41/M/J/15 Q7: $A$ is $0.3\,\text{kg}$ on a table with $\mu=0.2$; $B$ is $0.7\,\text{kg}$, hanging $0.5\,\text{m}$ above the floor; the string breaks after $0.25\,\text{s}$). Use it as a **timed second try**. Cover Q11's solution and aim to finish both parts in under 9 minutes.
 
 **Workflow** — as Q11.
 
@@ -908,7 +910,7 @@ These question types are among the hardest on the real Paper 4, so they repay re
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* above come from the coursebook's chapter-end pages. The checklist is copied word for word. The questions are in their original order, with Cambridge past-paper codes where the coursebook gives them. The workflows and worked solutions are written for this repo. Every numerical answer was worked out again, using $g=10\,\text{m}\,\text{s}^{-2}$. The examples and practice set earlier in the file are new questions written in the same style.
 
 ---
 

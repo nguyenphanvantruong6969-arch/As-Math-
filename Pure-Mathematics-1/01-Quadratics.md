@@ -126,7 +126,11 @@ so $x=-\dfrac12$ or $x=-3$.
 Work it out for $a=1$ first, since that's the version you'll do fastest under exam pressure:
 $$x^2+bx+c = \left(x+\frac{b}{2}\right)^2 - \frac{b^2}{4} + c$$
 
-**The rule in words:** halve the coefficient of $x$, put it inside the bracket with $x$, square the bracket, then subtract the square of what you added (because you weren't supposed to add anything) and tidy up with $c$.
+**The rule in words:**
+1. Halve the number in front of $x$.
+2. Put it in a bracket with $x$, and square the bracket.
+3. Subtract the square of the number you added (you were not supposed to add anything).
+4. Tidy up with $c$.
 
 When $a\neq 1$, factor $a$ out of the $x^2$ and $x$ terms first:
 $$ax^2+bx+c = a\left(x^2+\frac{b}{a}x\right)+c = a\left(x+\frac{b}{2a}\right)^2 - \frac{b^2}{4a}+c$$
@@ -188,13 +192,13 @@ This immediately tells you the **vertex** of $y=ax^2+bx+c$: it's $\left(-\dfrac{
 
 Completing the square on the *general* equation $ax^2+bx+c=0$ and solving for $x$ gives:
 $$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$
-This is completing the square done once, in general, so you never have to redo it for a specific equation you just want to *solve* (as opposed to one you need in vertex form).
+This is completing the square done once, for every quadratic. So when you only want to *solve* an equation, you do not need to complete the square again. (You still need it when you want the vertex form.)
 
 **In plain words:** the formula always works, even when factorising fails. Read it as "negative $b$, plus or minus the square root of the discriminant, all over $2a$".
 
 **Mini example:** $x^2-4x+1=0$ has $a=1,\ b=-4,\ c=1$, so $x=\dfrac{4\pm\sqrt{16-4}}{2}=\dfrac{4\pm\sqrt{12}}{2}=2\pm\sqrt3$.
 
-**Exact first, rounded last.** Leave the roots as surds, such as $2\pm\sqrt3$, until the final line, and round only if the question asks for decimals (here $0.268$ and $3.73$ to 3 significant figures). Rounding early and then substituting back is how checks stop working.
+**Exact first, rounded last.** Leave the roots as surds, such as $2\pm\sqrt3$, until the final line. Round only if the question asks for decimals (here $0.268$ and $3.73$ to 3 significant figures). If you round early and then substitute back, your checks stop working.
 
 **What the formula looks like on a graph.** The graph below uses $x^2-6x+7=0$, with $a=1,\ b=-6,\ c=7$, so $\Delta=36-28=8$ and $x=\dfrac{6\pm\sqrt8}{2}=3\pm\sqrt2$. The first part of the formula, $-\dfrac{b}{2a}=3$, is the axis of symmetry. The second part, $\dfrac{\sqrt\Delta}{2a}=\sqrt2$, is how far each root sits from that axis.
 
@@ -249,9 +253,12 @@ For example, the roots of $x^2+12x+5=0$ add up to $-12$ and multiply to $5$, wit
 
 ### Step 4 — The discriminant, $\Delta = b^2-4ac$
 
-**In plain words:** the discriminant is the part under the square root in the formula. If it is positive there are two answers, if it is zero there is one, and if it is negative there are none, because a negative number has no real square root.
+**In plain words:** the discriminant is the part under the square root in the formula.
+- If it is positive, there are two answers.
+- If it is zero, there is one answer.
+- If it is negative, there are no answers, because a negative number has no real square root.
 
-This is just the bit under the square root in the formula. Its **sign**, not its exact value, tells you the whole story of the roots, because you can never take the square root of a negative number (in the reals) and $\pm 0$ collapses to one value:
+This is just the part under the square root in the formula. Its **sign** tells you everything about the roots. Its exact value does not matter. This is because you cannot take the square root of a negative number (in real numbers), and $\pm 0$ gives only one value:
 
 | $\Delta$ | Roots | Graph of $y=ax^2+bx+c$ |
 |---|---|---|
@@ -259,7 +266,7 @@ This is just the bit under the square root in the formula. Its **sign**, not its
 | $=0$ | 1 repeated real root | touches the $x$-axis once (vertex sits on it) |
 | $<0$ | no real roots | never touches the $x$-axis |
 
-> **Vocabulary Cambridge explicitly expects you to know:** when $\Delta=0$, the two solutions from the formula collapse onto the same value because $\pm\sqrt{0}=0$. This single value is called a **repeated root** (also "equal root"). Examiners may ask you to *state* that the equation has a repeated root, not just compute it — don't skip naming it.
+> **Vocabulary Cambridge clearly expects you to know:** when $\Delta=0$, the two solutions from the formula collapse onto the same value because $\pm\sqrt{0}=0$. This single value is called a **repeated root** (also "equal root"). Examiners may ask you to *state* that the equation has a repeated root, not just compute it — don't skip naming it.
 
 **Mini example:** for $x^2+4x+4=0$, $\Delta=4^2-4(1)(4)=0$, so there is one repeated root. Indeed $x^2+4x+4=(x+2)^2$, and the root is $x=-2$.
 
@@ -357,7 +364,7 @@ This is just the bit under the square root in the formula. Its **sign**, not its
 
 **Mini example:** for which values of $k$ does the quadratic equation $kx^2-4x+(k+3)=0$ have at least one real root? Here $a=k,\ b=-4,\ c=k+3$, so $\Delta=16-4k(k+3)=16-12k-4k^2$. We need $\Delta\geq0$, which divides by $-4$ (flipping the sign) to $k^2+3k-4\leq0$, so $(k+4)(k-1)\leq0$ and $-4\leq k\leq1$. The equation is quadratic, so $k\neq0$ as well: $-4\leq k<0$ or $0<k\leq1$. Both ends are included because a repeated root still counts as a real root: at $k=1$ the equation is $x^2-4x+4=0$.
 
-The discriminant generalises beautifully: "does line $y=mx+c$ meet curve $y=f(x)$?" is answered by substituting the line into the curve, forming a quadratic, and reading its discriminant — you are literally asking "does this quadratic have real solutions?"
+The discriminant works for more than one equation. Take the question "does the line $y=mx+c$ meet the curve $y=f(x)$?" Substitute the line into the curve to get a quadratic. Then read its discriminant. You are really asking: "does this quadratic have real solutions?"
 
 ### Step 5 — Sketching the graph
 
@@ -470,7 +477,7 @@ Use $\leq/\geq$ (include the endpoints) whenever the original inequality was non
 
 **Mini example:** using the sketch of $y=x^2-2x-3$ from Step 5, the curve is below the axis between its roots, so $x^2-2x-3<0$ exactly when $-1<x<3$.
 
-**If the discriminant of (expression)$=0$ is $\leq0$, there are no two real critical values to sketch between** — the whole parabola lies on one side of the $x$-axis (just touching it once, at the vertex, if $\Delta=0$). In that case the inequality is either true for **every** real $x$ or true for **none**: check with a single test value (e.g. $x=0$), or read the sign directly from $a$ and the vertex.
+**If the discriminant of (expression)$=0$ is $\leq0$, there are no two roots to sketch between.** The whole parabola is on one side of the $x$-axis. (If $\Delta=0$, it touches the axis once, at the vertex.) So the inequality is either true for **every** real $x$, or true for **none**. Check with one test value, such as $x=0$. Or read the sign from $a$ and the vertex.
 
 **True for every real $x$.** "Positive for all $x$" needs the whole curve above the axis, so it must be u-shaped ($a>0$) **and** never reach the axis ($\Delta<0$). For "$\geq0$ for all $x$" touching is allowed, so $\Delta\leq0$ is enough. Completing the square gets there faster: $x^2-6x+k=(x-3)^2+(k-9)$ is positive for every $x$ exactly when its least value, $k-9$, is positive, that is $k>9$.
 
@@ -547,7 +554,13 @@ Further disguises that show up regularly beyond the syllabus's own examples:
 | $3x^2-5=\dfrac{2}{x^2}$, with $x\neq0$ | multiply through by $x^2$, then $u=x^2$ | $3u^2-5u-2=0$ |
 | $x^8-17x^4+16=0$ | $u=x^4$ | $u^2-17u+16=0$, then $x=\pm\sqrt[4]{u}$: two real values for each allowed $u$ |
 
-**Critical final step, worth real marks:** after solving for $u$, you must **check every root of $u$ is actually achievable** before converting back to $x$. If $u=\sqrt{x}$ or $u=2^x$, reject any negative solution for $u$ (square roots and positive-base powers can never be negative); if $u=x^2$, reject any negative solution for $u$; if $u=\sin x$, reject any solution outside $[-1,1]$. $u=\tan x$ has no such restriction — tan can be any real number — so both roots of $u$ are always worth converting back. Likewise a real cube root, unlike a square root, *can* be negative ($\sqrt[3]{-8}=-2$), so both roots of $u=x^{1/3}$ survive. And when you cleared a denominator, the restriction $x\neq0$ survives the substitution: $u=x^2$ must then be strictly positive.
+**Important final step, worth real marks:** after you solve for $u$, **check that each value of $u$ is possible** before you go back to $x$.
+- If $u=\sqrt{x}$ or $u=2^x$: reject any negative $u$. Square roots and powers of a positive number are never negative.
+- If $u=x^2$: reject any negative $u$.
+- If $u=\sin x$: reject any $u$ outside $[-1,1]$.
+- If $u=\tan x$: there is no limit, because tan can be any real number. So keep both values of $u$.
+- If $u=x^{1/3}$: a real cube root *can* be negative ($\sqrt[3]{-8}=-2$), so keep both values.
+- If you cleared a fraction with $x$ on the bottom, $x\neq0$ still applies. So $u=x^2$ must be strictly positive.
 
 The graph below shows the filter at work. On the left, the quadratic in $u$ from Example 6; its root $u=-\frac12$ falls in the impossible zone. On the right, the quartic from the table's first row: each allowed value of $u$ gives two values of $x$, so four roots.
 
@@ -613,13 +626,18 @@ This is exactly the same logic as Step 4 — you're just building the quadratic 
 
 **The contact point.** For a tangent the quadratic has a repeated root, $x=-\dfrac{B}{2A}$. Substitute it into the *line* (easier than the curve) to get $y$.
 
-**A horizontal line is the simplest case.** The line $y=k$ has gradient $0$, so the number of solutions of $f(x)=k$ is the number of times that horizontal line meets the curve. For $y=x^2-6x+5$, whose vertex is $(3,-4)$, rearrange $x^2-6x+5=k$ to $x^2-6x+(5-k)=0$, so $\Delta=36-4(5-k)=16+4k$. There are two solutions when $k>-4$, one when $k=-4$ (the line just touches the curve at its vertex) and none when $k<-4$. The vertex height decides it: a horizontal line meets a u-shaped curve twice only if it is above the vertex.
+**A horizontal line is the simplest case.** The line $y=k$ has gradient $0$. The number of solutions of $f(x)=k$ is the number of times this line meets the curve. Example: $y=x^2-6x+5$ has its vertex at $(3,-4)$. Rearrange $x^2-6x+5=k$ to $x^2-6x+(5-k)=0$. So $\Delta=36-4(5-k)=16+4k$.
+- Two solutions when $k>-4$.
+- One solution when $k=-4$ (the line just touches the vertex).
+- No solutions when $k<-4$.
+
+The height of the vertex decides it. A horizontal line meets a u-shaped curve twice only if it is above the vertex.
 
 See Diagram B for the three positions of a line against a curve.
 
 ### Step 10 — Building a quadratic from given facts
 
-**In plain words:** pick the form of the quadratic that turns each fact you are given into the easiest possible equation, then use one more fact to find the single number that is still unknown.
+**In plain words:** choose the form of the quadratic that makes each given fact into the easiest equation. Then use one more fact to find the last unknown number.
 
 This is not a separate line of Cambridge's grid. It is the grid's skills turned around, and exam questions use it often. Each given fact points to a starting form:
 
@@ -917,7 +935,7 @@ To write $g(x)$ in terms of $f(x)$: $g(x)-f(x) = (x^2+4x+13)-(x^2-2x+5) = 6x+8$,
 
 Substitute: $mx-3 = 2x^2+5 \implies 2x^2-mx+8=0$.
 
-For the line **not** to meet the curve, this quadratic must have **no real roots**, i.e. $\Delta<0$:
+For the line **not** to meet the curve, this quadratic must have **no real roots**, that is, $\Delta<0$:
 $$\Delta = (-m)^2-4(2)(8) = m^2-64$$
 $$m^2-64<0 \implies m^2<64 \implies -8<m<8$$
 
@@ -1012,22 +1030,27 @@ Let $u=x^{1/3}$, so $x^{2/3}=u^2$ and $x=u^3$. Then $u^2-2u-8=0$, so $(u-4)(u+2)
 ## Tips & tricks (exam speed)
 
 - **Halve, square, subtract** — the three words to say in your head for completing the square: halve $b$ (or $b/a$), square it inside the bracket, subtract that square outside.
-- **Discriminant shortcut for "tangent" questions:** "tangent" or "touches" *always* means $\Delta=0$ — set it up as an equation, not an inequality, and you'll usually get exact values of the unknown rather than a range.
+- **Discriminant shortcut for "tangent" questions:** "tangent" or "touches" *always* means $\Delta=0$. Write it as an equation, not an inequality. You will usually get exact values of the unknown, not a range.
 - **Don't over-invest in factorising.** If you can't spot the factors within about 5 seconds, switch to the formula — it always works and costs you the same method marks.
 - **Sketch, don't memorise, for inequalities.** The "outside/between the roots" rule only works when $a>0$; a 3-second sketch is foolproof for every case including $a<0$.
-- **Calculator check, not calculator method.** Use your calculator's equation solver to verify your roots/discriminant instantly, but always write out the algebraic method — Cambridge awards *method* marks, not just answer marks.
-- **Keep the negative sign in $-b$.** The single most common formula slip is writing $x=\dfrac{b\pm\sqrt{b^2-4ac}}{2a}$ (missing the minus sign on $b$) — say "negative $b$" out loud as you write it.
+- **Use the calculator to check, not as your method.** Use its equation solver to check your roots or discriminant. But always write out the algebra, because Cambridge gives marks for the *method*, not just the answer.
+- **Keep the minus sign in $-b$.** The most common formula slip is writing $x=\dfrac{b\pm\sqrt{b^2-4ac}}{2a}$, with no minus sign on $b$. Say "minus $b$" out loud as you write it.
 - **Spot algebraic identities before brute-forcing simultaneous equations.** If you see $x^2+2xy+y^2$ together, that's $(x+y)^2$; if you see $x^2-2xy+y^2$, that's $(x-y)^2$. Recognising this can turn a substitute-and-expand slog into a one-line shortcut.
-- **Midpoint of two intersection points? Don't solve the quadratic at all.** For $Ax^2+Bx+C=0$, the two roots always sum to $-\frac{B}{A}$ (this falls straight out of the quadratic formula — the $\pm\sqrt{\Delta}$ parts cancel when you add the two roots). So the midpoint's $x$-coordinate is $-\frac{B}{2A}$ instantly, no need to find $A$ and $B$'s individual roots. Get the matching $y$-coordinate by substituting *both* $x$-values into the (usually linear) other equation and adding — the $y$-values also sum cleanly. See Example 8.
+- **Midpoint of two intersection points? Do not solve the quadratic.** For $Ax^2+Bx+C=0$, the two roots always add up to $-\frac{B}{A}$. (This comes from the formula: the $\pm\sqrt{\Delta}$ parts cancel when you add the roots.) So the midpoint's $x$-coordinate is $-\frac{B}{2A}$ straight away. To get the $y$-coordinate, substitute *both* $x$-values into the other equation (usually a line) and add. The $y$-values also add up neatly. See Example 8.
 
-- **Translate the wording into a sign before you start.** "Two distinct" means $\Delta>0$; "repeated" or "tangent" means $\Delta=0$; "at least one real root" means $\Delta\geq0$ (see the table in Step 4). Most lost marks on discriminant questions are a wrong sign chosen at this point, not wrong algebra.
+- **Turn the wording into a sign before you start.**
+  - "Two distinct" means $\Delta>0$.
+  - "Repeated" or "tangent" means $\Delta=0$.
+  - "At least one real root" means $\Delta\geq0$ (see the table in Step 4).
+
+  Most lost marks on discriminant questions come from choosing the wrong sign here, not from wrong algebra.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
-- **Only checking one sign of an unknown.** In discriminant-condition questions (like Example 3), many candidates only consider positive values of the parameter and miss the symmetric negative branch — always solve the full inequality/equation, don't eyeball it.
+- **Only checking one sign of an unknown.** In discriminant questions (like Example 3), many students only look at positive values of the unknown. They miss the matching negative values. Always solve the full inequality or equation; do not guess.
 - **Discriminant direction confusion.** Using $\Delta>0$ when the question needs $\Delta<0$ (or the reverse) is one of the most reported errors. Reread the wording before you write the inequality: "does not meet" means $\Delta<0$; "meets in two points" means $\Delta>0$; "is a tangent to" means $\Delta=0$.
 - **Restarting from scratch instead of reusing earlier work.** In multi-part questions, many students work out the discriminant again in a later part instead of reusing the quadratic they already have. This wastes time, and it can cost marks if a sign changes along the way.
-- **Sign errors expanding brackets**, especially negative ones, e.g. wrongly expanding $-(x+3)^2$ or losing a minus sign when factoring $a$ out before completing the square.
+- **Sign errors expanding brackets**, especially negative ones, for example, wrongly expanding $-(x+3)^2$ or losing a minus sign when factoring $a$ out before completing the square.
 - **Inequality region errors.** Writing $x<p$ **and** $x>q$ (should be **or**) for an "outside the roots" answer, or vice versa — always sanity-check with a single test value.
 - **Forgetting to reject impossible substitution values.** In hidden-quadratic questions, forgetting that $x^2\geq 0$, $2^x>0$, or $-1\leq \sin x\leq 1$ restricts which roots of $u$ are actually usable.
 
@@ -1037,8 +1060,8 @@ What Cambridge examiners report, session after session, about this topic. These 
 
 - **Show the method, not just the roots.** Writing down roots from a calculator's equation solver is not sufficient: show factorisation, the quadratic formula or completing the square. If you factorise, the brackets must expand back to the original quadratic.
 - **An inequality answer is a range.** A significant number of candidates give the critical values (for example $x=2$ and $x=5$) as the final answer. The question wants the set of values, such as $2<x<5$.
-- **Write $a$, $b$ and $c$ carefully when they contain $k$.** Taking $c$ as $4$ instead of $4k$ was a very common error across all levels of ability, and sign slips such as turning $64-8(5-k)$ into $64-40-8k$ are frequently reported. Put brackets round every coefficient before you square or multiply.
-- **Check whether a value must be rejected.** Candidates who used the discriminant correctly still lost a mark for not rejecting $k=0$ when it made the question meaningless (for example, when the equation stops being a quadratic).
+- **Write $a$, $b$ and $c$ carefully when they contain $k$.** Taking $c$ as $4$ instead of $4k$ was a very common error. Sign slips are also common, such as turning $64-8(5-k)$ into $64-40-8k$. Put brackets round every coefficient before you square or multiply.
+- **Check whether a value must be rejected.** Some students used the discriminant correctly but still lost a mark. They did not reject $k=0$ when it made the question meaningless (for example, when the equation stops being a quadratic).
 
 **Sources:** [Examiner report, June 2021](https://examsolutions.s3.eu-west-2.amazonaws.com/exam+papers/maths/IAL/9709_s21_er.pdf) · [Examiner report, June 2023](https://www.cambridgeinternational.org/Images/567737-june-2023-examiner-report.pdf) · [Examiner report, Nov 2016](https://bestexamhelp.com/exam/cambridge-international-a-level/mathematics-9709/2016/9709_w16_er.pdf) · [Tutopiya: 9709 common mistakes from examiner reports](https://www.tutopiya.com/blog/a-level/common-mistakes/cambridge-a-level-mathematics-9709-common-mistakes/) · [ExamPilot: 9709 Quadratics](https://exampilot.io/cambridge/9709/pure-1/quadratics)
 
@@ -1118,7 +1141,7 @@ Q10–Q17 go round the same skills again, also in increasing difficulty. Use the
 
 **A4.** $f(x)=(x+1)^2+6$; $g(x)=(x-3)^2+7$. $g(x)-f(x) = (x^2-6x+16)-(x^2+2x+7) = -8x+9$, so $g(x)=f(x)-8x+9$.
 
-**A5.** Substitute: $kx+4=3x^2+2 \implies 3x^2-kx-2=0$. Discriminant $\Delta = (-k)^2-4(3)(-2) = k^2+24$. Since $k^2\geq 0$ for all real $k$, $\Delta=k^2+24 \geq 24 > 0$ **always** — the line always meets the curve, for every real value of $k$, so there is **no value of $k$** for which they do not meet. *(This question is designed to also test whether you notice when a parameter-condition question has no solution — a real, if less common, exam outcome.)*
+**A5.** Substitute: $kx+4=3x^2+2 \implies 3x^2-kx-2=0$. The discriminant is $\Delta = (-k)^2-4(3)(-2) = k^2+24$. Since $k^2\geq 0$ for every real $k$, $\Delta=k^2+24 \geq 24 > 0$ **always**. So the line always meets the curve, and there is **no value of $k$** for which they do not meet. *(This question also tests whether you notice when a question like this has no solution. This can happen in real exams, though not often.)*
 
 **A6.** Rearrange: $-x^2-x+6\geq 0 \implies x^2+x-6\leq 0$ (multiplying by $-1$ flips the inequality) $\implies (x+3)(x-2)\leq 0$. Roots $x=-3,\ 2$; now $a=1>0$ so this is the standard "between the roots" case: $-3\leq x\leq 2$.
 
@@ -1245,4 +1268,4 @@ These question types are likely to reappear inside later topics, so they repay r
 
 **About the graphs:** every graph in this note is an original drawing, computed from the equation in its caption and checked numerically (roots, vertices, intercepts and intersections) by `scripts/check_figures.py`.
 
-**About the sources:** the theory was cross-checked against several revision sources and the official Cambridge syllabus. Questions marked "Style: modeled on" are original questions built on real past-paper question stems (9709/11/O/N/20, 9709/13/M/J/21, 9709/13/M/J/24). In the verified set, R10 and R11 carry exact Cambridge citations (Paper 11, November 2011 and June 2013); R2–R9 come from the same end-of-chapter review set, which did not print a citation for them.
+**About the sources:** the theory was checked against several revision sources and the official Cambridge syllabus. Questions marked "Modelled on" are new questions based on real past-paper questions (9709/11/O/N/20, 9709/13/M/J/21, 9709/13/M/J/24). In the verified set, R10 and R11 have exact Cambridge codes (Paper 11, November 2011 and June 2013). R2–R9 come from the same end-of-chapter review set, which gave no codes for them.

@@ -61,7 +61,7 @@ This is the last Pure 1 topic, and it is the reverse of the one before it. Every
 
 **Connections to other topics:**
 - **Differentiation** — every integration rule is that topic's rule read backwards; if $\frac{d}{dx}$ turns $x^{n+1}$ into $(n+1)x^n$, then $\int$ must turn $x^n$ back into $\frac{x^{n+1}}{n+1}$.
-- **Quadratics** — finding where a curve crosses the $x$-axis (for splitting an area calculation) or where two curves/a curve-and-line intersect (for area-between-curves limits) is exactly the factorising/discriminant work from that file.
+- **Quadratics** — you need to find where a curve crosses the $x$-axis (to split an area) or where two curves meet (for the limits). This is the same factorising and discriminant work as in that file.
 - **Coordinate geometry** — "area between a curve and a line" needs the line's equation, often found the same way as in that file.
 
 ---
@@ -140,9 +140,9 @@ $$y=\frac{(2x+1)^{3/2}}3-2-\sqrt3$$
 ### Step 5 — Definite integrals
 
 $$\int_a^b f(x)\,dx=\big[F(x)\big]_a^b=F(b)-F(a)$$
-Find the antiderivative exactly as before, then substitute the top limit, substitute the bottom limit, and subtract — **no constant of integration is needed**, since it would appear in both $F(b)$ and $F(a)$ and cancel out.
+Integrate as before. Then put in the top limit, put in the bottom limit, and subtract. **You do not need $+c$ here.** It would appear in both $F(b)$ and $F(a)$, so it cancels out.
 
-**One more definite-integral rule worth knowing:** swapping the limits negates the integral, $\displaystyle\int_a^b f(x)\,dx=-\int_b^a f(x)\,dx$ — this follows immediately from $F(b)-F(a)=-\big[F(a)-F(b)\big]$, and occasionally lets you reuse a value you've already found without recomputing it.
+**One more rule worth knowing:** swapping the limits changes the sign of the integral: $\displaystyle\int_a^b f(x)\,dx=-\int_b^a f(x)\,dx$. This comes straight from $F(b)-F(a)=-\big[F(a)-F(b)\big]$. Sometimes it lets you reuse a value you already found.
 
 ### Step 6 — Improper integrals (simple cases)
 
@@ -166,7 +166,7 @@ At this level, all four "simple" cases give a sensible, finite final answer — 
 **Worked illustrations (syllabus's own examples — case 3, then case 1):**
 $$\int_0^1 x^{-1/2}\,dx=\Big[2x^{1/2}\Big]_0^1=2(1)-2(0)=2$$
 $$\int_1^\infty x^{-2}\,dx=\left[-\frac1x\right]_1^\infty=\left(-\frac1\infty\right)-\left(-\frac11\right)=0-(-1)=1$$
-(In the second, $-\frac1x\to0$ as $x\to\infty$ — that's the only "limit" reasoning needed.) **Cases 2 and 4** (infinite lower limit; undefined at the upper limit) work identically — see Examples 13 and 14.
+(In the second one, $-\frac1x\to0$ as $x\to\infty$. That is the only "limit" idea you need.) **Cases 2 and 4** (an infinite bottom limit, or undefined at the top limit) work the same way. See Examples 13 and 14.
 
 <figure class="graph" id="fig-in-improper">
 <svg viewBox="0 0 560 400" width="100%" role="img" aria-label="The graphs of y equals 1 over x squared (solid) and y equals 1 over x (dashed) for x from 0.5 to 7, both through (1, 1). The region under 1 over x squared between x equals 1 and x equals 6 is shaded and keeps thinning out; the dashed curve stays higher.">
@@ -206,7 +206,10 @@ $$\int_1^\infty x^{-2}\,dx=\left[-\frac1x\right]_1^\infty=\left(-\frac1\infty\ri
 ### Step 7 — Area under a curve, and the sign trap
 
 $$\text{Area}=\int_a^b y\,dx$$
-This works directly when the curve stays on **one side** of the $x$-axis throughout $[a,b]$. **If the curve crosses the $x$-axis inside the interval**, a single integral straight across will let positive and negative regions **cancel**, silently reporting too small a value for the true area — in the worst case, exactly $0$. The fix: find where the curve crosses zero, **split the integral there**, and take the **absolute value** of each piece before adding.
+This works directly when the curve stays on **one side** of the $x$-axis for the whole of $[a,b]$. **If the curve crosses the $x$-axis inside the interval, be careful.** One integral across the whole interval lets the parts above and below the axis **cancel**. You then get an area that is too small, or even $0$. The fix:
+1. find where the curve crosses the axis;
+2. **split the integral there**;
+3. take the **size** (absolute value) of each part, then add.
 
 <figure class="graph" id="fig-in-signed">
 <svg viewBox="0 0 560 410" width="100%" role="img" aria-label="The graph of y equals x squared minus 4x between x equals 0 and x equals 5. It dips below the x-axis from 0 to 4, shaded orange, and rises above it from 4 to 5, shaded blue. A single integral from 0 to 5 would let the two regions cancel.">
@@ -318,7 +321,7 @@ where $a,b$ are the $x$-coordinates where the two graphs intersect (found by set
 ### Step 9 — Area bounded by lines parallel to the axes
 
 Sometimes a region's boundary is given by lines like $x=k$ or $y=k$ rather than the axes themselves. Two common adjustments:
-- If the region is bounded by a curve, the $x$-axis, and vertical lines $x=a,\,x=b$ (not necessarily where the curve meets the axis) — just use those as your limits directly in Step 7.
+- If the region is bounded by a curve, the $x$-axis and vertical lines $x=a$ and $x=b$, use those as your limits in Step 7. (They do not have to be where the curve meets the axis.)
 - If the natural boundary is horizontal (for example, a region bounded by a curve, the $y$-axis and a line $y=k$), it can be easier to **integrate with respect to $y$**. Rearrange the curve's equation to $x=g(y)$, then use $\displaystyle\int_c^d x\,dy$. Example 15 shows this in full.
 
 ### Step 10 — Volume of revolution about the $x$-axis
@@ -406,9 +409,14 @@ $$V=\pi\int_a^b(\text{outer})^2\,dx-\pi\int_a^b(\text{inner})^2\,dx=\pi\int_a^b\
 
 **When the graphs cross, split the area.** The "upper minus lower" order flips wherever the graphs intersect, so find every intersection and integrate piece by piece. Example: $y=x^3$ and $y=x$ meet at $x=-1,0,1$. On $(-1,0)$ the cubic is above the line, on $(0,1)$ the line is above the cubic: area $=\displaystyle\int_{-1}^0(x^3-x)\,dx+\int_0^1(x-x^3)\,dx=\dfrac14+\dfrac14=\dfrac12$. A single integral over $[-1,1]$ would cancel to $0$.
 
-**Unknown bounds and inverse area problems.** The area (or value of the integral) is given and a limit or a parameter is unknown: integrate first, then solve the resulting equation, and use the context to reject impossible roots. Examples: (i) $\displaystyle\int_0^k(2x+1)\,dx=12$ gives $k^2+k=12$, $(k-3)(k+4)=0$, and $k=3$ because the upper limit must be positive here. (ii) The region between $y=kx$ and $y=x^2$ for $k>0$ lies between $x=0$ and $x=k$: area $=\displaystyle\int_0^k(kx-x^2)\,dx=\dfrac{k^3}{2}-\dfrac{k^3}{3}=\dfrac{k^3}{6}$; if the area is $36$ then $k^3=216$ and $k=6$.
+**Unknown limits, working backwards from an area.** Sometimes the area (or the value of the integral) is given, and a limit or a constant is unknown. Integrate first. Then solve the equation you get. Use the situation to reject impossible roots. Examples:
+- (i) $\displaystyle\int_0^k(2x+1)\,dx=12$ gives $k^2+k=12$, so $(k-3)(k+4)=0$. Here the top limit must be positive, so $k=3$.
+- (ii) For $k>0$, the region between $y=kx$ and $y=x^2$ lies between $x=0$ and $x=k$. Its area is $\displaystyle\int_0^k(kx-x^2)\,dx=\dfrac{k^3}{2}-\dfrac{k^3}{3}=\dfrac{k^3}{6}$. If the area is $36$, then $k^3=216$, so $k=6$.
 
-**Volumes: choose the slice that matches the axis.** About the $x$-axis a vertical slice is a disc, $V=\pi\int y^2\,dx$; for a region between $y=2x$ and $y=x^2$ ($0\leq x\leq2$) each slice is a ring (washer), $V=\pi\int_0^2\left[(2x)^2-(x^2)^2\right]dx=\dfrac{64\pi}{15}$. About the $y$-axis slice horizontally and write $x$ in terms of $y$: for $y=x^2$ between $y=0$ and $y=4$, $V=\pi\int_0^4y\,dy=8\pi$.
+**Volumes: slice the shape to match the axis.**
+- About the $x$-axis, a vertical slice is a disc, so $V=\pi\int y^2\,dx$.
+- For the region between $y=2x$ and $y=x^2$ ($0\leq x\leq2$), each slice is a ring (a washer). So $V=\pi\int_0^2\left[(2x)^2-(x^2)^2\right]dx=\dfrac{64\pi}{15}$.
+- About the $y$-axis, slice horizontally and write $x$ in terms of $y$. For $y=x^2$ from $y=0$ to $y=4$: $V=\pi\int_0^4y\,dy=8\pi$.
 
 <figure class="graph" id="fig-in-washer">
 <svg viewBox="0 0 400 500" width="100%" role="img" aria-label="The region between y equals x squared and y equals 2x for x from 0 to 2, shaded, with its mirror image below the axis dashed. Spun about the x-axis it makes a solid with a hollow core: at x equals 1 the slice is a ring with outer radius 2 and inner radius 1.">
@@ -642,13 +650,13 @@ Since $8^{4/3}=\left(8^{1/3}\right)^4=2^4=16$: $$\text{Area}=\frac34(16)=12$$
 ## Tips & tricks (exam speed)
 
 - **Never forget "$+c$" on an indefinite integral** — but never write it on a definite integral, where it always cancels.
-- **The reverse chain rule needs the extra factor of $a$.** For $(ax+b)^n$, you divide by $a(n+1)$, not just $n+1$ — forgetting the $a$ is the single most common slip in this whole topic.
+- **The reverse chain rule needs the extra $a$.** For $(ax+b)^n$, divide by $a(n+1)$, not just by $n+1$. Forgetting the $a$ is the most common slip in this whole topic.
 - **Before computing any area, sketch (even roughly) and check for an $x$-axis crossing.** A five-second sketch prevents the single biggest source of wrong answers here.
 - **A negative "area" is a warning sign, not a final answer.** If you get a negative value where you expected an area, there are two possible reasons. Either the curve crosses the axis, so take the absolute value of each part (Step 7), or you subtracted the upper and lower curves the wrong way round (Step 8).
-- **Volume of revolution never needs sign-splitting.** Since you're squaring $y$ (or $x$) before integrating, a curve that dips below the axis causes no trouble at all — a nice change from area questions.
-- **"Region not bounded by the axis" always means outer-squared-minus-inner-squared**, integrated once (not two separate volumes calculated and then subtracted at the end with possible sign confusion) — see Examples 11–12.
+- **Volumes never need splitting at the axis.** You square $y$ (or $x$) before integrating, so a curve that goes below the axis causes no problem. This is easier than area questions.
+- **"Region not touching the axis" always means outer squared minus inner squared**, in one integral. Do not work out two separate volumes and subtract at the end, because signs get confused. See Examples 11–12.
 - **Reuse Quadratics for every intersection.** Finding where a curve meets the axis, a line, or another curve is always the Quadratics factorising/formula toolkit — nothing new to learn there.
-- **An improper integral can be improper at *either* end, and for either reason** (the limit itself is infinite, or $f(x)$ is simply undefined there) — **check both endpoints**, not just a quick glance for an "$\infty$" symbol. $f(x)$ blowing up at the upper limit is just as valid a case as at the lower limit (Step 6).
+- **An improper integral can be improper at *either* end, for either reason.** The limit may be infinite, or $f(x)$ may be undefined there. **Check both ends**; do not just look for an "$\infty$" sign. $f(x)$ can blow up at the top limit just as it can at the bottom limit (Step 6).
 - **Swapping a definite integral's limits flips its sign** ($\int_a^b=-\int_b^a$) — a quick way to reuse a value you've already computed instead of re-integrating.
 - **"Show two areas are equal" questions can often be split using a straight-edged shape.** You can find its area without integration. If one boundary is a chord, tangent or normal (a straight line), find the area of the trapezium or triangle under it with the usual area formula. Then subtract the curved area, found by integration. Often (whole straight-edged shape) $=$ (area under curve) $+$ (area between curve and line). So proving the two areas equal needs just one integration and one subtraction (see R13).
 - **When you find the area between a curve and its own tangent (or normal), (curve $-$ line) always has a *repeated* root at the point where they touch.** This is a perfect-square factor. Factor it out directly instead of solving the cubic or quartic from scratch (see R14).
@@ -660,7 +668,7 @@ Since $8^{4/3}=\left(8^{1/3}\right)^4=2^4=16$: $$\text{Area}=\frac34(16)=12$$
 - **Adding "$+c$" to a definite integral**, or forgetting it on an indefinite one.
 - **Integrating straight across an $x$-axis crossing without splitting**, silently cancelling positive and negative area.
 - **Subtracting curve expressions in the wrong order** for area-between-curves questions, producing (and sometimes just reporting) a negative area.
-- **Forgetting to rearrange for $x=g(y)$ before integrating with respect to $y$** (Step 9/11/Example 15) — trying to integrate the original $y=f(x)$ form directly with respect to $y$, which isn't valid.
+- **Forgetting to rearrange to $x=g(y)$ before integrating with respect to $y$** (Steps 9 and 11, Example 15). You cannot integrate $y=f(x)$ with respect to $y$ as it stands.
 - **Computing only the outer volume and forgetting to subtract the inner one** in "region not touching the axis" volume questions.
 - **Sign errors evaluating $F(b)-F(a)$**, especially when $a$ is negative — a very easy place to drop a minus sign.
 - **Only ever checking the lower limit for "does this blow up?"**, missing an improper integral where the function is undefined at the *upper* limit instead (Step 6, case 4).
@@ -671,7 +679,7 @@ What Cambridge examiners report, session after session, about this topic. These 
 
 - **Area or volume? Read the question.** Some candidates calculated an area when the question asked for a volume of revolution, or the reverse.
 - **Substitute the lower limit properly.** A common error in volume questions was assuming that the limit $x=0$ makes the whole expression $0$. For $\big[(x-3)^5/5\big]$ at $x=0$ the value is $-\tfrac{243}{5}$, not $0$.
-- **Show the limits substituted.** Candidates who used a calculator to get the numerical value of a definite integral, without showing the limits substituted into their integrated expression, could not be awarded the final marks.
+- **Show the limits put in.** Some students used a calculator to get the value of a definite integral. They did not show the limits put into their integrated expression, so they could not get the final marks.
 
 **Sources:** [Examiner report, June 2021](https://examsolutions.s3.eu-west-2.amazonaws.com/exam+papers/maths/IAL/9709_s21_er.pdf) · [Examiner report, June 2019](https://mes.govmu.org/mes/2020/pdf/9709_s19_er.pdf) · [ExamPilot: 9709 Integration](https://exampilot.io/cambridge/9709/pure-1/integration)
 
@@ -809,7 +817,7 @@ The end-of-chapter review set for textbook Chapter 9 (which matches syllabus sec
 (b) Both equations give $x$ directly in terms of $y$: line $x=\dfrac{3y+1}2$, curve $x=\dfrac{y^2+1}2$. Line is to the right of the curve for $0<y<3$ (check $y=1$: line $x=2>$ curve $x=1$). Area $=\displaystyle\int_0^3\left(\dfrac{3y+1}2-\dfrac{y^2+1}2\right)dy=\dfrac12\int_0^3(3y-y^2)dy=\dfrac12\left[\dfrac{3y^2}2-\dfrac{y^3}3\right]_0^3=\dfrac12(13.5-9)=\dfrac12(4.5)=\dfrac94$.
 
 **Solution R10.** (a) $B$: $x=0\implies y=\sqrt1=1$, so $B=(0,1)$. $C$: $y=3\implies9=1+2x\implies x=4$, so $C=(4,3)$.
-(b) $\dfrac{dy}{dx}=(1+2x)^{-1/2}$. At $x=4$: $\dfrac1{\sqrt9}=\dfrac13$. Normal gradient $=-3$. Normal: $y-3=-3(x-4)\implies y=-3x+15$, i.e. $3x+y=15$.
+(b) $\dfrac{dy}{dx}=(1+2x)^{-1/2}$. At $x=4$: $\dfrac1{\sqrt9}=\dfrac13$. Normal gradient $=-3$. Normal: $y-3=-3(x-4)\implies y=-3x+15$, that is, $3x+y=15$.
 (c) Rearranged: $x=\dfrac{y^2-1}2$. $x^2=\dfrac{(y^2-1)^2}4=\dfrac{y^4-2y^2+1}4$. $\displaystyle\int x^2\,dy=\dfrac14\left(\dfrac{y^5}5-\dfrac{2y^3}3+y\right)$. At $y=3$: $\dfrac{243}5-18+3=\dfrac{168}5$. At $y=1$: $\dfrac15-\dfrac23+1=\dfrac8{15}$. $F(3)-F(1)=\dfrac{168}5-\dfrac8{15}=\dfrac{504-8}{15}=\dfrac{496}{15}$. $V=\dfrac\pi4\cdot\dfrac{496}{15}=\dfrac{124\pi}{15}$.
 
 **Solution R11.** (a) $y=\dfrac2{\sqrt{x+1}}\implies\sqrt{x+1}=\dfrac2y\implies x+1=\dfrac4{y^2}\implies x=\dfrac4{y^2}-1$ ✓.
@@ -859,7 +867,9 @@ These question types are among the hardest on the real Paper 1, so they repay re
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for area and volume of revolution questions.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**About the sources:** the theory is based on the syllabus's own examples, all from Cambridge's public teaching guidance: $\int(2x^3-5x+1)\,dx$, $\int(2x+3)^{-2}\,dx$, the $\sqrt{2x+1}$ constant-of-integration example, the two improper integrals, and the $y=9-x^2$ / $y=5$ volume example. It was also checked against the textbook's Chapter 9 checklist and learning objectives. The worked examples and practice set are original, written in the style of real 9709 questions. In the verified set, R7, R9, R10, R11, R12, R13 and R14 have exact Cambridge citations (Paper 11: June 2010 Q4, November 2012 Q8, November 2011 Q10, June 2012 Q11, June 2013 Q9, June 2015 Q10, November 2013 Q10). R1–R6, R8 and R15 come from the same end-of-chapter review set, which gave no citation for them.
+**About the sources:** the theory is based on the syllabus's own examples, all from Cambridge's public teaching guidance: $\int(2x^3-5x+1)\,dx$, $\int(2x+3)^{-2}\,dx$, the $\sqrt{2x+1}$ constant-of-integration example, the two improper integrals, and the $y=9-x^2$ / $y=5$ volume example. It was also checked against the textbook's Chapter 9 checklist and learning objectives. The worked examples and practice set are new, written in the style of real 9709 questions.
+- These have exact Cambridge codes: R7, R9, R10, R11, R12, R13 and R14 (Paper 11: June 2010 Q4, November 2012 Q8, November 2011 Q10, June 2012 Q11, June 2013 Q9, June 2015 Q10, November 2013 Q10).
+- R1–R6, R8 and R15 come from the same end-of-chapter review set, which gave no codes for them.
 
 ---
 

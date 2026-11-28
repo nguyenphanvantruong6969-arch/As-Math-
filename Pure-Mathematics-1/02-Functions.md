@@ -63,7 +63,7 @@ Functions are the *language* of the rest of Pure Mathematics. Every later topic 
 Make these automatic now, and every later topic gets easier.
 
 **Connections to other topics:**
-- **Trigonometry** — the syllabus explicitly allows transformation questions on trig graphs ($y=\sin x \to y=3\sin(x-30°)$, etc.); Step 6 below is directly reused there.
+- **Trigonometry** — the syllabus clearly allows transformation questions on trig graphs ($y=\sin x \to y=3\sin(x-30°)$, etc.); Step 6 below is directly reused there.
 - **Coordinate geometry / graphs generally** — sketching *any* transformed curve (not just named functions) uses exactly the four building blocks in Step 6.
 - **Differentiation** — later, "is this function one-one" can be answered instantly from the sign of $f'(x)$ (strictly increasing/decreasing ⟹ one-one); until then, use the tests in Step 2.
 
@@ -85,13 +85,13 @@ Make these automatic now, and every later topic gets easier.
 
 **In plain words:** a function takes each allowed input to exactly one output. The domain is everything you are allowed to put in; the range is everything that actually comes out.
 
-A **function** $f$ takes every element of a set (the **domain**) and maps it to **exactly one** element of another set. If some input could give two different outputs, it is **not a function** — e.g. $x\mapsto \pm\sqrt{x}$ for $x\geq 0$ is not a function, because $x=4$ would map to both $2$ and $-2$.
+A **function** $f$ takes every element of a set (the **domain**) and maps it to **exactly one** element of another set. If some input could give two different outputs, it is **not a function** — for example, $x\mapsto \pm\sqrt{x}$ for $x\geq 0$ is not a function, because $x=4$ would map to both $2$ and $-2$.
 
 - **Domain** — the set of allowed inputs (values $x$ is allowed to take).
 - **Range** — the set of actual outputs the function produces (not just "whatever looks plausible" — you must work it out from the domain).
 - **Notation** — $f:x\mapsto x^2+1$ or $f(x)=x^2+1$ both mean the same thing.
 
-**Finding the range, in words:** picture the domain as a strip on the $x$-axis; the range is whatever slice of the $y$-axis the graph covers as $x$ sweeps across that strip. Always check the domain's *endpoints* and any *turning point* that falls inside it — those three things between them fix the range.
+**Finding the range, in words:** picture the domain as a strip on the $x$-axis. The range is the part of the $y$-axis that the graph covers as $x$ moves across that strip. Always check the two *ends* of the domain and any *turning point* inside it. Together, these fix the range.
 
 **Mini example:** find the range of $f(x)=x^2+1$ for $-1\leq x\leq2$. The endpoints give $f(-1)=2$ and $f(2)=5$, but the turning point $x=0$ lies inside the domain and gives $f(0)=1$. So the range is $1\leq f(x)\leq5$. Using only the endpoints would wrongly give $2\leq f(x)\leq5$.
 
@@ -151,11 +151,11 @@ A **function** $f$ takes every element of a set (the **domain**) and maps it to 
 **Mini example:** $f(x)=x^2$ for $x\in\mathbb{R}$ is many-one, because $f(3)=f(-3)=9$. The same rule on the smaller domain $x\geq0$ is one-one, because the negative inputs that caused the clash are no longer allowed.
 
 - **One-one (injective):** every output value comes from only **one** input value.
-- **Many-one:** at least one output value comes from **more than one** input (e.g. $f(x)=x^2$ on $\mathbb{R}$, since $f(2)=f(-2)=4$).
+- **Many-one:** at least one output value comes from **more than one** input (for example, $f(x)=x^2$ on $\mathbb{R}$, since $f(2)=f(-2)=4$).
 
 **The horizontal line test:** sketch the graph; if **any** horizontal line crosses it more than once, the function is many-one. If every horizontal line crosses at most once, it's one-one.
 
-**Why you should care immediately:** only a one-one function has a genuine inverse *function*. A many-one function's "inverse" would have to send one input to two different outputs — which breaks the definition of a function. This is why questions constantly restrict the domain (e.g. "for $x\geq 0$") — it's specifically done to force a many-one function to become one-one on that smaller domain.
+**Why you should care immediately:** only a one-one function has a genuine inverse *function*. A many-one function's "inverse" would have to send one input to two different outputs — which breaks the definition of a function. This is why questions constantly restrict the domain (for example, "for $x\geq 0$") — it's specifically done to force a many-one function to become one-one on that smaller domain.
 
 <figure class="graph graph--wide" id="fig-func-one-one">
 <svg viewBox="0 0 740 350" width="100%" role="img" aria-label="Two graphs with a horizontal test line. The parabola y equals x squared minus 4 is cut twice by y equals 5, at x equals minus 3 and 3, so it is many-one. The cubic y equals x cubed is cut once by y equals 8, at x equals 2, so it is one-one.">
@@ -216,7 +216,11 @@ $fg(x)$ means $f(g(x))$: **apply the right-hand function first**, then feed its 
 
 **The existence condition (this is the syllabus's own wording, and it is tested directly):** you can form the composite $fg$ only when the **range of $g$** (applied first) lies inside the **domain of $f$** (applied second). If it does not, the composite works only on the part of the domain where this is true. You may need to state a restricted domain for the composite.
 
-**Composites of rational functions — exclusions come from two places.** Take $f(x)=\dfrac{2}{x-1}$ for $x\neq1$ and $g(x)=\dfrac1x$ for $x\neq0$. Then $fg(x)=f\!\left(\dfrac1x\right)=\dfrac{2}{\frac1x-1}=\dfrac{2x}{1-x}$. Two values must be excluded from the domain of $fg$: $x=0$, because $g(0)$ does not exist, and $x=1$, because $g(1)=1$ lands on the value $f$ cannot accept. The simplified form $\dfrac{2x}{1-x}$ only *shows* $x\neq1$, so state $x\neq0$ yourself. The range follows the same care: $y=\dfrac{2x}{1-x}$ rearranges to $x=\dfrac{y}{y+2}$, so $y\neq-2$, and $y=0$ would need $x=0$, which is excluded, so the range is every real number except $-2$ and $0$.
+**Composites of fractions — values to exclude come from two places.** Take $f(x)=\dfrac{2}{x-1}$ for $x\neq1$ and $g(x)=\dfrac1x$ for $x\neq0$. Then $fg(x)=f\!\left(\dfrac1x\right)=\dfrac{2}{\frac1x-1}=\dfrac{2x}{1-x}$. Two values must be left out of the domain of $fg$:
+- $x=0$, because $g(0)$ does not exist;
+- $x=1$, because $g(1)=1$, and $f$ cannot take the input $1$.
+
+The simplified form $\dfrac{2x}{1-x}$ only *shows* $x\neq1$, so you must state $x\neq0$ yourself. Take the same care with the range. $y=\dfrac{2x}{1-x}$ rearranges to $x=\dfrac{y}{y+2}$, so $y\neq-2$. Also, $y=0$ would need $x=0$, which is excluded. So the range is every real number except $-2$ and $0$.
 
 <figure class="graph" id="fig-func-composite-order">
 <svg viewBox="0 0 560 380" width="100%" role="img" aria-label="Two parabolas for f of x equals 2x plus 1 and g of x equals x squared. The black curve is fg of x equals 2x squared plus 1 and the blue curve is gf of x equals the square of 2x plus 1. They meet only at (0, 1) and (minus 2, 9), and at x equals 1 the outputs differ: fg gives 3 and gf gives 9.">
@@ -346,7 +350,7 @@ The inverse $f^{-1}$ "undoes" $f$: if $f(a)=b$ then $f^{-1}(b)=a$. It exists **o
 
 **In plain words:** running the machine backwards swaps inputs and outputs, so every point $(a,b)$ becomes $(b,a)$. Swapping the coordinates of every point is exactly a reflection in the line $y=x$.
 
-The graph of $y=f^{-1}(x)$ is the graph of $y=f(x)$ **reflected in the line $y=x$**. If $(a,b)$ lies on $y=f(x)$, then $(b,a)$ lies on $y=f^{-1}(x)$ — swapping coordinates *is* the reflection. Sketches should always show the mirror line $y=x$ explicitly (Cambridge notes this directly).
+The graph of $y=f^{-1}(x)$ is the graph of $y=f(x)$ **reflected in the line $y=x$**. If $(a,b)$ lies on $y=f(x)$, then $(b,a)$ lies on $y=f^{-1}(x)$ — swapping coordinates *is* the reflection. Sketches should always show the mirror line $y=x$ clearly (Cambridge notes this directly).
 
 **Self-inverse functions — when $f$ is its own inverse.** If $f(x)=f^{-1}(x)$ for every $x$ in the domain, $f$ is called **self-inverse**. Two facts follow:
 
@@ -404,7 +408,11 @@ The graph of $y=f^{-1}(x)$ is the graph of $y=f(x)$ **reflected in the line $y=x
 <figcaption><strong>f⁻¹ is f reflected in y = x.</strong> f(x) = x² − 2 for x ≥ 0, so f⁻¹(x) = √(x + 2) for x ≥ −2. Every point (a, b) of f becomes (b, a): (0, −2) → (−2, 0), (1, −1) → (−1, 1), (3, 7) → (7, 3). The two graphs meet on the mirror line, where f(x) = x gives x = 2.</figcaption>
 </figure>
 
-**Rational inverses and interval ranges.** For $f(x)=\dfrac{2x+1}{x-3}$ with $x\neq3$: write $x=\dfrac{2y+1}{y-3}$, so $xy-3x=2y+1$, $y(x-2)=3x+1$ and $f^{-1}(x)=\dfrac{3x+1}{x-2}$. The domain of $f^{-1}$ is the range of $f$. Since $f(x)=2+\dfrac{7}{x-3}$, the output $2$ is never reached, so the domain of $f^{-1}$ is $x\neq2$. On a restricted domain the range becomes an interval: for $x\geq5$, $f$ falls from $f(5)=\dfrac{11}{2}$ towards $2$ without reaching it, so the range is $2<f(x)\leq\dfrac{11}{2}$ and the inverse has domain $2<x\leq\dfrac{11}{2}$.
+**Inverses of fractions, and ranges on an interval.** Take $f(x)=\dfrac{2x+1}{x-3}$ with $x\neq3$. Write $x=\dfrac{2y+1}{y-3}$. Then $xy-3x=2y+1$, so $y(x-2)=3x+1$, and $f^{-1}(x)=\dfrac{3x+1}{x-2}$.
+
+The domain of $f^{-1}$ is the range of $f$. Since $f(x)=2+\dfrac{7}{x-3}$, the output $2$ is never reached. So the domain of $f^{-1}$ is $x\neq2$.
+
+On a restricted domain, the range becomes an interval. For $x\geq5$, $f$ falls from $f(5)=\dfrac{11}{2}$ towards $2$ but never reaches it. So the range is $2<f(x)\leq\dfrac{11}{2}$, and the inverse has domain $2<x\leq\dfrac{11}{2}$.
 
 <figure class="graph" id="fig-func-rational-inverse">
 <svg viewBox="0 0 440 420" width="100%" role="img" aria-label="Graph of f of x equals 2x plus 1 over x minus 3 in black, with dim asymptotes x equals 3 and y equals 2, and its inverse 3x plus 1 over x minus 2 in blue, with asymptotes x equals 2 and y equals 3. The two curves are mirror images in the dashed line y equals x; the point (4, 9) on f becomes (9, 4) on the inverse.">
@@ -475,7 +483,7 @@ The graph of $y=f^{-1}(x)$ is the graph of $y=f(x)$ **reflected in the line $y=x
 | $y=f(x)+a$ | shift **up** $a$ (if $a>0$) | $\binom{0}{a}$ |
 | $y=f(x+a)$ | shift **left** $a$ (if $a>0$) | $\binom{-a}{0}$ |
 
-The $x$-direction one is the classic trap: $f(x+a)$ moves the graph **left**, not right, when $a$ is positive — replacing $x$ with $x+a$ makes the function reach its old value $a$ units *earlier*.
+The $x$-direction one is the classic trap. When $a$ is positive, $f(x+a)$ moves the graph **left**, not right. This is because replacing $x$ with $x+a$ makes the function reach each old value $a$ units *earlier*.
 
 **(b) Stretches**
 
@@ -571,7 +579,11 @@ Cambridge expects the exact words **translation, reflection, stretch**. Words li
 **In plain words:** if the two changes act on different axes, the order does not matter. If they act on the same axis, the order changes the numbers, so factor the bracket first and say which order you are using.
 
 - If the two transformations act on **different axes** (one is an $x$-direction change, the other a $y$-direction change), they're independent — describe each fully, and either order is correct.
-- If **both** transformations act on the **same axis** (e.g. $f(3x-6)$, two $x$-direction operations), the order you apply them in changes the numbers you must quote. Factor the bracket first — write $bx+c$ as $b\left(x+\frac{c}{b}\right)$ — then either: *(i)* stretch (using $b$) then translate (using $\frac{c}{b}$), or *(ii)* translate (using $c$) then stretch (using $b$). Both are valid *as long as you state which order you used and quote the matching number* — mixing the numbers from one order with the description from the other is the single most common error here.
+- If **both** transformations act on the **same axis** (for example $f(3x-6)$, two $x$-direction changes), the order changes the numbers you must give. First factor the bracket: write $bx+c$ as $b\left(x+\frac{c}{b}\right)$. Then choose one order:
+  - *(i)* stretch (using $b$), then translate (using $\frac{c}{b}$); or
+  - *(ii)* translate (using $c$), then stretch (using $b$).
+
+  Both are correct *if you say which order you used and give the matching numbers*. The most common error is mixing the numbers from one order with the description of the other.
 - **Reflections count as same-axis operations too.** A reflection in the $y$-axis ($f(-x)$) acts in the $x$-direction. So it is on the "same axis" as any other $x$-direction change, such as a translation or stretch in $x$. The warning that order matters applies to a reflection plus a translation, just as it does to a stretch plus a translation (see Example 9).
 - **A memory aid (it does not replace factoring):**
   - For **vertical** ($y$-direction) combinations, the order of the graph changes matches normal arithmetic. In $y=af(x)+d$ you multiply by $a$, then add $d$, and the transformations happen in that same order. No factoring is needed, because $x$ is not touched.
@@ -695,18 +707,18 @@ Cambridge expects the exact words **translation, reflection, stretch**. Words li
 
 ### Step 8 — Reconstructing a function from conditions
 
-**In plain words:** when a question gives facts about a function instead of its formula, turn each fact into an equation for the unknown constants, then use any stated restriction to choose between solutions.
+**In plain words:** sometimes a question gives facts about a function instead of its formula. Turn each fact into an equation for the unknown constants. Then use any given restriction to choose between the answers.
 
 **Example (linear, with a composite):** $f(x)=ax+b$ with $a>2$, $f(2)=7$ and $ff(1)=13$. From $f(2)=7$: $b=7-2a$. Then $ff(1)=f(a+b)=a(a+b)+b=13$. Substituting $b$ gives $a^2-5a+6=0$, so $a=2$ or $a=3$. The condition $a>2$ rejects $a=2$, leaving $a=3$, $b=1$. Check: $f(1)=4$, $f(4)=13$ ✓.
 
 **Example (quadratic, from the vertex):** a quadratic has minimum point $(2,-1)$ and passes through $(0,3)$. Write $f(x)=a(x-2)^2-1$; then $3=4a-1$, so $a=1$ and $f(x)=x^2-4x+3$.
 
 
-### Extension — piecewise-defined functions (not its own syllabus line, but genuinely examined)
+### Extension — piecewise-defined functions (not its own syllabus line, but examined)
 
-A function can be defined by a *different rule on different pieces of the domain*, e.g. $f(x)=3x-2$ for $-1\leq x\leq 1$ and $f(x)=\frac{4}{5-x}$ for $1<x\leq4$. Two adjustments to the methods above:
+A function can be defined by a *different rule on different pieces of the domain*, for example, $f(x)=3x-2$ for $-1\leq x\leq 1$ and $f(x)=\frac{4}{5-x}$ for $1<x\leq4$. Two adjustments to the methods above:
 - **Range:** find the range of *each piece separately* (using Step 1's method on that piece's own restricted domain), then take the union.
-- **Inverse:** invert *each piece separately*, exactly as in Step 4 — and the domain of each piece of $f^{-1}$ is the **range of that same piece of $f$** (not the whole function's range).
+- **Inverse:** find the inverse of *each piece separately*, as in Step 4. The domain of each piece of $f^{-1}$ is the **range of the same piece of $f$**. It is not the range of the whole function.
 
 See Example 10 below for this worked in full.
 
@@ -772,7 +784,7 @@ $x^2\geq 0$ for all real $x$, with minimum $0$ at $x=0$, so $g(x)\geq 1$.
 
 *$f:x\mapsto\sqrt{x}$ for $x\geq 0$, and $g:x\mapsto x-3$ for $x\in\mathbb{R}$. Find $fg(x)$ and $gf(x)$, stating any domain restriction needed.*
 
-**$fg(x)=f(g(x))$** — $g$ acts first. Check: range of $g$ is $\mathbb{R}$; domain of $f$ is $[0,\infty)$. Since $\mathbb{R}\not\subseteq[0,\infty)$, $fg$ is **not** defined for every real $x$ — it only works where $g(x)\geq 0$, i.e. $x\geq 3$.
+**$fg(x)=f(g(x))$** — $g$ acts first. Check: range of $g$ is $\mathbb{R}$; domain of $f$ is $[0,\infty)$. Since $\mathbb{R}\not\subseteq[0,\infty)$, $fg$ is **not** defined for every real $x$ — it only works where $g(x)\geq 0$, that is, $x\geq 3$.
 $$fg(x)=f(x-3)=\sqrt{x-3}, \qquad x\geq 3$$
 
 **$gf(x)=g(f(x))$** — $f$ acts first. Check: range of $f$ is $[0,\infty)$; domain of $g$ is $\mathbb{R}$. Since $[0,\infty)\subseteq\mathbb{R}$ always, $gf$ is defined over $f$'s **whole natural domain**:
@@ -784,7 +796,7 @@ $$gf(x)=g(\sqrt{x})=\sqrt{x}-3, \qquad x\geq 0$$
 
 *$h:x\mapsto (2x+3)^2-4$ for $x<-\frac32$. Show $h$ is one-one, find $h^{-1}(x)$, and state its domain.*
 
-**One-one check:** completing the square, $h(x)=(2x+3)^2-4$ has its vertex (minimum) exactly at $x=-\frac32$. The domain $x<-\frac32$ lies entirely to the *left* of the vertex, where $h$ is strictly **decreasing** — a strictly monotonic function can never repeat an output, so $h$ is one-one on this domain.
+**One-one check:** completing the square gives $h(x)=(2x+3)^2-4$. Its vertex (minimum) is at $x=-\frac32$. The domain $x<-\frac32$ is entirely to the *left* of the vertex, where $h$ is always **decreasing**. A function that only goes down can never repeat an output. So $h$ is one-one on this domain.
 
 **Finding the inverse:** let $y=(2x+3)^2-4$.
 $$y+4=(2x+3)^2 \implies 2x+3=\pm\sqrt{y+4}$$
@@ -820,9 +832,9 @@ Since $(a,b)$ on $y=h(x)$ implies $(b,a)$ on $y=h^{-1}(x)$: from $h(-2)=-3$, the
 - $x+2$ inside the function: translation, vector $\binom{-2}{0}$ (left 2 units).
 - The factor of $3$ outside: stretch, scale factor 3, parallel to the $y$-axis.
 
-Since one acts on $x$ and the other on $y$, they're independent: "translate left 2, then stretch $y$ by 3" and "stretch $y$ by 3, then translate left 2" are **both** fully correct descriptions with no change of numbers.
+One change acts on $x$ and the other on $y$, so they do not affect each other. "Translate left 2, then stretch $y$ by 3" and "stretch $y$ by 3, then translate left 2" are **both** correct, with the same numbers.
 
-### Example 8 — Combined transformation, same axis (why the order genuinely changes the numbers)
+### Example 8 — Combined transformation, same axis (why the order changes the numbers)
 
 *Give two different, fully correct pairs of transformations that each map $y=f(x)$ to $y=f(3x-6)$.*
 
@@ -844,7 +856,7 @@ Rewrite the bracket to expose the structure: $3-x = -(x-3)$, so we need $f(-(x-3
 
 **Order B (equally valid, different number):** start from $f(x+3)$ — a **translation, vector $\binom{-3}{0}$** (left 3). Then replace $x$ with $-x$: $f(-x+3)=f(3-x)$ — a **reflection in the $y$-axis**.
 
-Check Order B directly: $f(-x+3)=f(3-x)$ ✓. Both orders are fully correct, but the translation is "right 3" in Order A and "left 3" in Order B — exactly the same same-axis warning as Example 8, just with a reflection standing in for one of the stretches.
+Check Order B directly: $f(-x+3)=f(3-x)$ ✓. Both orders are correct. But the translation is "right 3" in Order A and "left 3" in Order B. This is the same same-axis warning as in Example 8, with a reflection in place of a stretch.
 
 ### Example 10 — Range and inverse of a piecewise-defined function
 
@@ -857,8 +869,8 @@ Check Order B directly: $f(-x+3)=f(3-x)$ ✓. Both orders are fully correct, but
 Union: the overall range of $f$ is $-5\leq f(x)\leq 4$.
 
 **Inverse, piece by piece:**
-- First piece: $y=3x-2 \implies x=\dfrac{y+2}{3}$. This piece of $f^{-1}$ takes the domain equal to the range of this piece of $f$, i.e. $-5\leq x\leq 1$: $\quad f^{-1}(x)=\dfrac{x+2}{3}$ for $-5\leq x\leq 1$.
-- Second piece: $y=\dfrac{4}{5-x} \implies y(5-x)=4 \implies x=5-\dfrac4y$. Domain of this piece of $f^{-1}$ is the range of this piece of $f$, i.e. $1<x\leq4$: $\quad f^{-1}(x)=5-\dfrac4x$ for $1<x\leq4$.
+- First piece: $y=3x-2 \implies x=\dfrac{y+2}{3}$. This piece of $f^{-1}$ takes the domain equal to the range of this piece of $f$, that is, $-5\leq x\leq 1$: $\quad f^{-1}(x)=\dfrac{x+2}{3}$ for $-5\leq x\leq 1$.
+- Second piece: $y=\dfrac{4}{5-x} \implies y(5-x)=4 \implies x=5-\dfrac4y$. Domain of this piece of $f^{-1}$ is the range of this piece of $f$, that is, $1<x\leq4$: $\quad f^{-1}(x)=5-\dfrac4x$ for $1<x\leq4$.
 
 $$f^{-1}(x)=\begin{cases}\dfrac{x+2}{3} & -5\leq x\leq 1\\[4pt] 5-\dfrac4x & 1<x\leq4\end{cases}$$
 
@@ -868,22 +880,22 @@ $$f^{-1}(x)=\begin{cases}\dfrac{x+2}{3} & -5\leq x\leq 1\\[4pt] 5-\dfrac4x & 1<x
 
 ## Tips & tricks (exam speed)
 
-- **Domain first, always.** Before finding a range, an inverse, or checking one-one-ness, write the domain down explicitly — most marks lost in this topic come from silently forgetting a domain restriction exists.
-- **"Range of f⁻¹" is a free answer.** The range of $f^{-1}$ is always just the domain of $f$ — if you're ever asked for it, you don't need to touch $f^{-1}$'s formula at all.
-- **Self-check an inverse instantly:** pick any value in the domain, e.g. $x=a$, compute $f(a)=b$, then check $f^{-1}(b)=a$. Thirty seconds of arithmetic catches almost every algebra slip.
-- **For "which function acts first" confusion:** read $fg(x)$ as "$f$ of $g$ of $x$" out loud — the function you say *last* is the one whose *variable* you're substituting into, which is the one that acts first.
-- **For transformations, track two or three key points**, not the whole curve — pick the intercepts or the turning point of the original graph, apply the transformation to just those coordinates, then sketch through them. Far faster and far more accurate than trying to picture the whole curve moving at once.
+- **Domain first, always.** Before you find a range or an inverse, or check one-one, write the domain down. Most marks lost in this topic come from forgetting that the domain is restricted.
+- **"Range of f⁻¹" is a free answer.** The range of $f^{-1}$ is always the domain of $f$. If you are asked for it, you do not need the formula for $f^{-1}$ at all.
+- **Self-check an inverse instantly:** pick any value in the domain, for example, $x=a$, compute $f(a)=b$, then check $f^{-1}(b)=a$. Thirty seconds of arithmetic catches almost every algebra slip.
+- **Not sure which function acts first?** Read $fg(x)$ out loud as "$f$ of $g$ of $x$". The function you say *last* ($g$) is the one that acts on $x$ first.
+- **For transformations, follow two or three key points**, not the whole curve. Pick the intercepts or the turning point of the original graph. Apply the transformation to just those points, then sketch through them. This is much faster and more accurate than picturing the whole curve moving.
 - **When both transformations are in the $x$-direction (or both in the $y$-direction), factor first.** Before you state a translation for a combined $x$-transformation, write $bx+c=b(x+\frac{c}{b})$. Reading the number straight off the unfactored bracket is how the order-dependent number gets mixed up.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
 - **Confusing domain with range.** E.g. stating "the domain of $g(x)=x^2$ is $[0,\infty)$" — that's the *range*; the domain (unless restricted) is all of $\mathbb{R}$.
 - **Getting composite order backwards.** Computing $gf(x)$ when the question asked for $fg(x)$ (or vice versa) — always re-read which letter is on which side immediately before substituting.
-- **Forgetting to state the domain of $f^{-1}$.** Even when the formula for $f^{-1}(x)$ is completely correct, omitting its domain routinely loses a mark — it is not optional working, it's part of the answer.
-- **Assuming every function has an inverse.** A many-one function (e.g. $x^2$ on all of $\mathbb{R}$) has no inverse *function* unless the domain is first restricted to make it one-one.
+- **Forgetting to state the domain of $f^{-1}$.** Even when your formula for $f^{-1}(x)$ is correct, leaving out its domain often loses a mark. The domain is part of the answer, not optional.
+- **Assuming every function has an inverse.** A many-one function (for example, $x^2$ on all of $\mathbb{R}$) has no inverse *function* unless the domain is first restricted to make it one-one.
 - **Picking the wrong sign after square-rooting.** When $x=\pm\sqrt{\dots}$ appears while inverting, forgetting to go back to the *original* domain restriction to choose the correct sign (as in Example 4).
-- **Getting $x$-direction transformations backwards.** Believing $f(x+a)$ shifts right, or $f(ax)$ stretches (rather than compresses) for $a>1$ — the golden rule is that $x$-direction operations behave like they're "undoing" what's written, the opposite of $y$-direction operations.
-- **Incorrect transformation vocabulary.** Writing "flip" instead of "reflection," or "shift" instead of "translation," or omitting the axis/vector/scale factor — Cambridge mark schemes require the precise term plus a full description (not just the type).
+- **Getting $x$-direction transformations backwards.** Students think $f(x+a)$ moves the graph right, or that $f(ax)$ stretches it for $a>1$ (it actually squashes it). The golden rule: $x$-direction changes do the *opposite* of what they look like. $y$-direction changes do what they look like.
+- **Wrong transformation words.** Writing "flip" instead of "reflection", or "shift" instead of "translation", loses marks. So does leaving out the axis, vector or scale factor. Cambridge mark schemes need the exact term and a full description.
 
 ## From the examiner reports
 
@@ -918,7 +930,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* the "swap the coordinates" relationship is often tested as a quick standalone mark rather than a full sketch. *Watch out for:* swapping the coordinates the wrong way round.
 
 **Q6 — Intermediate.** Describe fully the single transformation that maps $y=\sin x$ onto each of: (a) $y=\sin x - 1$; (b) $y=\sin(x+45°)$; (c) $y=\frac12\sin x$; (d) $y=\sin(3x)$.
-*Why it matters:* transformation questions on trig graphs are explicitly permitted by the syllabus and appear regularly. *Watch out for:* part (d) — stretch scale factor $\frac13$ parallel to the $x$-axis, not scale factor $3$.
+*Why it matters:* transformation questions on trig graphs are clearly permitted by the syllabus and appear regularly. *Watch out for:* part (d) — stretch scale factor $\frac13$ parallel to the $x$-axis, not scale factor $3$.
 
 **Q7 — Challenge.** The graph of $y=f(x)$ is transformed to the graph of $y=2f(x-3)$. Describe fully the two single transformations that have been combined.
 *Why it matters:* real past-paper phrasing for a two-axis combined transformation. *Watch out for:* naming the translation direction backwards (it's right 3, not left 3, since it's $x-3$).
@@ -958,7 +970,7 @@ Q10–Q15 go round the same skills again, also in increasing difficulty. Use the
 <details>
 <summary>Click to reveal full worked solutions</summary>
 
-**A1.** (a) Valid function, **many-one** (e.g. $f(2)=f(-2)=4$). (b) Valid function, **one-one**. (c) **Not a valid function** — $x=4$ would give both $2$ and $-2$. (d) Valid function, **one-one** (if $\frac1a=\frac1b$ then $a=b$, for any nonzero $a,b$).
+**A1.** (a) Valid function, **many-one** (for example, $f(2)=f(-2)=4$). (b) Valid function, **one-one**. (c) **Not a valid function** — $x=4$ would give both $2$ and $-2$. (d) Valid function, **one-one** (if $\frac1a=\frac1b$ then $a=b$, for any nonzero $a,b$).
 
 **A2.** As $x$ increases from $0$, $\frac{1}{x+2}$ decreases from $\frac12$ towards $0$ (never reaching it). Range: $0<g(x)\leq\frac12$.
 
@@ -1021,7 +1033,7 @@ Complete the square: $-9x^2+21x-6=-9\left(x^2-\frac73x\right)-6=-9\left[\left(x-
 So $a=\dfrac{25}{4},\ b=9,\ c=\dfrac76$.
 
 **Solution R2.** (a) $y=-f\left(\frac12x\right)$ combines a **stretch, scale factor 2, parallel to the $x$-axis** (from $f\left(\frac12x\right)$) with a **reflection in the $x$-axis** (from the outer $-$). These act on different axes, so they're independent. Tracking the two marked points: $(0,2)\to(0,2)$ [stretch doesn't move $x=0$] $\to(0,-2)$ [reflect]; $(3,0)\to(6,0)\to(6,0)$ [reflecting $y=0$ changes nothing]. The transformed curve passes through $(0,-2)$ and $(6,0)$, same shape, twice as wide, flipped upside down.
-(b) As derived in Example 9: **reflection in the $y$-axis, then translation by vector $\binom30$** (or equivalently, translation by vector $\binom{-3}{0}$ then reflection in the $y$-axis).
+(b) As derived in Example 9: **reflection in the $y$-axis, then translation by vector $\binom30$** (or translation by vector $\binom{-3}{0}$ then reflection in the $y$-axis).
 
 **Solution R3.** (a) $x^2+6x+8=(x+2)(x+4)$, so crosses the $x$-axis at $(-4,0)$ and $(-2,0)$; crosses the $y$-axis at $(0,8)$.
 (b) Translate by $\binom20$ (replace $x$ with $x-2$): $(x-2)^2+6(x-2)+8=x^2-4x+4+6x-12+8=x^2+2x$. Then stretch vertically, scale factor 3 (multiply by 3): $y=3x^2+6x$.
@@ -1072,4 +1084,4 @@ These question types are likely to reappear inside later topics, so they repay r
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations if any step above needs a second angle.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document, including the official 2020 specimen Paper 1.
 
-**About the sources:** the theory was cross-checked against several revision sources and the official Cambridge syllabus. Practice questions Q1–Q15 are original questions written in the style of recurring 9709 question types; they do not reproduce a specific paper. In the verified set, R5, R6 and R7 carry exact Cambridge citations (Paper 11, November 2015, June 2012 and June 2014); R1–R4 and R8 come from the same end-of-chapter review set, which did not print a citation for them.
+**About the sources:** the theory was checked against several revision sources and the official Cambridge syllabus. Practice questions Q1–Q15 are new questions in the style of common 9709 question types; they do not copy a specific paper. In the verified set, R5, R6 and R7 have exact Cambridge codes (Paper 11, November 2015, June 2012 and June 2014). R1–R4 and R8 come from the same end-of-chapter review set, which gave no codes for them.

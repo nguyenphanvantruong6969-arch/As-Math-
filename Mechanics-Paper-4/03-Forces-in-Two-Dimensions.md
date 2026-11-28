@@ -1,6 +1,6 @@
 # Chapter 3 — Forces in two dimensions
 
-**Paper:** Mechanics (9709/4) · **Coursebook chapter 3** (of 9) · **Cambridge 9709 syllabus reference:** part of 4.1 Forces and equilibrium — identifying forces, the vector nature of force, components/resultants, and equilibrium of a particle. *(Friction specifically — limiting friction, $F\leq\mu R$, and rough inclined planes — is [Chapter 4](04-Friction.md).)*
+**Paper:** Mechanics (9709/4) · **Coursebook chapter 3** (of 9) · **Cambridge 9709 syllabus reference:** part of 4.1 Forces and equilibrium. This chapter covers naming forces, forces as vectors, components and resultants, and a particle in equilibrium. *(Friction — limiting friction, $F\leq\mu R$ and rough slopes — is in [Chapter 4](04-Friction.md).)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -290,9 +290,9 @@ The mass cancels, so every particle slides down a smooth slope with the same acc
 
 **Resultant with a prescribed component.** Sometimes the question says what the resultant must look like and asks for a force. Example: forces of $8$ N along the $x$-axis and $P$ N at $60^\circ$ to it have a resultant whose $x$-component is $12$ N. Then $8+P\cos60^\circ=12$, so $P=8$ N, and the $y$-component is $8\sin60^\circ=4\sqrt3$ N. Write the component equation for the stated direction first, then solve.
 
-**Recovering a force, an angle and a mass.** A particle hangs from two strings with tensions $30$ N and $40$ N at right angles to each other. Their resultant balances the weight: $W=\sqrt{30^2+40^2}=50$ N, so the mass is $5$ kg. The $40$ N string makes angle $\theta$ with the vertical where $\cos\theta=\dfrac{40}{50}$, i.e. $\theta\approx36.9^\circ$. The $30$ N string is then $53.1^\circ$ from the vertical (the two angles add to $90^\circ$). Check by resolving: horizontally $40\sin36.9^\circ=24=30\sin53.1^\circ$, and vertically $40\cos36.9^\circ+30\cos53.1^\circ=32+18=50$ ✓.
+**Recovering a force, an angle and a mass.** A particle hangs from two strings with tensions $30$ N and $40$ N at right angles to each other. Their resultant balances the weight: $W=\sqrt{30^2+40^2}=50$ N, so the mass is $5$ kg. The $40$ N string makes angle $\theta$ with the vertical where $\cos\theta=\dfrac{40}{50}$, that is, $\theta\approx36.9^\circ$. The $30$ N string is then $53.1^\circ$ from the vertical (the two angles add to $90^\circ$). Check by resolving: horizontally $40\sin36.9^\circ=24=30\sin53.1^\circ$, and vertically $40\cos36.9^\circ+30\cos53.1^\circ=32+18=50$ ✓.
 
-**A horizontal push on a smooth slope.** Resolve along and across the slope for a block of weight $W$ pushed horizontally by $P$ on a slope of angle $\theta$: along, $P\cos\theta=W\sin\theta$; across, $R=W\cos\theta+P\sin\theta$. With $W=100$, $\sin\theta=0.6$: $P=75$ N and $R=80+45=125$ N.
+**A horizontal push on a smooth slope.** A block of weight $W$ sits on a slope of angle $\theta$. It is pushed horizontally by a force $P$. Resolve along the slope: $P\cos\theta=W\sin\theta$. Resolve across the slope: $R=W\cos\theta+P\sin\theta$. With $W=100$ and $\sin\theta=0.6$: $P=75$ N and $R=80+45=125$ N.
 
 <figure class="graph graph--wide" id="fig-m3-horizontal-push">
 <svg viewBox="0 0 740 440" width="100%" role="img" aria-label="Left: a block on the smooth slope held by a horizontal push of 75 N into the slope, with its 100 N weight and the 125 N normal reaction. Right: the same three forces head to tail form a closed right-angled triangle with sides 75, 100 and hypotenuse 125.">
@@ -937,7 +937,7 @@ These question types are among the hardest on the real Paper 4, so they repay re
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* above come from the coursebook's chapter-end pages. The checklist is copied word for word. The questions are in their original order, with Cambridge past-paper codes where the coursebook gives them. The workflows and worked solutions are written for this repo. Every numerical answer was worked out again, using $g=10\,\text{m}\,\text{s}^{-2}$. The examples and practice set earlier in the file are new questions written in the same style.
 
 ---
 

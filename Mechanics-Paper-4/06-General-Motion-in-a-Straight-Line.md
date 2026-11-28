@@ -342,7 +342,13 @@ If the particle turns round ($v$ changes sign) during that time, the integral gi
 <figcaption><strong>Displacement = area = ∫ v dt.</strong> s = ∫(12t − 3t²) dt = 6t² − t³, so s(4) − s(0) = 96 − 64 = 32 m. Dividing by the time gives the average velocity 32/4 = 8 m/s, less than the maximum 12.</figcaption>
 </figure>
 
-**Reading $v$, $s$ and $a$ off one another.** Gradient of $s$–$t$ is $v$; gradient of $v$–$t$ is $a$; area under $a$–$t$ is the change in $v$; area under $v$–$t$ is the change in $s$. For $s=t^3-6t^2+9t$: $v=3t^2-12t+9=3(t-1)(t-3)$ is zero at $t=1$ and $t=3$ (the particle is instantaneously at rest and turns round), and $a=6t-12$ is zero at $t=2$ where $v$ has its minimum $-3$.
+**Reading $v$, $s$ and $a$ from each other.**
+- The gradient of the $s$–$t$ graph is $v$.
+- The gradient of the $v$–$t$ graph is $a$.
+- The area under the $a$–$t$ graph is the change in $v$.
+- The area under the $v$–$t$ graph is the change in $s$.
+
+Example: $s=t^3-6t^2+9t$. Then $v=3t^2-12t+9=3(t-1)(t-3)$. This is zero at $t=1$ and $t=3$. At those times the particle stops for an instant and turns round. Also $a=6t-12$, which is zero at $t=2$. That is where $v$ is smallest, $-3$.
 
 **Integration constants from conditions.** Each integration adds one constant and each starting fact fixes one. $a=6t-12$ and "$v=9$ when $t=0$" give $v=3t^2-12t+9$; then "$s=0$ when $t=0$" gives $s=t^3-6t^2+9t$. If the condition is given at a later time, such as "$s=4$ when $t=1$", substitute that time and solve for the constant instead.
 
@@ -870,7 +876,7 @@ A car is moving in a straight line. The acceleration, $a\,\text{m}\,\text{s}^{-2
 
 **c.** $B=\tfrac14$. $\int_0^1(t+2t^2)\,dt=\tfrac76$; for $1\le t\le5$: $v=7.5t+\tfrac{2.5}t-7$, $\int_1^5v\,dt=90+2.5\ln5-28=66.02$. Total $\approx67.2\,\text{m}$.
 
-**d.** The acceleration is continuous at $t=1$ but its gradient jumps (from $4$ to $5$), giving a sharp corner — a sudden change in the rate at which acceleration changes, which a real car would not show.
+**d.** At $t=1$ the acceleration has no jump, but its gradient jumps from $4$ to $5$. This makes a sharp corner on the graph. It means the rate of change of acceleration changes suddenly, which a real car would not do.
 
 </details>
 
@@ -1035,7 +1041,7 @@ These question types are among the hardest on the real Paper 4, so they repay re
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* above come from the coursebook's chapter-end pages. The checklist is copied word for word. The questions are in their original order, with Cambridge past-paper codes where the coursebook gives them. The workflows and worked solutions are written for this repo. Every numerical answer was worked out again, using $g=10\,\text{m}\,\text{s}^{-2}$. The examples and practice set earlier in the file are new questions written in the same style.
 
 ---
 

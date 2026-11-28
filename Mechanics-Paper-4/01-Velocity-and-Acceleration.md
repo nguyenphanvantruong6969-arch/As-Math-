@@ -1,6 +1,6 @@
 # Chapter 1 — Velocity and acceleration
 
-**Paper:** Mechanics (9709/4) · **Coursebook chapter 1** (of 9) · **Cambridge 9709 syllabus reference:** part of 4.2 Kinematics of motion in a straight line — the constant-acceleration and graphical half of that section. *(The calculus half — differentiation/integration with respect to time for non-constant acceleration — is deferred to [Chapter 6, General motion in a straight line](06-General-Motion-in-a-Straight-Line.md).)*
+**Paper:** Mechanics (9709/4) · **Coursebook chapter 1** (of 9) · **Cambridge 9709 syllabus reference:** part of 4.2 Kinematics of motion in a straight line. This chapter covers the constant-acceleration and graph half. *(The calculus half — for acceleration that is not constant — is in [Chapter 6, General motion in a straight line](06-General-Motion-in-a-Straight-Line.md).)*
 
 ## Chapter sections
 
@@ -311,11 +311,11 @@ To find displacement or distance across a jump, treat it as a multi-stage proble
 
 **Constructing a graph from a description.** Sketch one straight piece per stage. For an $s$–$t$ graph the gradient of each piece is that stage's velocity (flat = at rest, downhill = moving back). For a $v$–$t$ graph the gradient is that stage's acceleration and the areas give the displacements. Label the end of each stage with its time and value, and check that the final point agrees with any total given in the question.
 
-**Unknown stage from a total-distance condition.** If the total distance is given but the length of one stage is not, the total area under the $v$–$t$ graph equals the total distance. Example: a car accelerates from rest at $2\ \mathrm{m\,s^{-2}}$ for $5$ s (reaching $10$ m/s, distance $25$ m), cruises for $T$ s, then brakes at $5\ \mathrm{m\,s^{-2}}$ (taking $2$ s, distance $10$ m). Total distance $100$ m gives $25+10T+10=100$, so $T=6.5$ s.
+**Unknown stage from a total-distance condition.** Sometimes the total distance is given, but the length of one stage is not. Use this fact: the total area under the $v$–$t$ graph equals the total distance. Example: a car speeds up from rest at $2\ \mathrm{m\,s^{-2}}$ for $5$ s. It reaches $10$ m/s and covers $25$ m. It then cruises for $T$ s. Then it brakes at $5\ \mathrm{m\,s^{-2}}$, which takes $2$ s and covers $10$ m. The total distance is $100$ m, so $25+10T+10=100$, and $T=6.5$ s.
 
 **Inverse conditions and shared end points.** When two motions end at the same place or time, set their displacements equal and solve for the unknown. Example: car $A$ moves at a constant $12\ \mathrm{m\,s^{-1}}$; car $B$ starts from rest at the same point and instant with acceleration $a$. They meet after $8$ s: $12\times8=\tfrac12a\times8^2$, so $96=32a$ and $a=3\ \mathrm{m\,s^{-2}}$. At that moment $B$ has speed $3\times8=24$ m/s, twice $A$'s.
 
-**Vertical motion with a common clock.** Take upward as positive and $a=-10\ \mathrm{m\,s^{-2}}$. Write each particle's height against the *same* time $t$, then equate. Example: $A$ is thrown up at $20$ m/s from the ground and $B$ is dropped from $20$ m at the same instant: $h_A=20t-5t^2$ and $h_B=20-5t^2$, equal when $t=1$ s at height $15$ m. $A$ reaches its highest point when $v=20-10t=0$, at $t=2$ s ($20$ m), and lands at $t=4$ s.
+**Vertical motion with a common clock.** Take up as positive, so $a=-10\ \mathrm{m\,s^{-2}}$. Write each particle's height using the *same* time $t$. Then set the heights equal. Example: $A$ is thrown up at $20$ m/s from the ground. At the same moment, $B$ is dropped from $20$ m. So $h_A=20t-5t^2$ and $h_B=20-5t^2$. These are equal when $t=1$ s, at a height of $15$ m. $A$ is highest when $v=20-10t=0$, so at $t=2$ s (height $20$ m). It lands at $t=4$ s.
 
 <figure class="graph graph--wide" id="fig-m1-discontinuity">
 <svg viewBox="0 0 740 360" width="100%" role="img" aria-label="Left: a velocity–time graph that jumps instantly from plus 4 to minus 2 metres per second at t equals 3, when a ball hits a wall. Right: the matching displacement–time graph, which rises to 12 m at t equals 3 and then falls back to 0 at t equals 9 with a sharp corner at the wall.">
@@ -660,7 +660,7 @@ Total distance $=18+0+|6-18|=18+0+12=30\,\text{m}$.
 
 **A8.** Phase 1: $5(6)=30\,\text{m}$. Phase 2: $-7(2)=-14\,\text{m}$.
 (a) displacement $=30-14=16\,\text{m}$. (b) total distance $=30+14=44\,\text{m}$.
-(c) On the $v$–$t$ graph, $t=6\,\text{s}$ shows a vertical jump from $v=5$ to $v=-7$. On the $s$–$t$ graph, $s(6)=30\,\text{m}$ is reached and left smoothly (as a position) but with a sharp corner — gradient $5$ before, gradient $-7$ after — never an actual jump in displacement.
+(c) On the $v$–$t$ graph, at $t=6\,\text{s}$ the line jumps straight down from $v=5$ to $v=-7$. On the $s$–$t$ graph there is no jump. The position $s(6)=30\,\text{m}$ is reached, then the line turns a sharp corner: gradient $5$ before, gradient $-7$ after.
 
 </details>
 
@@ -903,7 +903,12 @@ Let $\tau$ = time after the rebound. Ball: $10-\sqrt6\,\tau+0.25\tau^2$; footbal
 Equate: $0.25\tau^2-(2+\sqrt6)\tau+(4\sqrt6-6)=0$; multiplying by 4, $\tau^2-4(2+\sqrt6)\tau+4(4\sqrt6-6)=0$, whose discriminant simplifies to $256$, so $\tau=2\sqrt6-4\approx0.899\,\text{s}$.
 Total time $=t_1+\tau=(8-2\sqrt6)+(2\sqrt6-4)=4\,\text{s}$ (footballer is then $8\,\text{m}$ from the kick point).
 
-**b.** Ball and footballer are particles; motion is in one straight line; the deceleration is constant (and the same after the bounce); the rebound is instantaneous with no speed lost; the footballer walks at exactly constant speed.
+**b.** Assumptions:
+- the ball and the footballer are particles;
+- the motion is in one straight line;
+- the deceleration is constant, and the same after the bounce;
+- the bounce takes no time and no speed is lost;
+- the footballer walks at a constant speed.
 
 </details>
 
@@ -1169,7 +1174,7 @@ These question types are most likely to catch you out, so they repay repeated pr
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* above come from the coursebook's chapter-end pages. The checklist is copied word for word. The questions are in their original order, with Cambridge past-paper codes where the coursebook gives them. The workflows and worked solutions are written for this repo. Every numerical answer was worked out again, using $g=10\,\text{m}\,\text{s}^{-2}$. The examples and practice set earlier in the file are new questions written in the same style.
 
 ---
 

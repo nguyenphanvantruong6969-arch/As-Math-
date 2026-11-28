@@ -50,7 +50,7 @@ This is a short topic — really just two formulas. But it is the one place in P
 
 **Connections to other topics:**
 - **Trigonometry (next topic)** — Trigonometry itself does **not** re-derive the cosine rule or the $\frac12ab\sin C$ area formula; both are assumed prior knowledge (from IGCSE). Circular measure is where you'll actually *use* them, for chords and segments — make sure they're solid now.
-- **Quadratics** — occasionally a segment or composite-area question ends in an equation you solve exactly like a quadratic (e.g. solving for $r$ or $\theta$).
+- **Quadratics** — occasionally a segment or composite-area question ends in an equation you solve exactly like a quadratic (for example, solving for $r$ or $\theta$).
 
 ---
 
@@ -60,7 +60,7 @@ This is a short topic — really just two formulas. But it is the one place in P
 
 Take a circle of radius $r$. Mark out an arc along the circumference whose length is **exactly $r$** (the same as the radius). The angle at the centre subtended by that arc is, by definition, **1 radian**.
 
-Since the full circumference is $2\pi r$ (a distance of "$r$, laid end to end, $2\pi$ times"), going all the way around subtends an angle of $2\pi$ radians — and a full turn is also $360°$. So:
+The full circumference is $2\pi r$: the radius $r$, laid end to end $2\pi$ times. So one full turn is an angle of $2\pi$ radians. A full turn is also $360°$. So:
 $$2\pi \text{ radians} = 360° \implies \pi \text{ radians} = 180°$$
 
 <figure class="graph" id="fig-cm-radian">
@@ -105,7 +105,7 @@ $$2\pi \text{ radians} = 360° \implies \pi \text{ radians} = 180°$$
 |---|---|---|---|---|---|---|---|
 | Radians | $\dfrac{\pi}{6}$ | $\dfrac{\pi}{4}$ | $\dfrac{\pi}{3}$ | $\dfrac{\pi}{2}$ | $\pi$ | $\dfrac{3\pi}{2}$ | $2\pi$ |
 
-Radian values that *aren't* one of these "nice" multiples of $\pi$ are simply given and used as decimals (e.g. $\theta=1.2$).
+Radian values that *aren't* one of these "nice" multiples of $\pi$ are simply given and used as decimals (for example, $\theta=1.2$).
 
 ### Step 3 — Arc length
 
@@ -161,7 +161,7 @@ $$\text{Area of } \triangle OAB = \frac12 r^2\sin\theta$$
 
 **Length of chord $AB$** — by the cosine rule (also assumed prior knowledge, not covered again in Trigonometry) on $\triangle OAB$:
 $$AB^2 = r^2+r^2-2r^2\cos\theta = 2r^2(1-\cos\theta) \implies AB=r\sqrt{2(1-\cos\theta)}$$
-Equivalently, splitting the isosceles triangle down the middle into two right-angled triangles gives the tidier form $AB=2r\sin\left(\dfrac\theta2\right)$ (both give the same value — the second is usually faster to compute).
+Another way: splitting the isosceles triangle down the middle into two right-angled triangles gives the tidier form $AB=2r\sin\left(\dfrac\theta2\right)$ (both give the same value — the second is usually faster to compute).
 
 <figure class="graph" id="fig-cm-chord-triangle">
 <svg viewBox="0 0 520 310" width="100%" role="img" aria-label="A circle sector with centre O, radius 6 and angle 2 pi over 3, with the chord AB drawn horizontally at height 3 above O. The foot of the perpendicular from O is the midpoint M of the chord, and the cap above the chord is shaded.">
@@ -200,7 +200,7 @@ Equivalently, splitting the isosceles triangle down the middle into two right-an
 
 ### Step 7 — Area and perimeter of a segment
 
-A **segment** is the region *between a chord and the arc it cuts off* — i.e. the sector with the triangle removed:
+A **segment** is the region *between a chord and the arc it cuts off* — that is, the sector with the triangle removed:
 $$\text{Area of segment} = \text{Area of sector} - \text{Area of triangle} = \frac12r^2\theta-\frac12r^2\sin\theta = \frac12r^2(\theta-\sin\theta)$$
 
 The segment's boundary is the **arc plus the chord** (not the two radii — those are inside the sector, not the segment):
@@ -242,17 +242,23 @@ $$\text{Perimeter of segment} = r\theta + 2r\sin\left(\frac\theta2\right)$$
 Real questions dress this up as an irregular figure: two sectors sharing a centre, a sector with a triangle attached outside it, a segment cut from a bigger shape. The strategy is always the same:
 1. **Identify the separate pieces** (sectors, triangles, segments) that make up the shape.
 2. Find each piece's area (or perimeter contribution) **separately**, using Steps 3–7.
-3. **Add or subtract** the pieces to match what the question asks for — read carefully whether it wants the shape made by *combining* pieces or the region *left over* after removing one from another.
+3. **Add or subtract** the pieces to get what the question asks for. Read carefully: does it want the shape made by *joining* pieces, or the part *left over* after taking one piece away?
 
 **A common exam shape to recognise on sight:** a sector $OAB$ (radius $r$, angle $\theta$ at $O$) joined to a right-angled triangle built on one of its radii. Suppose a perpendicular is dropped from $B$ onto the line through $O$ and $A$ (or onto a line through $O$ perpendicular to $OA$), meeting it at $C$. Then $OB=r$ is the **hypotenuse** of the right-angled triangle $OCB$. If the angle between $OB$ and that line is $\varphi$, both shorter sides follow at once: $OC=r\cos\varphi$ and $CB=r\sin\varphi$. No extra construction is needed once you spot it. See Verified questions R4–R5 below, where this pattern appears twice with two different figures.
 
 **Annular sectors (a piece of a ring).** Two arcs share a centre, radii $R>r$, angle $\theta$. Area = big sector − small sector $=\tfrac12\theta(R^2-r^2)$. The perimeter has **four** parts: both arcs $\theta R+\theta r$, and the two straight edges, each of length $R-r$ (not $R$). Example: $R=9$, $r=5$, $\theta=\dfrac\pi3$: area $=\tfrac12\times\dfrac\pi3\times56=\dfrac{28\pi}3\approx29.3$; perimeter $=\dfrac{14\pi}3+2\times4=\dfrac{14\pi}3+8\approx22.7$.
 
-**A triangle with an internal arc.** When an arc is drawn about a vertex of a triangle, the shaded region is *triangle − sector*, and its boundary uses only what is left of the sides. Example: equilateral triangle $ABC$ of side $8$, arc $DE$ of radius $5$ centred at $A$ (so $D$ on $AB$, $E$ on $AC$, angle $\dfrac\pi3$). Area $=\tfrac12\times8^2\sin\dfrac\pi3-\tfrac12\times5^2\times\dfrac\pi3=16\sqrt3-\dfrac{25\pi}6\approx14.6$. Perimeter of the shaded region $=BD+CE+BC+\text{arc }DE=3+3+8+\dfrac{5\pi}3\approx19.2$.
+**A triangle with an arc inside it.** When an arc is drawn around one corner of a triangle, the shaded region is *triangle − sector*. Its edge uses only the parts of the sides that are left. Example: equilateral triangle $ABC$ with side $8$. Arc $DE$ has radius $5$ and centre $A$ ($D$ is on $AB$, $E$ is on $AC$, angle $\dfrac\pi3$).
+- Area $=\tfrac12\times8^2\sin\dfrac\pi3-\tfrac12\times5^2\times\dfrac\pi3=16\sqrt3-\dfrac{25\pi}6\approx14.6$.
+- Perimeter of the shaded region $=BD+CE+BC+\text{arc }DE=3+3+8+\dfrac{5\pi}3\approx19.2$.
 
-**A region bounded by two arcs.** Join the two intersection points: the region is two *equal* segments back to back (if the radii are equal), so find the angle at each centre first. Example: two circles of radius $5$ with centres $6$ apart meet at $P(3,4)$ and $Q(3,-4)$ (a 3–4–5 triangle). Half the angle at each centre is $\alpha$ with $\cos\alpha=\dfrac35$, so $\alpha=0.927$ and the angle at each centre is $2\alpha=1.855$. Area $=2\times\tfrac12r^2(2\alpha-\sin2\alpha)=25(1.855-0.96)\approx22.4$ (using $\sin2\alpha=\dfrac{24}{25}$); perimeter $=2\times r\times2\alpha\approx18.5$. For unequal radii, the two segments use different radii and different angles.
+**A region between two arcs.** Join the two points where the circles cross. If the radii are equal, the region is two *equal* segments back to back. So find the angle at each centre first. Example: two circles of radius $5$, with centres $6$ apart, meet at $P(3,4)$ and $Q(3,-4)$ (a 3–4–5 triangle). Half the angle at each centre is $\alpha$, with $\cos\alpha=\dfrac35$. So $\alpha=0.927$, and the angle at each centre is $2\alpha=1.855$.
+- Area $=2\times\tfrac12r^2(2\alpha-\sin2\alpha)=25(1.855-0.96)\approx22.4$ (using $\sin2\alpha=\dfrac{24}{25}$).
+- Perimeter $=2\times r\times2\alpha\approx18.5$.
 
-**Reconstructing $r$ and $\theta$ from given measurements.** Write each given fact as an equation in $r$ and $\theta$, eliminate $\theta$ using $r\theta$ (the arc), and solve a quadratic in $r$. Example: a sector has perimeter $20$ cm and area $25$ cm². Then $2r+r\theta=20$ gives $r\theta=20-2r$, so $A=\tfrac12r(r\theta)=10r-r^2=25$, i.e. $(r-5)^2=0$: $r=5$, $\theta=2$ rad. (For area $24$ there are two sectors, $r=4,\ \theta=3$ and $r=6,\ \theta=\tfrac43$.) Always check that $\theta$ is positive and, for a sector inside a circle, below $2\pi$.
+If the radii are not equal, the two segments use different radii and different angles.
+
+**Reconstructing $r$ and $\theta$ from given measurements.** Write each given fact as an equation in $r$ and $\theta$, eliminate $\theta$ using $r\theta$ (the arc), and solve a quadratic in $r$. Example: a sector has perimeter $20$ cm and area $25$ cm². Then $2r+r\theta=20$ gives $r\theta=20-2r$, so $A=\tfrac12r(r\theta)=10r-r^2=25$, that is, $(r-5)^2=0$: $r=5$, $\theta=2$ rad. (For area $24$ there are two sectors, $r=4,\ \theta=3$ and $r=6,\ \theta=\tfrac43$.) Always check that $\theta$ is positive and, for a sector inside a circle, below $2\pi$.
 
 <figure class="graph" id="fig-cm-annular">
 <svg viewBox="0 0 460 400" width="100%" role="img" aria-label="A shaded piece of a ring between two arcs with the same centre O. The outer arc AB has radius 9, the inner arc CD has radius 5, and the angle at O is pi over 3. The two straight edges AC and BD are each 4 long.">
@@ -520,9 +526,9 @@ Total area $\approx40+23.97=63.97$ cm² $\approx64.0$ cm².
 ## Tips & tricks (exam speed)
 
 - **Recognise the shortcut angle values** ($\frac\pi6,\frac\pi4,\frac\pi3,\frac\pi2,\pi$, etc.) instantly, and know their exact sine/cosine values, so exact-form answers don't require a calculator at all.
-- **For composite shapes, sketch and label every piece before calculating anything.** Identifying whether the question wants pieces added or one subtracted from another is where marks are actually lost, not the arithmetic itself.
+- **For combined shapes, sketch and label every piece before you calculate.** Marks are lost by adding when you should subtract (or the reverse), not by the arithmetic.
 - **"Greatest/least area" questions (see R6) are a direct rerun of Quadratics' completed-square vertex-finding** — write the area as $a-(r-b)^2$ and read off the maximum directly, no calculus needed.
-- **Spot the sector-plus-right-triangle construction (Step 8) on sight.** Recognising the hypotenuse-radius pattern immediately, rather than re-deriving it from scratch each time, is what separates a fast solution from a slow one on R4/R5-style questions.
+- **Learn to spot the sector-plus-right-triangle shape (Step 8) at once.** If you see straight away that the radius is the hypotenuse, R4/R5-style questions become fast. Working it out from scratch each time is slow.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -530,7 +536,7 @@ Total area $\approx40+23.97=63.97$ cm² $\approx64.0$ cm².
 - **Calculator left in degree mode** while computing $\sin\theta$ or $\cos\theta$ for a chord or segment, where $\theta$ is in radians.
 - **Forgetting the two radii when asked for a sector's perimeter** (giving just the arc length as the "perimeter").
 - **Including the two radii in a segment's perimeter** by mistake (they belong to the sector, not the segment — the segment's straight edge is the chord).
-- **Sign/order errors in the segment-area formula**, e.g. computing $\sin\theta-\theta$ or triangle-minus-sector instead of $\theta-\sin\theta$ / sector-minus-triangle.
+- **Sign/order errors in the segment-area formula**, for example, computing $\sin\theta-\theta$ or triangle-minus-sector instead of $\theta-\sin\theta$ / sector-minus-triangle.
 - **Insufficient working shown** — writing only a final calculator value loses method marks even when the answer is correct.
 
 ## From the examiner reports
@@ -540,7 +546,7 @@ What Cambridge examiners report, session after session, about this topic. These 
 - **Radians inside every formula.** Candidates wrote the curved part of a perimeter as $90x$ (degrees) instead of $\frac{\pi}{2}x$. Examiners report the same mistake in areas of quarter-circles.
 - **Use the right fraction of $2\pi$.** Common errors include using $2\pi$ where a semicircle needs $\pi$, or $180$ instead of $\pi$. Ask what fraction of a full turn the arc is before you write it.
 - **"Perimeter" is not "arc length".** Many candidates read perimeter as just the arc. The perimeter is the whole boundary of the shaded region.
-- **Identify each arc's centre before assuming a sector.** A large number of candidates assumed the shaded region was a sector of a circle when it was not, or calculated the unshaded region instead. Mark the centre and radius of every arc on the diagram first.
+- **Find each arc's centre before you assume a sector.** Many students thought the shaded region was a sector when it was not. Others worked out the unshaded region by mistake. Mark the centre and radius of every arc on the diagram first.
 
 **Sources:** [Examiner report, June 2023](https://www.cambridgeinternational.org/Images/567737-june-2023-examiner-report.pdf) · [Examiner report, June 2019](https://mes.govmu.org/mes/2020/pdf/9709_s19_er.pdf)
 
@@ -608,7 +614,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 ## Verified real exam-style questions
 
-An end-of-chapter review set for this topic, taken from the textbook. Four questions carry exact Cambridge past-paper citations. These are noticeably harder than the practice set above (composite figures with tangent arcs, dropped perpendiculars, and the sector-plus-right-triangle pattern flagged in Step 8) — work through them once the practice set above feels solid.
+This is an end-of-chapter review set from the textbook. Four questions have exact Cambridge past-paper codes. They are clearly harder than the practice set above. They use combined shapes with tangent arcs, dropped perpendiculars, and the sector-plus-right-triangle shape from Step 8. Try them once the practice set feels easy.
 
 **R1.** The diagram shows an equilateral triangle $PQR$ with side length $5$ cm. $M$ is the midpoint of $QR$. An arc of a circle, centre $P$, touches $QR$ at $M$ and meets $PQ$ at $X$ and $PR$ at $Y$. Find, in terms of $\pi$ and $\sqrt3$: (a) the total perimeter of the shaded region; (b) the total area of the shaded region.
 
@@ -627,7 +633,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Four quest
 <details>
 <summary>Click to reveal full worked solutions</summary>
 
-**Solution R1.** Since $PQR$ is equilateral and $M$ is the midpoint of $QR$, $PM$ is also the altitude from $P$ — and since the arc (centre $P$) is *tangent* to $QR$ at $M$, the radius equals this perpendicular distance: $r=PM=\dfrac{\sqrt3}{2}(5)=\dfrac{5\sqrt3}{2}$. The angle at $P$ between $PQ$ and $PR$ is $60°=\dfrac\pi3$ (equilateral triangle), and this is also the angle of the arc $XY$ (with $M$ its midpoint by symmetry).
+**Solution R1.** $PQR$ is equilateral and $M$ is the midpoint of $QR$. So $PM$ is also the height of the triangle from $P$. The arc (centre $P$) *touches* $QR$ at $M$, so the radius equals this height: $r=PM=\dfrac{\sqrt3}{2}(5)=\dfrac{5\sqrt3}{2}$. The angle at $P$ between $PQ$ and $PR$ is $60°=\dfrac\pi3$, because the triangle is equilateral. This is also the angle of the arc $XY$. By symmetry, $M$ is the midpoint of the arc.
 
 *(a)* $XQ=YR=5-r=5-\dfrac{5\sqrt3}2$; $QM=MR=\dfrac52$; arc $XM=$ arc $YM=$ half the total arc $=\dfrac12\cdot r\cdot\dfrac\pi3=\dfrac{5\sqrt3\pi}{12}$. Total perimeter (both corner pieces, meeting only at the single point $M$):
 $$2\left(5-\frac{5\sqrt3}2\right)+2\left(\frac52\right)+2\left(\frac{5\sqrt3\pi}{12}\right)=(10-5\sqrt3)+5+\frac{5\sqrt3\pi}{6}=15-5\sqrt3+\frac{5\sqrt3}{6}\pi$$
@@ -651,7 +657,7 @@ $$\text{Total}=\frac{4\pi}3+(2\sqrt3-2)+\pi=\frac{7\pi}3+2\sqrt3-2$$
 
 **Solution R6.** (a) The wire forms the sector's perimeter: $2r+r\theta=24 \implies \theta=\dfrac{24-2r}{r}$. Area $=\dfrac12r^2\theta=\dfrac12r^2\cdot\dfrac{24-2r}{r}=\dfrac12r(24-2r)=12r-r^2$ ✓.
 (b) $12r-r^2=-(r^2-12r)=-[(r-6)^2-36]=36-(r-6)^2$: $a=36,\ b=6$.
-(c) Greatest $A$ occurs when $(r-6)^2=0$, i.e. $r=6$, giving $A=36$ cm². Then $\theta=\dfrac{24-2(6)}{6}=\dfrac{12}{6}=2$ radians.
+(c) Greatest $A$ occurs when $(r-6)^2=0$, that is, $r=6$, giving $A=36$ cm². Then $\theta=\dfrac{24-2(6)}{6}=\dfrac{12}{6}=2$ radians.
 
 **Solution R7.** $C,D$ and $B,E$ are each endpoints of diameters through $A$, so $AB=AC=AD=r$ (all radii of the small circle), and since the two diameters are perpendicular, angle $BAC=\dfrac\pi2$. By Pythagoras in triangle $ABC$: $BC=\sqrt{AB^2+AC^2}=\sqrt{r^2+r^2}=r\sqrt2$. Since the larger circle is centred at $B$ and passes through $C$, its radius is $BC=r\sqrt2$ ✓. *(The same argument applies to $BD$, confirming the circle also passes through $D$ with the same radius.)*
 

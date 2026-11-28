@@ -44,7 +44,7 @@ By the end of this topic you should be able to:
 | GP convergence condition | $-1<r<1$ |
 | GP sum to infinity | $S_\infty=\dfrac{a}{1-r}$ (only when $-1<r<1$) |
 
-**Note the letter $r$ means two unrelated things in this table** — in the binomial rows it's the term-index you're choosing ($\dbinom nr$), while in the GP rows it's the common ratio. Same symbol, no other connection — don't let a quick scan blur the two.
+**Note: the letter $r$ means two different things in this table.** In the binomial rows, it is the number you choose in $\dbinom nr$. In the GP rows, it is the common ratio. It is the same letter, but the two have nothing to do with each other.
 
 ---
 
@@ -73,7 +73,7 @@ where $n!=n\times(n-1)\times(n-2)\times\cdots\times2\times1$ (and $0!=1$ by defi
 
 **Two equivalent ways to compute it:**
 - **Pascal's triangle** — each row starts and ends in $1$; every other entry is the sum of the two entries above it. Row $n$ (starting the count at row $0$) gives $\dbinom n0,\dbinom n1,\dots,\dbinom nn$ in order. Fast for small $n$, drawn from scratch.
-- **The formula directly**, or its shortcut form $\dbinom nr=\dfrac{n\times(n-1)\times\cdots\times(n-r+1)}{r!}$ ($r$ factors on top, counting down from $n$) — faster for larger $n$ or when only one or two coefficients are needed, not the whole row.
+- **The formula directly**, or its shortcut form $\dbinom nr=\dfrac{n\times(n-1)\times\cdots\times(n-r+1)}{r!}$. On top there are $r$ numbers, counting down from $n$. This is faster for larger $n$, or when you need only one or two coefficients, not the whole row.
 
 <figure class="graph" id="fig-se-pascal">
 <svg viewBox="0 0 520 330" width="100%" role="img" aria-label="Pascal's triangle from row n equals 0 to row n equals 6: 1; 1 1; 1 2 1; 1 3 3 1; 1 4 6 4 1; 1 5 10 10 5 1; 1 6 15 20 15 6 1. Arrows show that the middle entry 20 of row 6 is the sum of the two 10s above it.">
@@ -184,7 +184,7 @@ The $(r+1)$th term (careful: term number is $r+1$, not $r$, since the first term
 $$(a+b)^n=\binom n0a^n+\binom n1a^{n-1}b+\binom n2a^{n-2}b^2+\cdots+\binom nnb^n$$
 The $(r+1)$th term is $\dbinom nra^{n-r}b^r$ — notice the powers of $a$ **count down** from $n$ while the powers of $b$ **count up** from $0$, always summing to $n$. This is the version you actually need for most exam questions, since $(1+x)^n$ is really just the special case $a=1,b=x$.
 
-**To find one specific term** (e.g. "the term in $x^3$"), don't expand everything — substitute the required value of $r$ directly into $\dbinom nra^{n-r}b^r$.
+**To find one specific term** (for example, "the term in $x^3$"), don't expand everything — substitute the required value of $r$ directly into $\dbinom nra^{n-r}b^r$.
 
 **Finding a coefficient in a *product* of two expansions:** suppose you need the coefficient of $x^k$ in $(1+ax)^m(1+bx)^n$ (or similar). Expand each factor only as far as $x^k$. Then multiply the two partial expansions and collect every pair of terms whose powers of $x$ **add up to** $k$. Higher powers from either factor cannot contribute to $x^k$, so you do not need them. See Example 10.
 
@@ -192,7 +192,7 @@ The $(r+1)$th term is $\dbinom nra^{n-r}b^r$ — notice the powers of $a$ **coun
 
 A sequence where each term is the previous term **plus a constant** $d$ (the common difference): $a,\ a+d,\ a+2d,\ a+3d,\dots$
 $$k\text{th term}=a+(k-1)d \qquad\qquad S_n=\frac n2(a+l)=\frac n2[2a+(n-1)d]$$
-where $l=a+(n-1)d$ is the last (i.e. $n$th) term. The sum formula is really just "average of first and last term, times how many terms there are."
+where $l=a+(n-1)d$ is the last (that is, $n$th) term. The sum formula is really just "average of first and last term, times how many terms there are."
 
 <figure class="graph graph--wide" id="fig-se-ap">
 <svg viewBox="0 0 740 360" width="100%" role="img" aria-label="Left: the terms of the arithmetic progression with first term 20 and common difference minus 4 plotted against n, falling along a straight line through (6, 0); the first negative term is the seventh. Right: the sums of the first n terms, which rise to 60 at n equals 5 and 6, then fall to 0 at n equals 11.">
@@ -365,15 +365,20 @@ Three numbers $a,b,c$ are in GP exactly when $b^2=ac$ — the middle term is the
 
 ### Step 8 — Sum to infinity of a convergent GP
 
-As $n\to\infty$, $r^n\to0$ **only if** $-1<r<1$ (outside this range $r^n$ blows up in size, stays fixed at $1$ when $r=1$, or oscillates without settling when $r\leq-1$ — none of which is $0$) — this is the **convergence condition**. When it holds:
+As $n\to\infty$, $r^n\to0$ **only if** $-1<r<1$. This is the **convergence condition**. Outside this range, $r^n$ does not go to $0$:
+- if $|r|>1$, it grows without limit;
+- if $r=1$, it stays at $1$;
+- if $r\leq-1$, it jumps back and forth without settling.
+
+When the condition holds:
 $$S_\infty=\frac{a}{1-r}$$
-**Always check $-1<r<1$ before using this formula** — if $|r|\geq1$, the series has no sum to infinity at all, and stating one is a conceptual error, not just an arithmetic slip.
+**Always check $-1<r<1$ before you use this formula.** If $|r|\geq1$, the series has no sum to infinity at all. Giving one anyway is an error in understanding, not just an arithmetic slip.
 
 **Finding $a$ and $d$ from two facts (inverse arithmetic conditions).** Each fact about a term or a sum is one equation in $a$ and $d$; subtract to eliminate $a$. Example: $u_3=11$ and $u_8=26$. Then $a+2d=11$ and $a+7d=26$, so $5d=15$, $d=3$, $a=5$, and $S_{10}=\dfrac{10}2(10+27)=185$. For a sum condition use $S_n=\dfrac n2[2a+(n-1)d]$ in the same way.
 
 **The first negative term, and when a sum is positive.** For $a=20$, $d=-4$: $u_n=24-4n<0$ gives $n>6$, so the first negative term is $u_7=-4$. For the sum, $S_n=\dfrac n2[40-4(n-1)]=22n-2n^2=2n(11-n)$. Solve the inequality $S_n>0$: $0<n<11$, so the sums are positive up to $n=10$ and $S_{11}=0$. The largest sum is at the terms just before the first negative one: $S_5=S_6=60$. Remember $n$ must be a positive integer, so answer an inequality like $n>6$ as "$n\geq7$".
 
-**Parameter restrictions for convergence.** When the common ratio contains $x$, the condition $-1<r<1$ becomes a condition on $x$. Example: $1+2x+(2x)^2+\cdots$ has $r=2x$, so it converges only when $-1<2x<1$, i.e. $-\tfrac12<x<\tfrac12$, and then $S_\infty=\dfrac1{1-2x}$. For $r=\dfrac{x-1}{3}$: $-1<\dfrac{x-1}3<1$ gives $-2<x<4$.
+**Parameter restrictions for convergence.** When the common ratio contains $x$, the condition $-1<r<1$ becomes a condition on $x$. Example: $1+2x+(2x)^2+\cdots$ has $r=2x$, so it converges only when $-1<2x<1$, that is, $-\tfrac12<x<\tfrac12$, and then $S_\infty=\dfrac1{1-2x}$. For $r=\dfrac{x-1}{3}$: $-1<\dfrac{x-1}3<1$ gives $-2<x<4$.
 
 **Linked arithmetic and geometric progressions.** When terms of an AP are also consecutive terms of a GP, write both facts in $a$ and $d$. Example: the 1st, 2nd and 6th terms of an AP are in GP. Then $(a+d)^2=a(a+5d)$, so $d^2=3ad$ and, since $d\neq0$, $d=3a$. With $a=2$ the AP is $2,8,14,20,26,32,\dots$ and the three terms $2,8,32$ have common ratio $4$. Always reject the root that makes the progression constant ($d=0$) when the question says the terms are distinct.
 
@@ -624,9 +629,9 @@ $$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
 ## Tips & tricks (exam speed)
 
 - **Spot AP vs GP by asking one question: is it adding or multiplying?** A constant difference between consecutive terms means AP; a constant ratio means GP. Don't overthink it.
-- **For three given terms, jump straight to $2b=a+c$ or $b^2=ac$** — there's no need to introduce $d$ or $r$ explicitly if you're only given three specific expressions and asked to find an unknown.
-- **Always sanity-check $S_\infty$ with the convergence condition first.** If a question gives $r=1.5$ or $r=-2$ and still asks for a "sum to infinity," something in your working (or reading of the question) has gone wrong — re-check before computing.
-- **When finding one binomial term, substitute $r$ directly** — don't write out the whole expansion and then pick out the term you need; it wastes time and invites arithmetic slips.
+- **For three given terms, go straight to $2b=a+c$ or $b^2=ac$.** If you are only given three expressions and asked for an unknown, you do not need to bring in $d$ or $r$.
+- **Always check $S_\infty$ against the convergence condition first.** If a question gives $r=1.5$ or $r=-2$ and still asks for a "sum to infinity", something has gone wrong. Check your working (or how you read the question) before you calculate.
+- **To find one binomial term, put $r$ in directly.** Do not write out the whole expansion and then pick out the term. That wastes time and leads to arithmetic slips.
 - **"Possible values" in an AP, GP or binomial-coefficient question is a strong hint that a quadratic is coming.** It may come from squaring in the GP condition, or from a coefficient equation involving $a^2$. But do not assume both roots are valid. Example 9 rejects one as trivial, and Q8 rejects both. Always check each root against the question's conditions before you report it.
 - **Double-check which sum formula variant avoids a negative or awkward denominator.** $S_n=\dfrac{a(1-r^n)}{1-r}$ and $\dfrac{a(r^n-1)}{r-1}$ are identical — pick whichever keeps your numbers positive.
 
@@ -643,7 +648,7 @@ $$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
 
 What Cambridge examiners report, session after session, about this topic. These points are paraphrased from recent Principal Examiner Reports (found by web search) and add to the Common mistakes above. See the [Exam technique](00-Exam-Technique.md) page for the rules that apply to every question.
 
-- **Watch the signs in the second and third terms.** Candidates who knew the binomial expansion were generally accurate, but sign errors in the second and third terms were common, especially with $(a-bx)^n$. Put $(-bx)$ in brackets when you raise it to a power.
+- **Watch the signs in the second and third terms.** Students who knew the binomial expansion were usually accurate. But sign errors in the second and third terms were common, especially with $(a-bx)^n$. Put $(-bx)$ in brackets when you raise it to a power.
 - **Include the constant term.** When asked for the first terms of an expansion, several candidates left out the constant term and lost a mark.
 - **Powers of powers multiply.** $(x^2)^5=x^{10}$, not $x^7$: this exact error cost candidates the correct term in $x^5$.
 - **Use the binomial formula, not repeated multiplication.** Weaker responses multiplied out five brackets by hand, which generated multiple errors.
@@ -705,7 +710,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A7.** $S_\infty=\dfrac{a}{1-r}=16$ with $a=12$: $\dfrac{12}{1-r}=16 \implies 1-r=\dfrac{12}{16}=\dfrac34 \implies r=\dfrac14$. *(Check: $-1<\frac14<1$ ✓.)* 4th term $=ar^3=12\left(\dfrac14\right)^3=12\times\dfrac1{64}=\dfrac{12}{64}=\dfrac3{16}$.
 
-**A8.** GP condition on $3,\ 3+d,\ 3+2d$: $(3+d)^2=3(3+2d) \implies 9+6d+d^2=9+6d \implies d^2=0 \implies d=0$. **There is no non-zero solution** — the only value satisfying the GP condition is the trivial $d=0$ (all three terms equal $3$). *(This is a deliberately different outcome from Example 9 — a good reminder that "find the possible values" sometimes has no non-trivial answer, and recognising that is itself the point of the question.)*
+**A8.** GP condition on $3,\ 3+d,\ 3+2d$: $(3+d)^2=3(3+2d) \implies 9+6d+d^2=9+6d \implies d^2=0 \implies d=0$. **There is no non-zero solution.** The only value that works is $d=0$, which makes all three terms equal to $3$. *(This answer is different from Example 9 on purpose. Sometimes "find the possible values" has no useful answer, and noticing that is the point of the question.)*
 
 **A9.** Coefficient of $x$: $\dbinom n1=n$. Coefficient of $x^2$: $\dbinom n2=\dfrac{n(n-1)}2$. Ratio $1:3$ means $\dbinom n2=3\dbinom n1$: $\dfrac{n(n-1)}2=3n \implies n(n-1)=6n \implies n-1=6$ (dividing both sides by $n$, valid since $n\neq0$) $\implies n=7$.
 
@@ -809,4 +814,4 @@ These question types are likely to reappear inside later topics, so they repay r
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for binomial and AP/GP questions.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**About the sources:** the theory and the original practice set are built on the syllabus's own stated notation and formulae and the official Cambridge syllabus. In the verified set, R19 and R20 carry exact Cambridge citations (Paper 11: June 2012 Q7, November 2015 Q8); R4–R6 and R10–R16 come from the same end-of-chapter review set, which did not print a citation for them.
+**About the sources:** the theory and the original practice set are based on the syllabus's own notation and formulas, and the official Cambridge syllabus. In the verified set, R19 and R20 have exact Cambridge codes (Paper 11: June 2012 Q7, November 2015 Q8). R4–R6 and R10–R16 come from the same end-of-chapter review set, which gave no codes for them.

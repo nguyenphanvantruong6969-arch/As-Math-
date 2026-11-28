@@ -7,7 +7,7 @@
 | Syllabus objective (from 4.5) | Covered in |
 |---|---|
 | Power as the rate at which a force does work; average power $=\dfrac{\text{work done}}{\text{time taken}}$; $P=Fv$ | Steps 1–2 |
-| Solve problems involving, e.g., the instantaneous acceleration of a car moving on a hill against a resistance | Step 4 |
+| Solve problems involving, for example, the instantaneous acceleration of a car moving on a hill against a resistance | Step 4 |
 
 ---
 
@@ -250,13 +250,18 @@ To find a car's acceleration at a moment when you know its power $P$ and speed $
 <figcaption><strong>Hill at steady speed: drive = weight component + resistance.</strong> mg sin α = 5000 × 0.28 = 1400 N, plus R = 200, so F = 1600 N. At 20 m/s the power is P = Fv = 32 kW. Downhill the weight component helps: F = R − mg sin α, which can be zero or negative.</figcaption>
 </figure>
 
-**Acceleration at a given speed, and the steady speed.** At speed $v$ the driving force is $F=\dfrac Pv$, so Newton's second law along the road gives $ma=\dfrac Pv-R$ (add $mg\sin\alpha$ on a slope). The acceleration is greatest at low speed and falls as $v$ rises. The **steady (maximum) speed** is where $a=0$, i.e. $F=R$ and $v=\dfrac PR$. Example: $P=24$ kW, $m=1000$ kg, $R=2000$ N: $a=\dfrac{24}{v}-2$, which is $4,\ 2,\ 1$ at $v=4,6,8$ and $0$ at $v=12$ m/s.
+**Acceleration at a given speed, and the steady speed.** At speed $v$, the driving force is $F=\dfrac Pv$. So Newton's second law along the road gives $ma=\dfrac Pv-R$. (On a slope, include $mg\sin\alpha$ too.) The acceleration is largest at low speed and gets smaller as $v$ rises. The **steady (maximum) speed** is where $a=0$. Then $F=R$, so $v=\dfrac PR$. Example: $P=24$ kW, $m=1000$ kg, $R=2000$ N. Then $a=\dfrac{24}{v}-2$. This is $4$, $2$, $1$ at $v=4$, $6$, $8$, and $0$ at $v=12$ m/s.
 
 **Inverse power conditions.** When two accelerations at two speeds are given, write $ma=\dfrac Pv-R$ twice and subtract to find $P$ and $R$. Example ($1000$ kg): $a=2$ at $6$ m/s and $a=0.5$ at $12$ m/s give $\dfrac P6-R=2000$ and $\dfrac P{12}-R=500$. Subtracting: $\dfrac P{12}=1500$, so $P=18\,000$ W and $R=1000$ N; the maximum speed is $\dfrac{18000}{1000}=18$ m/s.
 
 **Average power from energy.** $\text{average power}=\dfrac{\text{total work done by the driving force}}{\text{time}}$. For the work–energy principle with a constant power over time $t$: $Pt-Rs-mgh=\Delta(\tfrac12mv^2)$. Use this when the *distance* travelled is given; use $F=\dfrac Pv$ with Newton's law when the speed or acceleration at an instant is given.
 
-**Towing.** For a car pulling a trailer with a tow-bar or rope, find the total driving force from $F=\dfrac Pv$, treat the pair as one system for $a$, then take the trailer alone for the tow force. Example: total mass $1500$ kg, total resistance $600$ N, $P=30$ kW at $10$ m/s: $F=3000$ N, $a=\dfrac{3000-600}{1500}=1.6$. Trailer ($500$ kg, resistance $200$ N): $T-200=500(1.6)$, so $T=1000$ N.
+**Towing.** A car pulls a trailer with a tow-bar or rope.
+1. Find the total driving force from $F=\dfrac Pv$.
+2. Treat the car and trailer as one system to find $a$.
+3. Take the trailer alone to find the tow force.
+
+Example: total mass $1500$ kg, total resistance $600$ N, $P=30$ kW at $10$ m/s. Then $F=3000$ N, and $a=\dfrac{3000-600}{1500}=1.6$. For the trailer ($500$ kg, resistance $200$ N): $T-200=500(1.6)$, so $T=1000$ N.
 
 **Efficiency.** If only part of the input power does useful work, efficiency $=\dfrac{\text{useful power}}{\text{input power}}$. Lifting a load at a steady speed: useful power $=mgv$; the rest is lost to friction and heat.
 
@@ -417,7 +422,7 @@ where the 'total work done' is the sum of the work done by forces with a compone
 
 | Checklist point | What you must be able to do | Where in this file |
 |---|---|---|
-| $\Delta\text{KE}=\sum Fs$ | Replace a SUVAT + $F=ma$ calculation by a single energy equation, e.g. to get $v$ in terms of distance | Sample Q3, Q5, Q7 |
+| $\Delta\text{KE}=\sum Fs$ | Replace a SUVAT + $F=ma$ calculation by a single energy equation, for example, to get $v$ in terms of distance | Sample Q3, Q5, Q7 |
 | Mechanical-energy form | $\Delta(\text{KE}+\text{GPE})=$ WD by driving force $-$ WD against resistance (weight handled through GPE, not as a work term) | Sample Q9, Q11, Q12 |
 | Mechanical vs non-mechanical energy | "Loss of mechanical energy" $=$ work done against friction/resistance (becomes heat, sound…) | Sample Q10 |
 | Conservation of mechanical energy | No resistance/driving force, so KE $+$ GPE constant | Sample Q2(b) |
@@ -769,7 +774,7 @@ Particle $W$, of mass $3\,\text{kg}$, and particle $X$, of mass $5\,\text{kg}$, 
 **d.** Explain why the work done by the tension does not need to be included in the work–energy calculation. **[1]**
 
 **Workflow**
-1. Geometry: $AB=BC=3\,\text{m}$; $W$'s part of the string is $3\,\text{m}$, so $X$ starts $1\,\text{m}$ from $B$, i.e. $2\,\text{m}$ from $C$.
+1. Geometry: $AB=BC=3\,\text{m}$; $W$'s part of the string is $3\,\text{m}$, so $X$ starts $1\,\text{m}$ from $B$, that is, $2\,\text{m}$ from $C$.
 2. Friction on $X$: $\mu(50\cos45^\circ)$.
 3. GPE: $X$ loses $50x\sin45^\circ$, $W$ gains $30x\sin45^\circ$.
 4. System KE at $x=2$ $=$ net GPE loss $-$ WD against friction.
@@ -783,7 +788,7 @@ Particle $W$, of mass $3\,\text{kg}$, and particle $X$, of mass $5\,\text{kg}$, 
 
 **c.** $\tfrac12(8)v^2=20\sqrt2-25=3.28 \Rightarrow v^2=0.821 \Rightarrow v\approx0.906\,\text{m}\,\text{s}^{-1}$.
 
-**d.** Treating $W$, $X$ and the string as one system, the tension does equal amounts of positive work on one particle and negative work on the other (light inextensible string, smooth pulley), so its net work is zero.
+**d.** Treat $W$, $X$ and the string as one system. The string is light and does not stretch, and the pulley is smooth. So the tension does the same amount of positive work on one particle as negative work on the other. Its total work is zero.
 
 </details>
 
@@ -812,7 +817,7 @@ These question types are among the hardest on the real Paper 4, so they repay re
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* above come from the coursebook's chapter-end pages. The checklist is copied word for word. The questions are in their original order, with Cambridge past-paper codes where the coursebook gives them. The workflows and worked solutions are written for this repo. Every numerical answer was worked out again, using $g=10\,\text{m}\,\text{s}^{-2}$. The examples and practice set earlier in the file are new questions written in the same style.
 
 ---
 

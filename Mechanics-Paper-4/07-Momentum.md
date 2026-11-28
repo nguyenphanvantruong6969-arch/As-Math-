@@ -9,7 +9,7 @@ By the end of this chapter you should be able to:
 - use the definition of **linear momentum** and show understanding of its **vector nature** *(for motion in one dimension only)*;
 - use **conservation of linear momentum** to solve problems that may be modelled as the **direct impact of two bodies** *(including direct impact of two bodies where the bodies coalesce on impact; knowledge of impulse and the coefficient of restitution is not required)*.
 
-*(Cross-checked word-for-word against the official Cambridge 9709 syllabus grid for section 4.3 — the shortest of the five Mechanics syllabus sub-sections, with just these two objectives, though it gets a full chapter to itself in the coursebook.)*
+*(Checked word for word against the official Cambridge 9709 syllabus for section 4.3. This is the shortest of the five Mechanics sections, with only these two objectives. The coursebook still gives it a full chapter.)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -188,9 +188,9 @@ If a body's final velocity has the opposite sign to its starting velocity, that 
 
 **Kinetic energy before and after.** Momentum is conserved in every collision, but kinetic energy $\tfrac12mv^2$ is lost whenever the bodies coalesce or deform. Compute each side separately. Coalescence of $4$ kg at $6$ m/s with $2$ kg at rest: before $\tfrac12(4)(36)=72$ J, after $\tfrac12(6)(4^2)=48$ J, a loss of $24$ J. Separation with $v_A=-3$, $v_B=3$ for $2$ kg and $6$ kg: before $36$ J, after $9+27=36$ J, so nothing is lost (an elastic collision).
 
-**Finding an unknown from a kinetic-energy loss.** Write the speed after in terms of the unknown from momentum, then put it into the energy equation. Example: $4$ kg moving at $6$ m/s coalesces with a particle of mass $m$ at rest, losing $24$ J. After: $v=\dfrac{24}{4+m}$, so $72-\tfrac12(4+m)\dfrac{24^2}{(4+m)^2}=24$, i.e. $72-\dfrac{288}{4+m}=24$, giving $4+m=6$ and $m=2$ kg.
+**Finding an unknown from a kinetic-energy loss.** Write the speed after in terms of the unknown from momentum, then put it into the energy equation. Example: $4$ kg moving at $6$ m/s coalesces with a particle of mass $m$ at rest, losing $24$ J. After: $v=\dfrac{24}{4+m}$, so $72-\tfrac12(4+m)\dfrac{24^2}{(4+m)^2}=24$, that is, $72-\dfrac{288}{4+m}=24$, giving $4+m=6$ and $m=2$ kg.
 
-**Wall rebounds.** A fixed wall cannot gain momentum noticeably, so the ball simply reverses its velocity and loses some speed. Take towards the wall as positive: a $0.5$ kg ball hits at $8$ m/s and rebounds at $6$ m/s. Change of momentum $=0.5(-6)-0.5(8)=-7$ kg m s$^{-1}$, so the wall exerts an impulse of $7$ N s. After a rebound the ball may meet another moving body, so re-do the momentum equation for each collision in turn (the speeds after the first become the speeds before the second).
+**Wall rebounds.** A fixed wall does not move, so the ball just reverses direction and loses some speed. Take towards the wall as positive. Example: a $0.5$ kg ball hits the wall at $8$ m/s and bounces back at $6$ m/s. The change of momentum is $0.5(-6)-0.5(8)=-7$ kg m s$^{-1}$. So the wall gives an impulse of $7$ N s. After bouncing, the ball may hit another moving object. Then write a new momentum equation for each collision, one at a time. The speeds after the first collision are the speeds before the second.
 
 **Meeting times and incoming velocities.** Two bodies starting $d$ apart and approaching at speeds $u_1$ and $u_2$ meet after $t=\dfrac{d}{u_1+u_2}$. For $d=20$, $u_1=3$, $u_2=2$: $t=4$ s, at $12$ m from the first start. Use the meeting position and time to find the speeds *at the instant of impact* before applying momentum. If the masses are $2$ kg and $3$ kg, $2(3)+3(-2)=0$, so after coalescing they are at rest.
 
@@ -481,7 +481,7 @@ $B$'s velocity changed from $-4$ to $+2\,\text{m}\,\text{s}^{-1}$. The sign has 
 | Checklist point | What you must be able to do | Where in this file |
 |---|---|---|
 | Momentum $=mv$ | Convert grams to kg; give momentum a **sign** by fixing a positive direction first | Sample Q6, Q8, Q11 |
-| Conservation in impacts | Total momentum before $=$ total after, for every collision, coalescence or separation (e.g. a coupling breaking) | Sample Q1–Q3 |
+| Conservation in impacts | Total momentum before $=$ total after, for every collision, coalescence or separation (for example, a coupling breaking) | Sample Q1–Q3 |
 | $m_1u_1+m_2u_2=m_1v_1+m_2v_2$ | Substitute *signed* velocities; an unknown velocity that comes out negative has reversed | Sample Q4, Q5, Q7 |
 | *(Implied)* Momentum absorbed by a wall/floor | $=$ change in the ball's momentum $=m(v_{\text{after}}-v_{\text{before}})$ with signs | Sample Q10, Q11 |
 | *(Implied)* "No further collisions" | Order the particles along the line: each must be no faster (in the positive direction) than the one in front of it | Sample Q9, Q12 |
@@ -764,7 +764,7 @@ Ball $X$ has mass $0.03\,\text{kg}$. It falls vertically from rest from a window
 <details>
 <summary>Worked solution</summary>
 
-**a.** $20t=30 \Rightarrow t=1.5\,\text{s}$. $X$: $15\,\text{m}\,\text{s}^{-1}$ down → $0.45\,\text{N s}$ down. $Y$: $20-15=5\,\text{m}\,\text{s}^{-1}$ up → $-0.05\,\text{N s}$ downward (i.e. $0.05$ upward).
+**a.** $20t=30 \Rightarrow t=1.5\,\text{s}$. $X$: $15\,\text{m}\,\text{s}^{-1}$ down → $0.45\,\text{N s}$ down. $Y$: $20-15=5\,\text{m}\,\text{s}^{-1}$ up → $-0.05\,\text{N s}$ downward (that is, $0.05$ upward).
 
 **b.** $0.04v=0.45-0.05 \Rightarrow v=10\,\text{m}\,\text{s}^{-1}$ down, at height $30-11.25=18.75\,\text{m}$.
 $18.75=10t+5t^2 \Rightarrow t=\dfrac{-2+\sqrt{19}}2\approx1.18\,\text{s}$. Total $1.5+1.18=2.68\,\text{s}$. ✓
@@ -833,7 +833,7 @@ Ball $X$ has mass $30\,\text{g}$ and is moving at $0.51\,\text{m}\,\text{s}^{-1}
 
 **b.** Total momentum $=0.03(0.01)+0.06(-0.125)=-0.0072<0$. After impact $Y$ stays on the positive side of $X$, so $v_Y\ge v_X$; if $v_X\ge0$ then $v_Y\ge0$ too and the total would be $\ge0$ — contradiction. So $X$ moves in the negative direction.
 
-**c.** $-0.0072=0.03(-0.15)+0.06v_Y \Rightarrow v_Y=-0.045\,\text{m}\,\text{s}^{-1}$ (i.e. $0.045\,\text{m}\,\text{s}^{-1}$ in the negative direction).
+**c.** $-0.0072=0.03(-0.15)+0.06v_Y \Rightarrow v_Y=-0.045\,\text{m}\,\text{s}^{-1}$ (that is, $0.045\,\text{m}\,\text{s}^{-1}$ in the negative direction).
 
 </details>
 
@@ -880,7 +880,7 @@ These question types are where sign errors are most common, so they repay repeat
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* above come from the coursebook's chapter-end pages. The checklist is copied word for word. The questions are in their original order, with Cambridge past-paper codes where the coursebook gives them. The workflows and worked solutions are written for this repo. Every numerical answer was worked out again, using $g=10\,\text{m}\,\text{s}^{-2}$. The examples and practice set earlier in the file are new questions written in the same style.
 
 ---
 

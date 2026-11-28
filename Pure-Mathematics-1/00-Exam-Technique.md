@@ -14,7 +14,7 @@
 
 **Time per mark:** 110 minutes for 75 marks is just under $1\tfrac12$ minutes per mark. A 6-mark question deserves about 9 minutes. If you have spent twice that and are stuck, move on and come back.
 
-**What the paper typically looks like:** questions usually get harder through the paper, and later questions often join two topics together (for example a curve question that needs differentiation, then integration, then a quadratic). Most questions have several parts, and a later part frequently uses an earlier answer.
+**What the paper usually looks like:** questions usually get harder as you go through the paper. Later questions often join two topics together. For example, a curve question might need differentiation, then integration, then a quadratic. Most questions have several parts, and a later part often uses an earlier answer.
 
 ## How marks are awarded
 
@@ -29,7 +29,7 @@ Cambridge mark schemes use three kinds of mark. Knowing them tells you exactly w
 
 ## Show your working
 
-- **Calculator-only answers score little or nothing.** Examiner reports repeatedly say that solving a quadratic on a calculator and writing only the roots is not enough: show factorisation, the formula or completing the square. The same applies to definite integrals: show the limits substituted into your integrated expression before giving the value.
+- **Answers from a calculator alone score little or nothing.** Examiner reports say this again and again. If you solve a quadratic on a calculator and write only the roots, it is not enough. Show factorising, the formula or completing the square. The same goes for definite integrals: show the limits put into your integrated expression before you give the value.
 - **"Show that" questions need every step.** The answer is given to you, so the marks are for the working. Each line should follow from the one before, with nothing skipped.
 - **When the answer is given, take extra care.** Examiners notice when working jumps to a given answer it has not actually reached.
 - **Give enough working on every question,** whether or not the answer is given. If the examiner cannot see how you got there, they cannot award the method mark.
@@ -61,8 +61,15 @@ Cambridge mark schemes use three kinds of mark. Knowing them tells you exactly w
 
 - **Read the whole paper for two minutes first** and start with the questions you are sure of.
 - **Don't let one part block the rest:** if you cannot do part (a), assume a sensible answer and carry on with part (b); later marks are often still available.
-- **Leave 10 minutes at the end** to check answers to "show that" questions, units, accuracy (3 s.f. / 1 d.p.) and that every "find all solutions" question really has all its solutions.
-- **Quick checks that catch real errors:** substitute a root back into the equation; check an inverse function with one number; check that an area is positive and a length is not negative.
+- **Leave 10 minutes at the end** to check:
+  - your "show that" answers;
+  - units;
+  - accuracy (3 s.f. or 1 d.p.);
+  - that every "find all solutions" question really has all its solutions.
+- **Quick checks that catch real errors:**
+  - put a root back into the equation;
+  - test an inverse function with one number;
+  - check that an area is positive and a length is not negative.
 
 ## How this page was researched
 

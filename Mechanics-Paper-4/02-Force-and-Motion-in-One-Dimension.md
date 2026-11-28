@@ -1,6 +1,6 @@
 # Chapter 2 — Force and motion in one dimension
 
-**Paper:** Mechanics (9709/4) · **Coursebook chapter 2** (of 9) · **Cambridge 9709 syllabus reference:** part of 4.4 Newton's laws of motion — the introduction to the three laws, mass/weight, and straight-line ($1$D) applications of $F=ma$. *(Resolving forces in two dimensions and equilibrium is [Chapter 3](03-Forces-in-Two-Dimensions.md); friction specifically is [Chapter 4](04-Friction.md); connected particles are [Chapter 5](05-Connected-Particles.md).)*
+**Paper:** Mechanics (9709/4) · **Coursebook chapter 2** (of 9) · **Cambridge 9709 syllabus reference:** part of 4.4 Newton's laws of motion. This chapter introduces the three laws, mass and weight, and $F=ma$ in a straight line. *(Forces in two dimensions are in [Chapter 3](03-Forces-in-Two-Dimensions.md). Friction is in [Chapter 4](04-Friction.md). Connected particles are in [Chapter 5](05-Connected-Particles.md).)*
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -237,9 +237,9 @@ Sometimes several forces act along the same line: a driving force, a pull and a 
 
 **Dynamics linked to a motion graph.** On a $v$–$t$ graph the gradient is $a$. Then $F_{\text{net}}=ma$ gives the resultant force in each stage. To find an unknown driving or braking force, add or subtract the known resistance. Example: an $800$ kg car with $600$ N resistance speeds up at $2\ \mathrm{m\,s^{-2}}$. The resultant is $1600$ N, so the driving force is $2200$ N. At constant speed, the driving force equals the resistance, $600$ N.
 
-**Inverse dynamics from a stopping condition.** If the stopping distance or time is given, find the (negative) acceleration first, then the force. A $1000$ kg car brakes from $20$ m/s to rest in $40$ m: $0=20^2+2a(40)$ gives $a=-5$, so the (constant) braking resultant is $1000\times5=5000$ N, and the stopping time is $\dfrac{20}{5}=4$ s.
+**Working back from a stopping distance.** If you are given the stopping distance or time, find the acceleration first (it will be negative). Then find the force. Example: a $1000$ kg car brakes from $20$ m/s to rest in $40$ m. From $0=20^2+2a(40)$, $a=-5$. So the braking force is $1000\times5=5000$ N. The stopping time is $\dfrac{20}{5}=4$ s.
 
-**A cut string or cable.** At the instant the cable is cut the tension is $0$: only the weight acts, so $a=-10\ \mathrm{m\,s^{-2}}$ even if the crate is still moving upward. Example: a crate rising at $5$ m/s at height $10$ m: $h=10+5t-5t^2$. It rises until $v=5-10t=0$ ($t=0.5$ s, $h=11.25$ m) and lands when $t^2-t-2=0$, i.e. at $t=2$ s with $v=-15$ m/s.
+**A cut string or cable.** At the instant the cable is cut the tension is $0$: only the weight acts, so $a=-10\ \mathrm{m\,s^{-2}}$ even if the crate is still moving upward. Example: a crate rising at $5$ m/s at height $10$ m: $h=10+5t-5t^2$. It rises until $v=5-10t=0$ ($t=0.5$ s, $h=11.25$ m) and lands when $t^2-t-2=0$, that is, at $t=2$ s with $v=-15$ m/s.
 
 <figure class="graph" id="fig-m2-vt-forces">
 <svg viewBox="0 0 560 400" width="100%" role="img" aria-label="A velocity–time graph for an 800 kg car with a constant 600 N resistance: speeding up at 2 m/s squared for 5 s, cruising at 10 m/s until t equals 15, then braking at 2.5 m/s squared to rest at t equals 19.">
@@ -528,7 +528,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 <details>
 <summary>Click to reveal full worked solutions</summary>
 
-**A1.** The force exerted by the **floor on the table** (equal magnitude, opposite direction) — a third-law pair always acts on the two bodies directly interacting, here the table and the floor, not the book.
+**A1.** The force of the **floor on the table**. It is equal in size and opposite in direction. A third-law pair always acts on the two objects that touch each other. Here those are the table and the floor, not the book.
 
 **A2.** $W=14\times10=140\,\text{N}$.
 
@@ -745,7 +745,7 @@ A submarine has mass $20\,000$ tonnes. With the engines on full power it can tra
 
 **b.** $s=\dfrac{196}{2(0.015125)}\approx6480\,\text{m}\approx6.48\,\text{km}$.
 
-**c.** At maximum speed the driving force equals the resistance. The same engines give a *higher* top speed underwater, so the resistance at a given speed must be smaller underwater (no surface waves); resistance also changes with speed, so it is not constant anyway.
+**c.** At top speed, the driving force equals the resistance. The same engines give a *higher* top speed underwater. So the resistance (at the same speed) must be smaller underwater, because there are no surface waves. Also, resistance changes with speed, so it is not constant anyway.
 
 </details>
 
@@ -998,7 +998,7 @@ These question types are where sign and concept errors are most common, so they 
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* above come from the coursebook's chapter-end pages. The checklist is copied word for word. The questions are in their original order, with Cambridge past-paper codes where the coursebook gives them. The workflows and worked solutions are written for this repo. Every numerical answer was worked out again, using $g=10\,\text{m}\,\text{s}^{-2}$. The examples and practice set earlier in the file are new questions written in the same style.
 
 ---
 

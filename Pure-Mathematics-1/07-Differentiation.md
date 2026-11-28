@@ -53,12 +53,12 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-Differentiation is the payoff for almost everything so far. The chain rule is literally **composite functions** ([Functions](02-Functions.md)) run through a derivative. Finding a tangent or normal reuses **the exact same gradient/perpendicular-gradient machinery** as [Coordinate Geometry](03-Coordinate-Geometry.md) — you're just getting the gradient from calculus instead of from two given points. And "find where a function is increasing" turns $\dfrac{dy}{dx}$ into a quadratic inequality, solved with the identical sketch-based method from [Quadratics](01-Quadratics.md).
+Differentiation is the payoff for almost everything so far. The chain rule is **composite functions** ([Functions](02-Functions.md)) run through a derivative. Finding a tangent or normal reuses **the exact same gradient/perpendicular-gradient machinery** as [Coordinate Geometry](03-Coordinate-Geometry.md) — you're just getting the gradient from calculus instead of from two given points. And "find where a function is increasing" turns $\dfrac{dy}{dx}$ into a quadratic inequality, solved with the identical sketch-based method from [Quadratics](01-Quadratics.md).
 
 **Connections to other topics:**
 - **Functions** — the chain rule is composition ($y=f(g(x))$) differentiated; recognising the "inner" and "outer" function is exactly Functions Step 3's skill.
 - **Coordinate geometry** — tangent/normal equations use $y-y_1=m(x-x_1)$ directly, and the normal's gradient uses the perpendicular condition $m_1m_2=-1$ verbatim.
-- **Quadratics** — $\dfrac{dy}{dx}=0$ for a cubic gives a quadratic to solve; "increasing/decreasing" regions come from a quadratic inequality; the discriminant even tells you whether a cubic has any stationary points at all.
+- **Quadratics** — for a cubic, $\dfrac{dy}{dx}=0$ gives a quadratic to solve. "Increasing" and "decreasing" regions come from a quadratic inequality. The discriminant even tells you whether a cubic has any stationary points at all.
 
 ---
 
@@ -66,7 +66,12 @@ Differentiation is the payoff for almost everything so far. The chain rule is li
 
 ### Step 1 — The gradient of a curve, informally, as a limit
 
-A straight line has one fixed gradient everywhere; a curve's gradient **changes** from point to point, so "the gradient of the curve at a point" needs a careful definition. The idea: pick a point on the curve, then a second point nearby, draw the **chord** joining them, and compute that chord's gradient. As the second point slides closer and closer to the first, the chord's gradient settles down (converges) to a fixed number — that number **is** the gradient of the curve at that point. You are not expected to prove this rigorously — just to understand the picture.
+A straight line has the same gradient everywhere. A curve's gradient **changes** from point to point. So "the gradient of the curve at a point" needs a careful meaning. Here is the idea:
+1. Pick a point on the curve, and a second point close to it.
+2. Draw the **chord** (straight line) joining them, and find its gradient.
+3. Slide the second point closer and closer to the first. The chord's gradient gets closer and closer to one fixed number.
+
+That number **is** the gradient of the curve at the point. You do not need to prove this. You only need to understand the picture.
 
 **Worked illustration (the syllabus's own example):** for $y=x^3$, consider the chord joining the points with $x$-coordinates $2$ and $2+h$.
 $$\text{gradient of chord}=\frac{f(2+h)-f(2)}{h}=\frac{(2+h)^3-8}{h}=\frac{8+12h+6h^2+h^3-8}{h}=\frac{12h+6h^2+h^3}{h}=12+6h+h^2$$
@@ -135,7 +140,7 @@ $$\frac{d}{dx}[kf(x)]=k f'(x) \qquad\qquad \frac{d}{dx}[f(x)\pm g(x)]=f'(x)\pm g
 
 ### Step 5 — The chain rule (differentiating composite functions)
 
-If $y$ is a function of $u$, and $u$ is a function of $x$ (i.e. $y=f(g(x))$ — exactly [Functions](02-Functions.md)'s composite function idea):
+If $y$ is a function of $u$, and $u$ is a function of $x$ (that is, $y=f(g(x))$ — exactly [Functions](02-Functions.md)'s composite function idea):
 $$\frac{dy}{dx}=\frac{dy}{du}\times\frac{du}{dx}$$
 
 **Method:**
@@ -216,9 +221,9 @@ Once you have $\dfrac{dy}{dx}$ at a specific point $(x_1,y_1)$, call that value 
 
 ### Step 7 — Increasing and decreasing functions
 
-A function is **increasing** on an interval where $\dfrac{dy}{dx}>0$ throughout, and **decreasing** where $\dfrac{dy}{dx}<0$ throughout. For a cubic (or higher), $\dfrac{dy}{dx}$ is itself a quadratic (or higher) — so "find where $y$ is increasing" becomes "solve a [Quadratics](01-Quadratics.md)-style inequality," using exactly the sketch-the-parabola method from that file.
+A function is **increasing** where $\dfrac{dy}{dx}>0$ all the way, and **decreasing** where $\dfrac{dy}{dx}<0$ all the way. For a cubic, $\dfrac{dy}{dx}$ is a quadratic. So "find where $y$ is increasing" becomes "solve a quadratic inequality". Use the sketch-the-parabola method from [Quadratics](01-Quadratics.md).
 
-**Connection back to [Functions](02-Functions.md) Step 2:** a function that is strictly increasing (or strictly decreasing) across its *entire* domain is automatically **one-one** — it can never repeat an output, since it never turns around. This gives an instant one-one test wherever $\dfrac{dy}{dx}$ doesn't change sign, without needing Functions' horizontal-line-test reasoning from scratch.
+**Link to [Functions](02-Functions.md) Step 2:** if a function only goes up (or only goes down) across its *whole* domain, it is **one-one**. It never turns round, so it can never repeat an output. So if $\dfrac{dy}{dx}$ never changes sign, you know at once that the function is one-one. You do not need the horizontal line test.
 
 ### Step 8 — Stationary points and their nature
 
@@ -234,7 +239,7 @@ A **stationary point** is where $\dfrac{dy}{dx}=0$ — the tangent there is hori
 **Alternative method when the second derivative is $0$ (or when it's simply easier):** check the sign of $\dfrac{dy}{dx}$ just before and just after the stationary point.
 - negative $\to$ positive: **minimum**
 - positive $\to$ negative: **maximum**
-- same sign both sides: neither (a point where the curve flattens but doesn't turn — points of inflexion aren't required knowledge, so you won't be asked to name this, just to recognise it's not a max or min)
+- same sign on both sides: neither. The curve flattens but does not turn. (This is a point of inflexion. You do not need to name it, only to see that it is not a max or a min.)
 
 <figure class="graph graph--wide" id="fig-di-stationary">
 <svg viewBox="0 0 740 400" width="100%" role="img" aria-label="Left: the graph of y equals x cubed minus 3x squared, with a local maximum at (0, 0) and a local minimum at (2, minus 4), and an open point at (1, minus 2) where the curve changes from bending down to bending up. Right: the gradient function 3x squared minus 6x, crossing the x-axis at 0 and 2, negative between them where the shaded region lies.">
@@ -299,7 +304,7 @@ A **stationary point** is where $\dfrac{dy}{dx}=0$ — the tangent there is hori
 
 ### Step 9 — Connected rates of change
 
-Two quantities changing over time, linked by a formula (e.g. a circle's area and radius), are connected via the **chain rule applied to rates**:
+Two quantities changing over time, linked by a formula (for example, a circle's area and radius), are connected via the **chain rule applied to rates**:
 $$\frac{dA}{dt}=\frac{dA}{dr}\times\frac{dr}{dt}$$
 **Method:** write down the formula linking the two quantities, differentiate it to get $\dfrac{dA}{dr}$, substitute the given rate $\dfrac{dr}{dt}$ and the specific value of $r$ needed, then multiply.
 
@@ -382,11 +387,11 @@ Combine everything above into a sketch:
 These word problems dress Steps 7–8 up as a real (if idealised) scenario: a box, a tank, a fenced field. The method is always the same:
 1. **Define a variable** for the quantity you're free to choose (often a length, called $x$).
 2. **Write down the quantity to be optimised** (volume, area, cost, ...) as a formula — usually this initially involves **two** variables.
-3. **Use a given constraint** (a fixed volume, a fixed perimeter, a fixed amount of material) to write the second variable in terms of the first, and **substitute it in**, leaving a function of the one variable $x$ alone.
+3. **Use the given fixed fact** (a fixed volume, perimeter or amount of material) to write the second variable in terms of the first. **Substitute it in.** Now the formula has only one variable, $x$.
 4. **Differentiate, set $\dfrac{dQ}{dx}=0$, and solve** — exactly Step 8's method.
-5. **Check the second derivative** (or a sign check) to confirm maximum vs minimum, **and** check the value of $x$ actually makes sense in context (a length can't be negative, or bigger than the sheet you're cutting it from).
+5. **Check the second derivative** (or do a sign check) to confirm whether it is a maximum or a minimum. **Also** check that the value of $x$ makes sense in the real situation. For example, a length cannot be negative, or bigger than the sheet you cut it from.
 
-**Important scope note:** 9709 Pure 1 does **not** include the product or quotient rule (only the four rules in the Quick-reference box). So if step 2 gives you a *product* of two expressions in $x$ (e.g. $V=x(20-2x)^2$), **expand it into a single polynomial first**, then differentiate term by term (Step 4) — don't try to differentiate the product directly.
+**Important scope note:** 9709 Pure 1 does **not** include the product or quotient rule (only the four rules in the Quick-reference box). So if step 2 gives you a *product* of two expressions in $x$ (for example, $V=x(20-2x)^2$), **expand it into a single polynomial first**, then differentiate term by term (Step 4) — don't try to differentiate the product directly.
 
 <figure class="graph graph--wide" id="fig-di-optimise">
 <svg viewBox="0 0 740 400" width="100%" role="img" aria-label="Left: a rectangle with its top corners on the parabola y equals 12 minus x squared and its base on the x-axis; the solid rectangle has x equals 2 and area 32, the dashed one x equals 1 and area 22. Right: the area A equals 24x minus 2x cubed against x, peaking at 32 when x equals 2.">
@@ -455,8 +460,8 @@ These word problems dress Steps 7–8 up as a real (if idealised) scenario: a bo
 
 ### Step 12 — Connected rates of change with a constraint between two variables
 
-The syllabus's own example (Step 9) has one variable as an *explicit* function of the other ($A=\pi r^2$). Sometimes two variables are linked by a constraint that isn't already solved for you (e.g. a right-angled triangle from Pythagoras, $x^2+y^2=\text{constant}$). The safe method, staying entirely within the explicit-function toolkit (implicit differentiation is not expected at this level):
-1. **Rearrange the constraint to make one variable the subject** of the other (e.g. $y=\sqrt{\text{constant}-x^2}$).
+The syllabus's own example (Step 9) has one variable as an *explicit* function of the other ($A=\pi r^2$). Sometimes two variables are linked by a constraint that isn't already solved for you (for example, a right-angled triangle from Pythagoras, $x^2+y^2=\text{constant}$). The safe method, staying entirely within the explicit-function toolkit (implicit differentiation is not expected at this level):
+1. **Rearrange the constraint to make one variable the subject** of the other (for example, $y=\sqrt{\text{constant}-x^2}$).
 2. **Differentiate to find $\dfrac{dy}{dx}$** using the chain rule (Step 5) as usual.
 3. **Apply the chain rule for rates**: $\dfrac{dy}{dt}=\dfrac{dy}{dx}\times\dfrac{dx}{dt}$, substituting the given rate and the specific value needed — identical in structure to Step 9, just with an extra rearranging step first.
 
@@ -681,16 +686,18 @@ The negative sign shows $y$ (the height) is *decreasing* — the top of the ladd
 
 ## Tips & tricks (exam speed)
 
-- **Rewrite before you differentiate.** Roots and reciprocals containing $x$ almost always need converting to $x^{1/2}$, $x^{-1}$, etc., *before* the power rule can be applied — do this as an automatic first step, every time.
-- **The chain rule "signal":** whenever an expression is one thing raised to a power, rooted, or otherwise wrapped around an *entire bracket* rather than just $x$ itself, that's the chain rule, not the plain power rule.
+- **Rewrite before you differentiate.** Roots and fractions with $x$ almost always need changing to $x^{1/2}$, $x^{-1}$, and so on, *before* you use the power rule. Make this your first step, every time.
+- **How to spot the chain rule:** if a whole *bracket* (not just $x$) is raised to a power or put under a root, use the chain rule, not the plain power rule.
 - **Normal gradient = flip and negate**, exactly as in [Coordinate Geometry](03-Coordinate-Geometry.md) — don't re-derive it, just apply the same rule to whatever $\dfrac{dy}{dx}$ gives you.
 - **"Where does the normal meet the curve again?" always has one root you already know.** Substitute the normal's equation into the curve to get a polynomial equation. The point you started from is *automatically* one of its solutions, because the normal passes through it. Factor out that known $x$-value instead of solving from scratch. See Example 8.
-- **For "show the function is always increasing/decreasing" (strictly),** show the discriminant of $\dfrac{dy}{dx}$ (if it's a quadratic) is **negative**, combined with the correct sign of the leading coefficient. For the weaker "never negative/never positive" claim (allowing $\dfrac{dy}{dx}=0$ at isolated points, as in R3), a discriminant of **zero** — a repeated root, i.e. a perfect square — proves it just as well. Either way, this is a direct [Quadratics](01-Quadratics.md) argument, not a new technique.
-- **In rates-of-change questions, write down all three rates/derivatives you have or need before doing any algebra** ($\dfrac{dA}{dt}$, $\dfrac{dA}{dr}$, $\dfrac{dr}{dt}$, say) — this makes it obvious which one the chain rule is solving for.
-- **Second derivative $=0$ is not an error — it's information.** It tells you the test is inconclusive, not that you've made a mistake; switch immediately to the sign-check method rather than getting stuck.
+- **To show a function is always increasing (or always decreasing):** if $\dfrac{dy}{dx}$ is a quadratic, show its discriminant is **negative**, and that its leading coefficient has the right sign.
+  For the weaker claim "never negative" (or "never positive"), $\dfrac{dy}{dx}$ may equal $0$ at single points (as in R3). Then a discriminant of **zero** also works: it means $\dfrac{dy}{dx}$ is a perfect square.
+  Either way, this is a [Quadratics](01-Quadratics.md) argument, not a new method.
+- **In rates-of-change questions, first write down all three rates you have or need** (for example $\dfrac{dA}{dt}$, $\dfrac{dA}{dr}$, $\dfrac{dr}{dt}$). Do this before any algebra. It makes clear which one the chain rule will find.
+- **A second derivative of $0$ is not an error — it is information.** It means the test does not give an answer. It does not mean you made a mistake. Switch straight to the sign-check method.
 - **No product or quotient rule at this level.** A practical problem may give a quantity as a product of two expressions in $x$, such as $x(20-2x)^2$. Expand it into a single polynomial before differentiating. Do not try to use a product rule you have not been taught yet.
-- **In optimisation problems, always write the constraint down explicitly** before substituting — it's the step that turns a two-variable formula into a one-variable one, and skipping it in your head is where algebra errors creep in.
-- **A valid-looking root can still be the wrong answer in context.** Always reject values that don't make physical sense (negative lengths, a cut-out square bigger than the sheet it's cut from) even if they satisfy $\dfrac{dQ}{dx}=0$ perfectly.
+- **In optimisation problems, always write the fixed fact (the constraint) down** before you substitute. This is the step that turns a two-variable formula into a one-variable one. If you do it in your head, algebra errors creep in.
+- **A correct-looking root can still be the wrong answer.** Always reject values that make no sense in real life, such as a negative length or a cut-out square bigger than the sheet. Do this even if they satisfy $\dfrac{dQ}{dx}=0$.
 - **Check whether the question requires you to verify the max or min.** Some papers say *"there is no need to verify..."*. If so, skip step 5 of Step 11 and save time. If the question does not say this, always verify.
 - **When a diagram divides land or material into several identical compartments** (for example, a grid of sheep pens), the fencing is **not** just the outer perimeter. Count **every inside dividing fence-line** as well:
   total fencing $=$ (number of horizontal fence-lines)$\times$(their length) $+$ (number of vertical fence-lines)$\times$(their length).
@@ -700,14 +707,14 @@ The negative sign shows $y$ (the height) is *decreasing* — the top of the ladd
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
 - **Trying to differentiate $\sqrt x$ or $\dfrac1{x^2}$ directly** without first rewriting as $x^{1/2}$ or $x^{-2}$.
-- **Forgetting the "inner derivative" in the chain rule** — differentiating only the outer function and forgetting to multiply by $\dfrac{du}{dx}$ (e.g. giving $\dfrac{d}{dx}(2x+3)^4=4(2x+3)^3$ instead of $8(2x+3)^3$).
+- **Forgetting the "inner derivative" in the chain rule** — differentiating only the outer function and forgetting to multiply by $\dfrac{du}{dx}$ (for example, giving $\dfrac{d}{dx}(2x+3)^4=4(2x+3)^3$ instead of $8(2x+3)^3$).
 - **Using the curve's gradient as the normal's gradient**, or vice versa — always apply the negative-reciprocal step for the normal.
 - **Misreading the second-derivative sign convention** — mixing up which sign means maximum and which means minimum.
 - **Stopping at "$\dfrac{d^2y}{dx^2}=0$, so no conclusion" as a final answer** instead of following up with the sign-check alternative.
 - **Muddling which rate is given and which is required** in connected-rates-of-change questions, leading to inverting the chain-rule multiplication.
 - **Trying to differentiate a product like $x(20-2x)^2$ directly** using an ad-hoc rule instead of expanding it into a polynomial first — this level's toolkit doesn't include the product rule.
-- **Accepting a mathematically valid root that's physically impossible** in a practical optimisation problem (e.g. a negative length, or a cut that removes more material than exists) without checking it against the problem's context.
-- **Missing an internal fence-line or a shared edge** when constructing the perimeter/area equation for a multi-compartment or composite diagram (sheep pens, L-shapes), giving a constraint equation that looks plausible but doesn't match the real geometry.
+- **Keeping a root that is impossible in real life.** In a practical optimisation problem, a root may be correct in the maths but impossible in reality (for example, a negative length, or cutting away more material than exists). Always check it against the situation.
+- **Missing an inside fence-line or a shared edge.** This happens when you build the perimeter or area equation for a diagram with several parts (sheep pens, L-shapes). The equation then looks fine but does not match the real shape.
 
 ## From the examiner reports
 
@@ -742,7 +749,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* direct rehearsal of the increasing/decreasing-as-quadratic-inequality technique. *Watch out for:* solving for where $y$ is *decreasing* instead of *increasing* — read the question carefully.
 
 **Q6 — Intermediate.** Find and classify the stationary points of $y=x^3-3x^2-9x+5$. *(Same curve as Q5 — the stationary points are exactly the boundary of the increasing/decreasing regions you just found.)*
-*Why it matters:* connects directly back to Q5 — the roots of $\dfrac{dy}{dx}=0$ are precisely where "increasing" switches to "decreasing." *Watch out for:* forgetting to compute the $y$-coordinate of each stationary point, not just the $x$-coordinate.
+*Why it matters:* it links back to Q5. The roots of $\dfrac{dy}{dx}=0$ are exactly where "increasing" changes to "decreasing". *Watch out for:* forgetting to find the $y$-coordinate of each stationary point, not just the $x$-coordinate.
 
 **Q7 — Challenge.** A circle's radius is increasing at a rate of $4$ cm/s. Find the rate of increase of the area when the radius is $6$ cm.
 *Why it matters:* the syllabus's own named example type (circle radius/area rates), a very common real-exam pattern. *Watch out for:* substituting $r=6$ before differentiating, rather than after.
@@ -950,7 +957,7 @@ This is the end-of-chapter review set for textbook Chapter 8: twelve questions, 
 **Solution S5.** (a) $Q=(p,2p^2)$ — same $x$-coordinate as $P$, since $PQ$ is parallel to the $y$-axis and $Q$ is on the curve. Base $XP=p-(-2)=p+2$; height $=2p^2$. $A=\frac12(p+2)(2p^2)=p^2(p+2)=p^3+2p^2$.
 (b) $\dfrac{dA}{dp}=3p^2+4p$. At $p=2$: $12+8=20$. $\dfrac{dA}{dt}=\dfrac{dA}{dp}\times\dfrac{dp}{dt}=20\times0.02=0.4$ units²/s.
 
-**Solution S6.** (a) The land is $4$ pens wide by $2$ pens tall, so the fencing consists of $3$ horizontal lines each of length $4x$ and $5$ vertical lines each of length $2y$: $12x+10y=480\implies y=48-1.2x$. $A=8xy=8x(48-1.2x)=384x-9.6x^2$ ✓.
+**Solution S6.** (a) The land is $4$ pens wide and $2$ pens tall. So the fencing is $3$ horizontal lines, each $4x$ long, and $5$ vertical lines, each $2y$ long. So $12x+10y=480\implies y=48-1.2x$. Then $A=8xy=8x(48-1.2x)=384x-9.6x^2$ ✓.
 (b) $\dfrac{dA}{dx}=384-19.2x=0\implies x=20$. $y=48-1.2(20)=24$. Each pen is **$20$ m by $24$ m**.
 
 **Solution S7.** $y=\dfrac{600}x$ (from $xy=600$). $z=3x+2y=3x+2\left(\dfrac{600}x\right)=3x+\dfrac{1200}x$ ✓.
@@ -1008,4 +1015,7 @@ These question types are among the hardest on the real Paper 1, so they repay re
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for the chain rule and connected rates.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**About the sources:** the theory and the original practice set are based on the syllabus's own examples and the official Cambridge syllabus. (The $y=x^3$ chord-gradient illustration and the $y=\sqrt{2x^3+5}$ chain-rule example come from Cambridge's public teaching guidance.) In the verified sets, R13, R14 and R15 (Chapter 7 set) have exact Cambridge citations (Paper 11: June 2010 Q7, November 2010 Q10, November 2012 Q11). S2, S4, S5, S6, S8, S9, S10 and S12 (Chapter 8 set) have eight more (Paper 11: November 2012 Q3, June 2012 Q4, June 2015 Q2, June 2016 Q5, November 2011 Q7, November 2015 Q5, November 2010 Q8, November 2013 Q8). The other R- and S-questions come from the same end-of-chapter review sets, which gave no citation for them.
+**About the sources:** the theory and the original practice set are based on the syllabus's own examples and the official Cambridge syllabus. (The $y=x^3$ chord-gradient picture and the $y=\sqrt{2x^3+5}$ chain-rule example come from Cambridge's public teaching guidance.)
+- Chapter 7 set: R13, R14 and R15 have exact Cambridge codes (Paper 11: June 2010 Q7, November 2010 Q10, November 2012 Q11).
+- Chapter 8 set: S2, S4, S5, S6, S8, S9, S10 and S12 have exact codes (Paper 11: November 2012 Q3, June 2012 Q4, June 2015 Q2, June 2016 Q5, November 2011 Q7, November 2015 Q5, November 2010 Q8, November 2013 Q8).
+- The other R- and S-questions come from the same end-of-chapter review sets, which gave no codes for them.

@@ -185,13 +185,22 @@ $$\text{starting KE}+\text{GPE}=\text{final KE}+\text{GPE}+\text{work done again
 
 **Work done by a force that varies with distance.** If the force changes along the line, the work is the area under the force–distance graph (or $\int F\,dx$). A force of $20$ N over the first $4$ m, falling steadily to $0$ at $8$ m, does $20\times4+\tfrac12\times4\times20=120$ J. Split the graph into rectangles and triangles, as with a velocity–time graph.
 
-**Conservative transfers and curved paths.** On a smooth curved path the normal reaction is perpendicular to the motion at every instant and does no work, so only the change in height matters. For a $2$ kg ball released from rest at $5$ m, $\tfrac12mv^2=mgh$ gives $v=\sqrt{2gh}=10$ m/s at the bottom, whatever the shape. At a height of $2$ m the energy splits as $40$ J GPE and $60$ J KE, so $v=\sqrt{60}$.
+**Smooth curved paths.** On a smooth curved path, the normal reaction is always at right angles to the motion. So it does no work, and only the change in height matters. Example: a $2$ kg ball is released from rest at a height of $5$ m. From $\tfrac12mv^2=mgh$, $v=\sqrt{2gh}=10$ m/s at the bottom, whatever the shape of the path. At a height of $2$ m, it has $40$ J of GPE and $60$ J of KE, so $v=\sqrt{60}$.
 
-**Friction, dissipation and a change of direction.** Treat each leg separately: the work done *against* friction is $F\times(\text{distance along the path})$ and it is lost to heat on **every** leg, even when the body turns round. Example: $4$ kg projected up a rough slope ($\sin\theta=0.6$, $\mu=0.5$) at $10$ m/s. Going up a distance $d$: $200=4\times10\times0.6d+16d$, so $d=5$ m (at the top, $120$ J GPE and $80$ J heat). Sliding back down the same $5$ m: KE $=120-80=40$ J, so $v=\sqrt{20}$ m/s. Check that it really slides back: $\tan\theta=0.75>\mu=0.5$.
+**Friction, lost energy and turning round.** Work out each part of the journey separately. The work done *against* friction is $F\times(\text{distance along the path})$. This energy is lost as heat on **every** part, even after the object turns round. Example: a $4$ kg block is sent up a rough slope ($\sin\theta=0.6$, $\mu=0.5$) at $10$ m/s.
+- Going up a distance $d$: $200=4\times10\times0.6d+16d$, so $d=5$ m. At the top, $120$ J is GPE and $80$ J has become heat.
+- Sliding back down the same $5$ m: KE $=120-80=40$ J, so $v=\sqrt{20}$ m/s.
+- Check that it really slides back: $\tan\theta=0.75>\mu=0.5$.
 
-**Work of every force on a slope.** For a move of $5$ m up a slope of rise $3$ m: pull $60$ N parallel $+300$ J; weight $-40\times3=-120$ J; friction $-16\times5=-80$ J; normal reaction $0$. The sum, $+100$ J, is the change in KE. Always use the vertical height for gravity and the distance along the path for friction and the pull.
+**Work done by each force on a slope.** A block moves $5$ m up a slope and rises $3$ m.
+- The pull ($60$ N, along the slope) does $+300$ J.
+- The weight does $-40\times3=-120$ J.
+- Friction does $-16\times5=-80$ J.
+- The normal reaction does $0$.
 
-**Energy of a connected system.** For particles joined by a taut string, put both particles in one equation: the tension does $+Td$ on one and $-Td$ on the other, so it cancels. $A$ ($1$ kg) on a smooth table joined over a pulley to $B$ ($3$ kg) hanging, released from rest, $B$ falling $h$: $3\times10\times h=\tfrac12(1+3)v^2$, so $v^2=15h$. At $h=0.6$: $v=3$ m/s.
+The total, $+100$ J, is the change in KE. Always use the vertical height for gravity. Use the distance along the path for friction and the pull.
+
+**Energy of a connected system.** When particles are joined by a tight string, put both particles in one equation. The tension does $+Td$ on one and $-Td$ on the other, so it cancels out. Example: $A$ ($1$ kg) is on a smooth table. It is joined over a pulley to $B$ ($3$ kg), which hangs. They start from rest, and $B$ falls $h$. Then $3\times10\times h=\tfrac12(1+3)v^2$, so $v^2=15h$. At $h=0.6$, $v=3$ m/s.
 
 <figure class="graph" id="fig-m8-incline-work">
 <svg viewBox="0 0 500 440" width="100%" role="img" aria-label="A 4 kg block on a rough slope being pulled up it by a 60 N force parallel to the slope, with its 40 N weight, the 32 N normal reaction and 16 N friction down the slope, drawn at 10 N per unit. Each arrow is labelled with the work it does over a 5 m move up the slope.">
@@ -446,7 +455,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* rehearsal of the resistance-on-an-incline case, mirroring Example 8. *Watch out for:* using the $6\,\text{m}$ distance along the slope directly as the height, instead of first finding $h=6\sin25°$.
 
 **Q7 — Challenge (synthesis).** A particle of mass $2\,\text{kg}$ is projected up a rough plane inclined at $30°$ to the horizontal with initial speed $8\,\text{m}\,\text{s}^{-1}$, against a constant resistance of $5\,\text{N}$. Use energy methods to find the distance it travels up the slope before momentarily coming to rest.
-*Why it matters:* the hardest question type in this chapter — using the full energy balance (initial KE $=$ GPE gained $+$ work against resistance, since final KE is zero) to find a distance, rather than a speed. *Watch out for:* forgetting the KE at the start is not zero here (unlike Examples 7–8) — the particle begins in motion, and that initial KE is exactly what gets "spent" on GPE and resistance.
+*Why it matters:* this is the hardest question type in this chapter. You use the full energy balance to find a distance, not a speed: initial KE $=$ GPE gained $+$ work against resistance (the final KE is zero). *Watch out for:* the KE at the start is **not** zero here (unlike Examples 7–8). The particle starts moving, and that starting KE is what gets "spent" on GPE and resistance.
 
 ---
 
@@ -786,7 +795,7 @@ A ramp is inclined at an angle $\sin^{-1}0.1$ to the horizontal. A box of mass $
 <details>
 <summary>Worked solution</summary>
 
-**a.** $a=-10(0.1+0.05\sqrt{0.99})=-1.50\,\text{m}\,\text{s}^{-2}$, i.e. $1.50\,\text{m}\,\text{s}^{-2}$ down the ramp.
+**a.** $a=-10(0.1+0.05\sqrt{0.99})=-1.50\,\text{m}\,\text{s}^{-2}$, that is, $1.50\,\text{m}\,\text{s}^{-2}$ down the ramp.
 
 **b.** $s=\dfrac{25}{2(1.4975)}\approx8.35\,\text{m}$.
 
@@ -859,7 +868,7 @@ These question types are among the hardest on the real Paper 4, so they repay re
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* above come from the coursebook's chapter-end pages. The checklist is copied word for word. The questions are in their original order, with Cambridge past-paper codes where the coursebook gives them. The workflows and worked solutions are written for this repo. Every numerical answer was worked out again, using $g=10\,\text{m}\,\text{s}^{-2}$. The examples and practice set earlier in the file are new questions written in the same style.
 
 ---
 

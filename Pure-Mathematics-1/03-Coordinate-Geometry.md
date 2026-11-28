@@ -6,11 +6,11 @@
 
 By the end of this topic you should be able to:
 
-- find the equation of a **straight line** given sufficient information (e.g. two points, or one point and the gradient);
+- find the equation of a **straight line** given sufficient information (for example, two points, or one point and the gradient);
 - interpret and use any of the forms $y=mx+c$, $y-y_1=m(x-x_1)$, $ax+by+c=0$, including distances, gradients, midpoints, points of intersection, and the relationship between the gradients of **parallel** and **perpendicular** lines;
 - understand that $(x-a)^2+(y-b)^2=r^2$ represents the **circle** with centre $(a,b)$ and radius $r$, including the expanded form $x^2+y^2+2gx+2fy+c=0$;
 - use algebraic methods to solve problems involving lines and circles, including elementary geometrical properties of circles (tangent perpendicular to radius, angle in a semicircle, symmetry) — **implicit differentiation is not included**;
-- understand the relationship between a graph and its associated algebraic equation, and use the relationship between points of intersection of graphs and solutions of equations (e.g. finding the set of values of $k$ for which a line intersects, touches, or does not meet a curve).
+- understand the relationship between a graph and its associated algebraic equation, and use the relationship between points of intersection of graphs and solutions of equations (for example, finding the set of values of $k$ for which a line intersects, touches, or does not meet a curve).
 
 *(The objectives above are quoted directly from the official Cambridge 9709 syllabus grid for section 1.3.)*
 
@@ -120,7 +120,7 @@ Be consistent with the order of subtraction — $y_2-y_1$ over $x_2-x_1$, not $y
 ### Step 4 — Parallel and perpendicular lines
 
 - **Parallel:** $m_1=m_2$ — same steepness, never meet **unless the two equations describe the same line (coincident lines)**, in which case they meet everywhere.
-- **Perpendicular:** $m_1\times m_2=-1$ — equivalently, $m_2=-\dfrac{1}{m_1}$: to get a perpendicular gradient, **flip the fraction and change the sign**.
+- **Perpendicular:** $m_1\times m_2=-1$ — that is, $m_2=-\dfrac{1}{m_1}$: to get a perpendicular gradient, **flip the fraction and change the sign**.
 
 <figure class="graph" id="fig-cg-parallel-perp">
 <svg viewBox="0 0 460 420" width="100%" role="img" aria-label="Three lines. The black line y equals 2x minus 3 and the blue line y equals 2x plus 2 are parallel with gradient 2. The dashed line y equals minus one half x plus 2 has gradient minus one half and crosses the black line at P(2, 1) at right angles.">
@@ -223,9 +223,9 @@ Three interchangeable forms:
 
 ### Step 6 — The equation of a circle
 
-**Centre-radius form:** $(x-a)^2+(y-b)^2=r^2$ — literally "distance from $(x,y)$ to the centre $(a,b)$ equals $r$," Step 1's distance formula squared.
+**Centre-radius form:** $(x-a)^2+(y-b)^2=r^2$ — "distance from $(x,y)$ to the centre $(a,b)$ equals $r$," Step 1's distance formula squared.
 
-**Expanded form:** $x^2+y^2+2gx+2fy+c=0$. To get back to centre-radius form, complete the square **twice** — once for the $x$-terms, once for the $y$-terms (exactly the [Quadratics](01-Quadratics.md) Step 2 method, just done twice in one line):
+**Expanded form:** $x^2+y^2+2gx+2fy+c=0$. To get back to centre-radius form, complete the square **twice**: once for the $x$-terms and once for the $y$-terms. This is the [Quadratics](01-Quadratics.md) Step 2 method, done twice:
 $$x^2+2gx+y^2+2fy+c=0 \implies (x+g)^2-g^2+(y+f)^2-f^2+c=0 \implies (x+g)^2+(y+f)^2=g^2+f^2-c$$
 So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact mistake named in Common mistakes below) and radius $=\sqrt{g^2+f^2-c}$.
 
@@ -268,7 +268,7 @@ So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact
 ### Step 7 — Elementary circle geometry facts (your tools for Step 8–9)
 
 - **Tangent ⊥ radius:** the tangent to a circle at any point is always perpendicular to the radius drawn to that point.
-- **Angle in a semicircle $=90°$:** if $AB$ is a diameter of a circle, then for **any** other point $C$ on the circle, $\angle ACB=90°$ (and the converse: if $\angle ACB=90°$, then $AB$ must be a diameter of the circle through $A,B,C$).
+- **Angle in a semicircle $=90°$:** if $AB$ is a diameter, then for **any** other point $C$ on the circle, $\angle ACB=90°$. The reverse is also true: if $\angle ACB=90°$, then $AB$ is a diameter of the circle through $A$, $B$ and $C$.
 - **Symmetry:** the perpendicular bisector of **any** chord of a circle passes through the centre. Here is why: the centre is the same distance from every point on the circle, including both ends of the chord. The points that are equally far from both ends of a chord form exactly its perpendicular bisector.
 
 <figure class="graph" id="fig-cg-tangent-point">
@@ -363,9 +363,12 @@ So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact
 
 **Two different tangent techniques — don't mix them up:**
 - **Tangent at a known point on the circle:** use Step 7's perpendicular-to-radius fact directly — fast, no discriminant needed.
-- **Tangent from a point *not* on the circle** (so you don't know where it touches): you *must* use the discriminant $=0$ method from Step 9.3, since the perpendicular-radius trick has nothing to anchor to yet.
+- **Tangent from a point *not* on the circle** (so you do not know where it touches): you *must* use the discriminant $=0$ method from Step 9.3. The radius trick cannot work yet, because you do not know which radius to use.
 
-**Parameter conditions: "find $k$ so that the line is a tangent / meets the circle twice / misses it".** Substitute as in Step 9.2, but keep $k$ in the quadratic and impose the discriminant condition on it. For the line $y=2x+k$ and the circle $x^2+y^2=20$: $x^2+(2x+k)^2=20$ gives $5x^2+4kx+k^2-20=0$, so $\Delta=16k^2-20(k^2-20)=400-4k^2$. Tangent: $\Delta=0$, $k=\pm10$. Two intersection points: $\Delta>0$, $-10<k<10$. No intersection: $\Delta<0$, $k<-10$ or $k>10$. (Do not forget the second tangent, $k=-10$.)
+**Questions with an unknown: "find $k$ so that the line is a tangent / meets the circle twice / misses it".** Substitute as in Step 9.2, but keep $k$ in the quadratic. Then apply the discriminant condition. Example: the line $y=2x+k$ and the circle $x^2+y^2=20$. Then $x^2+(2x+k)^2=20$ gives $5x^2+4kx+k^2-20=0$. So $\Delta=16k^2-20(k^2-20)=400-4k^2$.
+- Tangent: $\Delta=0$, so $k=\pm10$. (Do not forget the second tangent, $k=-10$.)
+- Two intersection points: $\Delta>0$, so $-10<k<10$.
+- No intersection: $\Delta<0$, so $k<-10$ or $k>10$.
 
 **The exact point of contact.** When $\Delta=0$ the quadratic has a repeated root $x=-\dfrac{B}{2A}$. For $k=10$: $x=-\dfrac{4\times10}{2\times5}=-4$, and then $y=2(-4)+10=2$, so the line touches the circle at $(-4,2)$. No need to solve the quadratic fully.
 
@@ -609,7 +612,7 @@ Chord length: $\Delta x=2\sqrt5$, $\Delta y=4\sqrt5$. $AB=\sqrt{(2\sqrt5)^2+(4\s
 
 **Faster alternative, skipping the individual points entirely:** for a quadratic $Ax^2+Bx+C=0$ with roots $x_1,x_2$, squaring the difference of the sum-of-roots and product-of-roots identities gives $(x_2-x_1)^2=(x_1+x_2)^2-4x_1x_2=\left(\frac{B}{A}\right)^2-\frac{4C}{A}=\frac{B^2-4AC}{A^2}=\frac{\Delta}{A^2}$. So $|x_2-x_1|=\dfrac{\sqrt\Delta}{|A|}$ — the discriminant hands you the horizontal spread directly. Combined with the line's gradient $m$ (since $\Delta y = m\,\Delta x$ for any two points on the line), the **whole chord length** follows without ever finding $A$ or $B$ individually:
 $$AB=\sqrt{(\Delta x)^2+(\Delta y)^2}=|\Delta x|\sqrt{1+m^2}=\frac{\sqrt\Delta}{|A|}\sqrt{1+m^2}$$
-Checking against the example above: $A=1$, $\Delta=20$, $m=2 \implies AB=\sqrt{20}\cdot\sqrt5=\sqrt{100}=10$ ✓ — matches, and is faster whenever you're only asked for the length, not the coordinates. *(This only works when the line-into-curve substitution gives a quadratic directly in $x$ — see the Verified real exam-style questions section below for a case involving $\sqrt{x}$ where this shortcut needs an extra step.)*
+Check against the example above: $A=1$, $\Delta=20$, $m=2 \implies AB=\sqrt{20}\cdot\sqrt5=\sqrt{100}=10$ ✓. It matches. This is faster when you only need the length, not the points. *(It only works when substituting the line into the curve gives a quadratic in $x$ straight away. The Verified questions section below has a case with $\sqrt{x}$, where this shortcut needs an extra step.)*
 
 ### Example 7 — Tangent to a circle at a known point
 
@@ -643,23 +646,27 @@ $$m=\pm\frac{5}{12}$$
 
 ## Tips & tricks (exam speed)
 
-- **Read the centre and radius straight off the expanded form** as a self-check: $x^2+y^2+2gx+2fy+c=0$ gives centre $(-g,-f)$, radius $\sqrt{g^2+f^2-c}$ instantly — still *show* the completing-the-square working for method marks, but use the shortcut to check your answer in seconds.
+- **Read the centre and radius straight from the expanded form** to check your answer. $x^2+y^2+2gx+2fy+c=0$ has centre $(-g,-f)$ and radius $\sqrt{g^2+f^2-c}$. Still *show* the completing-the-square working for method marks. Use the shortcut only to check.
 - **Perpendicular gradient = flip and negate**, always, in one motion — $\frac23 \to -\frac32$, $-4 \to \frac14$, $5 \to -\frac15$.
-- **Diameter vs radius — say it out loud.** If you're given the two *endpoints of a diameter*, the distance between them is the **diameter**; halve it before calling it the radius.
+- **Diameter or radius — say it out loud.** If you are given the two *ends of a diameter*, the distance between them is the **diameter**. Halve it to get the radius.
 - **Chord midpoint? Reuse sum-of-roots.** Don't solve the intersection quadratic for its individual roots if you only need the midpoint — see [Quadratics Example 8](01-Quadratics.md) and Example 6/Diagram C above.
 - **Chord length? There's a shortcut for that too.** $|x_2-x_1|=\dfrac{\sqrt\Delta}{|A|}$ from the same intersection quadratic, then $AB=|x_2-x_1|\sqrt{1+m^2}$ using the line's gradient $m$ — see the addendum after Example 6. Skips finding the coordinates entirely when only the length is asked for.
 - **The discriminant test works for any curve, not just circles and quadratics.** It works for a curve with $\sqrt{x}$, a fraction, or anything else. First clear any fractions or roots to get a polynomial. Then use the same $\Delta>0$, $\Delta=0$, $\Delta<0$ logic (see R1 in the Verified real exam-style questions section).
-- **Match the tangent method to what you're given.** Point *on* the circle → perpendicular-to-radius (fast). Point *not* on the circle, or point of contact unknown → discriminant $=0$ (Example 8) — trying to use the radius-perpendicular method when you don't yet know the contact point is a dead end.
-- **For "circle through 3 points," pick the two chords that make the arithmetic easiest** — e.g. a pair of points sharing an $x$- or $y$-coordinate gives an instantly horizontal or vertical perpendicular bisector (see Example 5), saving real time.
+- **Choose the tangent method that fits what you are given.**
+  - Point *on* the circle: use "tangent is perpendicular to the radius" (fast).
+  - Point *not* on the circle, or the touching point is unknown: use discriminant $=0$ (Example 8).
+
+  The radius method does not work if you do not know the touching point yet.
+- **For "circle through 3 points", pick the two chords with the easiest arithmetic.** For example, two points with the same $x$- or $y$-coordinate give a perpendicular bisector that is simply horizontal or vertical (see Example 5). This saves real time.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
 - **Centre sign error.** Reading the centre of $x^2+y^2+2gx+2fy+c=0$ as $(g,f)$ instead of $(-g,-f)$ — the single most common error in this whole topic.
-- **Diameter/radius confusion.** Using the distance between two given points as the radius when they are actually the endpoints of a diameter (so that distance is the diameter — halve it).
+- **Mixing up diameter and radius.** Students use the distance between two given points as the radius, when the points are the ends of a diameter. That distance is the diameter, so halve it.
 - **Tangent gradient errors.** Finding a line *parallel* to the radius instead of perpendicular to it, or only inverting (or only negating) the radius's gradient rather than doing both.
 - **Assuming a given point is the centre** without justification — always derive the centre from the given information; never assume it.
 - **Sign errors in the midpoint/distance/gradient formulae**, especially subtracting coordinates in an inconsistent order between the $x$- and $y$-parts.
-- **Insufficient working shown**, especially on "show that" parts — Cambridge mark schemes award process marks for each algebraic step (substituting, expanding, completing the square), not just for a correct final answer.
+- **Not showing enough working**, especially in "show that" parts. Cambridge gives marks for each algebra step (substituting, expanding, completing the square), not just for the final answer.
 - **Confusing $\Delta\geq0$ with $\Delta>0$** for "intersects" vs "intersects at two distinct points" — read the question wording as carefully here as in Quadratics.
 
 ## From the examiner reports
@@ -695,7 +702,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* combines the midpoint and distance formulas from Steps 1–2 with the circle equation from Step 6. *Watch out for:* forgetting to halve the diameter to get the radius.
 
 **Q6 — Challenge.** Find the centre and radius of the circle passing through the points $(0,0)$, $(0,6)$, and $(8,0)$. *(Hint: what does the angle at the origin tell you, via Step 7?)*
-*Why it matters:* tests whether you can spot a geometric shortcut (Thales' theorem) instead of grinding through two full perpendicular bisectors. *Watch out for:* not noticing that the angle at $(0,0)$ between the other two points is $90°$, which — by the converse of the angle-in-a-semicircle rule — means the segment joining $(0,6)$ and $(8,0)$ must be a diameter.
+*Why it matters:* it tests whether you can spot a shortcut (the angle-in-a-semicircle rule) instead of working out two full perpendicular bisectors. *Watch out for:* the angle at $(0,0)$ between the other two points is $90°$. So, by the angle-in-a-semicircle rule in reverse, the line from $(0,6)$ to $(8,0)$ must be a diameter.
 
 **Q7 — Challenge (style: recurring 9709 pattern).** The line $y=x+2$ intersects the circle $x^2+y^2=32$ at points $A$ and $B$. Find the coordinates of $A$ and $B$ in surd form, and the exact length of $AB$.
 *Why it matters:* direct repeat of Example 6's real exam-style pattern with different numbers. *Watch out for:* simplifying $\sqrt{32}$ inside the working, not just at the very end.

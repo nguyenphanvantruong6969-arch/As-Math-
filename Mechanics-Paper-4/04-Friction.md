@@ -1,6 +1,6 @@
 # Chapter 4 — Friction
 
-**Paper:** Mechanics (9709/4) · **Coursebook chapter 4** (of 9) · **Cambridge 9709 syllabus reference:** the remainder of 4.1 Forces and equilibrium (contact force, limiting friction, coefficient of friction) together with the rough-inclined-plane part of 4.4 Newton's laws of motion.
+**Paper:** Mechanics (9709/4) · **Coursebook chapter 4** (of 9) · **Cambridge 9709 syllabus reference:** the rest of 4.1 Forces and equilibrium (contact force, limiting friction, coefficient of friction). It also covers rough slopes from 4.4 Newton's laws of motion.
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -306,9 +306,11 @@ So the same object has different accelerations going up and coming down the same
 
 **The largest pull before slipping, when the pull is angled.** An angled pull changes $R$ as well as the driving part. At the point of slipping, resolve horizontally and vertically for a block of weight $W$ pulled at $\theta$ above the horizontal: $P\cos\theta=\mu R$ and $R=W-P\sin\theta$. Eliminate $R$: $P=\dfrac{\mu W}{\cos\theta+\mu\sin\theta}$. For $W=100$, $\cos\theta=0.6$, $\sin\theta=0.8$, $\mu=0.5$: $P=\dfrac{50}{0.6+0.4}=50$ N. For a *push* at an angle below the horizontal the sign flips: $R=W+P\sin\theta$, so a bigger push is needed.
 
-**Which way does friction point on a slope?** Friction opposes sliding or the tendency to slide. At rest on a rough slope with nothing else acting it points up the slope; when a pull $P$ up the slope is added it can point either way. Decide by asking which way the block would move without friction: for $P<W\sin\theta$ it tends to slide down (friction up the slope), for $P>W\sin\theta$ it tends to slide up (friction down the slope).
+**Which way does friction point on a slope?** Friction works against sliding, or against the object *trying* to slide. If a block rests on a rough slope with nothing else acting, friction points up the slope. If you add a pull $P$ up the slope, friction can point either way. To decide, ask: which way would the block move if there were no friction?
+- If $P<W\sin\theta$, the block tries to slide down, so friction points up the slope.
+- If $P>W\sin\theta$, the block tries to slide up, so friction points down the slope.
 
-**The complete range of pulls for equilibrium.** On a slope with $W\sin\theta=60$, $R=80$ and $\mu=0.5$ (so $\mu R=40$) and a pull $P$ up the slope, equilibrium needs friction $F=60-P$ (positive = up the slope) with $|F|\leq40$. So $-40\leq60-P\leq40$, giving $20\leq P\leq100$. State both end values and say what is happening at each: $P=20$ about to slide down, $P=100$ about to slide up.
+**The full range of pulls that keep the block still.** Take a slope with $W\sin\theta=60$, $R=80$ and $\mu=0.5$, so $\mu R=40$. A pull $P$ acts up the slope. For equilibrium, friction must be $F=60-P$ (positive means up the slope), and its size can be at most $40$. So $-40\leq60-P\leq40$, which gives $20\leq P\leq100$. State both end values and what happens at each. At $P=20$ the block is about to slide down. At $P=100$ it is about to slide up.
 
 <figure class="graph" id="fig-m4-range">
 <svg viewBox="0 0 620 400" width="100%" role="img" aria-label="A graph of the friction needed to keep a 100 N block at rest on a rough slope against the up-slope pull P: a falling line from 60 N at P equals 0, crossing zero at P equals 60. The block stays at rest only while the line is between the plus and minus 40 N limits, shown thick on the axis from P equals 20 to P equals 100.">
@@ -654,7 +656,7 @@ Every sample question in this chapter falls into one of 5 types. Learn the type'
 
 ## Sample questions (coursebook end-of-chapter set)
 
-Transcribed from the coursebook's chapter-end exercise in the original order (17 questions — Q16 and Q17 were found at the start of the chapter 5 screenshot folder and belong to this friction set). Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
+These questions are copied from the coursebook's chapter-end exercise, in the original order. There are 17 questions. (Q16 and Q17 were found at the start of the Chapter 5 screenshots, but they belong to this friction set.) Each has a **Workflow** and a hidden **Worked solution**. Take $g=10\,\text{m}\,\text{s}^{-2}$.
 
 ```mermaid
 flowchart TD
@@ -770,7 +772,7 @@ A book of mass $1.3\,\text{kg}$ is on a plank of wood, which is held at an angle
 **b.** The book is held stationary while the plank is raised to make an angle of $27^\circ$ with the horizontal. Show that when the book is released it accelerates down the slope, and find the size of the acceleration.
 
 **Workflow**
-1. Friction needed $=mg\sin\theta$; available $=\mu mg\cos\theta$ — compare (equivalently compare $\tan\theta$ with $\mu$).
+1. Friction needed $=mg\sin\theta$; available $=\mu mg\cos\theta$ — compare (or, more simply, compare $\tan\theta$ with $\mu$).
 2. (b) Moving: $a=g(\sin\theta-\mu\cos\theta)$.
 
 <details>
@@ -1028,7 +1030,7 @@ These question types are among the hardest on the real Paper 4, so they repay re
 - [Save My Exams](https://www.savemyexams.com/) — revision notes cross-checked against zNotes; search their site for CIE 9709 Mechanics.
 - [Cambridge International's own 9709 syllabus & past papers page](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — authoritative syllabus objectives.
 
-**Sources:** the *Checklist of learning and understanding* and the *Sample questions* bank above were transcribed from the coursebook's own chapter-end screenshots (checklist verbatim; questions in their original order, with Cambridge 9709 past-paper citations where the coursebook gives them). Workflows and worked solutions are this repo's own, and every numerical answer was re-computed (with $g=10\,	ext{m}\,	ext{s}^{-2}$). The examples and practice set earlier in the file are original questions written in the same style.
+**Sources:** the *Checklist of learning and understanding* and the *Sample questions* above come from the coursebook's chapter-end pages. The checklist is copied word for word. The questions are in their original order, with Cambridge past-paper codes where the coursebook gives them. The workflows and worked solutions are written for this repo. Every numerical answer was worked out again, using $g=10\,\text{m}\,\text{s}^{-2}$. The examples and practice set earlier in the file are new questions written in the same style.
 
 ---
 
