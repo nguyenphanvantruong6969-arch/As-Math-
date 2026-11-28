@@ -55,7 +55,12 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-Functions is the *language* the rest of Pure Mathematics is written in — every topic from here on talks about "a function $f$" with a domain and range, and exam questions routinely bolt a functions question onto trigonometry, exponentials, or calculus. The two skills examiners lean on hardest are (1) never treating domain and range as interchangeable, and (2) tracking exactly what happens to $x$ versus what happens to $y$ under a transformation — get those automatic now and every later topic gets easier.
+Functions are the *language* of the rest of Pure Mathematics. Every later topic talks about "a function $f$" with a domain and a range. Exam questions often attach a functions part to trigonometry, exponentials or calculus. Examiners focus most on two skills:
+
+1. never mixing up the domain and the range;
+2. tracking exactly what happens to $x$ and what happens to $y$ in a transformation.
+
+Make these automatic now, and every later topic gets easier.
 
 **Connections to other topics:**
 - **Trigonometry** — the syllabus explicitly allows transformation questions on trig graphs ($y=\sin x \to y=3\sin(x-30°)$, etc.); Step 6 below is directly reused there.
@@ -209,7 +214,7 @@ A **function** $f$ takes every element of a set (the **domain**) and maps it to 
 
 $fg(x)$ means $f(g(x))$: **apply the right-hand function first**, then feed its output into the left-hand function. ($gf(x)=g(f(x))$ is generally a *different* function — order matters.)
 
-**The existence condition (this is the syllabus's own wording, and it's tested directly):** a composite $fg$ can only be formed when the **range of $g$** (the function applied first) is a subset of the **domain of $f$** (the function applied second). If it isn't, the composite is only defined on the smaller piece of the domain where this does hold — you may need to state a restricted domain for the composite itself.
+**The existence condition (this is the syllabus's own wording, and it is tested directly):** you can form the composite $fg$ only when the **range of $g$** (applied first) lies inside the **domain of $f$** (applied second). If it does not, the composite works only on the part of the domain where this is true. You may need to state a restricted domain for the composite.
 
 **Composites of rational functions — exclusions come from two places.** Take $f(x)=\dfrac{2}{x-1}$ for $x\neq1$ and $g(x)=\dfrac1x$ for $x\neq0$. Then $fg(x)=f\!\left(\dfrac1x\right)=\dfrac{2}{\frac1x-1}=\dfrac{2x}{1-x}$. Two values must be excluded from the domain of $fg$: $x=0$, because $g(0)$ does not exist, and $x=1$, because $g(1)=1$ lands on the value $f$ cannot accept. The simplified form $\dfrac{2x}{1-x}$ only *shows* $x\neq1$, so state $x\neq0$ yourself. The range follows the same care: $y=\dfrac{2x}{1-x}$ rearranges to $x=\dfrac{y}{y+2}$, so $y\neq-2$, and $y=0$ would need $x=0$, which is excluded, so the range is every real number except $-2$ and $0$.
 
@@ -343,7 +348,12 @@ The inverse $f^{-1}$ "undoes" $f$: if $f(a)=b$ then $f^{-1}(b)=a$. It exists **o
 
 The graph of $y=f^{-1}(x)$ is the graph of $y=f(x)$ **reflected in the line $y=x$**. If $(a,b)$ lies on $y=f(x)$, then $(b,a)$ lies on $y=f^{-1}(x)$ — swapping coordinates *is* the reflection. Sketches should always show the mirror line $y=x$ explicitly (Cambridge notes this directly).
 
-**Self-inverse functions — the special case where $f$ reflects onto itself.** If $f(x)=f^{-1}(x)$ for every $x$ in the domain, $f$ is called **self-inverse**. Two consequences follow directly from the definition: applying $f$ twice gets back to the start, $ff(x)=x$ (since $f^{-1}$ undoes $f$, and here $f^{-1}$ *is* $f$); and the graph of a self-inverse function is its **own** reflection in $y=x$, so $y=x$ is a line of symmetry of the graph. **Quick check:** $f(x)=\dfrac1x$ (for $x\neq0$) is self-inverse — from $y=\dfrac1x$, swapping $x$ and $y$ gives $x=\dfrac1y$, which rearranges straight back to $y=\dfrac1x$, i.e. $f^{-1}(x)=\dfrac1x=f(x)$.
+**Self-inverse functions — when $f$ is its own inverse.** If $f(x)=f^{-1}(x)$ for every $x$ in the domain, $f$ is called **self-inverse**. Two facts follow:
+
+- Applying $f$ twice brings you back to the start: $ff(x)=x$. This is because $f^{-1}$ undoes $f$, and here $f^{-1}$ *is* $f$.
+- The graph is its **own** reflection in $y=x$, so $y=x$ is a line of symmetry.
+
+**Quick check:** $f(x)=\dfrac1x$ (for $x\neq0$) is self-inverse. Start from $y=\dfrac1x$ and swap $x$ and $y$ to get $x=\dfrac1y$. This rearranges back to $y=\dfrac1x$, so $f^{-1}(x)=\dfrac1x=f(x)$.
 
 <figure class="graph" id="fig-func-inverse-reflection">
 <svg viewBox="0 0 460 400" width="100%" role="img" aria-label="Graph of f of x equals x squared minus 2 for x at least 0, and its inverse, the square root of x plus 2. The two curves are mirror images in the dashed line y equals x. The point (3, 7) on f maps to (7, 3) on the inverse, and the curves meet on the line at (2, 2).">
@@ -482,7 +492,7 @@ A reflection is just a stretch with scale factor $-1$:
 - $y=-f(x)$ reflects the graph in the **$x$-axis**.
 - $y=f(-x)$ reflects the graph in the **$y$-axis**.
 
-Cambridge expects you to use the words **translation, reflection, stretch** precisely — "flip" or "shift" in your working is fine for your own understanding, but final answers should use the exact vocabulary, always naming the axis/direction and the vector or scale factor.
+Cambridge expects the exact words **translation, reflection, stretch**. Words like "flip" or "shift" are fine in rough work, but final answers need the exact terms. Always name the axis or direction, and give the vector or scale factor.
 
 **When the graph is supplied instead of the equation.** Transform the key points, not the curve. Under $y=f(x+a)+b$ a point $(x,y)$ moves to $(x-a,\,y+b)$; under $y=pf(x)$ it moves to $(x,\,py)$; under $y=f(qx)$ it moves to $\left(\dfrac xq,\,y\right)$. Example: the graph of $y=f(x)$ runs from $A(-2,1)$ through the minimum $B(1,-3)$ to $C(4,5)$. For $y=2f(x-1)$ each point goes to $(x+1,\,2y)$, giving $A'(-1,2)$, $B'(2,-6)$, $C'(5,10)$: domain $-1\leq x\leq5$, range $-6\leq y\leq10$. For $y=f(-x)$ each point goes to $(-x,y)$: $A''(2,1)$, $B''(-1,-3)$, $C''(-4,5)$, domain $-4\leq x\leq2$. Always label the new end points and turning points with their coordinates.
 
@@ -562,8 +572,11 @@ Cambridge expects you to use the words **translation, reflection, stretch** prec
 
 - If the two transformations act on **different axes** (one is an $x$-direction change, the other a $y$-direction change), they're independent — describe each fully, and either order is correct.
 - If **both** transformations act on the **same axis** (e.g. $f(3x-6)$, two $x$-direction operations), the order you apply them in changes the numbers you must quote. Factor the bracket first — write $bx+c$ as $b\left(x+\frac{c}{b}\right)$ — then either: *(i)* stretch (using $b$) then translate (using $\frac{c}{b}$), or *(ii)* translate (using $c$) then stretch (using $b$). Both are valid *as long as you state which order you used and quote the matching number* — mixing the numbers from one order with the description from the other is the single most common error here.
-- **Reflections count as same-axis operations too.** A reflection in the $y$-axis ($f(-x)$) is an $x$-direction operation, so it's "same axis" as any other $x$-direction change (a translation-in-$x$, or a stretch-in-$x$) — the order-matters warning above applies just as much to a reflection-plus-translation pair as it does to a stretch-plus-translation pair (see Example 9).
-- **A memory aid, not a replacement for factoring:** for **vertical** ($y$-direction) combinations, the graphical order matches "normal" arithmetic — in $y=af(x)+d$, you'd multiply by $a$ before adding $d$, and that's genuinely also the order the transformations happen in (no factoring needed, since $x$ isn't touched). For **horizontal** ($x$-direction) combinations, the graphical order runs **opposite** to how you'd evaluate the arithmetic expression inside the bracket — which is exactly *why* reading a translation number straight off an unfactored $bx+c$ goes wrong, and why Step 7's "factor the bracket first" method exists: it's the reliable way to get the actual numbers right, whichever of the two valid orders (see Example 8) you then choose to state.
+- **Reflections count as same-axis operations too.** A reflection in the $y$-axis ($f(-x)$) acts in the $x$-direction. So it is on the "same axis" as any other $x$-direction change, such as a translation or stretch in $x$. The warning that order matters applies to a reflection plus a translation, just as it does to a stretch plus a translation (see Example 9).
+- **A memory aid (it does not replace factoring):**
+  - For **vertical** ($y$-direction) combinations, the order of the graph changes matches normal arithmetic. In $y=af(x)+d$ you multiply by $a$, then add $d$, and the transformations happen in that same order. No factoring is needed, because $x$ is not touched.
+  - For **horizontal** ($x$-direction) combinations, the order runs **opposite** to the arithmetic inside the bracket. That is *why* reading a translation straight off an unfactored $bx+c$ goes wrong.
+  - This is why Step 7 says "factor the bracket first". It reliably gives the correct numbers, whichever of the two valid orders you choose (see Example 8).
 
 **Domain and range after a transformation.** If $f$ has domain $p\leq x<q$, then $y=f(ax+b)$ needs $p\leq ax+b<q$; solve for $x$ and reverse the inequalities if $a$ is negative. For $f$ on $-1\leq x<4$ and $y=f(2x+3)$: $-1\leq2x+3<4$ gives $-2\leq x<\tfrac12$. Ranges change through the outside operations: if $f$ has range $-1\leq f(x)<8$, then $-2f(x)$ has range $-16<y\leq2$ (the inequalities reverse because of the negative factor) and $-2f(x)+1$ has range $-15<y\leq3$.
 
@@ -781,7 +794,7 @@ $$h^{-1}(x)=\frac{-3-\sqrt{x+4}}{2}$$
 
 **Domain of $h^{-1}$ — the trap:** it's tempting to say "$x>-4$ so the square root is real" and stop there, but the true requirement is $\text{domain of }h^{-1}=\text{range of }h$. Since $h$ is decreasing on $x<-\frac32$, as $x\to-\frac32^-$, $h(x)\to -4$ (not reached), and as $x\to-\infty$, $h(x)\to\infty$. So the range of $h$ is $(-4,\infty)$, giving:
 $$\text{domain of } h^{-1}: \quad x>-4$$
-Here it happens to *nearly* match the "square root is real" condition ($x\geq-4$) — but not quite: the true domain is the **strict** inequality $x>-4$, since $h$ approaches $-4$ but never reaches it, so $x=-4$ is excluded even though $\sqrt{x+4}$ is perfectly well-defined there. The gap between "looks defined" and "is actually in the range" can be this subtle, and it is sometimes far larger (Practice Q4 shows a case where it is) — always derive the domain from the actual range, not just from where the formula looks defined.
+Here the true domain *nearly* matches the "square root is real" condition ($x\geq-4$), but not quite. The true domain is the **strict** inequality $x>-4$. This is because $h$ gets close to $-4$ but never reaches it. So $x=-4$ is excluded, even though $\sqrt{x+4}$ is defined there. The difference between "looks defined" and "is actually in the range" can be this small, or much larger (Practice Q4 shows a larger case). Always find the domain from the actual range, not from where the formula looks defined.
 
 ### Example 5 — The graph of $f$ and $f^{-1}$
 
@@ -860,7 +873,7 @@ $$f^{-1}(x)=\begin{cases}\dfrac{x+2}{3} & -5\leq x\leq 1\\[4pt] 5-\dfrac4x & 1<x
 - **Self-check an inverse instantly:** pick any value in the domain, e.g. $x=a$, compute $f(a)=b$, then check $f^{-1}(b)=a$. Thirty seconds of arithmetic catches almost every algebra slip.
 - **For "which function acts first" confusion:** read $fg(x)$ as "$f$ of $g$ of $x$" out loud — the function you say *last* is the one whose *variable* you're substituting into, which is the one that acts first.
 - **For transformations, track two or three key points**, not the whole curve — pick the intercepts or the turning point of the original graph, apply the transformation to just those coordinates, then sketch through them. Far faster and far more accurate than trying to picture the whole curve moving at once.
-- **When both transformations are $x$-direction (or both $y$-direction), factor before you speak.** Never state a translation number for a combined $x$-transformation without first writing $bx+c=b(x+\frac{c}{b})$ — trying to read it off directly is exactly how the order-dependent number gets muddled.
+- **When both transformations are in the $x$-direction (or both in the $y$-direction), factor first.** Before you state a translation for a combined $x$-transformation, write $bx+c=b(x+\frac{c}{b})$. Reading the number straight off the unfactored bracket is how the order-dependent number gets mixed up.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 

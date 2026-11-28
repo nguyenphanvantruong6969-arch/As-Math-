@@ -44,7 +44,7 @@ Cambridge mark schemes use three kinds of mark. Knowing them tells you exactly w
 
 ## Calculator discipline
 
-- **Check degree or radian mode before every trigonometry or circular-measure question.** Examiner reports advise checking the mode before starting, especially when the previous question used the other unit; working in degrees when radians are needed is one of the errors they cite most often.
+- **Check degree or radian mode before every trigonometry or circular-measure question.** Examiner reports advise checking the mode before you start, especially if the previous question used the other unit. Working in degrees when radians are needed is one of the errors they mention most often.
 - **Read the interval first:** $0\leq\theta\leq360°$ means degrees; $0\leq x\leq\pi$ means radians.
 - **Use the calculator to check, not to replace, algebra:** solve by hand, then confirm the roots or the value of a definite integral with the calculator.
 

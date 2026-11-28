@@ -1,6 +1,6 @@
 # Chapter 8 — Work and energy
 
-**Paper:** Mechanics (9709/4) · **Coursebook chapter 8** (of 9) · **Cambridge 9709 syllabus reference:** the work/energy part of 4.5 Energy, work and power — work done by a constant force, gravitational potential energy, kinetic energy, and the work–energy principle/conservation of energy. *(Power specifically is [Chapter 9](09-The-Work-Energy-Principle-and-Power.md).)*
+**Paper:** Mechanics (9709/4) · **Coursebook chapter 8** (of 9) · **Cambridge 9709 syllabus reference:** the work and energy part of 4.5 Energy, work and power. It covers work done by a constant force, gravitational potential energy, kinetic energy, and the work–energy principle and conservation of energy. *(Power is in [Chapter 9](09-The-Work-Energy-Principle-and-Power.md).)*
 
 ### Syllabus checklist → where it's covered in this file
 

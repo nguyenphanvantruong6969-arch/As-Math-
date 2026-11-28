@@ -456,7 +456,7 @@ An equation mixing $\sin^2\theta$ (or $\cos^2\theta$) with $\cos\theta$ (or $\si
 3. **Reject any root of $u$ outside $[-1,1]$** for $\sin$/$\cos$ (no restriction for $\tan$, which can be any real number) — the same domain-check discipline as every hidden-quadratic question.
 4. Convert each valid $u$ back to $\theta$ using Step 8's full method, over the given interval.
 
-**Coordinates on the unit circle.** A point on the unit circle at angle $\theta$ (measured anticlockwise from the positive $x$-axis) is $(\cos\theta,\sin\theta)$, so the signs of $\cos$ and $\sin$ are just the signs of the $x$- and $y$-coordinates in that quadrant, and $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ is the gradient of the radius. For $150^\circ$ the reference angle is $30^\circ$, giving $\left(-\dfrac{\sqrt3}2,\dfrac12\right)$ and $\tan150^\circ=-\dfrac1{\sqrt3}$.
+**Coordinates on the unit circle.** A point on the unit circle at angle $\theta$ (measured anticlockwise from the positive $x$-axis) is $(\cos\theta,\sin\theta)$. So the signs of $\cos$ and $\sin$ are simply the signs of the $x$- and $y$-coordinates in that quadrant. Also, $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ is the gradient of the radius. For $150^\circ$ the reference angle is $30^\circ$. This gives the point $\left(-\dfrac{\sqrt3}2,\dfrac12\right)$ and $\tan150^\circ=-\dfrac1{\sqrt3}$.
 
 **Greatest and least values.** For $y=a\sin(bx+c)+d$ (or with $\cos$) the greatest value is $d+|a|$ and the least is $d-|a|$, reached when the trig function equals $\pm1$. Example: $y=5-4\cos2x$. Since $-1\leq\cos2x\leq1$, we get $1\leq y\leq9$. The maximum $9$ needs $\cos2x=-1$, so $2x=180^\circ$ and $x=90^\circ$; the minimum $1$ needs $\cos2x=1$, so $x=0^\circ$ or $180^\circ$ (in $0^\circ\leq x\leq180^\circ$).
 
@@ -667,7 +667,13 @@ $\cos^{-1}\left(-\dfrac{\sqrt3}2\right)$: need an angle in $[0,\pi]$ with cosine
 
 $y=3\sin x$: stretch, scale factor $3$, parallel to the $y$-axis (amplitude becomes $3$).
 
-$y=1-\cos2x$: three combined moves, in this order since it's written outer-to-inner as $1+(-1)\cdot\cos(2x)$: **(1)** stretch $\cos x$ by scale factor $\dfrac12$ parallel to the $x$-axis (period $360°\to180°$), giving $\cos2x$; **(2)** reflect in the $x$-axis, giving $-\cos2x$; **(3)** translate by $\binom01$, giving $1-\cos2x$. Steps (2) and (3) are both $y$-direction operations combined with the one $x$-direction operation from step (1) — no same-axis ordering ambiguity here, since there's only one $x$-type move.
+$y=1-\cos2x$: three moves, in this order, because it reads outer-to-inner as $1+(-1)\cdot\cos(2x)$:
+
+- **(1)** stretch $\cos x$ by scale factor $\dfrac12$ parallel to the $x$-axis (period $360°\to180°$), giving $\cos2x$;
+- **(2)** reflect in the $x$-axis, giving $-\cos2x$;
+- **(3)** translate by $\binom01$, giving $1-\cos2x$.
+
+Moves (2) and (3) act in the $y$-direction, and move (1) is the only $x$-direction move. So there is no same-axis ordering problem here.
 
 $y=\tan\left(x+\dfrac\pi4\right)$: translation, vector $\binom{-\pi/4}{0}$ (left by $\dfrac\pi4$).
 
@@ -722,7 +728,7 @@ $$\theta\approx70.53° \text{ or } 289.47°$$
 
 - **Know the exact-values table cold, both directions** — given the angle, state the ratio, *and* given the ratio, recognise the angle. Half of this topic's marks are free once this is automatic.
 - **Draw the CAST diagram every time you need a general angle**, even mentally — trying to remember signs without it is where errors creep in.
-- **A quick self-check for the second family of solutions:** the two base solutions from Step 8.4 should always sum to $180°$ (sin case) or to $0°/360°$ (cos case) — this is a formula check only (it holds by construction, even starting from a wrong principal value), so it catches an arithmetic slip in the "subtract from $180°$" step itself, but it can't catch an incorrect principal value in the first place.
+- **A quick self-check for the second family of solutions:** the two base solutions from Step 8.4 should add up to $180°$ (for sin) or to $0°$ or $360°$ (for cos). This check only tests the formula step. It is always true, even if the principal value is wrong. So it catches a slip in the "subtract from $180°$" step, but not a wrong principal value.
 - **Substitute for compound arguments *before* finding solutions, not after.** Trying to solve $\sin(2x)=k$ directly in terms of $x$ skips the crucial step of doubling the interval — always convert to $u$ first (Example 7).
 - **For "further" equations, check which function appears squared** — that's the one to eliminate using the identity, converting to a quadratic in the *other* function.
 - **$\tan$ only ever has one family of solutions per period** — don't go looking for a "second angle" the way you would for sin or cos; just add/subtract $180°$ ($\pi$).
@@ -909,4 +915,4 @@ These question types are likely to reappear inside Series, Differentiation and I
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for identities and equation-solving.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**About the sources:** the theory and the original practice set are built on the syllabus's own stated examples (Cambridge's public teaching guidance) and the official Cambridge syllabus. In the verified set, R1, R2, R6, R8, R9, R10, R14 and R15 carry exact Cambridge citations (Paper 11: June 2014 Q1, November 2014 Q2 and Q3, November 2011 Q3, June 2011 Q5, November 2013 Q4, November 2012 Q7, June 2013 Q5); R3, R4, R5, R7, R11 and R16 come from the same end-of-chapter review set, which did not print a citation for them.
+**About the sources:** the theory and the original practice set are based on the syllabus's own examples (Cambridge's public teaching guidance) and the official Cambridge syllabus. In the verified set, R1, R2, R6, R8, R9, R10, R14 and R15 have exact Cambridge citations (Paper 11: June 2014 Q1, November 2014 Q2 and Q3, November 2011 Q3, June 2011 Q5, November 2013 Q4, November 2012 Q7, June 2013 Q5). R3, R4, R5, R7, R11 and R16 come from the same end-of-chapter review set, which gave no citation for them.

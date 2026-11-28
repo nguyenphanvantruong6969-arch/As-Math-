@@ -235,7 +235,7 @@ Sometimes several forces act along the same line: a driving force, a pull and a 
 
 **Recovering forces and masses from data.** Each run of an experiment gives one equation $F-R=ma$. With two runs you can find both the mass and the unknown resistance: pulls of $60$ N and $90$ N produce accelerations $1.5$ and $3\ \mathrm{m\,s^{-2}}$, so $60-R=1.5m$ and $90-R=3m$. Subtract: $30=1.5m$, so $m=20$ kg and $R=30$ N. Always state the positive direction and check by substituting back into both equations.
 
-**Dynamics linked to a motion graph.** On a $v$–$t$ graph the gradient is $a$, and then $F_{\text{net}}=ma$ gives the resultant in each stage; from the resultant you recover an unknown driving or braking force by adding or subtracting the known resistance. Example: an $800$ kg car with $600$ N resistance speeds up at $2\ \mathrm{m\,s^{-2}}$: resultant $1600$ N, so the driving force is $2200$ N; at constant speed the driving force equals the resistance, $600$ N.
+**Dynamics linked to a motion graph.** On a $v$–$t$ graph the gradient is $a$. Then $F_{\text{net}}=ma$ gives the resultant force in each stage. To find an unknown driving or braking force, add or subtract the known resistance. Example: an $800$ kg car with $600$ N resistance speeds up at $2\ \mathrm{m\,s^{-2}}$. The resultant is $1600$ N, so the driving force is $2200$ N. At constant speed, the driving force equals the resistance, $600$ N.
 
 **Inverse dynamics from a stopping condition.** If the stopping distance or time is given, find the (negative) acceleration first, then the force. A $1000$ kg car brakes from $20$ m/s to rest in $40$ m: $0=20^2+2a(40)$ gives $a=-5$, so the (constant) braking resultant is $1000\times5=5000$ N, and the stopping time is $\dfrac{20}{5}=4$ s.
 

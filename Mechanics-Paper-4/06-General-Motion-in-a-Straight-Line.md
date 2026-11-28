@@ -1,6 +1,6 @@
 # Chapter 6 — General motion in a straight line
 
-**Paper:** Mechanics (9709/4) · **Coursebook chapter 6** (of 9) · **Cambridge 9709 syllabus reference:** the calculus part of 4.2 Kinematics of motion in a straight line — differentiation and integration with respect to time for motion where acceleration is **not** constant. *(Constant-acceleration motion, SUVAT, and the graphical work are [Chapter 1](01-Velocity-and-Acceleration.md).)*
+**Paper:** Mechanics (9709/4) · **Coursebook chapter 6** (of 9) · **Cambridge 9709 syllabus reference:** the calculus part of 4.2 Kinematics of motion in a straight line. This means differentiating and integrating with respect to time when acceleration is **not** constant. *(Constant acceleration, SUVAT and the graph work are in [Chapter 1](01-Velocity-and-Acceleration.md).)*
 
 ### Syllabus checklist → where it's covered in this file
 

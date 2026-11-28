@@ -68,7 +68,13 @@ Keep this box open while you work through examples below — every method on thi
 
 ## Why this matters
 
-Quadratics rarely appear only as "solve this equation" questions. They are the **engine** hidden inside most other Pure 1 topics: a line-meets-circle question in coordinate geometry becomes a quadratic; a trig equation like $2\sin^2x+\sin x-1=0$ *is* a quadratic wearing a disguise; finding a stationary point in differentiation often ends in solving a quadratic. Getting completing-the-square and the discriminant genuinely automatic pays off across the whole syllabus, not just in the 5–8 marks directly labelled "quadratics" on Paper 1.
+Quadratics rarely appear only as "solve this equation" questions. They are the **engine** inside most other Pure 1 topics:
+
+- a line-meets-circle question in coordinate geometry becomes a quadratic;
+- a trig equation like $2\sin^2x+\sin x-1=0$ *is* a quadratic in disguise;
+- finding a stationary point in differentiation often ends with solving a quadratic.
+
+So make completing the square and the discriminant automatic. This pays off across the whole syllabus, not only in the 5–8 marks labelled "quadratics" on Paper 1.
 
 **Connections to other topics:**
 - **Coordinate geometry** — deciding if a line intersects, is tangent to, or misses a circle/curve uses exactly the discriminant workflow below.
@@ -1019,8 +1025,8 @@ Let $u=x^{1/3}$, so $x^{2/3}=u^2$ and $x=u^3$. Then $u^2-2u-8=0$, so $(u-4)(u+2)
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
 - **Only checking one sign of an unknown.** In discriminant-condition questions (like Example 3), many candidates only consider positive values of the parameter and miss the symmetric negative branch — always solve the full inequality/equation, don't eyeball it.
-- **Discriminant direction confusion.** Setting $\Delta>0$ when the question needs $\Delta<0$ (or vice versa) is one of the most reported errors — reread the question wording ("does not meet" = $\Delta<0$; "meets in two points" = $\Delta>0$; "is a tangent to" = $\Delta=0$) before writing the inequality.
-- **Restarting from scratch instead of reusing earlier work.** In multi-part questions, many students re-derive the discriminant expression in a later part instead of reusing the quadratic they already formed — costs time, and sometimes marks if a sign gets changed in the process.
+- **Discriminant direction confusion.** Using $\Delta>0$ when the question needs $\Delta<0$ (or the reverse) is one of the most reported errors. Reread the wording before you write the inequality: "does not meet" means $\Delta<0$; "meets in two points" means $\Delta>0$; "is a tangent to" means $\Delta=0$.
+- **Restarting from scratch instead of reusing earlier work.** In multi-part questions, many students work out the discriminant again in a later part instead of reusing the quadratic they already have. This wastes time, and it can cost marks if a sign changes along the way.
 - **Sign errors expanding brackets**, especially negative ones, e.g. wrongly expanding $-(x+3)^2$ or losing a minus sign when factoring $a$ out before completing the square.
 - **Inequality region errors.** Writing $x<p$ **and** $x>q$ (should be **or**) for an "outside the roots" answer, or vice versa — always sanity-check with a single test value.
 - **Forgetting to reject impossible substitution values.** In hidden-quadratic questions, forgetting that $x^2\geq 0$, $2^x>0$, or $-1\leq \sin x\leq 1$ restricts which roots of $u$ are actually usable.

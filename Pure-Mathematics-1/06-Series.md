@@ -50,11 +50,16 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-"Series" bundles two genuinely different skills under one syllabus heading: expanding $(a+b)^n$ (a counting/algebra skill), and working with number patterns that grow by constant addition (arithmetic) or constant multiplication (geometric). They don't depend on each other, but exam papers often test them together in the same question, and both reuse skills you already have — binomial coefficients are pure combinatorics-flavoured algebra, while AP/GP conditions ($2b=a+c$, $b^2=ac$) turn into ordinary simultaneous equations, sometimes quadratics, solved exactly like [Quadratics](01-Quadratics.md).
+"Series" puts two different skills under one syllabus heading:
+
+- expanding $(a+b)^n$ (an algebra and counting skill);
+- working with number patterns that grow by adding a constant (arithmetic) or multiplying by a constant (geometric).
+
+The two skills do not depend on each other, but exam papers often test them together in one question. Both reuse skills you already have. Binomial coefficients are algebra based on counting. AP and GP conditions ($2b=a+c$, $b^2=ac$) become ordinary simultaneous equations, sometimes quadratics, solved exactly as in [Quadratics](01-Quadratics.md).
 
 **Connections to other topics:**
 - **Quadratics** — the AP/GP conditions frequently produce a quadratic to solve (see Example 9), and binomial coefficient equations sometimes do too.
-- **Differentiation & Integration (later)** — those topics don't revisit the binomial expansion directly, but the same "expand a bracket into separate power-of-$x$ terms" instinct you build here is exactly what you'll need before differentiating or integrating any product, such as $x(20-2x)^2$.
+- **Differentiation & Integration (later)** — these topics do not use the binomial expansion directly. But you will need the same habit of expanding a bracket into separate powers of $x$. You must do this before differentiating or integrating a product such as $x(20-2x)^2$.
 
 ---
 
@@ -181,7 +186,7 @@ The $(r+1)$th term is $\dbinom nra^{n-r}b^r$ — notice the powers of $a$ **coun
 
 **To find one specific term** (e.g. "the term in $x^3$"), don't expand everything — substitute the required value of $r$ directly into $\dbinom nra^{n-r}b^r$.
 
-**Finding a coefficient in a *product* of two expansions:** if asked for the coefficient of $x^k$ in $(1+ax)^m(1+bx)^n$ (or similar), expand each factor only as far as $x^k$, then multiply the two partial expansions and collect every pair of terms whose powers of $x$ **add up to** $k$ — the higher-degree terms from each factor never contribute to $x^k$ or below, so there's no need to find them. See Example 10.
+**Finding a coefficient in a *product* of two expansions:** suppose you need the coefficient of $x^k$ in $(1+ax)^m(1+bx)^n$ (or similar). Expand each factor only as far as $x^k$. Then multiply the two partial expansions and collect every pair of terms whose powers of $x$ **add up to** $k$. Higher powers from either factor cannot contribute to $x^k$, so you do not need them. See Example 10.
 
 ### Step 4 — Arithmetic progressions (AP): constant *difference*
 
@@ -622,7 +627,7 @@ $$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
 - **For three given terms, jump straight to $2b=a+c$ or $b^2=ac$** — there's no need to introduce $d$ or $r$ explicitly if you're only given three specific expressions and asked to find an unknown.
 - **Always sanity-check $S_\infty$ with the convergence condition first.** If a question gives $r=1.5$ or $r=-2$ and still asks for a "sum to infinity," something in your working (or reading of the question) has gone wrong — re-check before computing.
 - **When finding one binomial term, substitute $r$ directly** — don't write out the whole expansion and then pick out the term you need; it wastes time and invites arithmetic slips.
-- **"Possible values" in an AP/GP or binomial-coefficient question is a strong hint you're heading for a quadratic** (from squaring in the GP condition, or from $a^2$-type coefficient equations) — but don't assume the quadratic's two roots both survive: Example 9 rejects one as trivial, and Q8 rejects both, so always check each root against the question's conditions before reporting it.
+- **"Possible values" in an AP, GP or binomial-coefficient question is a strong hint that a quadratic is coming.** It may come from squaring in the GP condition, or from a coefficient equation involving $a^2$. But do not assume both roots are valid. Example 9 rejects one as trivial, and Q8 rejects both. Always check each root against the question's conditions before you report it.
 - **Double-check which sum formula variant avoids a negative or awkward denominator.** $S_n=\dfrac{a(1-r^n)}{1-r}$ and $\dfrac{a(r^n-1)}{r-1}$ are identical — pick whichever keeps your numbers positive.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
@@ -630,7 +635,7 @@ $$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
 - **Confusing the term number with $r$.** The $(r+1)$th term uses $\dbinom nr$, not $\dbinom n{(r+1)}$ — an easy off-by-one slip when asked for, say, "the 4th term" (that's $r=3$).
 - **Using $S_\infty=\dfrac{a}{1-r}$ without checking $-1<r<1$** — the formula gives a numerical answer even when it's mathematically meaningless for a divergent series.
 - **Sign errors in the AP/GP three-term conditions**, especially $2b=a+c$ written or rearranged incorrectly.
-- **Only reporting one root when a quadratic from an AP/GP or binomial condition has two genuinely valid values** (as in Examples 3 and 7) — and the reverse mistake, keeping a root that should be rejected as trivial or invalid (Example 9 rejects $d=0$; Q8 rejects both roots outright).
+- **Reporting only one root when both are valid.** A quadratic from an AP, GP or binomial condition can have two valid values (as in Examples 3 and 7). The reverse mistake is keeping a root that should be rejected as trivial or invalid (Example 9 rejects $d=0$; Q8 rejects both roots).
 - **Factorial/coefficient arithmetic slips** — miscomputing $n!$ or $\dbinom nr$ by hand under time pressure; a quick Pascal's-triangle cross-check catches most of these for small $n$.
 - **Mixing up $a^{n-r}b^r$ the wrong way round** in $(a+b)^n$ — the power of $a$ decreases as $r$ increases, not the reverse.
 

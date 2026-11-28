@@ -1,6 +1,6 @@
 # Chapter 9 — The work–energy principle and power
 
-**Paper:** Mechanics (9709/4) · **Coursebook chapter 9** (of 9, the final chapter) · **Cambridge 9709 syllabus reference:** the power part of 4.5 Energy, work and power — power as the rate of doing work, $P=Fv$, and applications combining power with the work–energy principle from [Chapter 8](08-Work-and-Energy.md).
+**Paper:** Mechanics (9709/4) · **Coursebook chapter 9** (of 9, the final chapter) · **Cambridge 9709 syllabus reference:** the power part of 4.5 Energy, work and power. It covers power as the rate of doing work, $P=Fv$, and problems that combine power with the work–energy principle from [Chapter 8](08-Work-and-Energy.md).
 
 ### Syllabus checklist → where it's covered in this file
 

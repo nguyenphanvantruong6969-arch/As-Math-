@@ -48,7 +48,12 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-Coordinate geometry is where algebra and pictures become the same thing: every line and circle *is* an equation, and every equation *is* a picture. This topic also directly **reuses your entire Quadratics toolkit** — solving a line-meets-circle problem is nothing more than substituting to form a quadratic and reading its discriminant, exactly as in [`01-Quadratics.md`](01-Quadratics.md) Step 4/Step 9, and finding a chord's midpoint reuses the sum-of-roots shortcut from that file's Example 8. If Quadratics felt solid, most of this topic is that same machinery pointed at a new picture.
+Coordinate geometry is where algebra and pictures become the same thing: every line and circle *is* an equation, and every equation *is* a picture. This topic also **reuses your whole Quadratics toolkit**:
+
+- A line-meets-circle problem is just substitution to form a quadratic, then reading its discriminant, as in [`01-Quadratics.md`](01-Quadratics.md) Steps 4 and 9.
+- Finding a chord's midpoint uses the sum-of-roots shortcut from that file's Example 8.
+
+If Quadratics felt solid, most of this topic is the same method applied to a new picture.
 
 **Connections to other topics:**
 - **Quadratics** — line-circle and line-curve intersection is a direct application of the discriminant ($\Delta>0$ two points, $\Delta=0$ tangent, $\Delta<0$ no intersection) and the sum-of-roots midpoint trick.
@@ -264,7 +269,7 @@ So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact
 
 - **Tangent ⊥ radius:** the tangent to a circle at any point is always perpendicular to the radius drawn to that point.
 - **Angle in a semicircle $=90°$:** if $AB$ is a diameter of a circle, then for **any** other point $C$ on the circle, $\angle ACB=90°$ (and the converse: if $\angle ACB=90°$, then $AB$ must be a diameter of the circle through $A,B,C$).
-- **Symmetry:** the perpendicular bisector of **any** chord of a circle always passes through the centre (the centre is equidistant from every point on the circle, so it must lie on the set of points equidistant from the chord's two endpoints — exactly the definition of that chord's perpendicular bisector).
+- **Symmetry:** the perpendicular bisector of **any** chord of a circle passes through the centre. Here is why: the centre is the same distance from every point on the circle, including both ends of the chord. The points that are equally far from both ends of a chord form exactly its perpendicular bisector.
 
 <figure class="graph" id="fig-cg-tangent-point">
 <svg viewBox="0 0 450 430" width="100%" role="img" aria-label="A circle with centre C(1, 2) and radius 5. A dashed radius goes to T(4, 6) with gradient 4 over 3, and the blue tangent line at T has gradient minus 3 over 4, perpendicular to the radius.">
@@ -305,7 +310,8 @@ So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact
 ### Step 8 — Finding a circle's equation from geometric information
 
 - **Given the centre and radius directly:** just write $(x-a)^2+(y-b)^2=r^2$.
-- **Given the endpoints of a diameter, $P$ and $Q$:** centre $=$ midpoint of $PQ$ (Step 2), radius $=$ half of $|PQ|$ (Step 1). *Alternative, using the semicircle property directly:* since any point $(x,y)$ on the circle sees the diameter at a right angle, the vectors from $(x,y)$ to $P$ and to $Q$ are perpendicular, giving the equation directly as $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$ — this expands to exactly the same circle as the standard method (see Example 6), and is often faster.
+- **Given the endpoints of a diameter, $P$ and $Q$:** the centre is the midpoint of $PQ$ (Step 2), and the radius is half of $|PQ|$ (Step 1).
+  *Alternative, using the semicircle property:* any point $(x,y)$ on the circle makes a right angle with $P$ and $Q$. So the lines from $(x,y)$ to $P$ and to $Q$ are perpendicular. This gives the equation directly: $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$. It expands to the same circle as the standard method (see Example 6), and it is often faster.
 - **Given three points on the circumference:** the centre is equidistant from all three, so it lies on the perpendicular bisector of *any* chord joining two of them. Find the perpendicular bisectors of two different chords (Steps 2–5) and solve them simultaneously — their intersection is the centre. Then find the radius as the distance from the centre to any one of the three points.
 
 <figure class="graph" id="fig-cg-diameter">
@@ -353,7 +359,7 @@ So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact
 1. Substitute the line's equation into the circle's (or curve's) equation.
 2. Rearrange into a single quadratic equation (usually in $x$, occasionally cleaner in $y$).
 3. Compute the discriminant $\Delta$: $\Delta>0$ → two intersection points; $\Delta=0$ → the line is a **tangent**; $\Delta<0$ → the line **does not meet** the circle/curve.
-4. For a **chord's midpoint**, don't solve the quadratic — use the sum-of-roots shortcut from [Quadratics Example 8](01-Quadratics.md): sum of roots $=x_1+x_2=-\dfrac{B}{A}$, so the midpoint's $x$-coordinate is **half** that, $x_{mid}=-\dfrac{B}{2A}$ (don't skip the halving step) — then substitute into the (linear) line equation to get the midpoint's $y$-coordinate directly.
+4. For a **chord's midpoint**, do not solve the quadratic. Use the sum-of-roots shortcut from [Quadratics Example 8](01-Quadratics.md): $x_1+x_2=-\dfrac{B}{A}$. The midpoint's $x$-coordinate is **half** of this, $x_{mid}=-\dfrac{B}{2A}$ (do not forget to halve). Then substitute into the line's equation to get the midpoint's $y$-coordinate.
 
 **Two different tangent techniques — don't mix them up:**
 - **Tangent at a known point on the circle:** use Step 7's perpendicular-to-radius fact directly — fast, no discriminant needed.
@@ -363,7 +369,12 @@ So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact
 
 **The exact point of contact.** When $\Delta=0$ the quadratic has a repeated root $x=-\dfrac{B}{2A}$. For $k=10$: $x=-\dfrac{4\times10}{2\times5}=-4$, and then $y=2(-4)+10=2$, so the line touches the circle at $(-4,2)$. No need to solve the quadratic fully.
 
-**Chord length, two ways.** For $x^2+y^2=25$ and $y=x+1$: (i) solve $x^2+x-12=0$ to get $(3,4)$ and $(-4,-3)$, so the length is $\sqrt{7^2+7^2}=7\sqrt2$; (ii) the perpendicular from the centre to the chord has length $d=\dfrac{1}{\sqrt2}$ (the distance from $O$ to the line $x-y+1=0$), so the chord is $2\sqrt{r^2-d^2}=2\sqrt{25-\tfrac12}=7\sqrt2$. The midpoint of the chord is the foot of that perpendicular, $\left(-\tfrac12,\tfrac12\right)$.
+**Chord length, two ways.** Take $x^2+y^2=25$ and $y=x+1$.
+
+- (i) Solve $x^2+x-12=0$ to get $(3,4)$ and $(-4,-3)$. The length is $\sqrt{7^2+7^2}=7\sqrt2$.
+- (ii) The perpendicular distance from the centre $O$ to the line $x-y+1=0$ is $d=\dfrac{1}{\sqrt2}$. So the chord is $2\sqrt{r^2-d^2}=2\sqrt{25-\tfrac12}=7\sqrt2$.
+
+The midpoint of the chord is the foot of that perpendicular, $\left(-\tfrac12,\tfrac12\right)$.
 
 **Inside, on or outside the circle.** Compare the squared distance from the centre with $r^2$. For $(x-2)^2+(y-3)^2=20$: $P(3,5)$ has $CP^2=1+4=5<20$ (inside, no tangent); $E(6,6)$ has $CE^2=16+9=25>20$ (outside), and the **tangent length** from $E$ is $\sqrt{CE^2-r^2}=\sqrt{25-20}=\sqrt5$. The tangents from $E$ are $y=-\tfrac12x+9$ and $y=-5.5x+39$, touching at $(4,7)$ and $(6.4,3.8)$.
 
@@ -637,7 +648,7 @@ $$m=\pm\frac{5}{12}$$
 - **Diameter vs radius — say it out loud.** If you're given the two *endpoints of a diameter*, the distance between them is the **diameter**; halve it before calling it the radius.
 - **Chord midpoint? Reuse sum-of-roots.** Don't solve the intersection quadratic for its individual roots if you only need the midpoint — see [Quadratics Example 8](01-Quadratics.md) and Example 6/Diagram C above.
 - **Chord length? There's a shortcut for that too.** $|x_2-x_1|=\dfrac{\sqrt\Delta}{|A|}$ from the same intersection quadratic, then $AB=|x_2-x_1|\sqrt{1+m^2}$ using the line's gradient $m$ — see the addendum after Example 6. Skips finding the coordinates entirely when only the length is asked for.
-- **A line can fail to meet ANY curve, not just circles and quadratics.** The discriminant method works for a curve with a $\sqrt{x}$, a fraction, anything — clear any fractions/roots first to get a polynomial, then apply the same $\Delta>0/=0/<0$ logic (see the Verified real exam-style questions section, R1).
+- **The discriminant test works for any curve, not just circles and quadratics.** It works for a curve with $\sqrt{x}$, a fraction, or anything else. First clear any fractions or roots to get a polynomial. Then use the same $\Delta>0$, $\Delta=0$, $\Delta<0$ logic (see R1 in the Verified real exam-style questions section).
 - **Match the tangent method to what you're given.** Point *on* the circle → perpendicular-to-radius (fast). Point *not* on the circle, or point of contact unknown → discriminant $=0$ (Example 8) — trying to use the radius-perpendicular method when you don't yet know the contact point is a dead end.
 - **For "circle through 3 points," pick the two chords that make the arithmetic easiest** — e.g. a pair of points sharing an $x$- or $y$-coordinate gives an instantly horizontal or vertical perpendicular bisector (see Example 5), saving real time.
 
@@ -784,7 +795,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Three ques
 (b) On the bisector: $q=2p-2$. Distance from $O$: $p^2+q^2=4$. Substituting: $p^2+(2p-2)^2=4 \implies 5p^2-8p=0 \implies p(5p-8)=0 \implies p=0$ or $p=\dfrac85$. $p=0\implies q=-2$; $p=\dfrac85\implies q=\dfrac65$. Possible $C$: $(0,-2)$ or $\left(\dfrac85,\dfrac65\right)$.
 
 **Solution R12.** (a) $M=(1,4)$; gradient $AC=\dfrac12$; perpendicular gradient $=-2$. Line $MB$: $y=-2x+6$. On the $x$-axis: $x=3$, so $B=(3,0)$.
-(b) Gradient $AB=\dfrac{0-2}{3-(-3)}=-\dfrac13$; gradient $BC=\dfrac{6-0}{5-3}=3$. Product $=-1$ ✓, so $AB\perp BC$. *(Bonus insight: since $B$ is on the perpendicular bisector of $AC$, $BA=BC$; combined with the right angle at $B$, this means $AC$ must be a diameter of the circle through $A$, $B$, $C$ — the converse of Step 7's angle-in-a-semicircle fact, even though the question never mentions a circle.)*
+(b) Gradient $AB=\dfrac{0-2}{3-(-3)}=-\dfrac13$; gradient $BC=\dfrac{6-0}{5-3}=3$. Product $=-1$ ✓, so $AB\perp BC$. *(Bonus insight: $B$ is on the perpendicular bisector of $AC$, so $BA=BC$. There is also a right angle at $B$. So $AC$ must be a diameter of the circle through $A$, $B$ and $C$. This is the converse of Step 7's angle-in-a-semicircle fact, even though the question never mentions a circle.)*
 
 </details>
 
@@ -815,4 +826,4 @@ These question types are likely to reappear inside later topics, so they repay r
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations, including a dedicated "bisection of chords" page.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**About the sources:** the theory was cross-checked against several revision sources and the official Cambridge syllabus. The original practice set (Q1–Q9) is written in the style of real 9709 questions; Examples 6–8 follow recurring question types (the line-circle-chord and tangent-plus-area styles of 9709/13/O/N/21 and 9709/11/O/N/21) without reproducing a specific question. In the verified set, R2, R6 and R11 carry exact Cambridge citations (Paper 11: June 2012 Q5, June 2015 Q6, November 2013 Q7); R1, R3–R5, R7–R9 and R12 come from the same end-of-chapter review set, which did not print a citation for them.
+**About the sources:** the theory was cross-checked against several revision sources and the official Cambridge syllabus. The original practice set (Q1–Q9) is written in the style of real 9709 questions. Examples 6–8 follow common question types (the line-circle-chord and tangent-plus-area styles of 9709/13/O/N/21 and 9709/11/O/N/21), but do not copy a specific question. In the verified set, R2, R6 and R11 have exact Cambridge citations (Paper 11: June 2012 Q5, June 2015 Q6, November 2013 Q7). R1, R3–R5, R7–R9 and R12 come from the same end-of-chapter review set, which gave no citation for them.

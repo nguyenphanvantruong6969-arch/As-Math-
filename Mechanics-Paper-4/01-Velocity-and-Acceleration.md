@@ -949,7 +949,7 @@ A lion is watching a zebra from $35\,\text{m}$ behind it. Both are stationary. T
 
 **b.** Using the printed model: $\tfrac14t^2-5t+\tfrac{51}2=\tfrac14(t-10)^2+\tfrac12>0$, so the lion never catches the zebra; it is closest at $t=10\,\text{s}$, when the gap is $0.5\,\text{m}$.
 
-**Check against the stated data:** with the numbers as printed, zebra $-$ lion for $t>8$ works out as $\tfrac14t^2-\tfrac72t+\tfrac{63}4$, whose vertex ($t=7$) is before $t=8$ — so from the given data the gap is least ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) *before* $t=8$ and then grows. The printed expression appears to rest on slightly different data; either way the lion does **not** catch the zebra. Use this as practice in verifying a "show that" rather than trusting it.
+**Check against the stated data:** with the numbers as printed, zebra $-$ lion for $t>8$ works out as $\tfrac14t^2-\tfrac72t+\tfrac{63}4$. Its vertex ($t=7$) comes before $t=8$. So, from the given data, the gap is smallest ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) *before* $t=8$, and then it grows. The printed expression seems to use slightly different data. Either way, the lion does **not** catch the zebra. Use this as practice in checking a "show that" instead of trusting it.
 
 </details>
 

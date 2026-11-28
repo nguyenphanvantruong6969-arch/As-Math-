@@ -337,7 +337,11 @@ $$\frac{dA}{dt}=\frac{dA}{dr}\times\frac{dr}{dt}$$
 
 ### Step 10 — Using derivative information to sketch a graph
 
-Combine everything above into a sketch: find the stationary points and classify them (Step 8), find where the function increases/decreases (Step 7) to know the shape between stationary points, and find intercepts (setting $x=0$ and $y=0$, as in earlier topics) to anchor the sketch to the axes.
+Combine everything above into a sketch:
+
+- find the stationary points and classify them (Step 8);
+- find where the function increases or decreases (Step 7), to get the shape between stationary points;
+- find the intercepts (set $x=0$ and $y=0$, as in earlier topics) to fix the sketch to the axes.
 
 <figure class="graph" id="fig-di-sketch">
 <svg viewBox="0 0 560 410" width="100%" role="img" aria-label="A sketch of y equals x(x minus 3) squared: it passes through the origin, rises to a maximum at (1, 4), falls to touch the x-axis at (3, 0), a minimum, and then rises again, passing through (4, 4).">
@@ -680,17 +684,18 @@ The negative sign shows $y$ (the height) is *decreasing* — the top of the ladd
 - **Rewrite before you differentiate.** Roots and reciprocals containing $x$ almost always need converting to $x^{1/2}$, $x^{-1}$, etc., *before* the power rule can be applied — do this as an automatic first step, every time.
 - **The chain rule "signal":** whenever an expression is one thing raised to a power, rooted, or otherwise wrapped around an *entire bracket* rather than just $x$ itself, that's the chain rule, not the plain power rule.
 - **Normal gradient = flip and negate**, exactly as in [Coordinate Geometry](03-Coordinate-Geometry.md) — don't re-derive it, just apply the same rule to whatever $\dfrac{dy}{dx}$ gives you.
-- **"Where does the normal meet the curve again?" always has a known root already.** Substituting the normal's equation back into the curve gives a polynomial equation, and the point you started from is *automatically* one of its solutions (the normal was built to pass through it). Factor that known $x$-value out directly instead of solving from scratch — see Example 8.
+- **"Where does the normal meet the curve again?" always has one root you already know.** Substitute the normal's equation into the curve to get a polynomial equation. The point you started from is *automatically* one of its solutions, because the normal passes through it. Factor out that known $x$-value instead of solving from scratch. See Example 8.
 - **For "show the function is always increasing/decreasing" (strictly),** show the discriminant of $\dfrac{dy}{dx}$ (if it's a quadratic) is **negative**, combined with the correct sign of the leading coefficient. For the weaker "never negative/never positive" claim (allowing $\dfrac{dy}{dx}=0$ at isolated points, as in R3), a discriminant of **zero** — a repeated root, i.e. a perfect square — proves it just as well. Either way, this is a direct [Quadratics](01-Quadratics.md) argument, not a new technique.
 - **In rates-of-change questions, write down all three rates/derivatives you have or need before doing any algebra** ($\dfrac{dA}{dt}$, $\dfrac{dA}{dr}$, $\dfrac{dr}{dt}$, say) — this makes it obvious which one the chain rule is solving for.
 - **Second derivative $=0$ is not an error — it's information.** It tells you the test is inconclusive, not that you've made a mistake; switch immediately to the sign-check method rather than getting stuck.
-- **No product or quotient rule at this level.** If a practical problem gives you a quantity as a product of two expressions in $x$ (like $x(20-2x)^2$), expand it into a single polynomial before differentiating — don't try to apply a product rule you haven't been taught yet.
+- **No product or quotient rule at this level.** A practical problem may give a quantity as a product of two expressions in $x$, such as $x(20-2x)^2$. Expand it into a single polynomial before differentiating. Do not try to use a product rule you have not been taught yet.
 - **In optimisation problems, always write the constraint down explicitly** before substituting — it's the step that turns a two-variable formula into a one-variable one, and skipping it in your head is where algebra errors creep in.
 - **A valid-looking root can still be the wrong answer in context.** Always reject values that don't make physical sense (negative lengths, a cut-out square bigger than the sheet it's cut from) even if they satisfy $\dfrac{dQ}{dx}=0$ perfectly.
-- **Check whether the question actually requires the max/min verification.** Some exam papers explicitly say *"there is no need to verify..."* — when they do, skip Step 11's step 5 and save the time; when they don't say this, always verify.
-- **When a diagram divides land or material into several identical compartments** (e.g. a grid of sheep pens), the fencing needed is **not** the shape's perimeter — count **every internal dividing fence-line separately** too: total fencing $=$ (number of horizontal fence-lines)$\times$(their length) $+$ (number of vertical fence-lines)$\times$(their length), which is more than just the outer boundary.
-- **A connected-rates-of-change question can also require you to build the formula first**, exactly like Step 11's method (define a variable, then express the changing quantity in terms of it from the diagram), **before** applying the chain rule for rates (Step 9/12). The two skills combine rather than replace each other.
-- **When an optimisation question asks you to interpret the stationary result geometrically** (e.g. "show there are no straight sections in the track"), substitute the stationary value back into the **original** variable the question is actually asking about, not just the one you differentiated with respect to.
+- **Check whether the question requires you to verify the max or min.** Some papers say *"there is no need to verify..."*. If so, skip step 5 of Step 11 and save time. If the question does not say this, always verify.
+- **When a diagram divides land or material into several identical compartments** (for example, a grid of sheep pens), the fencing is **not** just the outer perimeter. Count **every inside dividing fence-line** as well:
+  total fencing $=$ (number of horizontal fence-lines)$\times$(their length) $+$ (number of vertical fence-lines)$\times$(their length).
+- **A connected-rates-of-change question may also ask you to build the formula first.** Use Step 11's method: define a variable, then use the diagram to write the changing quantity in terms of it. **Then** apply the chain rule for rates (Steps 9 and 12). You need both skills together.
+- **When an optimisation question asks what the stationary result means for the shape** (for example, "show there are no straight sections in the track"), substitute the stationary value back into the **original** variable the question asks about. Do not stop at the variable you differentiated with respect to.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -881,7 +886,12 @@ An end-of-chapter review set for textbook Chapter 7, taken from the textbook. Th
 
 ## Verified real exam-style questions — Chapter 8 (practical maximum/minimum & connected rates of change)
 
-The end-of-chapter review set for textbook Chapter 8: twelve questions, eight carrying exact Cambridge past-paper citations. This set leans heavily on **connected rates of change** and **optimisation from a busy diagram**, and exposed the exam-craft points now folded into the Tips and Common mistakes sections above (reading whether verification is required, counting every internal fence-line in a multi-compartment diagram, building a formula from a diagram before differentiating for a rate, and interpreting a stationary result back in the original variable).
+This is the end-of-chapter review set for textbook Chapter 8: twelve questions, eight of them with exact Cambridge past-paper citations. The set focuses on **connected rates of change** and **optimisation from a busy diagram**. It led to several exam tips, now added to the Tips and Common mistakes sections above:
+
+- check whether verification is required;
+- count every inside fence-line in a diagram with several compartments;
+- build a formula from the diagram before differentiating for a rate;
+- interpret a stationary result in the original variable.
 
 **S1.** The volume of a spherical balloon is increasing at a constant rate of $40\text{ cm}^3$ per second. Find the rate of increase of the radius of the balloon when the radius is $15$ cm. *(Volume of a sphere, radius $r$: $V=\dfrac43\pi r^3$.)*
 
@@ -945,7 +955,9 @@ The end-of-chapter review set for textbook Chapter 8: twelve questions, eight ca
 
 **Solution S7.** $y=\dfrac{600}x$ (from $xy=600$). $z=3x+2y=3x+2\left(\dfrac{600}x\right)=3x+\dfrac{1200}x$ ✓.
 
-**Solution S8.** (a) The garden decomposes into a base rectangle ($4x$ wide, $y$ tall) with a narrower tower ($x$ wide, $2y$ tall) sitting flush on its right end, leaving an exposed step of width $3x$ along the top of the base. Working round the boundary gives six sides — $4x$ (bottom), $3y$ (the full right edge: base $y$ + tower $2y$, drawn as one straight line), $x$ (top of tower), $2y$ (down the step), $3x$ (top of base), $y$ (left edge) — so the perimeter is $8x+6y=48\implies y=8-\dfrac43x$.
+**Solution S8.** (a) The garden is made of a base rectangle ($4x$ wide, $y$ tall) with a narrower tower ($x$ wide, $2y$ tall) on its right end. This leaves an exposed step of width $3x$ along the top of the base. Going round the boundary gives six sides:
+$4x$ (bottom), $3y$ (the full right edge: base $y$ + tower $2y$, as one straight line), $x$ (top of tower), $2y$ (down the step), $3x$ (top of base), $y$ (left edge).
+So the perimeter is $8x+6y=48\implies y=8-\dfrac43x$.
 (b) The area is base $+$ tower: $A=4xy+x(2y)=6xy=6x\left(8-\dfrac43x\right)=48x-8x^2$ ✓.
 (c) $\dfrac{dA}{dx}=48-16x=0\implies x=3$. $\dfrac{d^2A}{dx^2}=-16<0\implies$ **maximum**. $A=48(3)-8(9)=144-72=\mathbf{72\text{ m}^2}$.
 
@@ -996,4 +1008,4 @@ These question types are among the hardest on the real Paper 1, so they repay re
 - [Save My Exams — CIE AS Maths Pure 1 revision notes](https://www.savemyexams.com/as/maths/cie/20/pure-1/revision-notes/) — alternative explanations for the chain rule and connected rates.
 - [Cambridge International — 9709 syllabus & past papers](https://www.cambridgeinternational.org/programmes-and-qualifications/cambridge-international-as-and-a-level-mathematics-9709/past-papers/) — the authoritative syllabus document and official past papers/examiner reports.
 
-**About the sources:** the theory and the original practice set are built on the syllabus's own stated examples (the $y=x^3$ chord-gradient illustration and the $y=\sqrt{2x^3+5}$ chain-rule example are Cambridge's own public teaching guidance) and the official Cambridge syllabus. In the verified sets, R13, R14 and R15 (Chapter 7 set) carry exact Cambridge citations (Paper 11: June 2010 Q7, November 2010 Q10, November 2012 Q11), and S2, S4, S5, S6, S8, S9, S10 and S12 (Chapter 8 set) carry eight more (Paper 11: November 2012 Q3, June 2012 Q4, June 2015 Q2, June 2016 Q5, November 2011 Q7, November 2015 Q5, November 2010 Q8, November 2013 Q8). The remaining R- and S-questions come from the same end-of-chapter review sets, which did not print a citation for them.
+**About the sources:** the theory and the original practice set are based on the syllabus's own examples and the official Cambridge syllabus. (The $y=x^3$ chord-gradient illustration and the $y=\sqrt{2x^3+5}$ chain-rule example come from Cambridge's public teaching guidance.) In the verified sets, R13, R14 and R15 (Chapter 7 set) have exact Cambridge citations (Paper 11: June 2010 Q7, November 2010 Q10, November 2012 Q11). S2, S4, S5, S6, S8, S9, S10 and S12 (Chapter 8 set) have eight more (Paper 11: November 2012 Q3, June 2012 Q4, June 2015 Q2, June 2016 Q5, November 2011 Q7, November 2015 Q5, November 2010 Q8, November 2013 Q8). The other R- and S-questions come from the same end-of-chapter review sets, which gave no citation for them.

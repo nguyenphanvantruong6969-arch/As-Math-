@@ -1,6 +1,6 @@
 # Chapter 5 — Connected particles
 
-**Paper:** Mechanics (9709/4) · **Coursebook chapter 5** (of 9) · **Cambridge 9709 syllabus reference:** the connected-particles part of 4.4 Newton's laws of motion — particles joined by a light inextensible string over a smooth pulley, or a car towing a trailer by a light rope or rigid tow-bar.
+**Paper:** Mechanics (9709/4) · **Coursebook chapter 5** (of 9) · **Cambridge 9709 syllabus reference:** the connected-particles part of 4.4 Newton's laws of motion. This covers particles joined by a light inextensible string over a smooth pulley, and a car towing a trailer by a light rope or a rigid tow-bar.
 
 ### Syllabus checklist → where it's covered in this file
 
@@ -178,7 +178,7 @@ A car towing a trailer is two connected particles moving in a straight line. The
 1. Treat car and trailer as **one system**: $a=\dfrac{\text{total driving force}-\text{total resistance}}{\text{total mass}}$. The connecting force does not appear, because it acts equally and oppositely inside the system.
 2. Then take **one** of them on its own (usually the trailer) to find the connecting force.
 
-**Choosing the system, and recovering friction.** For two particles joined by a string over a pulley, the string tension is internal to the pair, so write one equation for the whole system along the string: (driving weight) − (friction and other resistances) $=(m_1+m_2)a$. Use it first when you want $a$ or a friction force, then take one particle alone to find $T$. Example: $A$ ($5$ kg) on a rough table, $B$ ($3$ kg) hanging, and $a=2$: $30-F=8\times2$ gives $F=14$ N, and with $R=50$ N the coefficient is $\mu=\dfrac{14}{50}=0.28$.
+**Choosing the system, and recovering friction.** When two particles are joined by a string over a pulley, the tension acts inside the pair. So you can write one equation for the whole system along the string: (driving weight) − (friction and other resistances) $=(m_1+m_2)a$. Use it first when you want $a$ or a friction force. Then take one particle alone to find $T$. Example: $A$ ($5$ kg) is on a rough table, $B$ ($3$ kg) hangs, and $a=2$. Then $30-F=8\times2$ gives $F=14$ N. With $R=50$ N, the coefficient is $\mu=\dfrac{14}{50}=0.28$.
 
 **Rope or rod: tension or thrust.** A light rope can only pull ($T\geq0$); it goes slack rather than push. A rigid light rod can pull or push. Take "forward on the rear body" as positive: a positive answer is a tension, a negative one a thrust. Example: $A$ ($2$ kg) is pushed by $20$ N through a rod to $B$ ($3$ kg) on a smooth surface: $20=5a$, $a=4$, and the rod pushes $B$ with $3\times4=12$ N, a thrust.
 
