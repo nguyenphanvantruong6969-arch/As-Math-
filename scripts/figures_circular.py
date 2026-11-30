@@ -226,8 +226,92 @@ def f_reconstruct():
         "area a perimeter of 20 can enclose). Area 24 gives r = 4 (θ = 3) or r = 6 (θ = 4/3): two sectors fit.")
 
 
+def f_rev_r1():
+    """Review R1: equilateral PQR, side 5, with P at the origin (so the arc centre is exact); arc radius PM = 5 sqrt3 / 2
+    touches QR at M. Shaded: the two corners."""
+    r = 5 * S3 / 2
+    fr = Frame((-3.1, 3.1), (-r - 0.8, 0.67), (40, 30, 372, 348))
+    q, rr, m = (-2.5, -r), (2.5, -r), (0, -r)
+    x_ = (r * math.cos(4 * PI / 3), r * math.sin(4 * PI / 3))
+    y_ = (r * math.cos(5 * PI / 3), r * math.sin(5 * PI / 3))
+    body = "\n".join([
+        region(fr, [q, m] + arc_pts(0, 0, r, 3 * PI / 2, 4 * PI / 3)),
+        region(fr, [rr, y_] + arc_pts(0, 0, r, 5 * PI / 3, 3 * PI / 2)),
+        guide(fr, *q, *rr, "dim"), guide(fr, *q, 0, 0, "dim"), guide(fr, *rr, 0, 0, "dim"),
+        guide(fr, 0, 0, *m),
+        arc(fr, 0, 0, r * r, 4 * PI / 3, 5 * PI / 3, "curve-2"),
+        point(fr, 0, 0, "point-key", "P"), point(fr, *q, "point", "Q"), point(fr, *rr, "point", "R"),
+        point(fr, *m, "point", "M"), point(fr, *x_, "point", "X"), point(fr, *y_, "point", "Y"),
+        label(fr, 0, 0, "P", SM, "middle", 0, -12), label(fr, *q, "Q", SM, "end", -8, 16),
+        label(fr, *rr, "R", SM, "start", 8, 16), label(fr, *m, "M", SM, "middle", 0, 20),
+        label(fr, *x_, "X", SM, "end", -8, 0), label(fr, *y_, "Y", SM, "start", 8, 0),
+        label(fr, -1.5, -1.73, "5 cm", SM, "end", -6, 0), label(fr, 1.5, -1.73, "5 cm", SM, "start", 6, 0),
+    ])
+    return figure(
+        "fig-cm-rev-r1", (450, 410),
+        "An equilateral triangle PQR with side 5 cm, P at the top and QR along the bottom. M is the midpoint of QR. An arc "
+        "centred at P touches QR at M and cuts PQ at X and PR at Y. The two corner pieces near Q and R, outside the arc, "
+        "are shaded.",
+        [panel(fr, body)],
+        "<strong>Diagram for R1.</strong> The shaded region is the two corner pieces at Q and R, outside the arc XMY. "
+        "The arc touches QR at M, so its radius is the height PM.")
+
+
+def f_rev_r3():
+    """Review R3: right angle at B, AB = 4, angle CAB = alpha (drawn at 0.8 rad); arc DE centre A, radius 2."""
+    al = 0.8
+    fr = Frame((-0.6, 4.8), (-0.8, 4.6), (40, 30, 324, 324))
+    c = (4, 4 * math.tan(al))
+    d = (2 * math.cos(al), 2 * math.sin(al))
+    body = "\n".join([
+        region(fr, [(2, 0), (4, 0), c, d] + arc_pts(0, 0, 2, al, 0)),
+        guide(fr, 0, 0, 4, 0, "dim"), guide(fr, 4, 0, c[0], c[1], "dim"), guide(fr, 0, 0, c[0], c[1], "dim"),
+        guide(fr, 3.75, 0, 3.75, 0.25), guide(fr, 3.75, 0.25, 4, 0.25),
+        arc(fr, 0, 0, 4, 0, al, "curve-2"),
+        point(fr, 0, 0, "point-key", "A"), point(fr, 4, 0, "point", "B"), point(fr, c[0], c[1], "point", "C"),
+        point(fr, 2, 0, "point", "E"), point(fr, d[0], d[1], "point", "D"),
+        label(fr, 0, 0, "A", SM, "end", -8, 16), label(fr, 4, 0, "B", SM, "start", 8, 16),
+        label(fr, c[0], c[1], "C", SM, "start", 8, 4), label(fr, 2, 0, "E", SM, "middle", 0, 20),
+        label(fr, d[0], d[1], "D", SM, "end", -8, -4), label(fr, 0.55, 0.2, "α", SM, "start", 0, 0),
+        label(fr, 3, 0, "4 cm", SM, "middle", 0, 20), label(fr, 1, 0.4, "2 cm", SM, "middle", 0, 0),
+    ])
+    return figure(
+        "fig-cm-rev-r3", (420, 390),
+        "A right-angled triangle ABC with the right angle at B. AB is 4 cm along the bottom and the angle at A is alpha. "
+        "An arc of radius 2 cm centred at A meets AB at E and AC at D. The part of the triangle outside the arc is shaded.",
+        [panel(fr, body)],
+        "<strong>Diagram for R3.</strong> The shaded region is triangle ABC minus the sector ADE. Its edges are EB, BC, "
+        "CD and the arc DE.")
+
+
+def f_rev_r5():
+    """Review R5 with theta = pi/3, r = 4: C = (2, 0) foot of the perpendicular from B; arc AD centre C, radius 2, D = (2, 2)."""
+    fr = Frame((-0.6, 4.8), (-0.8, 4.2), (40, 30, 324, 300))
+    b = (2, 2 * S3)
+    body = "\n".join([
+        region(fr, arc_pts(0, 0, 4, 0, PI / 3) + [(2, 2)] + arc_pts(2, 0, 2, PI / 2, 0)),
+        guide(fr, 0, 0, 4, 0, "dim"), guide(fr, 0, 0, b[0], b[1], "dim"), guide(fr, 2, 0, b[0], b[1], "dim"),
+        guide(fr, 2, 0, 2.25, 0), guide(fr, 2, 0.25, 2.25, 0.25), guide(fr, 2.25, 0, 2.25, 0.25),
+        arc(fr, 0, 0, 16, 0, PI / 3), arc(fr, 2, 0, 4, 0, PI / 2, "curve-2"),
+        point(fr, 0, 0, "point-key", "O"), point(fr, 4, 0, "point", "A"), point(fr, b[0], b[1], "point", "B"),
+        point(fr, 2, 0, "point", "C"), point(fr, 2, 2, "point", "D"),
+        label(fr, 0, 0, "O", SM, "end", -8, 16), label(fr, 4, 0, "A", SM, "start", 8, 16),
+        label(fr, b[0], b[1], "B", SM, "middle", 0, -12), label(fr, 2, 0, "C", SM, "middle", 0, 20),
+        label(fr, 2, 2, "D", SM, "end", -8, 4), label(fr, 0.5, 0.2, "θ", SM, "start", 0, 0),
+        label(fr, 1, 1.73, "r", SM, "end", -6, 0),
+    ])
+    return figure(
+        "fig-cm-rev-r5", (420, 370),
+        "A sector OAB with centre O, OA along the bottom and angle AOB theta. C is on OA with BC perpendicular to OA. "
+        "D is on BC, and a second arc from A to D is centred at C. The region ABD between the two arcs is shaded.",
+        [panel(fr, body)],
+        "<strong>Diagram for R5</strong> (drawn with θ = π/3, r = 4, as in part (b)). The shaded region ABD is bounded by "
+        "the arc AB (centre O), the straight piece BD and the arc DA (centre C).")
+
+
 FIGURES = {"radian": f_radian, "sector": f_sector, "segment": f_segment, "chord_triangle": f_chord_triangle,
-           "annular": f_annular, "triangle_arc": f_triangle_arc, "two_arcs": f_two_arcs, "reconstruct": f_reconstruct}
+           "annular": f_annular, "triangle_arc": f_triangle_arc, "two_arcs": f_two_arcs, "reconstruct": f_reconstruct,
+           "rev_r1": f_rev_r1, "rev_r3": f_rev_r3, "rev_r5": f_rev_r5}
 
 
 def main(out_dir, apply_to=None):

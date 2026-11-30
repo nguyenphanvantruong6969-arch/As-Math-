@@ -7,13 +7,15 @@ Same workflow as figures_quadratics.py. Every curve is a polynomial and every ta
 straight line drawn from its equation; scripts/check_figures.py tests the finished note against the
 hand-worked numbers in scripts/expect_diff.py.
 """
+import math
 import re
 import sys
 from pathlib import Path
 
-from svg_graphs import (Frame, axes, curve, figure, guide, label, line_curve, panel, point, region, splice, text_px)
+from svg_graphs import (Frame, arc, arc_pts, axes, curve, figure, guide, label, line_curve, panel, point, region, splice, text_px)
 
 SM, WK = "label label-sm", "label label-sm label-work"
+PI = math.pi
 
 
 def f_secant():
@@ -205,8 +207,47 @@ def f_reconstruct():
         "dy/dx = 2x − 4 is 0 at x = 2 and −4 at x = 0 ✓.")
 
 
+def f_rev_s8():
+    """Review S8: L-shaped garden drawn with x = 1, y = 1.4 (base 4x by y, block x by 2y on its right end)."""
+    fr = Frame((-1.2, 5.2), (-0.8, 4.8), (20, 20, 384, 336))
+    out = [(0, 0), (4, 0), (4, 4.2), (3, 4.2), (3, 1.4), (0, 1.4)]
+    edges = [guide(fr, *out[i], *out[(i + 1) % 6], "dim") for i in range(6)]
+    body = "\n".join([region(fr, out)] + edges + [
+        label(fr, 2, 0, "4x", SM, "middle", 0, 20), label(fr, 0, 0.7, "y", SM, "end", -8, 4),
+        label(fr, 1.5, 1.4, "3x", SM, "middle", 0, -8), label(fr, 3, 2.8, "2y", SM, "end", -8, 4),
+        label(fr, 3.5, 4.2, "x", SM, "middle", 0, -8), label(fr, 4, 2.1, "3y", SM, "start", 8, 4),
+    ])
+    return figure(
+        "fig-di-rev-s8", (424, 376),
+        "An L-shaped garden. The bottom edge is 4x and the left edge is y. Along the top of the low part the edge is 3x, "
+        "then the edge goes up 2y, across x, and down the whole right-hand side, 3y.",
+        [panel(fr, body)],
+        "<strong>Diagram for S8</strong> (lengths in metres). A wide low rectangle, 4x by y, with a narrow block, x by 2y, "
+        "standing on its right-hand end.")
+
+
+def f_rev_s10():
+    """Review S10: rectangle x by y (drawn x = 2, y = 3.5) with a quarter-circle of radius x on its right side."""
+    fr = Frame((-0.8, 6.2), (-0.8, 2.8), (20, 20, 420, 216))
+    body = "\n".join([
+        region(fr, [(0, 0), (0, 2), (3.5, 2)] + arc_pts(3.5, 0, 2, PI / 2, 0)),
+        guide(fr, 0, 0, 5.5, 0, "dim"), guide(fr, 0, 0, 0, 2, "dim"), guide(fr, 0, 2, 3.5, 2, "dim"),
+        guide(fr, 3.5, 0, 3.5, 2), arc(fr, 3.5, 0, 4, 0, PI / 2),
+        label(fr, 0, 1, "x", SM, "end", -8, 4), label(fr, 1.75, 2, "y", SM, "middle", 0, -8),
+        label(fr, 3.5, 1, "x", SM, "start", 6, 4),
+    ])
+    return figure(
+        "fig-di-rev-s10", (460, 256),
+        "A metal plate: a rectangle with height x and width y, with a quarter-circle of radius x attached to its right-hand "
+        "side. The curved edge runs from the top right corner of the rectangle down to the bottom edge.",
+        [panel(fr, body)],
+        "<strong>Diagram for S10</strong> (lengths in cm). The dashed line is the join between the rectangle and the "
+        "quarter-circle; it is not part of the perimeter.")
+
+
 FIGURES = {"secant": f_secant, "chain": f_chain, "tangent_normal": f_tangent_normal, "stationary": f_stationary,
-           "sketch": f_sketch, "optimise": f_optimise, "rates": f_rates, "reconstruct": f_reconstruct}
+           "sketch": f_sketch, "optimise": f_optimise, "rates": f_rates, "reconstruct": f_reconstruct,
+           "rev_s8": f_rev_s8, "rev_s10": f_rev_s10}
 
 
 def main(out_dir, apply_to=None):

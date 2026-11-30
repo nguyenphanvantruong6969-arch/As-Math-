@@ -44,4 +44,8 @@ EXPECT = {
     "fig-di-rates": [{"curves": [_sq, _rt], "points": {"P": (3, 9, [_sq, _rt]), "Q": (3.2, 10.2, [_rt])}}],
     "fig-di-reconstruct": [{"curves": [_rc, LN(-4, 3)],
         "points": {"given": (0, 3, [_rc, LN(-4, 3)]), "vertex": (2, -1, [_rc]), "root-1": (1, 0, [_rc]), "root-3": (3, 0, [_rc])}}],
+    # review S8 drawn with x = 1, y = 1.4: the garden spans 0 <= x <= 4
+    "fig-di-rev-s8": [{"curves": [], "points": {}, "shades": [(0, 4)]}],
+    # review S10 drawn with x = 2, y = 3.5: quarter-circle centre (3.5, 0), radius 2; plate spans 0 to 5.5
+    "fig-di-rev-s10": [{"curves": ["circ:3.5,0,4"], "points": {}, "shades": [(0, 5.5)]}],
 }

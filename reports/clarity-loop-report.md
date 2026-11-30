@@ -39,6 +39,12 @@ Of the 128 sample-question solutions, 21 were very short. Most were fine when re
 - Rendering: 0 MathJax errors, 0 raw LaTeX, 0 broken links.
 - Figure checks on the 7 changed notes: all passed (1,105 checks).
 
+## Pass 4: drawn figures for the 6 diagram questions
+Each of the 6 questions now has an original drawn figure under it, built from the question text and its worked solution (never copied from the paper):
+`fig-cm-rev-r1`, `fig-cm-rev-r3`, `fig-cm-rev-r5` (1.4), `fig-tr-rev-r1` (1.5), `fig-di-rev-s8`, `fig-di-rev-s10` (1.7).
+They are added to `scripts/figures_circular.py`, `figures_trig.py` and `figures_diff.py`, with hand-worked values in the matching `expect_*.py`.
+Checks: Circular Measure 207/207, Trigonometry 234/234, Differentiation 190/190. One fix was needed along the way: the R1 arc's centre is now at the origin, so the stored circle equation is exact rather than rounded.
+The "Diagram in words" lines stay, because GitHub's Markdown view does not show inline SVG.
+
 ## Next pass (not done yet)
-- Add proper SVG figures for the 6 "Diagram in words" questions, following the `figures_*.py` pattern.
 - Read the worked examples for missing reasons (this needs a careful human read, not a pattern search).

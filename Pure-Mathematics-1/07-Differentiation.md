@@ -908,6 +908,27 @@ The end-of-chapter review set for textbook Chapter 8: twelve questions, eight ca
 (b) Given that the area of the garden is $A\text{ m}^2$, show that $A=48x-8x^2$.
 (c) Given that $x$ can vary, find the maximum area of the garden, showing that this is a maximum value rather than a minimum value.
 
+<figure class="graph" id="fig-di-rev-s8">
+<svg viewBox="0 0 424 376" width="100%" role="img" aria-label="An L-shaped garden. The bottom edge is 4x and the left edge is y. Along the top of the low part the edge is 3x, then the edge goes up 2y, across x, and down the whole right-hand side, 3y.">
+<g class="panel" data-frame="-1.2 5.2 -0.8 4.8 20 20 384 336">
+<polygon class="shade" points="92.0,308.0 332.0,308.0 332.0,56.0 272.0,56.0 272.0,224.0 92.0,224.0"/>
+<path class="dim" d="M92 308L332 308"/>
+<path class="dim" d="M332 308L332 56"/>
+<path class="dim" d="M332 56L272 56"/>
+<path class="dim" d="M272 56L272 224"/>
+<path class="dim" d="M272 224L92 224"/>
+<path class="dim" d="M92 224L92 308"/>
+<text class="label label-sm" x="212" y="328" text-anchor="middle">4x</text>
+<text class="label label-sm" x="84" y="270" text-anchor="end">y</text>
+<text class="label label-sm" x="182" y="216" text-anchor="middle">3x</text>
+<text class="label label-sm" x="264" y="144" text-anchor="end">2y</text>
+<text class="label label-sm" x="302" y="48" text-anchor="middle">x</text>
+<text class="label label-sm" x="340" y="186" text-anchor="start">3y</text>
+</g>
+</svg>
+<figcaption><strong>Diagram for S8</strong> (lengths in metres). A wide low rectangle, 4x by y, with a narrow block, x by 2y, standing on its right-hand end.</figcaption>
+</figure>
+
 **S9. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, November 2015.*** A curve has equation $y=\dfrac8x+2x$.
 (a) Find $\dfrac{dy}{dx}$ and $\dfrac{d^2y}{dx^2}$.
 (b) Find the coordinates of the stationary points and state, with a reason, the nature of each stationary point.
@@ -917,6 +938,23 @@ The end-of-chapter review set for textbook Chapter 8: twelve questions, eight ca
 (b) Show that the area of the plate, $A\text{ cm}^2$, is given by $A=30x-x^2$.
 (c) Given that $x$ can vary, find the value of $x$ at which $A$ is stationary.
 (d) Find this stationary value of $A$, and determine whether it is a maximum or a minimum value.
+
+<figure class="graph" id="fig-di-rev-s10">
+<svg viewBox="0 0 460 256" width="100%" role="img" aria-label="A metal plate: a rectangle with height x and width y, with a quarter-circle of radius x attached to its right-hand side. The curved edge runs from the top right corner of the rectangle down to the bottom edge.">
+<g class="panel" data-frame="-0.8 6.2 -0.8 2.8 20 20 420 216">
+<polygon class="shade" points="68.0,188.0 68.0,68.0 278.0,68.0 278.0,68.0 279.6,68.0 281.1,68.0 282.7,68.1 284.3,68.2 285.8,68.3 287.4,68.4 289.0,68.5 290.5,68.7 292.1,68.8 293.7,69.0 295.2,69.2 296.8,69.5 298.3,69.7 299.9,70.0 301.4,70.3 302.9,70.6 304.5,71.0 306.0,71.3 307.5,71.7 309.1,72.1 310.6,72.5 312.1,72.9 313.6,73.4 315.1,73.9 316.6,74.4 318.1,74.9 319.5,75.4 321.0,76.0 322.5,76.5 323.9,77.1 325.4,77.7 326.8,78.4 328.2,79.0 329.7,79.7 331.1,80.4 332.5,81.1 333.9,81.8 335.3,82.5 336.6,83.3 338.0,84.1 339.4,84.9 340.7,85.7 342.0,86.5 343.4,87.4 344.7,88.2 346.0,89.1 347.3,90.0 348.5,90.9 349.8,91.8 351.1,92.8 352.3,93.8 353.5,94.7 354.7,95.7 355.9,96.8 357.1,97.8 358.3,98.8 359.5,99.9 360.6,101.0 361.7,102.0 362.9,103.1 364.0,104.3 365.0,105.4 366.1,106.5 367.2,107.7 368.2,108.9 369.2,110.1 370.3,111.3 371.3,112.5 372.2,113.7 373.2,114.9 374.2,116.2 375.1,117.5 376.0,118.7 376.9,120.0 377.8,121.3 378.6,122.6 379.5,124.0 380.3,125.3 381.1,126.6 381.9,128.0 382.7,129.4 383.5,130.7 384.2,132.1 384.9,133.5 385.6,134.9 386.3,136.3 387.0,137.8 387.6,139.2 388.3,140.6 388.9,142.1 389.5,143.5 390.0,145.0 390.6,146.5 391.1,147.9 391.6,149.4 392.1,150.9 392.6,152.4 393.1,153.9 393.5,155.4 393.9,156.9 394.3,158.5 394.7,160.0 395.0,161.5 395.4,163.1 395.7,164.6 396.0,166.1 396.3,167.7 396.5,169.2 396.8,170.8 397.0,172.3 397.2,173.9 397.3,175.5 397.5,177.0 397.6,178.6 397.7,180.2 397.8,181.7 397.9,183.3 398.0,184.9 398.0,186.4 398.0,188.0"/>
+<path class="dim" d="M68 188L398 188"/>
+<path class="dim" d="M68 188L68 68"/>
+<path class="dim" d="M68 68L278 68"/>
+<path class="guide" d="M278 188L278 68"/>
+<path class="curve" data-fn="circ:3.5,0,4" d="M398 188L398 186.4L398 184.9L397.9 183.3L397.8 181.7L397.7 180.2L397.6 178.6L397.5 177L397.3 175.5L397.2 173.9L397 172.3L396.8 170.8L396.5 169.2L396.3 167.7L396 166.1L395.7 164.6L395.4 163.1L395 161.5L394.7 160L394.3 158.5L393.9 156.9L393.5 155.4L393.1 153.9L392.6 152.4L392.1 150.9L391.6 149.4L391.1 147.9L390.6 146.5L390 145L389.5 143.5L388.9 142.1L388.3 140.6L387.6 139.2L387 137.8L386.3 136.3L385.6 134.9L384.9 133.5L384.2 132.1L383.5 130.7L382.7 129.4L381.9 128L381.1 126.6L380.3 125.3L379.5 124L378.6 122.6L377.8 121.3L376.9 120L376 118.7L375.1 117.5L374.2 116.2L373.2 114.9L372.2 113.7L371.3 112.5L370.3 111.3L369.2 110.1L368.2 108.9L367.2 107.7L366.1 106.5L365 105.4L364 104.3L362.9 103.1L361.7 102L360.6 101L359.5 99.9L358.3 98.8L357.1 97.8L355.9 96.8L354.7 95.7L353.5 94.7L352.3 93.8L351.1 92.8L349.8 91.8L348.5 90.9L347.3 90L346 89.1L344.7 88.2L343.4 87.4L342 86.5L340.7 85.7L339.4 84.9L338 84.1L336.6 83.3L335.3 82.5L333.9 81.8L332.5 81.1L331.1 80.4L329.7 79.7L328.2 79L326.8 78.4L325.4 77.7L323.9 77.1L322.5 76.5L321 76L319.5 75.4L318.1 74.9L316.6 74.4L315.1 73.9L313.6 73.4L312.1 72.9L310.6 72.5L309.1 72.1L307.5 71.7L306 71.3L304.5 71L302.9 70.6L301.4 70.3L299.9 70L298.3 69.7L296.8 69.5L295.2 69.2L293.7 69L292.1 68.8L290.5 68.7L289 68.5L287.4 68.4L285.8 68.3L284.3 68.2L282.7 68.1L281.1 68L279.6 68L278 68"/>
+<text class="label label-sm" x="60" y="132" text-anchor="end">x</text>
+<text class="label label-sm" x="173" y="60" text-anchor="middle">y</text>
+<text class="label label-sm" x="284" y="132" text-anchor="start">x</text>
+</g>
+</svg>
+<figcaption><strong>Diagram for S10</strong> (lengths in cm). The dashed line is the join between the rectangle and the quarter-circle; it is not part of the perimeter.</figcaption>
+</figure>
 
 **S11.** A curve has equation $y=x^3+x^2-5x+7$.
 (a) Find the set of values of $x$ for which the gradient of the curve is less than $3$.
