@@ -687,16 +687,16 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q5 — Intermediate.** Evaluate $\displaystyle\int_1^\infty x^{-3}\,dx$, stating whether it converges.
 *Why it matters:* a second improper-integral case beyond the syllabus's own two examples, testing whether you generalise the method. *Watch out for:* the antiderivative of $x^{-3}$ is $-\frac12x^{-2}$ — recognise that this $x^{-2}$ term $\to0$ as $x\to\infty$, so the "infinite" limit still gives a finite number.
 
-**Q6 — Intermediate.** Find the total area enclosed between the curve $y=x^3-x$ and the $x$-axis, for $-1\leq x\leq1$. *(Compare your answer with Example 6 — same curve.)*
+**Q6 — Intermediate.** Find the total area enclosed between the curve $y=x^3-4x$ and the $x$-axis, for $-2\leq x\leq2$. *(Same method as Example 6, new curve.)*
 *Why it matters:* direct rehearsal of the sign-splitting technique. *Watch out for:* reporting $0$ (the un-split integral's value) as the area.
 
 **Q7 — Challenge.** Find the area of the region enclosed between the curve $y=6-x^2$ and the line $y=x$.
 *Why it matters:* combines finding intersection points (a Quadratics equation) with the area-between-curve-and-line formula. *Watch out for:* an arithmetic slip evaluating $F(x)$ at a negative limit.
 
-**Q8 — Challenge.** The region under the curve $y=\sqrt x$, between $x=1$ and $x=4$, is rotated fully about the $x$-axis. Find the volume generated. *(Same curve as Example 9 — check your working matches.)*
+**Q8 — Challenge.** The region under the curve $y=2\sqrt x$, between $x=1$ and $x=4$, is rotated fully about the $x$-axis. Find the volume generated. *(Same method as Example 9, new curve.)*
 *Why it matters:* the most direct possible volume-of-revolution question. *Watch out for:* forgetting to square $y$ before integrating.
 
-**Q9 — Challenge (synthesis).** The region between the curve $y=x^2+1$ and the line $y=5$ is rotated fully about the $x$-axis. Find the volume generated. *(Same setup as Example 12 — check your working matches.)*
+**Q9 — Challenge (synthesis).** The region between the curve $y=x^2+2$ and the line $y=6$ is rotated fully about the $x$-axis. Find the volume generated. *(Same method as Example 12, new numbers.)*
 *Why it matters:* the hardest question type in this topic — combining intersection-finding, identifying which boundary is "outer," and the outer-minus-inner volume method, all in one question. *Watch out for:* revolving only the line (outer) and forgetting to subtract the curve's (inner) volume.
 
 **Q10 — Challenge (improper integral, infinite lower limit).** Evaluate $\displaystyle\int_{-\infty}^{-2}x^{-2}\,dx$.
@@ -725,13 +725,13 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A5.** $\left[-\dfrac1{2x^2}\right]_1^\infty=0-\left(-\dfrac12\right)=\dfrac12$. Converges to $\dfrac12$.
 
-**A6.** Identical working to Example 6: total area $=\dfrac14+\dfrac14=\dfrac12$.
+**A6.** Roots: $x^3-4x=x(x-2)(x+2)=0 \implies x=-2,0,2$, so split at $x=0$. $\displaystyle\int_{-2}^0(x^3-4x)\,dx=\left[\dfrac{x^4}4-2x^2\right]_{-2}^0=0-(4-8)=4$ (above the axis). $\displaystyle\int_0^2(x^3-4x)\,dx=(4-8)-0=-4$ (below the axis, so area $4$). Total area $=4+4=8$. (The un-split integral gives $0$, which is wrong.)
 
 **A7.** Intersections: $6-x^2=x \implies x^2+x-6=0 \implies (x+3)(x-2)=0 \implies x=-3,2$. Curve above line here (check $x=0$: $6>0$). $\displaystyle\int_{-3}^2\left[(6-x^2)-x\right]dx=\left[6x-\dfrac{x^3}3-\dfrac{x^2}2\right]_{-3}^2$. At $x=2$: $12-\dfrac83-2=10-\dfrac83=\dfrac{22}3$. At $x=-3$: $-18-(-9)-4.5=-18+9-4.5=-\dfrac{27}2$. Area $=\dfrac{22}3-\left(-\dfrac{27}2\right)=\dfrac{22}3+\dfrac{27}2=\dfrac{44+81}6=\dfrac{125}6$.
 
-**A8.** Identical working to Example 9: $V=\dfrac{15\pi}2$.
+**A8.** $y^2=(2\sqrt x)^2=4x$. $V=\pi\displaystyle\int_1^4 4x\,dx=\pi\left[2x^2\right]_1^4=\pi(32-2)=30\pi\approx94.2$.
 
-**A9.** Identical working to Example 12: $V=\dfrac{1088\pi}{15}$.
+**A9.** Intersections: $x^2+2=6 \implies x=\pm2$. The line $y=6$ is the outer edge, the curve the inner. $V=\pi\displaystyle\int_{-2}^2\left[6^2-(x^2+2)^2\right]dx=\pi\int_{-2}^2(32-4x^2-x^4)\,dx$. By symmetry this is $2\pi\left[32x-\dfrac{4x^3}3-\dfrac{x^5}5\right]_0^2=2\pi\left(64-\dfrac{32}3-\dfrac{32}5\right)=2\pi\times\dfrac{704}{15}=\dfrac{1408\pi}{15}\approx295$.
 
 **A10.** $\left[-\dfrac1x\right]_{-\infty}^{-2}=\left(-\dfrac1{-2}\right)-0=\dfrac12$.
 

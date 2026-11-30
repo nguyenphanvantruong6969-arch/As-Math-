@@ -816,7 +816,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 An end-of-chapter review set for this topic, taken from the textbook. Eight questions carry exact Cambridge past-paper citations. These are real finals-level questions, several multi-part — treat this as the "final boss" set for the topic, to attempt once the practice set above feels comfortable.
 
-**R1. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q1, June 2014.*** The diagram shows part of the graph of $y=a+b\sin x$. State the values of the constants $a$ and $b$.
+**R1. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q1, June 2014.*** The diagram shows part of the graph of $y=a+b\sin x$. State the values of the constants $a$ and $b$. *(Diagram in words: the curve passes through $(0,1)$ going upwards, rises to a maximum of $y=3$ and falls to a minimum of $y=-1$.)*
 
 **R2. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q2, November 2014.*** Find the value of $x$ satisfying the equation $\sin^{-1}(x-1)=\tan^{-1}(3)$.
 

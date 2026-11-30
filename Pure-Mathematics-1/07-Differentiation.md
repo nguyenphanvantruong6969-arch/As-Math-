@@ -730,7 +730,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q3 — Intermediate.** Find $\dfrac{dy}{dx}$ given $y=(3x-1)^5$.
 *Why it matters:* the chain rule in its simplest recognisable form. *Watch out for:* forgetting to multiply by the inner derivative (here, $3$).
 
-**Q4 — Intermediate.** Find the equations of the tangent and normal to the curve $y=x^2+2x-3$ at the point where $x=1$. *(Same curve as Example 3 — check your working matches.)*
+**Q4 — Intermediate.** Find the equations of the tangent and normal to the curve $y=x^2-4x+1$ at the point where $x=3$. *(Same method as Example 3, new curve.)*
 *Why it matters:* combines finding a gradient with the Coordinate Geometry line-equation and perpendicular-gradient skills. *Watch out for:* using the tangent's gradient for the normal equation by mistake.
 
 **Q5 — Intermediate.** Find the set of values of $x$ for which $y=x^3-3x^2-9x+5$ is increasing.
@@ -773,7 +773,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A3.** Let $u=3x-1$: $\dfrac{dy}{dx}=5u^4\times3=15(3x-1)^4$.
 
-**A4.** Identical working to Example 3: tangent $y=4x-4$; normal $x+4y=1$.
+**A4.** Point: $y=9-12+1=-2$, so $(3,-2)$. $\dfrac{dy}{dx}=2x-4$, so at $x=3$ the gradient is $2$. Tangent: $y+2=2(x-3) \implies y=2x-8$. Normal gradient $=-\dfrac12$ (negative reciprocal of $2$): $y+2=-\dfrac12(x-3) \implies x+2y+1=0$.
 
 **A5.** $\dfrac{dy}{dx}=3x^2-6x-9=3(x-3)(x+1)$. Increasing $\implies>0$: outside the roots (Quadratics Step 6, since the coefficient is positive): $x<-1$ or $x>3$.
 
@@ -903,7 +903,7 @@ The end-of-chapter review set for textbook Chapter 8: twelve questions, eight ca
 (a) Show that $z=3x+\dfrac{1200}x$.
 *(Only the part shown here is included.)*
 
-**S8. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, November 2011.*** The diagram shows the dimensions, in metres, of an L-shaped garden. The perimeter of the garden is $48$ m.
+**S8. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q7, November 2011.*** The diagram shows the dimensions, in metres, of an L-shaped garden. The perimeter of the garden is $48$ m. *(Diagram in words: a base rectangle $4x$ wide and $y$ tall, with a narrower block $x$ wide and $2y$ tall standing on its right-hand end, so the right-hand edge is $3y$ tall in total.)*
 (a) Find an expression for $y$ in terms of $x$.
 (b) Given that the area of the garden is $A\text{ m}^2$, show that $A=48x-8x^2$.
 (c) Given that $x$ can vary, find the maximum area of the garden, showing that this is a maximum value rather than a minimum value.
@@ -912,7 +912,7 @@ The end-of-chapter review set for textbook Chapter 8: twelve questions, eight ca
 (a) Find $\dfrac{dy}{dx}$ and $\dfrac{d^2y}{dx^2}$.
 (b) Find the coordinates of the stationary points and state, with a reason, the nature of each stationary point.
 
-**S10. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q8, November 2010.*** The diagram shows a metal plate consisting of a rectangle with sides $x$ cm and $y$ cm and a quarter-circle of radius $x$ cm. The perimeter of the plate is $60$ cm.
+**S10. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q8, November 2010.*** The diagram shows a metal plate consisting of a rectangle with sides $x$ cm and $y$ cm and a quarter-circle of radius $x$ cm. The perimeter of the plate is $60$ cm. *(Diagram in words: the quarter-circle sits against the right-hand side of the rectangle, which has height $x$, so the plate's edges are the left side $x$, the top $y$, the curved arc, and the bottom $x+y$.)*
 (a) Express $y$ in terms of $x$.
 (b) Show that the area of the plate, $A\text{ cm}^2$, is given by $A=30x-x^2$.
 (c) Given that $x$ can vary, find the value of $x$ at which $A$ is stationary.

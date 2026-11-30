@@ -818,7 +818,13 @@ A particle travels in a tube, starting from rest. The particle does not come to 
 <details>
 <summary>Worked solution</summary>
 
-$4500t^2=28\,125 \Rightarrow t=2.5$; $s=1500(2.5)^3=23\,437.5\,\text{m}$.
+Integrate $a$ to get $v$: $v=\displaystyle\int9000t\,dt=4500t^2+c$. It starts from rest ($v=0$ at $t=0$), so $c=0$ and $v=4500t^2$.
+
+It stops accelerating when $v=28\,125$: $4500t^2=28\,125 \Rightarrow t^2=6.25 \Rightarrow t=2.5\,\text{s}$ (take the positive root, since time is positive).
+
+Integrate $v$ to get $s$: $s=\displaystyle\int4500t^2\,dt=1500t^3+c$. Measure distance from the start ($s=0$ at $t=0$), so $c=0$.
+
+Distance while accelerating: $s=1500(2.5)^3=23\,437.5\,\text{m}$. (The particle never turns back, so this displacement is also the distance travelled.)
 
 </details>
 

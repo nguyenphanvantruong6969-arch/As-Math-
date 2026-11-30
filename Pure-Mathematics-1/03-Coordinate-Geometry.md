@@ -689,7 +689,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q7 — Challenge (style: recurring 9709 pattern).** The line $y=x+2$ intersects the circle $x^2+y^2=32$ at points $A$ and $B$. Find the coordinates of $A$ and $B$ in surd form, and the exact length of $AB$.
 *Why it matters:* direct repeat of Example 6's real exam-style pattern with different numbers. *Watch out for:* simplifying $\sqrt{32}$ inside the working, not just at the very end.
 
-**Q8 — Challenge (style: recurring 9709 pattern).** The circle $x^2+y^2-4x-2y-20=0$ passes through the point $(6,4)$. Find the equation of the tangent to the circle at $(6,4)$, and the area of the triangle formed by this tangent and the two coordinate axes. *(Same setup as Example 7 — check your working matches.)*
+**Q8 — Challenge (style: recurring 9709 pattern).** The circle $x^2+y^2-6x+4y-12=0$ passes through the point $(6,2)$. Find the equation of the tangent to the circle at $(6,2)$, and the area of the triangle formed by this tangent and the two coordinate axes. *(Same method as Example 7, new numbers.)*
 *Why it matters:* tangent-at-a-known-point plus intercept/area synthesis is a very common combined question. *Watch out for:* using the gradient of the radius itself as the tangent gradient (forgetting to take the negative reciprocal).
 
 **Q9 — Challenge.** Find the two values of $m$ for which the line through $(17,0)$ with gradient $m$ is a tangent to the circle $x^2+y^2=64$. *(Same technique as Example 8, different numbers — don't just recall Example 8's answer.)*
@@ -716,7 +716,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A7.** Substitute: $x^2+(x+2)^2=32 \implies 2x^2+4x+4=32 \implies x^2+2x-14=0$. Formula: $x=\dfrac{-2\pm\sqrt{4+56}}{2}=-1\pm\sqrt{15}$. $y=x+2$: $y=1\pm\sqrt{15}$. $A=(-1+\sqrt{15},\,1+\sqrt{15})$, $B=(-1-\sqrt{15},\,1-\sqrt{15})$. Chord length: $\Delta x=\Delta y=2\sqrt{15}$, so $AB=\sqrt{(2\sqrt{15})^2+(2\sqrt{15})^2}=\sqrt{60+60}=\sqrt{120}=2\sqrt{30}$.
 
-**A8.** Identical setup to Example 7: tangent $4x+3y=36$; area $=54$.
+**A8.** Complete the square: $(x-3)^2+(y+2)^2=25$, so the centre is $(3,-2)$ and $r=5$. Check: $36+4-36+8-12=0$, so $(6,2)$ is on the circle. Radius gradient $=\dfrac{2-(-2)}{6-3}=\dfrac43$, so the tangent gradient is $-\dfrac34$ (perpendicular). Tangent: $y-2=-\dfrac34(x-6) \implies 3x+4y=26$. Intercepts: $x=\dfrac{26}3$ (put $y=0$) and $y=\dfrac{13}2$ (put $x=0$). Area $=\dfrac12\times\dfrac{26}3\times\dfrac{13}2=\dfrac{169}6\approx28.2$.
 
 **A9.** Line: $y=m(x-17)$. Substitute: $x^2+m^2(x-17)^2=64 \implies (1+m^2)x^2-34m^2x+(289m^2-64)=0$. $\Delta=0$: $1156m^4-4(1+m^2)(289m^2-64)=0 \implies 1156m^4-4(289m^4+225m^2-64)=0 \implies -900m^2+256=0 \implies m^2=\dfrac{256}{900}=\dfrac{64}{225} \implies m=\pm\dfrac{8}{15}$.
 

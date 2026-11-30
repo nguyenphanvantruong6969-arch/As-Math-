@@ -696,8 +696,13 @@ A particle of mass $15\,\text{kg}$ is on a slope at an angle $25^\circ$ to the h
 <details>
 <summary>Worked solution</summary>
 
-$R=150\cos25^\circ=135.9$, $F_{\max}=40.8$, $mg\sin25^\circ=63.4$.
-$22.6\le P\le104.2$ (N).
+$R=150\cos25^\circ=135.9\,\text{N}$, so $F_{\max}=0.3(135.9)=40.8\,\text{N}$. Weight down the slope: $mg\sin25^\circ=150\sin25^\circ=63.4\,\text{N}$.
+
+Smallest $P$ (about to slide down, friction up the slope): $P=63.4-40.8=22.6\,\text{N}$.
+
+Largest $P$ (about to slide up, friction down the slope): $P=63.4+40.8=104.2\,\text{N}$.
+
+So the particle is in equilibrium for $22.6\le P\le104.2$ (N).
 
 </details>
 

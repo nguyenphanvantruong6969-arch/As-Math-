@@ -598,7 +598,13 @@ A van of mass $1500\,\text{kg}$ starts from rest. It is driven in a straight lin
 <details>
 <summary>Worked solution</summary>
 
-$750v^2=2000x-350x-1500x=150x \Rightarrow v=\sqrt{\dfrac x5}$.
+Work out each term for a distance $x$ up the slope:
+- KE gained (from rest) $=\tfrac12(1500)v^2=750v^2$.
+- Work done by the driving force $=2000x$. Work done against resistance $=350x$.
+- GPE gained: the van rises $x\sin\alpha=\tfrac{x}{10}$ m, so GPE $=1500(10)\left(\tfrac{x}{10}\right)=1500x$.
+
+Work–energy: KE gained $=$ driving work $-$ resistance work $-$ GPE gained:
+$750v^2=2000x-350x-1500x=150x \Rightarrow v^2=\dfrac{x}{5} \Rightarrow v=\sqrt{\dfrac x5}$.
 
 </details>
 
@@ -634,7 +640,11 @@ A truck of mass $3000\,\text{kg}$ starts from rest. It is driven in a straight l
 <details>
 <summary>Worked solution</summary>
 
-$1500v^2=7000x-4000x-2400x=600x \Rightarrow x=2.5v^2$, so $k=2.50$.
+- KE gained (from rest) $=\tfrac12(3000)v^2=1500v^2$.
+- Driving work $=7000x$. Resistance work $=4000x$.
+- GPE gained: height risen $=0.08x$, so GPE $=3000(10)(0.08x)=2400x$.
+
+$1500v^2=7000x-4000x-2400x=600x \Rightarrow x=\dfrac{1500}{600}v^2=2.5v^2$, so $k=2.50$ (3 s.f.).
 
 </details>
 

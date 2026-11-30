@@ -747,7 +747,9 @@ A girl can drag a stone block of mass $18\,\text{kg}$ up a slope at an angle of 
 <details>
 <summary>Worked solution</summary>
 
-$P=12.6+180\sin13^\circ\approx53.1\,\text{N}$; $M=\dfrac{53.1}{10\sin13^\circ}\approx23.6\,\text{kg}$.
+Her force: $P-18(10)\sin13^\circ=18(0.7) \Rightarrow P=12.6+180\sin13^\circ\approx53.1\,\text{N}$.
+
+The heaviest block she can still move has acceleration only just zero, so her force just balances its weight down the slope: $53.1=M(10)\sin13^\circ \Rightarrow M=\dfrac{53.1}{10\sin13^\circ}\approx23.6\,\text{kg}$.
 
 </details>
 

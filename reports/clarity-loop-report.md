@@ -1,0 +1,44 @@
+# Clarity loop: where students could get stuck
+
+A review of both HTML study pages (`html/pure-math-1.html`, `html/mechanics-paper-4.html`), looking for places a student could get confused. Each pass finds one kind of problem, fixes it in the Markdown notes, rebuilds the pages and checks again.
+
+## Baseline (before any change)
+- Rendering: 6,888 + 5,247 maths formulas, 0 MathJax errors, 0 raw LaTeX left in the text, 0 broken internal links.
+- Vague wording ("clearly", "obviously"): 12 uses, all harmless. No change.
+- Abbreviations (SUVAT, KE, GPE, AP, GP, CAST, s.f., d.p.): all defined where they first appear. No change.
+
+## Pass 1: practice questions that repeated a worked example
+5 practice questions were the same as a worked example, and their answer only said "identical working to Example N". The student got no new practice, and the answer was no help when checking work.
+
+| Note | Question | Fix |
+|---|---|---|
+| 1.3 Coordinate geometry | Q8 (tangent to a circle) | new circle $x^2+y^2-6x+4y-12=0$ at $(6,2)$; full worked answer |
+| 1.7 Differentiation | Q4 (tangent and normal) | new curve $y=x^2-4x+1$ at $x=3$; full worked answer |
+| 1.8 Integration | Q6 (area split by sign) | new curve $y=x^3-4x$ on $[-2,2]$; full worked answer |
+| 1.8 Integration | Q8 (volume of revolution) | new curve $y=2\sqrt x$ on $[1,4]$; full worked answer |
+| 1.8 Integration | Q9 (outer minus inner volume) | new region between $y=x^2+2$ and $y=6$; full worked answer |
+
+All new answers were checked with SymPy: area of triangle $169/6$; area $8$; volumes $30\pi$ and $1408\pi/15$.
+
+## Pass 2: Mechanics sample solutions that skipped steps that earn marks
+Of the 128 sample-question solutions, 21 were very short. Most were fine when read with their workflow. 6 skipped a step that earns marks, so they were expanded:
+- Ch. 3 Q8: why "heaviest block" means acceleration is zero.
+- Ch. 4 Q2: where the two limits $22.6$ and $104.2$ come from.
+- Ch. 5 Q3: the whole-system equation, then the crate on its own.
+- Ch. 6 Q5 (6 marks): the integration constants ($c=0$ from rest, and $s=0$ at the start).
+- Ch. 9 Q3 and Q5 (6 marks each): each work–energy term worked out separately (KE, driving work, resistance work, GPE).
+
+## Pass 3: questions that rely on a diagram not shown on the page
+25 questions say "the diagram shows…" without a diagram. Most of them give enough detail in the text. 6 cannot be answered without the diagram, so each now has a "Diagram in words" line, taken from its own worked solution:
+- 1.5 Trigonometry R1 (where the graph has its maximum, minimum and starting point).
+- 1.4 Circular measure R1, R3, R5 (which region is shaded).
+- 1.7 Differentiation S8 (the shape of the L-shaped garden) and S10 (where the quarter-circle sits on the plate).
+
+## Checks after the passes
+- Both pages rebuilt: 22 + 26 workflow diagrams drawn, 0 failed. Rebuilding from the original notes reproduces the committed page exactly, so the only changes are the ones above.
+- Rendering: 0 MathJax errors, 0 raw LaTeX, 0 broken links.
+- Figure checks on the 7 changed notes: all passed (1,105 checks).
+
+## Next pass (not done yet)
+- Add proper SVG figures for the 6 "Diagram in words" questions, following the `figures_*.py` pattern.
+- Read the worked examples for missing reasons (this needs a careful human read, not a pattern search).

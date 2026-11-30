@@ -651,9 +651,9 @@ A crate of mass $15\,\text{kg}$ rests on a platform. The platform has mass $5\,\
 <details>
 <summary>Worked solution</summary>
 
-**a.** $a=9.5\,\text{m}\,\text{s}^{-2}$ downwards.
+**a.** Treat crate and platform as one body of mass $20\,\text{kg}$, taking down as positive. Weight $=20g=200\,\text{N}$ down, tension $10\,\text{N}$ up. $200-10=20a \Rightarrow a=9.5\,\text{m}\,\text{s}^{-2}$ downwards.
 
-**b.** $R=150-142.5=7.5\,\text{N}$.
+**b.** Now look at the crate alone. Its weight $150\,\text{N}$ acts down and the contact force $R$ from the platform acts up. It has the same acceleration: $150-R=15(9.5)=142.5 \Rightarrow R=7.5\,\text{N}$.
 
 </details>
 
