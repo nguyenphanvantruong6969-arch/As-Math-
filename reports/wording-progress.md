@@ -19,7 +19,7 @@ Scope per chapter: all prose in the note — concept explanations, practice ques
 | M7 | Mechanics-Paper-4/07-Momentum.md | mech | expect_momentum.py | 7 | done | 4 | 3 | 106/106 |
 | M8 | Mechanics-Paper-4/08-Work-and-Energy.md | mech | expect_energy.py | 5 | done | 3 | 2 | 92/92 |
 | M3 | Mechanics-Paper-4/03-Forces-in-Two-Dimensions.md | mech | expect_forces2d.py | 5 | done | 3 | 3 | 85/85 |
-| M1 | Mechanics-Paper-4/01-Velocity-and-Acceleration.md | mech | expect_kinematics.py | 5 | done | 2 | 3 | 176/176 |
+| M1 | Mechanics-Paper-4/01-Velocity-and-Acceleration.md | mech | expect_kinematics.py | 5 | done | 2 | 2 | 176/176 |
 | M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | mech | expect_force.py | 4 | todo | | | |
 | P1.0 | Pure-Mathematics-1/00-Exam-Technique.md | pure | (none) | 3 | todo | | | |
 | M4 | Mechanics-Paper-4/04-Friction.md | mech | expect_friction.py | 3 | todo | | | |
