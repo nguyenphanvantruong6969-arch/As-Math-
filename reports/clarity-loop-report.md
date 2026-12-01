@@ -85,3 +85,4 @@ One line per chapter, written by the loop in `prompts/rounding-loop.md` (tracker
 - M9 Work-energy principle and power: 11 values checked (4 practice answers, 5 sample questions). 0 errors, 0 tidies.
 - P1.1 Quadratics: 7 values checked (A9, the hidden tan quadratic). 0 errors, 0 tidies.
 - M1 Velocity and acceleration: 6 values checked (5 sample questions, including the lion-and-zebra gap minimum 3.7 m at t = 7.8 s). 0 errors, 0 tidies.
+- M6 General motion in a straight line: 6 values checked (5 sample questions). 0 errors. 1 tidy: sample Q2 total distance 110.9 → 111 m (3 s.f.).

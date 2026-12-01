@@ -766,7 +766,7 @@ A particle moves on a straight line, starting from rest at the point $O$. It tra
 
 **a.** $a=\dfrac{0.5}{4}=0.125\,\text{m}\,\text{s}^{-2}$.
 
-**b.** $OA=\tfrac12(0.2)(16^2)=25.6\,\text{m}$. $\int_{16}^{36}(t^{0.5}-0.8)\,dt=\left[\tfrac23t^{1.5}-0.8t\right]_{16}^{36}=115.2-29.87=85.33$. Total $\approx110.9\,\text{m}$.
+**b.** $OA=\tfrac12(0.2)(16^2)=25.6\,\text{m}$. $\int_{16}^{36}(t^{0.5}-0.8)\,dt=\left[\tfrac23t^{1.5}-0.8t\right]_{16}^{36}=115.2-29.87=85.33$. Total $=25.6+85.33\ldots\approx111\,\text{m}$ (3 s.f.).
 
 </details>
 
