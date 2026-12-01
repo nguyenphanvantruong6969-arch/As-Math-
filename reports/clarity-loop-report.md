@@ -48,3 +48,7 @@ The "Diagram in words" lines stay, because GitHub's Markdown view does not show 
 
 ## Next pass (not done yet)
 - Read the worked examples for missing reasons (this needs a careful human read, not a pattern search).
+
+## Worked-example rounds
+One line per chapter, written by the loop in `prompts/clarity-loop.md` (tracker: `reports/clarity-progress.md`).
+
