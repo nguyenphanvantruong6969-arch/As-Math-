@@ -68,3 +68,6 @@ One line per chapter, written by the loop in `prompts/clarity-loop.md` (tracker:
 - M6 General motion in a straight line: 5 fixes (differentiate down / integrate up the s-v-a chain, "at rest" means v = 0, constants from the starting values, maximum velocity where a = 0, why split at the turning time, reverse chain rule divisor). 0 errors; all 8 examples checked.
 - M7 Momentum: 4 fixes (p = mv as a vector with units, why momentum is conserved in a collision, same-direction velocities both positive, no sign change when a ball continues forward). 0 errors; all 7 examples checked.
 - M8 Work and energy: 4 fixes (why W = Fd cos(theta), answer given as 115 J to 3 s.f., GPE and KE change formulas named, vertical drop for GPE, the energy balance with resistance stated). 0 errors; all 8 examples checked.
+- M9 Work-energy principle and power: 4 fixes (power as rate of work with units, P = Fv with kW converted, work-energy principle stated, force directions on the hill). 0 errors; all 8 examples checked.
+
+**Worked-example loop finished:** all 17 chapters done, 99 fixes in total, 2 rounding errors corrected (M3 Example 9 and M5 Example 8). Both pages re-render with 0 MathJax errors, 0 raw LaTeX and 0 broken links.

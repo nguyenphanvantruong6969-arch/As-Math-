@@ -21,4 +21,4 @@ One row per loop round, done top to bottom. Status: todo / done / blocked (with 
 | M6 | Mechanics-Paper-4/06-General-Motion-in-a-Straight-Line.md | mech | expect_calcmotion.py | done | 5 | 0 | 173/173 |
 | M7 | Mechanics-Paper-4/07-Momentum.md | mech | expect_momentum.py | done | 4 | 0 | 106/106 |
 | M8 | Mechanics-Paper-4/08-Work-and-Energy.md | mech | expect_energy.py | done | 4 | 0 | 92/92 |
-| M9 | Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md | mech | expect_power.py | todo | | | |
+| M9 | Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md | mech | expect_power.py | done | 4 | 0 | 94/94 |

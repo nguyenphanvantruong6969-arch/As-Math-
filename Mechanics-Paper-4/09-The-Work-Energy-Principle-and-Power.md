@@ -329,12 +329,14 @@ flowchart TD
 
 *A crane does $15\,000\,\text{J}$ of work raising a load in $20\,\text{s}$. Find the average power developed.*
 
+Power is the rate of doing work: average power $=\dfrac{\text{work done}}{\text{time}}$, in watts ($1\,\text{W}=1\,\text{J}$ per second).
 $$P=\frac{15\,000}{20}=750\,\text{W}$$
 
 ### Example 2 — Instantaneous power, finding a driving force
 
 *A car engine produces a constant power of $20\,\text{kW}$ while the car travels at a constant $25\,\text{m}\,\text{s}^{-1}$ on a level road. Find the driving force at this speed.*
 
+Use $P=Fv$, with the power in watts: $20\,\text{kW}=20\,000\,\text{W}$.
 $$F=\frac Pv=\frac{20\,000}{25}=800\,\text{N}$$
 
 ### Example 3 — Constant power, changing force
@@ -355,6 +357,7 @@ $$180\,000=\tfrac12(900)v^2-0 \implies v^2=\frac{360\,000}{900}=400 \implies v=2
 *A car of mass $900\,\text{kg}$ starts from rest and its engine works at an average power of $18\,\text{kW}$ for $10\,\text{s}$, during which it travels $150\,\text{m}$ against a constant resistance of $300\,\text{N}$. Find its speed at the end of the $10\,\text{s}$.*
 
 Work done by the engine: $18\,000\times10=180\,000\,\text{J}$. Work done against resistance: $300\times150=45\,000\,\text{J}$.
+Work–energy principle: KE gained $=$ work done by the engine $-$ work done against resistance (the road is level, so there is no GPE change):
 $$\text{net work}=180\,000-45\,000=135\,000\,\text{J}=\tfrac12(900)v^2 \implies v^2=300 \implies v=\sqrt{300}\approx17.3\,\text{m}\,\text{s}^{-1}$$
 
 ### Example 6 — Constant speed: finding the resistance
@@ -369,6 +372,7 @@ $$F=\frac{6000}{15}=400\,\text{N} \implies \text{resistance}=400\,\text{N}$$
 *A car of mass $1000\,\text{kg}$ has an engine working at a constant power of $24\,\text{kW}$. The car is moving at $12\,\text{m}\,\text{s}^{-1}$ up a hill for which $\sin\theta=0.05$, against a constant resistance of $400\,\text{N}$. Find the car's instantaneous acceleration.*
 
 Driving force: $F=\dfrac{24\,000}{12}=2000\,\text{N}$.
+Along the slope, the driving force acts up, while the resistance and the weight's component $mg\sin\theta$ both act down. Resultant force $=ma$:
 $$2000-400-1000(10)(0.05)=2000-400-500=1100\,\text{N} \implies a=\frac{1100}{1000}=1.1\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 8 — A car on a hill, downhill
