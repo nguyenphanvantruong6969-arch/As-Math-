@@ -21,6 +21,7 @@ from markdown_it import MarkdownIt
 from mdit_py_plugins.anchors import anchors_plugin
 
 import flowchart
+from inline_fractions import flatten_inline_fractions
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SRC_DIR = REPO_ROOT / "Mechanics-Paper-4"
@@ -164,7 +165,7 @@ def restore_math_and_mermaid(html_text, store):
             replacement = "$$" + html.escape(align_display_math(content), quote=False) + "$$"
         else:  # INL
             content, _, punct = content.partition("\x00")
-            pieces = ["$" + html.escape(piece, quote=False) + "$" for piece in split_inline_math(content)]
+            pieces = ["$" + html.escape(piece, quote=False) + "$" for piece in split_inline_math(flatten_inline_fractions(content))]
             if punct:
                 pieces[-1] = f'<span class="nobr">{pieces[-1]}{punct}</span>'
             replacement = " ".join(pieces)

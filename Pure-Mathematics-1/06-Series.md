@@ -50,7 +50,14 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-"Series" puts two different skills under one syllabus heading. The first is expanding $(a+b)^n$, which is an algebra skill. The second is working with number patterns that grow by adding the same amount each time (arithmetic) or multiplying by the same amount each time (geometric). The two skills don't depend on each other, but exam questions often test both together. Both use skills you already have: binomial coefficients are algebra with counting, and the AP and GP conditions ($2b=a+c$, $b^2=ac$) become ordinary simultaneous equations, sometimes quadratics, solved as in [Quadratics](01-Quadratics.md).
+"Series" puts two different skills under one syllabus heading:
+
+| Skill | What it is | Uses |
+|---|---|---|
+| binomial expansion | expanding $(a+b)^n$ | algebra with counting |
+| progressions | patterns that add the same amount each time (arithmetic) or multiply by the same amount (geometric) | the conditions $2b=a+c$ and $b^2=ac$ become simultaneous equations, sometimes quadratics, solved as in [Quadratics](01-Quadratics.md) |
+
+The two skills don't depend on each other, but exam questions often test both together.
 
 **Connections to other topics:**
 - **Quadratics** — the AP/GP conditions frequently produce a quadratic to solve (see Example 9), and binomial coefficient equations sometimes do too.
@@ -181,7 +188,13 @@ The $(r+1)$th term is $\dbinom nra^{n-r}b^r$ — notice the powers of $a$ **coun
 
 **To find one specific term** (for example "the term in $x^3$"), don't expand everything — substitute the required value of $r$ directly into $\dbinom nra^{n-r}b^r$.
 
-**Finding a coefficient in a *product* of two expansions:** if asked for the coefficient of $x^k$ in $(1+ax)^m(1+bx)^n$ (or similar), expand each factor only as far as the $x^k$ term. Then multiply the two short expansions and collect every pair of terms whose powers of $x$ **add up to** $k$. Terms with higher powers can never produce $x^k$, so you don't need to find them. See Example 10.
+**Finding a coefficient in a *product* of two expansions** (for example the coefficient of $x^k$ in $(1+ax)^m(1+bx)^n$):
+
+1. Expand each factor only as far as the $x^k$ term.
+2. Multiply the two short expansions.
+3. Collect every pair of terms whose powers of $x$ **add up to** $k$.
+
+Higher powers can never give $x^k$, so you don't need them. See Example 10.
 
 ### Step 4 — Arithmetic progressions (AP): constant *difference*
 
@@ -366,11 +379,28 @@ $$S_\infty=\frac{a}{1-r}$$
 
 **Finding $a$ and $d$ from two facts (inverse arithmetic conditions).** Each fact about a term or a sum is one equation in $a$ and $d$; subtract to eliminate $a$. Example: $u_3=11$ and $u_8=26$. Then $a+2d=11$ and $a+7d=26$, so $5d=15$, $d=3$, $a=5$, and $S_{10}=\dfrac{10}2(10+27)=185$. For a sum condition use $S_n=\dfrac n2[2a+(n-1)d]$ in the same way.
 
-**The first negative term, and when a sum is positive.** For $a=20$, $d=-4$: $u_n=24-4n<0$ gives $n>6$, so the first negative term is $u_7=-4$. For the sum, $S_n=\dfrac n2[40-4(n-1)]=22n-2n^2=2n(11-n)$. Solve the inequality $S_n>0$: $0<n<11$, so the sums are positive up to $n=10$ and $S_{11}=0$. The largest sum is at the terms just before the first negative one: $S_5=S_6=60$. Remember $n$ must be a positive integer, so answer an inequality like $n>6$ as "$n\geq7$".
+**The first negative term, and when a sum is positive.** Example: $a=20$, $d=-4$.
+
+- **First negative term:** $u_n=24-4n<0$ gives $n>6$. So the first negative term is $u_7=-4$.
+- **Sum:** $S_n=\dfrac n2[40-4(n-1)]=22n-2n^2=2n(11-n)$.
+- **When is $S_n>0$?** $0<n<11$. So the sums are positive up to $n=10$, and $S_{11}=0$.
+- **Largest sum:** at the terms just before the first negative one: $S_5=S_6=60$.
+
+$n$ must be a positive integer, so answer an inequality like $n>6$ as "$n\geq7$".
 
 **Parameter restrictions for convergence.** When the common ratio contains $x$, the condition $-1<r<1$ becomes a condition on $x$. Example: $1+2x+(2x)^2+\cdots$ has $r=2x$, so it converges only when $-1<2x<1$, that is, when $-\tfrac12<x<\tfrac12$. Then $S_\infty=\dfrac1{1-2x}$. For $r=\dfrac{x-1}{3}$: $-1<\dfrac{x-1}3<1$ gives $-2<x<4$.
 
-**Linked arithmetic and geometric progressions.** When terms of an AP are also consecutive terms of a GP, write both facts in $a$ and $d$. Example: the 1st, 2nd and 6th terms of an AP are in GP. Then $(a+d)^2=a(a+5d)$, so $d^2=3ad$ and, since $d\neq0$, $d=3a$. With $a=2$ the AP is $2,8,14,20,26,32,\dots$ and the three terms $2,8,32$ have common ratio $4$. Always reject the root that makes the progression constant ($d=0$) when the question says the terms are distinct.
+**Linked arithmetic and geometric progressions.**
+
+When terms of an AP are also consecutive terms of a GP, write both facts using $a$ and $d$.
+
+**Example:** the 1st, 2nd and 6th terms of an AP are in GP.
+
+1. GP condition: $(a+d)^2=a(a+5d)$, so $d^2=3ad$.
+2. Since $d\neq0$: $d=3a$.
+3. With $a=2$, the AP is $2,8,14,20,26,32,\dots$ and the terms $2,8,32$ have common ratio $4$.
+
+Reject the root that makes the progression constant ($d=0$) when the question says the terms are distinct.
 
 <figure class="graph" id="fig-se-gp-sums">
 <svg viewBox="0 0 620 350" width="100%" role="img" aria-label="For the geometric series 48, 24, 12 and so on with common ratio one half, the terms (blue dots) fall towards 0 while the partial sums (orange dots) rise towards the dashed line at 96: 48, 72, 84, 90, 93.">
@@ -705,7 +735,13 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A7.** $S_\infty=\dfrac{a}{1-r}=16$ with $a=12$: $\dfrac{12}{1-r}=16 \implies 1-r=\dfrac{12}{16}=\dfrac34 \implies r=\dfrac14$. *(Check: $-1<\frac14<1$ ✓.)* 4th term $=ar^3=12\left(\dfrac14\right)^3=12\times\dfrac1{64}=\dfrac{12}{64}=\dfrac3{16}$.
 
-**A8.** GP condition on $3,\ 3+d,\ 3+2d$: $(3+d)^2=3(3+2d) \implies 9+6d+d^2=9+6d \implies d^2=0 \implies d=0$. **There is no non-zero solution** — the only value satisfying the GP condition is the trivial $d=0$ (all three terms equal $3$). *(This is a deliberately different outcome from Example 9 — a good reminder that "find the possible values" sometimes has no non-trivial answer, and recognising that is itself the point of the question.)*
+**A8.**
+
+1. GP condition on $3,\ 3+d,\ 3+2d$: $(3+d)^2=3(3+2d)$.
+2. Expand: $9+6d+d^2=9+6d \implies d^2=0 \implies d=0$.
+3. **There is no non-zero solution.** The only value is the trivial $d=0$ (all three terms equal $3$).
+
+*(This is deliberately different from Example 9. "Find the possible values" sometimes has no non-trivial answer, and spotting that is the point of the question.)*
 
 **A9.** Coefficient of $x$: $\dbinom n1=n$. Coefficient of $x^2$: $\dbinom n2=\dfrac{n(n-1)}2$. Ratio $1:3$ means $\dbinom n2=3\dbinom n1$: $\dfrac{n(n-1)}2=3n \implies n(n-1)=6n \implies n-1=6$ (dividing both sides by $n$, valid since $n\neq0$) $\implies n=7$.
 
@@ -785,7 +821,14 @@ An end-of-chapter review set for this topic, taken from the textbook. Two questi
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q7, Q8, Q9, and R10(b)/R19 cold, without looking at the solutions, before moving on. They cover finding an unknown in a binomial coefficient, working backwards from $S_\infty$, mixed AP–GP questions (including one with no non-zero answer), a ratio of binomial coefficients, a product of two expansions, and an AP/GP question written with trig.
+Revisit this topic at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q3, Q7, Q8, Q9 and R10(b)/R19 cold, without looking at the solutions. They cover:
+
+- Finding an unknown in a binomial coefficient.
+- Working backwards from $S_\infty$.
+- Mixed AP–GP questions (including one with no non-zero answer).
+- A ratio of binomial coefficients.
+- A product of two expansions.
+- An AP/GP question written with trig.
 
 ## Further reading / real past-paper practice
 

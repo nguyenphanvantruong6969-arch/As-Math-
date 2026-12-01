@@ -342,15 +342,49 @@ If the particle turns round ($v$ changes sign) during that time, the integral gi
 <figcaption><strong>Displacement = area = ∫ v dt.</strong> s = ∫(12t − 3t²) dt = 6t² − t³, so s(4) − s(0) = 96 − 64 = 32 m. Dividing by the time gives the average velocity 32/4 = 8 m/s, less than the maximum 12.</figcaption>
 </figure>
 
-**Reading $v$, $s$ and $a$ off one another.** Gradient of $s$–$t$ is $v$; gradient of $v$–$t$ is $a$; area under $a$–$t$ is the change in $v$; area under $v$–$t$ is the change in $s$. For $s=t^3-6t^2+9t$: $v=3t^2-12t+9=3(t-1)(t-3)$ is zero at $t=1$ and $t=3$ (the particle is instantaneously at rest and turns round), and $a=6t-12$ is zero at $t=2$ where $v$ has its minimum $-3$.
+**Reading $v$, $s$ and $a$ off one another.**
+
+| Graph | Gradient gives | Area gives |
+|---|---|---|
+| $s$–$t$ | $v$ | — |
+| $v$–$t$ | $a$ | change in $s$ |
+| $a$–$t$ | — | change in $v$ |
+
+**Example:** $s=t^3-6t^2+9t$.
+
+- $v=3t^2-12t+9=3(t-1)(t-3)$. It is zero at $t=1$ and $t=3$: the particle is instantaneously at rest and turns round.
+- $a=6t-12$. It is zero at $t=2$, where $v$ has its minimum, $-3$.
 
 **Integration constants from conditions.** Each integration adds one constant and each starting fact fixes one. $a=6t-12$ and "$v=9$ when $t=0$" give $v=3t^2-12t+9$; then "$s=0$ when $t=0$" gives $s=t^3-6t^2+9t$. If the condition is given at a later time, such as "$s=4$ when $t=1$", substitute that time and solve for the constant instead.
 
 **Total distance for non-uniform motion.** Distance is the integral of the **speed** $|v|$. Find every $t$ with $v=0$ inside the interval, integrate over each piece with its own sign, and add the sizes. For $s=t^3-6t^2+9t$ on $0\leq t\leq4$: pieces $+4$, $-4$, $+4$ give displacement $4$ m but distance $12$ m.
 
-**Fractional-power motion and condition times.** $v=6t^{1/2}$ integrates to $s=4t^{3/2}$ (with $s=0$ at $t=0$) and differentiates to $a=3t^{-1/2}$. Condition times come from solving a power equation: $v=12$ gives $t^{1/2}=2$, $t=4$ and $s=32$; $a=1$ gives $t^{-1/2}=\tfrac13$, $t=9$. Note $a$ is not defined at $t=0$ and $a\to\infty$ as $t\to0^+$, so state the domain $t>0$ if asked about $a$.
+**Fractional-power motion and condition times.**
 
-**Two particles on one clock.** For particles $A$ ($s=t^2$) and $B$ ($s=12t-t^2$): equal positions need $t^2=12t-t^2$, so $t=0$ or $6$ (they meet again at $s=36$). Equal velocities need $2t=12-2t$, so $t=3$, when each has $v=6$ and $B$ is $27-9=18$ m ahead, the greatest gap. Read the question carefully: "meet", "same velocity" and "same acceleration" are three different conditions.
+Start from $v=6t^{1/2}$:
+
+- Integrate (with $s=0$ at $t=0$): $s=4t^{3/2}$.
+- Differentiate: $a=3t^{-1/2}$.
+
+Condition times come from solving a power equation:
+
+- $v=12$: $t^{1/2}=2$, so $t=4$ and $s=32$.
+- $a=1$: $t^{-1/2}=\tfrac13$, so $t=9$.
+
+**Watch out:** $a$ is not defined at $t=0$, and $a\to\infty$ as $t\to0^+$. State the domain $t>0$ if asked about $a$.
+
+**Two particles on one clock.**
+
+Particles $A$ ($s=t^2$) and $B$ ($s=12t-t^2$).
+
+| Condition | Equation | Answer |
+|---|---|---|
+| meet (equal positions) | $t^2=12t-t^2$ | $t=0$ or $6$ (meet again at $s=36$) |
+| same velocity | $2t=12-2t$ | $t=3$, each $v=6$ |
+
+At $t=3$, $B$ is $27-9=18$ m ahead: the greatest gap.
+
+Read the question carefully: "meet", "same velocity" and "same acceleration" are three different conditions.
 
 <figure class="graph graph--wide" id="fig-m6-fractional">
 <svg viewBox="0 0 740 380" width="100%" role="img" aria-label="Left: the velocity v equals 6 times the square root of t, rising steeply at first and then more slowly through (1, 6), (4, 12) and (9, 18). Right: the displacement s equals 4 times t to the power 3 over 2, through (1, 4), (4, 32) and (9, 108).">
@@ -1023,7 +1057,14 @@ Two walkers, $P$ and $Q$, travel along a straight track $ABC$. Both walkers star
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q6, and Q8 cold, without looking at the solutions, before moving on. They cover finding the maximum velocity, splitting an integral where the velocity changes sign, the reverse chain rule, and the full total-distance question. These are often the hardest questions on Paper 4.
+Revisit this chapter at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q3, Q5, Q6 and Q8 cold, without looking at the solutions. They cover:
+
+- Finding the maximum velocity.
+- Splitting an integral where the velocity changes sign.
+- The reverse chain rule.
+- The full total-distance question.
+
+These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 

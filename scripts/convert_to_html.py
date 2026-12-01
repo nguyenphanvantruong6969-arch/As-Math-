@@ -21,6 +21,7 @@ from markdown_it import MarkdownIt
 from mdit_py_plugins.anchors import anchors_plugin
 
 import flowchart
+from inline_fractions import flatten_inline_fractions
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SRC_DIR = REPO_ROOT / "Pure-Mathematics-1"
@@ -162,7 +163,7 @@ def restore_math_and_mermaid(html_text, store):
             replacement = "$$" + html.escape(align_display_math(content), quote=False) + "$$"
         else:  # INL
             replacement = " ".join(
-                "$" + html.escape(piece, quote=False) + "$" for piece in split_inline_math(content)
+                "$" + html.escape(piece, quote=False) + "$" for piece in split_inline_math(flatten_inline_fractions(content))
             )
         html_text = html_text.replace(key, replacement)
     return html_text

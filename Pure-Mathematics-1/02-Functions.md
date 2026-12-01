@@ -55,7 +55,17 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-Functions is the *language* the rest of Pure Mathematics is written in. Every later topic talks about "a function $f$" with a domain and a range. Exam questions often add a functions part to a question on trigonometry, exponentials or calculus. Examiners test two skills most: (1) keeping the domain and the range separate, never swapping them, and (2) tracking what happens to $x$ and what happens to $y$ under a transformation. Make these automatic now and every later topic gets easier.
+Functions is the *language* the rest of Pure Mathematics is written in.
+
+- Every later topic talks about "a function $f$" with a domain and a range.
+- Exam questions often add a functions part to a question on trigonometry, exponentials or calculus.
+
+Examiners test two skills most:
+
+1. Keeping the domain and the range separate, never swapping them.
+2. Tracking what happens to $x$ and what happens to $y$ under a transformation.
+
+Make these automatic now and every later topic gets easier.
 
 **Connections to other topics:**
 - **Trigonometry** — the syllabus explicitly allows transformation questions on trig graphs (for example $y=\sin x \to y=3\sin(x-30°)$). Step 6 below is used again there.
@@ -150,7 +160,11 @@ A **function** $f$ takes every element of a set (the **domain**) and maps it to 
 
 **The horizontal line test:** sketch the graph; if **any** horizontal line crosses it more than once, the function is many-one. If every horizontal line crosses at most once, it's one-one.
 
-**Why you should care immediately:** only a one-one function has a genuine inverse *function*. A many-one function's "inverse" would have to send one input to two different outputs — which breaks the definition of a function. This is why questions so often restrict the domain, for example "for $x\geq 0$". The restriction makes a many-one function one-one on the smaller domain, so that it has an inverse.
+**Why you should care immediately:**
+
+- Only a one-one function has a genuine inverse *function*.
+- A many-one function's "inverse" would send one input to two different outputs. That breaks the definition of a function.
+- So questions often restrict the domain, for example "for $x\geq 0$". The restriction makes the function one-one on the smaller domain, so it has an inverse.
 
 <figure class="graph graph--wide" id="fig-func-one-one">
 <svg viewBox="0 0 740 350" width="100%" role="img" aria-label="Two graphs with a horizontal test line. The parabola y equals x squared minus 4 is cut twice by y equals 5, at x equals minus 3 and 3, so it is many-one. The cubic y equals x cubed is cut once by y equals 8, at x equals 2, so it is one-one.">
@@ -209,9 +223,31 @@ A **function** $f$ takes every element of a set (the **domain**) and maps it to 
 
 $fg(x)$ means $f(g(x))$: **apply the right-hand function first**, then feed its output into the left-hand function. ($gf(x)=g(f(x))$ is generally a *different* function — order matters.)
 
-**The existence condition (this is the syllabus's own wording, and it's tested directly):** a composite $fg$ can only be formed when the **range of $g$** (the function applied first) is a subset of the **domain of $f$** (the function applied second). If it isn't, the composite works only on the part of the domain where the condition holds. You may then need to state a restricted domain for the composite.
+**The existence condition** (the syllabus's own wording, tested directly):
 
-**Composites of rational functions — exclusions come from two places.** Take $f(x)=\dfrac{2}{x-1}$ for $x\neq1$ and $g(x)=\dfrac1x$ for $x\neq0$. Then $fg(x)=f\!\left(\dfrac1x\right)=\dfrac{2}{\frac1x-1}=\dfrac{2x}{1-x}$. Two values must be excluded from the domain of $fg$: $x=0$, because $g(0)$ does not exist, and $x=1$, because $g(1)=1$ lands on the value $f$ cannot accept. The simplified form $\dfrac{2x}{1-x}$ only *shows* $x\neq1$, so state $x\neq0$ yourself. The range follows the same care: $y=\dfrac{2x}{1-x}$ rearranges to $x=\dfrac{y}{y+2}$, so $y\neq-2$, and $y=0$ would need $x=0$, which is excluded, so the range is every real number except $-2$ and $0$.
+$$fg \text{ exists only when the range of } g \subseteq \text{the domain of } f$$
+
+- $g$ is applied **first**, $f$ **second**.
+- If the condition fails, the composite works only on the part of the domain where it holds. You may then need to state a restricted domain for the composite.
+
+**Composites of rational functions: exclusions come from two places.**
+
+Take $f(x)=\dfrac{2}{x-1}$ for $x\neq1$, and $g(x)=\dfrac1x$ for $x\neq0$.
+
+$$fg(x)=f\!\left(\dfrac1x\right)=\dfrac{2}{\frac1x-1}=\dfrac{2x}{1-x}$$
+
+**Domain of $fg$:** exclude two values.
+
+- $x=0$, because $g(0)$ does not exist.
+- $x=1$, because $g(1)=1$ is the value $f$ cannot accept.
+
+The simplified form only *shows* $x\neq1$, so state $x\neq0$ yourself.
+
+**Range of $fg$:**
+
+- $y=\dfrac{2x}{1-x}$ rearranges to $x=\dfrac{y}{y+2}$, so $y\neq-2$.
+- $y=0$ would need $x=0$, which is excluded.
+- So the range is every real number except $-2$ and $0$.
 
 <figure class="graph" id="fig-func-composite-order">
 <svg viewBox="0 0 560 380" width="100%" role="img" aria-label="Two parabolas for f of x equals 2x plus 1 and g of x equals x squared. The black curve is fg of x equals 2x squared plus 1 and the blue curve is gf of x equals the square of 2x plus 1. They meet only at (0, 1) and (minus 2, 9), and at x equals 1 the outputs differ: fg gives 3 and gf gives 9.">
@@ -343,7 +379,17 @@ The inverse $f^{-1}$ "undoes" $f$: if $f(a)=b$ then $f^{-1}(b)=a$. It exists **o
 
 The graph of $y=f^{-1}(x)$ is the graph of $y=f(x)$ **reflected in the line $y=x$**. If $(a,b)$ lies on $y=f(x)$, then $(b,a)$ lies on $y=f^{-1}(x)$ — swapping coordinates *is* the reflection. Sketches should always show the mirror line $y=x$ explicitly (Cambridge notes this directly).
 
-**Self-inverse functions — the special case where $f$ reflects onto itself.** If $f(x)=f^{-1}(x)$ for every $x$ in the domain, $f$ is called **self-inverse**. Two facts follow from the definition. First, applying $f$ twice gets you back to the start: $ff(x)=x$, because $f^{-1}$ undoes $f$ and here $f^{-1}$ *is* $f$. Second, the graph is its **own** reflection in $y=x$, so $y=x$ is a line of symmetry of the graph. **Quick check:** $f(x)=\dfrac1x$ (for $x\neq0$) is self-inverse — from $y=\dfrac1x$, swapping $x$ and $y$ gives $x=\dfrac1y$, which rearranges straight back to $y=\dfrac1x$. So $f^{-1}(x)=\dfrac1x=f(x)$.
+**Self-inverse functions: the special case where $f$ reflects onto itself.**
+
+If $f(x)=f^{-1}(x)$ for every $x$ in the domain, $f$ is **self-inverse**. Two facts follow:
+
+1. Applying $f$ twice gets you back to the start: $ff(x)=x$. ($f^{-1}$ undoes $f$, and here $f^{-1}$ *is* $f$.)
+2. The graph is its **own** reflection in $y=x$, so $y=x$ is a line of symmetry.
+
+**Quick check:** $f(x)=\dfrac1x$ (for $x\neq0$).
+
+- Swap $x$ and $y$ in $y=\dfrac1x$: $x=\dfrac1y$.
+- This rearranges straight back to $y=\dfrac1x$, so $f^{-1}(x)=\dfrac1x=f(x)$.
 
 <figure class="graph" id="fig-func-inverse-reflection">
 <svg viewBox="0 0 460 400" width="100%" role="img" aria-label="Graph of f of x equals x squared minus 2 for x at least 0, and its inverse, the square root of x plus 2. The two curves are mirror images in the dashed line y equals x. The point (3, 7) on f maps to (7, 3) on the inverse, and the curves meet on the line at (2, 2).">
@@ -394,7 +440,20 @@ The graph of $y=f^{-1}(x)$ is the graph of $y=f(x)$ **reflected in the line $y=x
 <figcaption><strong>f⁻¹ is f reflected in y = x.</strong> f(x) = x² − 2 for x ≥ 0, so f⁻¹(x) = √(x + 2) for x ≥ −2. Every point (a, b) of f becomes (b, a): (0, −2) → (−2, 0), (1, −1) → (−1, 1), (3, 7) → (7, 3). The two graphs meet on the mirror line, where f(x) = x gives x = 2.</figcaption>
 </figure>
 
-**Rational inverses and interval ranges.** For $f(x)=\dfrac{2x+1}{x-3}$ with $x\neq3$: write $x=\dfrac{2y+1}{y-3}$, so $xy-3x=2y+1$, $y(x-2)=3x+1$ and $f^{-1}(x)=\dfrac{3x+1}{x-2}$. The domain of $f^{-1}$ is the range of $f$. Since $f(x)=2+\dfrac{7}{x-3}$, the output $2$ is never reached, so the domain of $f^{-1}$ is $x\neq2$. On a restricted domain the range becomes an interval: for $x\geq5$, $f$ falls from $f(5)=\dfrac{11}{2}$ towards $2$ without reaching it, so the range is $2<f(x)\leq\dfrac{11}{2}$ and the inverse has domain $2<x\leq\dfrac{11}{2}$.
+**Rational inverses and interval ranges.**
+
+**Example:** $f(x)=\dfrac{2x+1}{x-3}$, $x\neq3$.
+
+1. Write $x=\dfrac{2y+1}{y-3}$.
+2. Multiply out: $xy-3x=2y+1$, so $y(x-2)=3x+1$.
+3. So $f^{-1}(x)=\dfrac{3x+1}{x-2}$.
+
+**Domain of $f^{-1}$ = range of $f$.** Since $f(x)=2+\dfrac{7}{x-3}$, the output $2$ is never reached. So the domain of $f^{-1}$ is $x\neq2$.
+
+**On a restricted domain the range is an interval.** For $x\geq5$, $f$ falls from $f(5)=\dfrac{11}{2}$ towards $2$ without reaching it.
+
+- Range of $f$: $2<f(x)\leq\dfrac{11}{2}$.
+- Domain of $f^{-1}$: $2<x\leq\dfrac{11}{2}$.
 
 <figure class="graph" id="fig-func-rational-inverse">
 <svg viewBox="0 0 440 420" width="100%" role="img" aria-label="Graph of f of x equals 2x plus 1 over x minus 3 in black, with dim asymptotes x equals 3 and y equals 2, and its inverse 3x plus 1 over x minus 2 in blue, with asymptotes x equals 2 and y equals 3. The two curves are mirror images in the dashed line y equals x; the point (4, 9) on f becomes (9, 4) on the inverse.">
@@ -484,7 +543,22 @@ A reflection is just a stretch with scale factor $-1$:
 
 Cambridge expects you to use the words **translation, reflection, stretch** precisely. Words like "flip" or "shift" are fine in rough working, but final answers must use the exact terms. Always name the axis or direction, and give the vector or the scale factor.
 
-**When the graph is supplied instead of the equation.** Transform the key points, not the curve. Under $y=f(x+a)+b$ a point $(x,y)$ moves to $(x-a,\,y+b)$; under $y=pf(x)$ it moves to $(x,\,py)$; under $y=f(qx)$ it moves to $\left(\dfrac xq,\,y\right)$. Example: the graph of $y=f(x)$ runs from $A(-2,1)$ through the minimum $B(1,-3)$ to $C(4,5)$. For $y=2f(x-1)$ each point goes to $(x+1,\,2y)$, giving $A'(-1,2)$, $B'(2,-6)$, $C'(5,10)$: domain $-1\leq x\leq5$, range $-6\leq y\leq10$. For $y=f(-x)$ each point goes to $(-x,y)$: $A''(2,1)$, $B''(-1,-3)$, $C''(-4,5)$, domain $-4\leq x\leq2$. Always label the new end points and turning points with their coordinates.
+**When the graph is supplied instead of the equation.**
+
+Transform the key points, not the curve.
+
+| Transformation | Point $(x,y)$ moves to |
+|---|---|
+| $y=f(x+a)+b$ | $(x-a,\,y+b)$ |
+| $y=pf(x)$ | $(x,\,py)$ |
+| $y=f(qx)$ | $\left(\dfrac xq,\,y\right)$ |
+
+**Example:** $y=f(x)$ runs from $A(-2,1)$ through the minimum $B(1,-3)$ to $C(4,5)$.
+
+- $y=2f(x-1)$: each point goes to $(x+1,\,2y)$. So $A'(-1,2)$, $B'(2,-6)$, $C'(5,10)$. Domain $-1\leq x\leq5$, range $-6\leq y\leq10$.
+- $y=f(-x)$: each point goes to $(-x,y)$. So $A''(2,1)$, $B''(-1,-3)$, $C''(-4,5)$. Domain $-4\leq x\leq2$.
+
+Always label the new end points and turning points with their coordinates.
 
 <figure class="graph graph--wide" id="fig-func-transform-four">
 <svg viewBox="0 0 740 290" width="100%" role="img" aria-label="Four copies of the cubic y equals x cubed minus 3x, whose turning points are (minus 1, 2) and (1, minus 2). Each panel shows the dashed original and the solid image: f of x plus 2 moves the turning points to (minus 1, 4) and (1, 0); f of x minus 2 moves them to (1, 2) and (3, minus 2); f of 2x moves them to (minus 0.5, 2) and (0.5, minus 2); minus f of x moves them to (minus 1, minus 2) and (1, 2).">
@@ -565,7 +639,17 @@ Cambridge expects you to use the words **translation, reflection, stretch** prec
 - **Reflections count as same-axis operations too.** A reflection in the $y$-axis, $f(-x)$, is an $x$-direction operation. So it counts as "same axis" as a translation or a stretch in the $x$-direction. The warning above about order applies to a reflection with a translation just as it does to a stretch with a translation (see Example 9).
 - **A memory aid, not a replacement for factoring:** for **vertical** ($y$-direction) combinations, the order on the graph matches normal arithmetic. In $y=af(x)+d$ you multiply by $a$ before adding $d$, and the transformations happen in that same order: stretch, then translate. No factoring is needed, because $x$ is not touched. For **horizontal** ($x$-direction) combinations, the order on the graph is the **opposite** of the order you would work out the bracket. That is *why* reading a translation straight off an unfactored $bx+c$ gives the wrong number. Step 7's "factor the bracket first" method avoids this: it gives the right numbers for whichever of the two valid orders you choose to state (see Example 8).
 
-**Domain and range after a transformation.** If $f$ has domain $p\leq x<q$, then $y=f(ax+b)$ needs $p\leq ax+b<q$; solve for $x$ and reverse the inequalities if $a$ is negative. For $f$ on $-1\leq x<4$ and $y=f(2x+3)$: $-1\leq2x+3<4$ gives $-2\leq x<\tfrac12$. Ranges change through the outside operations: if $f$ has range $-1\leq f(x)<8$, then $-2f(x)$ has range $-16<y\leq2$ (the inequalities reverse because of the negative factor) and $-2f(x)+1$ has range $-15<y\leq3$.
+**Domain and range after a transformation.**
+
+**Domain** (inside changes). If $f$ has domain $p\leq x<q$, then $y=f(ax+b)$ needs $p\leq ax+b<q$. Solve for $x$; reverse the inequalities if $a$ is negative.
+
+- Example: $f$ on $-1\leq x<4$, and $y=f(2x+3)$.
+- $-1\leq2x+3<4$ gives $-2\leq x<\tfrac12$.
+
+**Range** (outside changes). If $f$ has range $-1\leq f(x)<8$:
+
+- $-2f(x)$ has range $-16<y\leq2$ (the inequalities reverse because of the negative factor).
+- $-2f(x)+1$ has range $-15<y\leq3$.
 
 <figure class="graph graph--wide" id="fig-func-combined-order">
 <svg viewBox="0 0 740 350" width="100%" role="img" aria-label="Two pairs of combined transformations of y equals x squared, shown with the dashed original. Left, in the y-direction: stretching by 2 then moving up 3 gives y equals 2x squared plus 3 with vertex (0, 3), but moving up 3 then stretching by 2 gives y equals 2x squared plus 6 with vertex (0, 6). Right, in the x-direction: stretching by one half then moving right 1 gives vertex (1, 0), but moving right 1 then stretching gives vertex (one half, 0).">
@@ -782,7 +866,13 @@ $$h^{-1}(x)=\frac{-3-\sqrt{x+4}}{2}$$
 
 **Domain of $h^{-1}$ — the trap:** it's tempting to say "$x>-4$ so the square root is real" and stop there, but the true requirement is $\text{domain of }h^{-1}=\text{range of }h$. Since $h$ is decreasing on $x<-\frac32$, as $x\to-\frac32^-$, $h(x)\to -4$ (not reached), and as $x\to-\infty$, $h(x)\to\infty$. So the range of $h$ is $(-4,\infty)$, giving:
 $$\text{domain of } h^{-1}: \quad x>-4$$
-Here the answer is *close to* the "square root is real" condition, $x\geq-4$, but not the same. The true domain is the **strict** inequality $x>-4$. This is because $h$ gets close to $-4$ but never reaches it, so $x=-4$ is left out, even though $\sqrt{x+4}$ is defined there. The difference between "the formula works here" and "this value is in the range" can be this small. Sometimes it is much bigger (Practice Q4 shows one). So always find the domain of the inverse from the range of $h$, not from where the formula works.
+Here the answer is *close to* the "square root is real" condition, $x\geq-4$, but not the same.
+
+- The true domain is the **strict** inequality $x>-4$.
+- $h$ gets close to $-4$ but never reaches it. So $x=-4$ is left out, even though $\sqrt{x+4}$ is defined there.
+- The gap between "the formula works here" and "this value is in the range" can be this small. Sometimes it is much bigger (Practice Q4 shows one).
+
+**Rule:** find the domain of the inverse from the range of $h$, not from where the formula works.
 
 ### Example 5 — The graph of $f$ and $f^{-1}$
 
@@ -902,7 +992,13 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* tests the composite existence-condition check in both directions, like Example 3. *Watch out for:* assuming both composites need the same restriction — they generally don't.
 
 **Q4 — Style: a recurring 9709 question type.** $f(x)=x^2-4x+7$ for $x<1$. Show that $f$ is one-one, find $f^{-1}(x)$, and state the domain of $f^{-1}$.
-*Why it matters:* the classic "restricted quadratic, invert it" question — completing the square, checking that the function only goes one way (only increases or only decreases), then the domain-of-inverse trap, all in one question. *Watch out for:* stating the domain of $f^{-1}$ as merely "where the square root is real" rather than the true, possibly tighter, range of $f$.
+*Why it matters:* the classic "restricted quadratic, invert it" question. It combines, in one question:
+
+- completing the square;
+- checking the function only goes one way (only increases or only decreases);
+- the domain-of-inverse trap.
+
+*Watch out for:* giving the domain of $f^{-1}$ as just "where the square root is real". Use the true (possibly tighter) range of $f$.
 
 **Q5 — Intermediate.** Using your answer to Q4: given that $f(0)=7$, write down a point that must lie on the graph of $y=f^{-1}(x)$, and state the line about which the graphs of $f$ and $f^{-1}$ are reflections.
 *Why it matters:* the "swap the coordinates" relationship is often tested as a quick standalone mark rather than a full sketch. *Watch out for:* swapping the coordinates the wrong way round.
@@ -954,7 +1050,13 @@ Q10–Q15 go round the same skills again, also in increasing difficulty. Use the
 
 **A3.** $fg(x)=f(g(x))=f(x+2)=\sqrt{x+2-1}=\sqrt{x+1}$; needs $x+2\geq 1 \implies x\geq -1$. $gf(x)=g(f(x))=g(\sqrt{x-1})=\sqrt{x-1}+2$; range of $f$ is $[0,\infty)\subseteq\mathbb{R}=$ domain of $g$, so no extra restriction beyond $f$'s own domain: valid for $x\geq 1$.
 
-**A4.** $f(x)=(x-2)^2+3$, vertex at $x=2$; domain $x<1$ lies entirely left of the vertex, where $f$ is strictly decreasing, so $f$ is one-one. Let $y=(x-2)^2+3 \implies x-2=\pm\sqrt{y-3}$; since $x<1<2$, $x-2<0$, so take the negative root: $x=2-\sqrt{y-3}$, giving $f^{-1}(x)=2-\sqrt{x-3}$. Range of $f$: as $x\to1^-$, $f\to(1-2)^2+3=4$ (not reached); as $x\to-\infty$, $f\to\infty$; since decreasing, range is $f(x)>4$. So domain of $f^{-1}$ is $x>4$ (tighter than the "square root real" condition $x\geq 3$ — exactly the trap flagged above).
+**A4.**
+
+1. $f(x)=(x-2)^2+3$ has its vertex at $x=2$. The domain $x<1$ is entirely left of the vertex, where $f$ is strictly decreasing. So $f$ is one-one.
+2. Let $y=(x-2)^2+3 \implies x-2=\pm\sqrt{y-3}$.
+3. Since $x<1<2$, $x-2<0$: take the negative root. $x=2-\sqrt{y-3}$, so $f^{-1}(x)=2-\sqrt{x-3}$.
+4. Range of $f$: as $x\to1^-$, $f\to(1-2)^2+3=4$ (not reached); as $x\to-\infty$, $f\to\infty$. Since $f$ is decreasing, the range is $f(x)>4$.
+5. So the domain of $f^{-1}$ is $x>4$. This is tighter than the "square root real" condition $x\geq 3$: exactly the trap flagged above.
 
 **A5.** $f(0)=7$ means $(0,7)$ is on $y=f(x)$, so $(7,0)$ is on $y=f^{-1}(x)$. The graphs are reflections of each other in the line $y=x$.
 
@@ -962,7 +1064,14 @@ Q10–Q15 go round the same skills again, also in increasing difficulty. Use the
 
 **A7.** $x-3$: translation, vector $\binom{3}{0}$ (right 3). The factor of 2: stretch, scale factor 2, parallel to the $y$-axis. Different axes, so either order is fully correct with these same numbers.
 
-**A8.** Factor: $2x+8=2(x+4)$. **Order A (stretch then translate):** start from $f(2x)$ (stretch, scale factor $\frac12$, parallel to $x$-axis), then replace $x$ with $x+4$: $f(2(x+4))=f(2x+8)$ — translation, vector $\binom{-4}{0}$. **Order B (translate then stretch):** start from $f(x+8)$ (translation, vector $\binom{-8}{0}$), then replace $x$ with $2x$: $f(2x+8)$ — stretch, scale factor $\frac12$, parallel to $x$-axis. Note the translation is by $4$ in Order A but by $8$ in Order B.
+**A8.** Factor: $2x+8=2(x+4)$.
+
+| | First step | Second step |
+|---|---|---|
+| **Order A** (stretch then translate) | $f(2x)$: stretch, scale factor $\frac12$, parallel to $x$-axis | replace $x$ with $x+4$: $f(2(x+4))=f(2x+8)$, translation $\binom{-4}{0}$ |
+| **Order B** (translate then stretch) | $f(x+8)$: translation $\binom{-8}{0}$ | replace $x$ with $2x$: $f(2x+8)$, stretch, scale factor $\frac12$, parallel to $x$-axis |
+
+Note the translation is by $4$ in Order A but by $8$ in Order B.
 
 **A9.** Let $y=\sqrt{x-1}+2 \implies y-2=\sqrt{x-1}$. Since $gf(x)\geq 2$ for all $x\geq 1$ (as $\sqrt{x-1}\geq0$), $y-2\geq 0$ always holds in the range, so squaring directly is valid: $(y-2)^2=x-1 \implies x=(y-2)^2+1$. So $(gf)^{-1}(x)=(x-2)^2+1$. Domain of $(gf)^{-1}$ = range of $gf$ = $x\geq 2$.
 
@@ -1010,7 +1119,17 @@ An end-of-chapter review set for this topic, taken from the textbook. Three ques
 Complete the square: $-9x^2+21x-6=-9\left(x^2-\frac73x\right)-6=-9\left[\left(x-\frac76\right)^2-\frac{49}{36}\right]-6=\frac{25}{4}-9\left(x-\frac76\right)^2$.
 So $a=\dfrac{25}{4},\ b=9,\ c=\dfrac76$.
 
-**Solution R2.** (a) $y=-f\left(\frac12x\right)$ combines a **stretch, scale factor 2, parallel to the $x$-axis** (from $f\left(\frac12x\right)$) with a **reflection in the $x$-axis** (from the outer $-$). These act on different axes, so they're independent. Tracking the two marked points: $(0,2)\to(0,2)$ [stretch doesn't move $x=0$] $\to(0,-2)$ [reflect]; $(3,0)\to(6,0)\to(6,0)$ [reflecting $y=0$ changes nothing]. The transformed curve passes through $(0,-2)$ and $(6,0)$, same shape, twice as wide, flipped upside down.
+**Solution R2.** (a) $y=-f\left(\frac12x\right)$ combines two transformations on **different** axes, so they are independent:
+
+- a **stretch, scale factor 2, parallel to the $x$-axis** (from $f\left(\frac12x\right)$);
+- a **reflection in the $x$-axis** (from the outer $-$).
+
+Track the two marked points:
+
+- $(0,2)\to(0,2)$ (the stretch doesn't move $x=0$) $\to(0,-2)$ (reflect).
+- $(3,0)\to(6,0)\to(6,0)$ (reflecting $y=0$ changes nothing).
+
+The new curve passes through $(0,-2)$ and $(6,0)$: same shape, twice as wide, upside down.
 (b) As derived in Example 9: **reflection in the $y$-axis, then translation by vector $\binom30$** (or equivalently, translation by vector $\binom{-3}{0}$ then reflection in the $y$-axis).
 
 **Solution R3.** (a) $x^2+6x+8=(x+2)(x+4)$, so crosses the $x$-axis at $(-4,0)$ and $(-2,0)$; crosses the $y$-axis at $(0,8)$.
@@ -1040,7 +1159,14 @@ So $a=\dfrac{25}{4},\ b=9,\ c=\dfrac76$.
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q4, Q8, Q12, Q15 and R5/R6 cold (the composite existence-check, the restricted-quadratic inverse, the same-axis combined transformation, and the full "complete the square → smallest $m$ for one-one → inverse in terms of a parameter" real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.
+Revisit this topic at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q3, Q4, Q8, Q12, Q15 and R5/R6 cold. They cover:
+
+- The composite existence check.
+- The restricted-quadratic inverse.
+- The same-axis combined transformation.
+- The full real-paper pattern: complete the square → smallest $m$ for one-one → inverse in terms of a parameter.
+
+These are the types most likely to reappear inside later topics.
 
 ## Further reading / real past-paper practice
 

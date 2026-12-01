@@ -68,7 +68,13 @@ Keep this box open while you work through examples below — every method on thi
 
 ## Why this matters
 
-Quadratics rarely appear only as "solve this equation" questions. They are hidden inside most other Pure 1 topics. Where a line meets a circle, you solve a quadratic. A trig equation like $2\sin^2x+\sin x-1=0$ *is* a quadratic in disguise. Finding a stationary point often ends with a quadratic. So if completing the square and the discriminant become automatic, it helps across the whole syllabus, not just in the 5–8 marks on Paper 1 labelled "quadratics".
+Quadratics rarely appear only as "solve this equation" questions. They are hidden inside most other Pure 1 topics:
+
+- Where a line meets a circle, you solve a quadratic.
+- A trig equation like $2\sin^2x+\sin x-1=0$ *is* a quadratic in disguise.
+- Finding a stationary point often ends with a quadratic.
+
+So if completing the square and the discriminant become automatic, it helps across the whole syllabus, not just in the 5–8 marks on Paper 1 labelled "quadratics".
 
 **Connections to other topics:**
 - **Coordinate geometry** — deciding if a line intersects, is tangent to, or misses a circle/curve uses exactly the discriminant workflow below.
@@ -87,7 +93,12 @@ Quadratics rarely appear only as "solve this equation" questions. They are hidde
 | Factorised, $a(x-p)(x-q)$ | $(x+1)(x-3)$ | the roots, where the curve crosses the $x$-axis: $x=-1$ and $x=3$ |
 | Completed square, $a(x-h)^2+k$ | $(x-1)^2-4$ | the vertex (turning point) $(h,\ k)=(1,\ -4)$ and the least or greatest value |
 
-Steps 1–3 are three ways of finding the roots. Step 2 also gives the vertex. Step 4 tells you how many roots exist before you look for them. Steps 5–9 use those facts to sketch graphs and to solve inequalities, simultaneous equations, disguised quadratics and line-meets-curve questions. Step 10 turns the skills around: it builds a quadratic from facts you are given.
+How the steps fit together:
+
+- **Steps 1–3:** three ways of finding the roots. Step 2 also gives the vertex.
+- **Step 4:** tells you how many roots exist before you look for them.
+- **Steps 5–9:** use those facts to sketch graphs and to solve inequalities, simultaneous equations, disguised quadratics and line-meets-curve questions.
+- **Step 10:** turns the skills around: it builds a quadratic from facts you are given.
 
 Every step below comes with a graph that shows what its algebra does. Read the picture first, then the working: most of the rules in this topic are just descriptions of that picture.
 
@@ -347,9 +358,22 @@ This is just the bit under the square root in the formula. Its **sign**, not its
 | real roots; at least one real root; meets at least once | $\Delta\geq0$ |
 | no real roots; does not meet | $\Delta<0$ |
 
-**When the unknown sits inside the coefficients.** Put each of $a$, $b$ and $c$ in brackets before you square or multiply, because a single missing bracket changes the whole discriminant. The condition on $\Delta$ is then an inequality in the unknown, and it is often itself a quadratic inequality: solve it with Step 6. If the unknown is the coefficient of $x^2$ and the question calls the equation a quadratic, that coefficient cannot be $0$, so say so.
+**When the unknown sits inside the coefficients.**
 
-**Mini example:** for which values of $k$ does the quadratic equation $kx^2-4x+(k+3)=0$ have at least one real root? Here $a=k,\ b=-4,\ c=k+3$, so $\Delta=16-4k(k+3)=16-12k-4k^2$. We need $\Delta\geq0$, which divides by $-4$ (flipping the sign) to $k^2+3k-4\leq0$, so $(k+4)(k-1)\leq0$ and $-4\leq k\leq1$. The equation is quadratic, so $k\neq0$ as well: $-4\leq k<0$ or $0<k\leq1$. Both ends are included because a repeated root still counts as a real root: at $k=1$ the equation is $x^2-4x+4=0$.
+- Put each of $a$, $b$ and $c$ in brackets before you square or multiply. One missing bracket changes the whole discriminant.
+- The condition on $\Delta$ is then an inequality in the unknown. It is often a quadratic inequality itself: solve it with Step 6.
+- If the unknown is the coefficient of $x^2$ and the question calls the equation a quadratic, that coefficient cannot be $0$. Say so.
+
+**Mini example:** for which values of $k$ does the quadratic equation $kx^2-4x+(k+3)=0$ have at least one real root?
+
+1. $a=k,\ b=-4,\ c=k+3$, so $\Delta=16-4k(k+3)=16-12k-4k^2$.
+2. Need $\Delta\geq0$. Divide by $-4$ (this flips the sign): $k^2+3k-4\leq0$.
+3. Factorise: $(k+4)(k-1)\leq0$, so $-4\leq k\leq1$.
+4. The equation is quadratic, so $k\neq0$ as well:
+
+$$-4\leq k<0\quad\text{or}\quad0<k\leq1$$
+
+Both ends are included, because a repeated root still counts as a real root. At $k=1$ the equation is $x^2-4x+4=0$.
 
 The discriminant generalises beautifully: "does line $y=mx+c$ meet curve $y=f(x)$?" is answered by substituting the line into the curve, forming a quadratic, and reading its discriminant — you are literally asking "does this quadratic have real solutions?"
 
@@ -464,9 +488,20 @@ Use $\leq/\geq$ (include the endpoints) whenever the original inequality was non
 
 **Mini example:** using the sketch of $y=x^2-2x-3$ from Step 5, the curve is below the axis between its roots, so $x^2-2x-3<0$ exactly when $-1<x<3$.
 
-**If the discriminant is $\leq0$, there are no two critical values to sketch between.** The whole parabola is on one side of the $x$-axis; if $\Delta=0$ it just touches the axis at the vertex. Then the inequality is either true for **every** real $x$ or true for **none**. Check with one test value (for example $x=0$), or read the sign from $a$.
+**If the discriminant is $\leq0$, there are no two critical values to sketch between.**
 
-**True for every real $x$.** "Positive for all $x$" needs the whole curve above the axis, so it must be u-shaped ($a>0$) **and** never reach the axis ($\Delta<0$). For "$\geq0$ for all $x$" touching is allowed, so $\Delta\leq0$ is enough. Completing the square gets there faster: $x^2-6x+k=(x-3)^2+(k-9)$ is positive for every $x$ exactly when its least value, $k-9$, is positive, that is $k>9$.
+- The whole parabola is on one side of the $x$-axis. If $\Delta=0$ it just touches the axis at the vertex.
+- So the inequality is true for **every** real $x$, or for **none**.
+- To decide, check one test value (for example $x=0$), or read the sign from $a$.
+
+**True for every real $x$.**
+
+| Condition | Curve must | Needs |
+|---|---|---|
+| "positive for all $x$" | be u-shaped and never reach the axis | $a>0$ **and** $\Delta<0$ |
+| "$\geq0$ for all $x$" | be u-shaped; touching is allowed | $a>0$ and $\Delta\leq0$ |
+
+**Faster: complete the square.** $x^2-6x+k=(x-3)^2+(k-9)$ is positive for every $x$ exactly when its least value, $k-9$, is positive. So $k>9$.
 
 ### Step 7 — Simultaneous equations: one linear, one quadratic
 
@@ -541,7 +576,17 @@ Further disguises that show up regularly beyond the syllabus's own examples:
 | $3x^2-5=\dfrac{2}{x^2}$, with $x\neq0$ | multiply through by $x^2$, then $u=x^2$ | $3u^2-5u-2=0$ |
 | $x^8-17x^4+16=0$ | $u=x^4$ | $u^2-17u+16=0$, then $x=\pm\sqrt[4]{u}$: two real values for each allowed $u$ |
 
-**Critical final step, worth real marks:** after solving for $u$, you must **check every root of $u$ is actually achievable** before converting back to $x$. If $u=\sqrt{x}$ or $u=2^x$, reject any negative solution for $u$ (square roots and positive-base powers can never be negative); if $u=x^2$, reject any negative solution for $u$; if $u=\sin x$, reject any solution outside $[-1,1]$. $u=\tan x$ has no such restriction — tan can be any real number — so both roots of $u$ are always worth converting back. Likewise a real cube root, unlike a square root, *can* be negative ($\sqrt[3]{-8}=-2$), so both roots of $u=x^{1/3}$ survive. And when you cleared a denominator, the restriction $x\neq0$ survives the substitution: $u=x^2$ must then be strictly positive.
+**Critical final step, worth real marks:** after solving for $u$, **check every root of $u$ is actually possible** before converting back to $x$.
+
+| Substitution | Reject |
+|---|---|
+| $u=\sqrt{x}$ or $u=2^x$ | any negative $u$ (square roots and positive-base powers are never negative) |
+| $u=x^2$ | any negative $u$ |
+| $u=\sin x$ | any $u$ outside $[-1,1]$ |
+| $u=\tan x$ | nothing: tan can be any real number |
+| $u=x^{1/3}$ | nothing: a cube root *can* be negative ($\sqrt[3]{-8}=-2$) |
+
+If you cleared a denominator, the restriction $x\neq0$ stays: $u=x^2$ must then be strictly positive.
 
 The graph below shows the filter at work. On the left, the quadratic in $u$ from Example 6; its root $u=-\frac12$ falls in the impossible zone. On the right, the quartic from the table's first row: each allowed value of $u$ gives two values of $x$, so four roots.
 
@@ -607,7 +652,22 @@ This is exactly the same logic as Step 4 — you're just building the quadratic 
 
 **The contact point.** For a tangent the quadratic has a repeated root, $x=-\dfrac{B}{2A}$. Substitute it into the *line* (easier than the curve) to get $y$.
 
-**A horizontal line is the simplest case.** The line $y=k$ has gradient $0$, so the number of solutions of $f(x)=k$ is the number of times that horizontal line meets the curve. For $y=x^2-6x+5$, whose vertex is $(3,-4)$, rearrange $x^2-6x+5=k$ to $x^2-6x+(5-k)=0$, so $\Delta=36-4(5-k)=16+4k$. There are two solutions when $k>-4$, one when $k=-4$ (the line just touches the curve at its vertex) and none when $k<-4$. The vertex height decides it: a horizontal line meets a u-shaped curve twice only if it is above the vertex.
+**A horizontal line is the simplest case.**
+
+The line $y=k$ has gradient $0$. The number of solutions of $f(x)=k$ is the number of times that line meets the curve.
+
+**Example:** $y=x^2-6x+5$, vertex $(3,-4)$.
+
+1. Rearrange $x^2-6x+5=k$ to $x^2-6x+(5-k)=0$.
+2. $\Delta=36-4(5-k)=16+4k$.
+
+| $k$ | Solutions |
+|---|---|
+| $k>-4$ | two |
+| $k=-4$ | one (the line touches the curve at its vertex) |
+| $k<-4$ | none |
+
+The vertex height decides it: a horizontal line meets a u-shaped curve twice only if it is above the vertex.
 
 See Diagram B for the three positions of a line against a curve.
 
@@ -1117,7 +1177,14 @@ Q10–Q17 go round the same skills again, also in increasing difficulty. Use the
 
 **A4.** $f(x)=(x+1)^2+6$; $g(x)=(x-3)^2+7$. $g(x)-f(x) = (x^2-6x+16)-(x^2+2x+7) = -8x+9$, so $g(x)=f(x)-8x+9$.
 
-**A5.** Substitute: $kx+4=3x^2+2 \implies 3x^2-kx-2=0$. Discriminant $\Delta = (-k)^2-4(3)(-2) = k^2+24$. Since $k^2\geq 0$ for all real $k$, $\Delta=k^2+24 \geq 24 > 0$ **always** — the line always meets the curve, for every real value of $k$, so there is **no value of $k$** for which they do not meet. *(This question is designed to also test whether you notice when a parameter-condition question has no solution — a real, if less common, exam outcome.)*
+**A5.**
+
+1. Substitute: $kx+4=3x^2+2 \implies 3x^2-kx-2=0$.
+2. Discriminant: $\Delta = (-k)^2-4(3)(-2) = k^2+24$.
+3. Since $k^2\geq 0$ for all real $k$, $\Delta \geq 24 > 0$ **always**.
+4. So the line meets the curve for every real $k$: there is **no value of $k$** for which they do not meet.
+
+*(This question also tests whether you notice when a parameter question has no solution. That is a real, if less common, exam outcome.)*
 
 **A6.** Rearrange: $-x^2-x+6\geq 0 \implies x^2+x-6\leq 0$ (multiplying by $-1$ flips the inequality) $\implies (x+3)(x-2)\leq 0$. Roots $x=-3,\ 2$; now $a=1>0$ so this is the standard "between the roots" case: $-3\leq x\leq 2$.
 
@@ -1220,7 +1287,14 @@ An end-of-chapter review set for this topic, taken from the textbook. Two questi
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q8, Q9, Q15 and R10/R11 cold, without looking at the solutions, before moving on. They cover completing the square, where a line meets a curve, the two kinds of hidden quadratic, and the full exam pattern "find the intersections, then a distance or midpoint, then a tangent". These often reappear inside later topics.
+Revisit this topic at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q3, Q5, Q8, Q9, Q15 and R10/R11 cold, without looking at the solutions. They cover:
+
+- Completing the square.
+- Where a line meets a curve.
+- The two kinds of hidden quadratic.
+- The full exam pattern: find the intersections, then a distance or midpoint, then a tangent.
+
+These often reappear inside later topics.
 
 ## Further reading / real past-paper practice
 

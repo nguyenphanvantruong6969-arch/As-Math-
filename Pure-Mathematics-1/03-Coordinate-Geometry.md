@@ -48,7 +48,14 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-Coordinate geometry is where algebra and pictures become the same thing: every line and circle *is* an equation, and every equation *is* a picture. This topic also **reuses your whole Quadratics toolkit**. To see where a line meets a circle, you substitute to get a quadratic and look at its discriminant, as in [`01-Quadratics.md`](01-Quadratics.md) Steps 4 and 9. To find a chord's midpoint, you use the sum-of-roots shortcut from Quadratics Example 8. If Quadratics felt solid, most of this topic is the same methods applied to a new picture.
+Coordinate geometry is where algebra and pictures become the same thing: every line and circle *is* an equation, and every equation *is* a picture.
+
+This topic **reuses your whole Quadratics toolkit**:
+
+- Where a line meets a circle: substitute to get a quadratic and look at its discriminant ([`01-Quadratics.md`](01-Quadratics.md) Steps 4 and 9).
+- A chord's midpoint: use the sum-of-roots shortcut from Quadratics Example 8.
+
+If Quadratics felt solid, most of this topic is the same methods applied to a new picture.
 
 **Connections to other topics:**
 - **Quadratics** — line-circle and line-curve intersection is a direct application of the discriminant ($\Delta>0$ two points, $\Delta=0$ tangent, $\Delta<0$ no intersection) and the sum-of-roots midpoint trick.
@@ -359,11 +366,36 @@ So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact
 - **Tangent at a known point on the circle:** use Step 7's perpendicular-to-radius fact directly — fast, no discriminant needed.
 - **Tangent from a point *not* on the circle** (so you don't know where it touches): you *must* use the discriminant $=0$ method from Step 9.3, since the perpendicular-radius trick has nothing to anchor to yet.
 
-**Parameter conditions: "find $k$ so that the line is a tangent / meets the circle twice / misses it".** Substitute as in Step 9.2, but keep $k$ in the quadratic and impose the discriminant condition on it. For the line $y=2x+k$ and the circle $x^2+y^2=20$: $x^2+(2x+k)^2=20$ gives $5x^2+4kx+k^2-20=0$, so $\Delta=16k^2-20(k^2-20)=400-4k^2$. Tangent: $\Delta=0$, $k=\pm10$. Two intersection points: $\Delta>0$, $-10<k<10$. No intersection: $\Delta<0$, $k<-10$ or $k>10$. (Do not forget the second tangent, $k=-10$.)
+**Parameter conditions: "find $k$ so that the line is a tangent / meets the circle twice / misses it".**
+
+Substitute as in Step 9.2, but keep $k$ in the quadratic and put the discriminant condition on it.
+
+**Example:** the line $y=2x+k$ and the circle $x^2+y^2=20$.
+
+1. $x^2+(2x+k)^2=20$ gives $5x^2+4kx+k^2-20=0$.
+2. $\Delta=16k^2-20(k^2-20)=400-4k^2$.
+
+| Line | Condition | $k$ |
+|---|---|---|
+| tangent | $\Delta=0$ | $k=\pm10$ (don't forget $k=-10$) |
+| meets twice | $\Delta>0$ | $-10<k<10$ |
+| misses | $\Delta<0$ | $k<-10$ or $k>10$ |
 
 **The exact point of contact.** When $\Delta=0$ the quadratic has a repeated root $x=-\dfrac{B}{2A}$. For $k=10$: $x=-\dfrac{4\times10}{2\times5}=-4$, and then $y=2(-4)+10=2$, so the line touches the circle at $(-4,2)$. No need to solve the quadratic fully.
 
-**Chord length, two ways.** For $x^2+y^2=25$ and $y=x+1$: (i) solve $x^2+x-12=0$ to get $(3,4)$ and $(-4,-3)$, so the length is $\sqrt{7^2+7^2}=7\sqrt2$; (ii) the perpendicular from the centre to the chord has length $d=\dfrac{1}{\sqrt2}$ (the distance from $O$ to the line $x-y+1=0$), so the chord is $2\sqrt{r^2-d^2}=2\sqrt{25-\tfrac12}=7\sqrt2$. The midpoint of the chord is the foot of that perpendicular, $\left(-\tfrac12,\tfrac12\right)$.
+**Chord length, two ways.** Circle $x^2+y^2=25$, line $y=x+1$.
+
+**Way 1: find the end points.**
+
+- Solve $x^2+x-12=0$: the points are $(3,4)$ and $(-4,-3)$.
+- Length $=\sqrt{7^2+7^2}=7\sqrt2$.
+
+**Way 2: use the perpendicular from the centre.**
+
+- Distance from $O$ to the line $x-y+1=0$: $d=\dfrac{1}{\sqrt2}$.
+- Chord $=2\sqrt{r^2-d^2}=2\sqrt{25-\tfrac12}=7\sqrt2$.
+
+The midpoint of the chord is the foot of that perpendicular, $\left(-\tfrac12,\tfrac12\right)$.
 
 **Inside, on or outside the circle.** Compare the squared distance from the centre with $r^2$. For $(x-2)^2+(y-3)^2=20$: $P(3,5)$ has $CP^2=1+4=5<20$ (inside, no tangent); $E(6,6)$ has $CE^2=16+9=25>20$ (outside), and the **tangent length** from $E$ is $\sqrt{CE^2-r^2}=\sqrt{25-20}=\sqrt5$. The tangents from $E$ are $y=-\tfrac12x+9$ and $y=-5.5x+39$, touching at $(4,7)$ and $(6.4,3.8)$.
 
@@ -600,9 +632,19 @@ Chord length: $\Delta x=2\sqrt5$, $\Delta y=4\sqrt5$. $AB=\sqrt{(2\sqrt5)^2+(4\s
 
 *(Style note: this mirrors the real recurring 9709 question type of "line meets circle, coordinates in surd form, exact chord length" — confirmed via multiple independent sources referencing session 9709/13/O/N/21, though without an exact question number.)*
 
-**Faster alternative, skipping the individual points entirely:** for a quadratic $Ax^2+Bx+C=0$ with roots $x_1,x_2$, squaring the difference of the sum-of-roots and product-of-roots identities gives $(x_2-x_1)^2=(x_1+x_2)^2-4x_1x_2=\left(\frac{B}{A}\right)^2-\frac{4C}{A}=\frac{B^2-4AC}{A^2}=\frac{\Delta}{A^2}$. So $|x_2-x_1|=\dfrac{\sqrt\Delta}{|A|}$ — the discriminant hands you the horizontal spread directly. Combined with the line's gradient $m$ (since $\Delta y = m\,\Delta x$ for any two points on the line), the **whole chord length** follows without ever finding $A$ or $B$ individually:
+**Faster alternative, skipping the individual points entirely.**
+
+For $Ax^2+Bx+C=0$ with roots $x_1,x_2$, the sum and product of roots give
+
+$$(x_2-x_1)^2=(x_1+x_2)^2-4x_1x_2=\left(\frac{B}{A}\right)^2-\frac{4C}{A}=\frac{B^2-4AC}{A^2}=\frac{\Delta}{A^2}$$
+
+- So $|x_2-x_1|=\dfrac{\sqrt\Delta}{|A|}$: the discriminant gives the horizontal spread directly.
+- On a line of gradient $m$, $\Delta y = m\,\Delta x$.
+- So the **whole chord length** follows without finding the two points:
 $$AB=\sqrt{(\Delta x)^2+(\Delta y)^2}=|\Delta x|\sqrt{1+m^2}=\frac{\sqrt\Delta}{|A|}\sqrt{1+m^2}$$
-Checking against the example above: $A=1$, $\Delta=20$, $m=2 \implies AB=\sqrt{20}\cdot\sqrt5=\sqrt{100}=10$ ✓ — matches, and is faster whenever you're only asked for the length, not the coordinates. *(This only works when the line-into-curve substitution gives a quadratic directly in $x$ — see the Verified real exam-style questions section below for a case involving $\sqrt{x}$ where this shortcut needs an extra step.)*
+**Check** against the example above: $A=1$, $\Delta=20$, $m=2 \implies AB=\sqrt{20}\cdot\sqrt5=\sqrt{100}=10$ ✓. This is faster whenever you are asked only for the length, not the coordinates.
+
+*(It works only when substituting the line into the curve gives a quadratic directly in $x$. The Verified real exam-style questions section below has a case with $\sqrt{x}$ where the shortcut needs an extra step.)*
 
 ### Example 7 — Tangent to a circle at a known point
 
@@ -688,7 +730,9 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* combines the midpoint and distance formulas from Steps 1–2 with the circle equation from Step 6. *Watch out for:* forgetting to halve the diameter to get the radius.
 
 **Q6 — Challenge.** Find the centre and radius of the circle passing through the points $(0,0)$, $(0,6)$, and $(8,0)$. *(Hint: what does the angle at the origin tell you, via Step 7?)*
-*Why it matters:* tests whether you can spot a geometric shortcut (Thales' theorem) instead of grinding through two full perpendicular bisectors. *Watch out for:* not noticing that the angle at $(0,0)$ between the other two points is $90°$, which — by the converse of the angle-in-a-semicircle rule — means the segment joining $(0,6)$ and $(8,0)$ must be a diameter.
+*Why it matters:* tests whether you can spot a geometric shortcut (Thales' theorem) instead of working through two full perpendicular bisectors.
+
+*Watch out for:* missing that the angle at $(0,0)$ between the other two points is $90°$. By the converse of the angle-in-a-semicircle rule, the segment joining $(0,6)$ and $(8,0)$ must then be a diameter.
 
 **Q7 — Challenge (style: recurring 9709 pattern).** The line $y=x+2$ intersects the circle $x^2+y^2=32$ at points $A$ and $B$. Find the coordinates of $A$ and $B$ in surd form, and the exact length of $AB$.
 *Why it matters:* direct repeat of Example 6's real exam-style pattern with different numbers. *Watch out for:* simplifying $\sqrt{32}$ inside the working, not just at the very end.
@@ -716,7 +760,14 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A5.** Centre $=$ midpoint $=(1,4)$. Diameter $=\sqrt{8^2+6^2}=\sqrt{100}=10$, radius $=5$. Equation: $(x-1)^2+(y-4)^2=25$.
 
-**A6.** The angle at $(0,0)$ between $(0,6)$ [straight up the $y$-axis] and $(8,0)$ [straight along the $x$-axis] is $90°$. By the converse of the angle-in-a-semicircle rule, $(0,6)$ and $(8,0)$ must be the endpoints of a diameter. Centre $=$ midpoint $=(4,3)$. Radius $=$ distance from $(4,3)$ to $(0,0)=\sqrt{16+9}=5$. *(Check against $(0,6)$: $\sqrt{16+9}=5$ ✓; against $(8,0)$: $\sqrt{16+9}=5$ ✓.)*
+**A6.**
+
+1. The angle at $(0,0)$ between $(0,6)$ (straight up the $y$-axis) and $(8,0)$ (straight along the $x$-axis) is $90°$.
+2. By the converse of the angle-in-a-semicircle rule, $(0,6)$ and $(8,0)$ are the ends of a diameter.
+3. Centre $=$ midpoint $=(4,3)$.
+4. Radius $=$ distance from $(4,3)$ to $(0,0)=\sqrt{16+9}=5$.
+
+*(Check: to $(0,6)$, $\sqrt{16+9}=5$ ✓; to $(8,0)$, $\sqrt{16+9}=5$ ✓.)*
 
 **A7.** Substitute: $x^2+(x+2)^2=32 \implies 2x^2+4x+4=32 \implies x^2+2x-14=0$. Formula: $x=\dfrac{-2\pm\sqrt{4+56}}{2}=-1\pm\sqrt{15}$. $y=x+2$: $y=1\pm\sqrt{15}$. $A=(-1+\sqrt{15},\,1+\sqrt{15})$, $B=(-1-\sqrt{15},\,1-\sqrt{15})$. Chord length: $\Delta x=\Delta y=2\sqrt{15}$, so $AB=\sqrt{(2\sqrt{15})^2+(2\sqrt{15})^2}=\sqrt{60+60}=\sqrt{120}=2\sqrt{30}$.
 
@@ -759,7 +810,16 @@ An end-of-chapter review set for this topic, taken from the textbook. Three ques
 <details>
 <summary>Click to reveal full worked solutions</summary>
 
-**Solution R1.** Substitute $y=20-2x$ into the curve: $20-2x=a+\dfrac{18}{x-3}$. Multiply by $(x-3)$: $(20-2x)(x-3)=a(x-3)+18 \implies -2x^2+26x-60=ax-3a+18$, giving $2x^2+(a-26)x+(78-3a)=0$. *(Check $x=3$ is never a root of this, for any $a$: substituting gives $18+3a-3a=18\neq0$ — so clearing the fraction introduced no spurious solution.)* No intersection $\implies \Delta<0$: $(a-26)^2-8(78-3a)<0 \implies a^2-28a+52<0$. Roots of $a^2-28a+52=0$: $\Delta=784-208=576$, $a=\dfrac{28\pm24}{2}=26$ or $2$. Since the coefficient of $a^2$ is positive, the inequality holds **between** the roots: $2<a<26$.
+**Solution R1.**
+
+1. Substitute $y=20-2x$ into the curve: $20-2x=a+\dfrac{18}{x-3}$.
+2. Multiply by $(x-3)$: $(20-2x)(x-3)=a(x-3)+18 \implies -2x^2+26x-60=ax-3a+18$.
+3. Rearrange: $2x^2+(a-26)x+(78-3a)=0$. *(Check $x=3$ is never a root, for any $a$: substituting gives $18+3a-3a=18\neq0$. So clearing the fraction added no false solution.)*
+4. No intersection $\implies \Delta<0$: $(a-26)^2-8(78-3a)<0 \implies a^2-28a+52<0$.
+5. Roots of $a^2-28a+52=0$: $\Delta=784-208=576$, so $a=\dfrac{28\pm24}{2}=26$ or $2$.
+6. The coefficient of $a^2$ is positive, so the inequality holds **between** the roots:
+
+$$2<a<26$$
 
 **Solution R2.** (a) Substitute: $6x+2=7\sqrt{x}$. Let $u=\sqrt{x}$: $6u^2-7u+2=0$. $\Delta=49-48=1$, $u=\dfrac{7\pm1}{12}=\dfrac23$ or $\dfrac12$. Both $\geq0$, valid. $x=u^2$: $x=\dfrac49$ or $x=\dfrac14$.
 (b) $6x+k=7\sqrt{x}$. Let $u=\sqrt{x}$: $6u^2-7u+k=0$. Tangent $\implies\Delta=0$: $49-24k=0 \implies k=\dfrac{49}{24}$.
@@ -796,7 +856,15 @@ An end-of-chapter review set for this topic, taken from the textbook. Three ques
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, Q8, Q9, and R1/R4 cold, without looking at the solutions, before moving on. They cover completing the square for a circle, the semicircle shortcut, a tangent at a known point, a tangent from a point outside the circle, and a line meeting a curve. The two tangent methods are the ones students mix up most.
+Revisit this topic at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q4, Q6, Q8, Q9 and R1/R4 cold, without looking at the solutions. They cover:
+
+- Completing the square for a circle.
+- The semicircle shortcut.
+- A tangent at a known point.
+- A tangent from a point outside the circle.
+- A line meeting a curve.
+
+The two tangent methods are the ones students mix up most.
 
 ## Further reading / real past-paper practice
 

@@ -57,7 +57,11 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-This topic is where three earlier files converge. Sketching and transforming trig graphs is the **Functions** toolkit (Step 6/7 there) applied to a new family of curves. Inverse trig functions are **Functions Step 4** again. $\sin^{-1}$, $\cos^{-1}$ and $\tan^{-1}$ exist *only* because the domains of $\sin$, $\cos$ and $\tan$ are restricted to make each one one-one, just as you restrict a quadratic's domain. And harder trig equations use the **hidden-quadratic** substitution from [Quadratics Step 8](01-Quadratics.md). An equation like $3\sin^2\theta-5\cos\theta-1=0$ *is* a quadratic once you substitute $\sin^2\theta=1-\cos^2\theta$.
+This topic is where three earlier files come together:
+
+- **Sketching and transforming trig graphs** is the **Functions** toolkit (Step 6/7 there) applied to a new family of curves.
+- **Inverse trig functions** are **Functions Step 4** again. $\sin^{-1}$, $\cos^{-1}$ and $\tan^{-1}$ exist *only* because the domains of $\sin$, $\cos$ and $\tan$ are restricted to make each one one-one, just as you restrict a quadratic's domain.
+- **Harder trig equations** use the **hidden-quadratic** substitution from [Quadratics Step 8](01-Quadratics.md). For example, $3\sin^2\theta-5\cos\theta-1=0$ *is* a quadratic once you substitute $\sin^2\theta=1-\cos^2\theta$.
 
 **Connections to other topics:**
 - **Functions** — transformations of $y=\sin x$/$y=\cos x$/$y=\tan x$ use exactly the four building blocks from that file; inverse trig functions are that file's domain-restriction idea applied to trig functions specifically.
@@ -74,7 +78,14 @@ For a right-angled triangle, $\sin\theta=\dfrac{\text{opposite}}{\text{hypotenus
 
 **Where $45°$ comes from:** an isosceles right-angled triangle with legs $1,1$ has hypotenuse $\sqrt2$ (Pythagoras). So $\sin45°=\cos45°=\dfrac{1}{\sqrt2}$, $\tan45°=1$.
 
-**Where $30°$ and $60°$ come from:** take an equilateral triangle of side $2$ and split it in half with a vertical line from one vertex. This creates a right-angled triangle with hypotenuse $2$, one leg $1$ (half the base), and the other leg $\sqrt3$ (Pythagoras: $\sqrt{4-1}$). The angle opposite the side of length $1$ is $30°$; the angle opposite $\sqrt3$ is $60°$. Reading off SOH CAH TOA from this triangle produces the entire exact-values table above.
+**Where $30°$ and $60°$ come from:**
+
+1. Take an equilateral triangle of side $2$.
+2. Split it in half with a vertical line from one vertex.
+3. This gives a right-angled triangle: hypotenuse $2$, one leg $1$ (half the base), other leg $\sqrt3$ (Pythagoras: $\sqrt{4-1}$).
+4. The angle opposite the side $1$ is $30°$; the angle opposite $\sqrt3$ is $60°$.
+
+Reading off SOH CAH TOA from this triangle gives the whole exact-values table above.
 
 <figure class="graph graph--wide" id="fig-tr-exact-triangles">
 <svg viewBox="0 0 620 300" width="100%" role="img" aria-label="Two right-angled triangles. The first has a 30 degree angle with opposite side 1, adjacent side root 3 and hypotenuse 2. The second is isosceles with legs 1 and hypotenuse root 2 and two 45 degree angles.">
@@ -119,7 +130,10 @@ Beyond $0°$–$90°$, an angle is defined by **rotation**: start along the posi
 
 ### Step 3 — Trigonometric ratios of a general angle
 
-Picture a point on a circle of radius $1$ (the "unit circle"), at angle $\theta$ measured as in Step 2. That point's coordinates are **defined** to be $(\cos\theta,\ \sin\theta)$ — this is what makes $\sin$ and $\cos$ meaningful for *any* angle, not just $0°$–$90°$. $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ follows as the gradient of the line from the origin to that point.
+Picture a point on a circle of radius $1$ (the "unit circle"), at angle $\theta$ measured as in Step 2.
+
+- That point's coordinates are **defined** to be $(\cos\theta,\ \sin\theta)$. This is what makes $\sin$ and $\cos$ meaningful for *any* angle, not just $0°$–$90°$.
+- $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ is the gradient of the line from the origin to that point.
 
 **Finding the ratio of any angle, in two steps:**
 1. Find the **reference angle** — the acute angle between the rotated line and the nearest $x$-axis ($0°/360°$ or $180°$).
@@ -456,13 +470,51 @@ An equation mixing $\sin^2\theta$ (or $\cos^2\theta$) with $\cos\theta$ (or $\si
 3. **Reject any root of $u$ outside $[-1,1]$** for $\sin$/$\cos$ (no restriction for $\tan$, which can be any real number) — the same domain-check discipline as every hidden-quadratic question.
 4. Convert each valid $u$ back to $\theta$ using Step 8's full method, over the given interval.
 
-**Coordinates on the unit circle.** A point on the unit circle at angle $\theta$ (measured anticlockwise from the positive $x$-axis) is $(\cos\theta,\sin\theta)$. So the sign of $\cos\theta$ is the sign of the $x$-coordinate, and the sign of $\sin\theta$ is the sign of the $y$-coordinate. $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ is the gradient of the radius. For $150^\circ$ the reference angle is $30^\circ$, giving $\left(-\dfrac{\sqrt3}2,\dfrac12\right)$ and $\tan150^\circ=-\dfrac1{\sqrt3}$.
+**Coordinates on the unit circle.**
+
+A point at angle $\theta$ (anticlockwise from the positive $x$-axis) is $(\cos\theta,\sin\theta)$.
+
+- Sign of $\cos\theta$ = sign of the $x$-coordinate.
+- Sign of $\sin\theta$ = sign of the $y$-coordinate.
+- $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ = gradient of the radius.
+
+**Example:** $150^\circ$ has reference angle $30^\circ$. The point is $\left(-\dfrac{\sqrt3}2,\dfrac12\right)$, and $\tan150^\circ=-\dfrac1{\sqrt3}$.
 
 **Greatest and least values.** For $y=a\sin(bx+c)+d$ (or with $\cos$) the greatest value is $d+|a|$ and the least is $d-|a|$, reached when the trig function equals $\pm1$. Example: $y=5-4\cos2x$. Since $-1\leq\cos2x\leq1$, we get $1\leq y\leq9$. The maximum $9$ needs $\cos2x=-1$, so $2x=180^\circ$ and $x=90^\circ$; the minimum $1$ needs $\cos2x=1$, so $x=0^\circ$ or $180^\circ$ (in $0^\circ\leq x\leq180^\circ$).
 
-**Reconstructing the equation from a graph.** Read off the greatest value $M$ and least value $m$, then: amplitude $a=\dfrac{M-m}2$, midline $d=\dfrac{M+m}2$, period $T$ gives $b=\dfrac{360^\circ}{T}$ (or $\dfrac{2\pi}{T}$). A curve that starts at its maximum is a cosine; one that starts on the midline and rises is a sine. Finish by testing one point you can read exactly. Example: maximum $5$, minimum $-1$, period $120^\circ$, starting at the maximum gives $a=3$, $d=2$, $b=3$: $y=3\cos3x+2$.
+**Reconstructing the equation from a graph.**
 
-**Trigonometric models.** A periodic situation (tides, temperature, a Ferris wheel) is $h=d+a\sin(bt)$ with $d$ the average, $a$ the amplitude and $360^\circ/b$ the period. Example: $h=4+3\sin(30t^\circ)$ metres, $t$ in hours. Greatest depth $7$ m at $t=3$, least $1$ m at $t=9$, period $12$ h. To find when $h>5.5$ solve $\sin(30t^\circ)>\dfrac12$: $30^\circ<30t^\circ<150^\circ$, so $1<t<5$, and (adding $360^\circ$ to the argument) $13<t<17$. Always state which cycles the given time interval contains.
+Read off the greatest value $M$, the least value $m$ and the period $T$.
+
+| Find | Formula |
+|---|---|
+| amplitude $a$ | $\dfrac{M-m}2$ |
+| midline $d$ | $\dfrac{M+m}2$ |
+| $b$ | $\dfrac{360^\circ}{T}$ (or $\dfrac{2\pi}{T}$) |
+
+- Starts at its maximum: a **cosine**.
+- Starts on the midline and rises: a **sine**.
+- Finish by testing one point you can read exactly.
+
+**Example:** maximum $5$, minimum $-1$, period $120^\circ$, starts at the maximum. So $a=3$, $d=2$, $b=3$:
+
+$$y=3\cos3x+2$$
+
+**Trigonometric models.**
+
+A periodic situation (tides, temperature, a Ferris wheel) is $h=d+a\sin(bt)$:
+
+- $d$ = the average;
+- $a$ = the amplitude;
+- $360^\circ/b$ = the period.
+
+**Example:** $h=4+3\sin(30t^\circ)$ metres, $t$ in hours.
+
+- Greatest depth $7$ m at $t=3$; least $1$ m at $t=9$; period $12$ h.
+- When is $h>5.5$? Solve $\sin(30t^\circ)>\dfrac12$: $30^\circ<30t^\circ<150^\circ$, so $1<t<5$.
+- Next cycle (add $360^\circ$ to the argument): $13<t<17$.
+
+Always state which cycles the given time interval contains.
 
 <figure class="graph graph--wide" id="fig-tr-quadratic">
 <svg viewBox="0 0 700 360" width="100%" role="img" aria-label="The graph of y equals sin x with two horizontal lines. The line y equals one half cuts the curve at 30 and 150 degrees. The line y equals minus 2 lies below the lowest point of the curve, so it never meets it; the crossed point marks it as rejected.">
@@ -667,7 +719,13 @@ $\cos^{-1}\left(-\dfrac{\sqrt3}2\right)$: need an angle in $[0,\pi]$ with cosine
 
 $y=3\sin x$: stretch, scale factor $3$, parallel to the $y$-axis (amplitude becomes $3$).
 
-$y=1-\cos2x$: three combined moves, in this order since it's written outer-to-inner as $1+(-1)\cdot\cos(2x)$: **(1)** stretch $\cos x$ by scale factor $\dfrac12$ parallel to the $x$-axis (period $360°\to180°$), giving $\cos2x$; **(2)** reflect in the $x$-axis, giving $-\cos2x$; **(3)** translate by $\binom01$, giving $1-\cos2x$. Steps (2) and (3) are both in the $y$-direction, and step (1) is the only $x$-direction move. So the order of the $x$-move and the $y$-moves doesn't matter here.
+$y=1-\cos2x$: three combined moves. Read it from the inside out as $1+(-1)\cdot\cos(2x)$:
+
+1. Stretch $\cos x$ by scale factor $\dfrac12$ parallel to the $x$-axis (period $360°\to180°$): $\cos2x$.
+2. Reflect in the $x$-axis: $-\cos2x$.
+3. Translate by $\binom01$: $1-\cos2x$.
+
+Steps 2 and 3 are both in the $y$-direction; step 1 is the only $x$-direction move. So here the order of the $x$-move and the $y$-moves doesn't matter.
 
 $y=\tan\left(x+\dfrac\pi4\right)$: translation, vector $\binom{-\pi/4}{0}$ (left by $\dfrac\pi4$).
 
@@ -779,7 +837,12 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* another hidden-quadratic trig equation, this time factorising rather than needing the full quadratic formula. *Watch out for:* dividing by $\cos\theta$ or $\sin\theta$ at any point — factorise instead, or you'll lose solutions.
 
 **Q8 — Challenge.** Solve $\tan^2x-2\tan x-3=0$ for $0°\leq x\leq360°$.
-*Why it matters:* the hidden-quadratic method applied to $\tan$, which — unlike $\sin$/$\cos$ — has no domain restriction to check, but does have only one solution family per $180°$. *Watch out for:* forgetting that $\tan$ repeats every $180°$, not $360°$, so each valid value of $\tan\theta$ gives **two** solutions in a $360°$ range, not one.
+*Why it matters:* the hidden-quadratic method applied to $\tan$.
+
+- Unlike $\sin$/$\cos$, $\tan$ has no range restriction to check.
+- But it has only one solution family per $180°$.
+
+*Watch out for:* forgetting that $\tan$ repeats every $180°$, not $360°$. Each valid value of $\tan\theta$ gives **two** solutions in a $360°$ range, not one.
 
 **Q9 — Challenge (synthesis).** Solve $2\cos^2x+\sin x=1$ for $-180°\leq x\leq180°$.
 *Why it matters:* combines the hidden-quadratic substitution with a wider (negative-to-positive) interval, testing whether the full solution-generation process (Step 8) still works when the range straddles zero. *Watch out for:* only searching the positive part of the interval and missing negative solutions.
@@ -893,13 +956,34 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 
 **Solution R4.** $\cos^{-1}(y)=\pi \implies y=\cos\pi=-1$ (using the boundary-value shortcut, Tips above). So $8x^4+14x^2-16=-1 \implies 8x^4+14x^2-15=0$. Let $u=x^2$: $8u^2+14u-15=0$; $\Delta=196+480=676=26^2$; $u=\dfrac{-14\pm26}{16}=\dfrac34$ or $-\dfrac52$. Reject $u=-\dfrac52$ (impossible, $u=x^2\geq0$). $u=\dfrac34 \implies x=\pm\dfrac{\sqrt3}{2}$.
 
-**Solution R5.** $\cos2x\neq0$ here (if it were, $\sin2x$ would also have to be $0$, impossible simultaneously since $\sin^2+\cos^2=1$), so divide: $\tan2x=5$. Let $u=2x$; $x\in[0°,180°]\implies u\in[0°,360°]$. Principal value $\tan^{-1}5\approx78.69°$; tan repeats every $180°$: $u\approx78.690°$ or $258.690°$. $x=\dfrac u2\approx39.3°$ or $129.3°$ (1 d.p.). Watch the double-rounding trap: $x=39.345\ldots°$, so rounding first to $39.35$ and then to $39.4$ would be wrong.
+**Solution R5.**
+
+1. $\cos2x\neq0$ here. (If it were, $\sin2x$ would also have to be $0$, which is impossible since $\sin^2+\cos^2=1$.) So divide: $\tan2x=5$.
+2. Let $u=2x$. $x\in[0°,180°]\implies u\in[0°,360°]$.
+3. Principal value $\tan^{-1}5\approx78.69°$. Tan repeats every $180°$: $u\approx78.690°$ or $258.690°$.
+4. $x=\dfrac u2\approx39.3°$ or $129.3°$ (1 d.p.).
+
+**Double-rounding trap:** $x=39.345\ldots°$. Rounding first to $39.35$ and then to $39.4$ would be wrong.
 
 **Solution R6.** Multiply by $(2+\cos\theta)$ (never zero, since $\cos\theta\geq-1$ makes $2+\cos\theta\geq1$): $13\sin^2\theta+\cos\theta(2+\cos\theta)=2(2+\cos\theta) \implies 13\sin^2\theta+2\cos\theta+\cos^2\theta=4+2\cos\theta \implies 13\sin^2\theta+\cos^2\theta=4$ (the $2\cos\theta$ cancels). Using $\sin^2\theta=1-\cos^2\theta$: $13(1-\cos^2\theta)+\cos^2\theta=4 \implies 13-12\cos^2\theta=4 \implies \cos^2\theta=\dfrac34 \implies \cos\theta=\pm\dfrac{\sqrt3}2$. In $[0°,180°]$: $\theta=30°$ or $150°$.
 
 **Solution R7.** Using $\cos^2x=1-\sin^2x$: $2(1-\sin^2x)=5\sin x-1 \implies 2\sin^2x+5\sin x-3=0 \implies (2\sin x-1)(\sin x+3)=0$. Reject $\sin x=-3$. $\sin x=\dfrac12$: $x=30°$ or $150°$.
 
-**Solution R8.** (a) $y=\cos2\theta$ completes two full oscillations between $-1$ and $1$ over $[0,2\pi]$ (period $\pi$); $y=\frac12$ is a horizontal line crossing it. (b) $\cos2\theta=\dfrac12$. Let $u=2\theta\in[0,4\pi]$. General solution $u=\pm\dfrac\pi3+2k\pi$, giving within $[0,4\pi]$: $\dfrac\pi3,\dfrac{5\pi}3,\dfrac{7\pi}3,\dfrac{11\pi}3$ — **4 roots**. (c) The equation has period $\pi$ in $\theta$ (since $\cos(2(\theta+\pi))=\cos(2\theta+2\pi)=\cos2\theta$), so every interval of length $2\pi$ contains exactly $4$ roots (by periodicity, same count as $[0,2\pi]$). The interval $[10\pi,20\pi]$ has length $10\pi$, which is $5$ times $2\pi$: **$5\times4=20$ roots**.
+**Solution R8.**
+
+**(a)** $y=\cos2\theta$ makes two full oscillations between $-1$ and $1$ over $[0,2\pi]$ (period $\pi$). $y=\frac12$ is a horizontal line crossing it.
+
+**(b)** $\cos2\theta=\dfrac12$.
+
+1. Let $u=2\theta\in[0,4\pi]$.
+2. General solution: $u=\pm\dfrac\pi3+2k\pi$.
+3. In $[0,4\pi]$: $\dfrac\pi3,\dfrac{5\pi}3,\dfrac{7\pi}3,\dfrac{11\pi}3$. So **4 roots**.
+
+**(c)**
+
+1. The equation has period $\pi$ in $\theta$, since $\cos(2(\theta+\pi))=\cos(2\theta+2\pi)=\cos2\theta$.
+2. So every interval of length $2\pi$ contains exactly $4$ roots, like $[0,2\pi]$.
+3. $[10\pi,20\pi]$ has length $10\pi=5\times2\pi$. So **$5\times4=20$ roots**.
 
 **Solution R9.** (a) $2\tan^2\theta\sin^2\theta=\dfrac{2\sin^2\theta}{\cos^2\theta}\cdot\sin^2\theta=\dfrac{2\sin^4\theta}{\cos^2\theta}$. Setting $=1$: $2\sin^4\theta=\cos^2\theta=1-\sin^2\theta \implies 2\sin^4\theta+\sin^2\theta-1=0$ ✓.
 (b) Let $u=\sin^2\theta$: $2u^2+u-1=0 \implies (2u-1)(u+1)=0 \implies u=\dfrac12$ (rejecting $u=-1$, impossible). $\sin^2\theta=\dfrac12 \implies \sin\theta=\pm\dfrac{1}{\sqrt2}$. $\sin\theta=\dfrac1{\sqrt2}$: $\theta=45°$ or $135°$. $\sin\theta=-\dfrac1{\sqrt2}$: $\theta=225°$ or $315°$. *(All four avoid $\theta=90°,270°$ where $\tan\theta$ is undefined, so all are valid.)* $$\theta=45°,\ 135°,\ 225°,\ 315°$$
@@ -910,7 +994,15 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 **Solution R11.** $\dfrac{\sin x\tan x}{1-\cos x}=\dfrac{\sin x\cdot\frac{\sin x}{\cos x}}{1-\cos x}=\dfrac{\sin^2x}{\cos x(1-\cos x)}$. Using $\sin^2x=1-\cos^2x=(1-\cos x)(1+\cos x)$: $=\dfrac{(1-\cos x)(1+\cos x)}{\cos x(1-\cos x)}=\dfrac{1+\cos x}{\cos x}=\dfrac{1}{\cos x}+1$, matching the right-hand side.
 
 **Solution R14.** (a) Using $\cos^2\theta=1-\sin^2\theta$: $2(1-\sin^2\theta)=3\sin\theta \implies 2\sin^2\theta+3\sin\theta-2=0 \implies (2\sin\theta-1)(\sin\theta+2)=0$. Reject $\sin\theta=-2$. $\sin\theta=\dfrac12$: $\theta=30°$ or $150°$.
-(b) The general solution set for $\phi=n\theta$ is $\phi=30°+360k$ or $\phi=150°+360k$, from part (a) repeated every $360°$. The positive values in order are $30°,150°,390°,510°,750°,870°,\dots$. The **smallest** positive value is $\phi=30°$; since the smallest positive $\theta=10°$, and $\phi=n\theta$: $30=10n \implies n=3$. For the **largest** solution with $\theta\leq360°$, need $\phi=3\theta\leq1080°$. Listing valid $\phi\leq1080°$ from both families: $\{30,150,390,510,750,870\}$ — the largest is $\phi=870°$, giving $\theta=\dfrac{870}{3}=290°$.
+(b) Let $\phi=n\theta$.
+
+1. From part (a), repeated every $360°$: $\phi=30°+360k$ or $\phi=150°+360k$.
+2. Positive values in order: $30°,150°,390°,510°,750°,870°,\dots$
+3. The **smallest** positive $\phi$ is $30°$, and the smallest positive $\theta$ is $10°$. So $30=10n \implies n=3$.
+4. For the **largest** solution with $\theta\leq360°$, need $\phi=3\theta\leq1080°$.
+5. Valid $\phi\leq1080°$ from both families: $\{30,150,390,510,750,870\}$. The largest is $\phi=870°$.
+
+$$\theta=\dfrac{870}{3}=290°$$
 
 **Solution R15.** (a) Combine over the common denominator $(\sin\theta+\cos\theta)(\sin\theta-\cos\theta)=\sin^2\theta-\cos^2\theta$: numerator $=\sin\theta(\sin\theta-\cos\theta)+\cos\theta(\sin\theta+\cos\theta)=\sin^2\theta-\sin\theta\cos\theta+\sin\theta\cos\theta+\cos^2\theta=\sin^2\theta+\cos^2\theta=1$ — the cross-terms cancel, leaving $\dfrac{1}{\sin^2\theta-\cos^2\theta}$ ✓.
 (b) Using (a): $\dfrac{1}{\sin^2\theta-\cos^2\theta}=3 \implies \sin^2\theta-\cos^2\theta=\dfrac13$. Using $\sin^2\theta=1-\cos^2\theta$ (staying within the Pure 1 toolkit, without invoking the double-angle identity from later papers): $(1-\cos^2\theta)-\cos^2\theta=\dfrac13 \implies 1-2\cos^2\theta=\dfrac13 \implies \cos^2\theta=\dfrac13 \implies \cos\theta=\pm\dfrac{1}{\sqrt3}$. $\cos\theta=\dfrac1{\sqrt3}$: $\theta\approx54.7°$ or $305.3°$. $\cos\theta=-\dfrac1{\sqrt3}$: $\theta\approx125.3°$ or $234.7°$. *(None of these coincide with the excluded values $45°,135°,225°,315°$ where the original denominators vanish, so all four are valid.)* $$\theta\approx54.7°,\ 125.3°,\ 234.7°,\ 305.3°$$
@@ -923,7 +1015,14 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q6, Q7, Q8, Q9, and R6/R10/R14 cold, without looking at the solutions, before moving on. They cover changing the interval for an angle like $3x$, three kinds of hidden-quadratic trig equation, clearing fractions before using identities, and a "hence" question where the interval gets smaller. These types often reappear inside Series, Differentiation and Integration questions.
+Revisit this topic at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q6, Q7, Q8, Q9 and R6/R10/R14 cold, without looking at the solutions. They cover:
+
+- Changing the interval for an angle like $3x$.
+- Three kinds of hidden-quadratic trig equation.
+- Clearing fractions before using identities.
+- A "hence" question where the interval gets smaller.
+
+These types often reappear inside Series, Differentiation and Integration questions.
 
 ## Further reading / real past-paper practice
 

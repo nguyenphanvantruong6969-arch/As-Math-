@@ -26,6 +26,8 @@ Topic files can carry original inline SVG graphs, written as `<figure class="gra
 | `scripts/check_figures.py NOTE EXPECT` | reads the published figures back from the Markdown and checks every curve, point and shaded interval against hand-worked values in `scripts/expect_*.py` |
 | `scripts/verify_quadratics_facts.py` | numerical cross-check of the formulas and worked values used in the Quadratics note |
 
+Inline maths never shows a stacked fraction: `scripts/inline_fractions.py` rewrites every `\frac`/`\dfrac`/`\tfrac` in running text as a one-line slash fraction (for example $\mu W/(\cos\theta+\mu\sin\theta)$) when the pages are built, so paragraphs keep even line spacing. Display maths (`$$...$$`) keeps its stacked fractions.
+
 Markdown pitfalls: no blank line inside a figure (CommonMark would end the HTML block) and no dollar sign in SVG text (the converter treats it as maths).
 
 ## Study order
