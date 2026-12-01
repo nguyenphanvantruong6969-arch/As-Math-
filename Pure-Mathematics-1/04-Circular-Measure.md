@@ -598,15 +598,15 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A4.** Chord $=2\times9\times\sin(0.55)\approx18\times0.5227\approx9.41$ cm. Triangle area $=\dfrac12\times81\times\sin(1.1)\approx40.5\times0.8912\approx36.1$ cm².
 
-**A5.** Sector area $=\dfrac12\times81\times1.1=44.55$ cm². Segment area $=44.55-36.1\approx8.45$ cm² (using the triangle area from A4).
+**A5.** Sector area $=\dfrac12\times81\times1.1=44.55$ cm². Segment area $=44.55-36.093\ldots\approx8.46$ cm² (3 s.f.), using the unrounded triangle area from A4. (Subtracting the rounded $36.1$ gives $8.45$, which is wrong.)
 
-**A6.** Arc length $=9\times1.1=9.9$ cm. Perimeter $=9.9+9.41\approx19.31$ cm (using the chord length from A4).
+**A6.** Arc length $=9\times1.1=9.9$ cm. Perimeter $=9.9+9.408\ldots\approx19.3$ cm (3 s.f.) (using the chord length from A4).
 
 **A7.** $2r+r\theta=20$ and $\dfrac12r^2\theta=25 \implies r^2\theta=50 \implies r\theta=\dfrac{50}{r}$. Substitute into the perimeter equation: $2r+\dfrac{50}{r}=20$. Multiply by $r$: $2r^2-20r+50=0 \implies r^2-10r+25=0 \implies (r-5)^2=0 \implies r=5$ (a repeated root — exactly the [Quadratics](01-Quadratics.md) discriminant-zero case). Then $\theta=\dfrac{50}{r^2}=\dfrac{50}{25}=2$ radians.
 
-**A8.** Sector area $=\dfrac12\times36\times1.0=18$ cm². Triangle area $=\dfrac12\times36\times\sin(0.6)\approx18\times0.5646\approx10.16$ cm². Total $\approx18+10.16=28.16$ cm².
+**A8.** Sector area $=\dfrac12\times36\times1.0=18$ cm². Triangle area $=\dfrac12\times36\times\sin(0.6)\approx18\times0.5646\approx10.16$ cm². Total $\approx18+10.164\approx28.2$ cm² (3 s.f.).
 
-**A9.** $\dfrac12(5)^2(\theta-\sin\theta)=6 \implies \theta-\sin\theta=0.48$. This equation cannot be rearranged algebraically for $\theta$ (it mixes a polynomial term with a trig term), so solve numerically. Trying values (calculator in radian mode): $\theta=1.47 \implies 1.47-\sin(1.47)\approx1.47-0.9949=0.4751$ (target is $0.48$, so this is too small); $\theta=1.48 \implies 1.48-\sin(1.48)\approx1.48-0.9959=0.4841$ (too big). The root lies between $1.47$ and $1.48$, much closer to $1.48$ (interpolating: $\theta\approx1.47+0.01\times\frac{0.48-0.4751}{0.4841-0.4751}\approx1.475$). So $\theta\approx1.48$ radians (2 d.p.).
+**A9.** $\dfrac12(5)^2(\theta-\sin\theta)=6 \implies \theta-\sin\theta=0.48$. This equation cannot be rearranged algebraically for $\theta$ (it mixes a polynomial term with a trig term), so solve numerically. Trying values (calculator in radian mode): $\theta=1.47 \implies 1.47-\sin(1.47)\approx1.47-0.9949=0.4751$ (target is $0.48$, so this is too small); $\theta=1.48 \implies 1.48-\sin(1.48)\approx1.48-0.9959=0.4841$ (too big). The root lies between $1.47$ and $1.48$, much closer to $1.48$ (interpolating: $\theta\approx1.47+0.01\times\frac{0.48-0.4751}{0.4841-0.4751}\approx1.475$). To be sure of the second decimal place, test the halfway value: $1.475-\sin(1.475)\approx0.4796<0.48$, so the root is above $1.475$. So $\theta\approx1.48$ radians (2 d.p.).
 
 </details>
 

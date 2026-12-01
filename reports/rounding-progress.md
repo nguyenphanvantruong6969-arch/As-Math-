@@ -11,7 +11,7 @@ Scope per chapter: everything from "## Answer key" to the end of the note (pract
 | M5 | Mechanics-Paper-4/05-Connected-Particles.md | mech | expect_connected.py | 24 | done | 24 | 0 | 2 | 88/88 |
 | M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | mech | expect_force.py | 16 | done | 16 | 0 | 0 | 123/123 |
 | M8 | Mechanics-Paper-4/08-Work-and-Energy.md | mech | expect_energy.py | 14 | done | 14 | 0 | 0 | 92/92 |
-| P1.4 | Pure-Mathematics-1/04-Circular-Measure.md | pure | expect_circular.py | 13 | todo | | | | |
+| P1.4 | Pure-Mathematics-1/04-Circular-Measure.md | pure | expect_circular.py | 13 | done | 13 | 1 | 3 | 207/207 |
 | P1.5 | Pure-Mathematics-1/05-Trigonometry.md | pure | expect_trig.py | 12 | todo | | | | |
 | M9 | Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md | mech | expect_power.py | 11 | todo | | | | |
 | P1.1 | Pure-Mathematics-1/01-Quadratics.md | pure | expect_quadratics.py | 7 | todo | | | | |

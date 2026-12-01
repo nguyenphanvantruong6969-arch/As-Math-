@@ -80,3 +80,4 @@ One line per chapter, written by the loop in `prompts/rounding-loop.md` (tracker
 - M5 Connected particles: 24 values checked (8 practice answers, 5 sample questions). 0 errors. 2 tidies: A5 and A6 now multiply by the exact fraction instead of a rounded a; A6 bar force 993.2 → 993 N (3 s.f.).
 - M2 Force and motion in one dimension: 16 values checked (10 sample questions; the practice key has only exact answers). 0 errors, 0 tidies.
 - M8 Work and energy: 14 values checked (4 practice answers, 5 sample questions). 0 errors, 0 tidies.
+- P1.4 Circular measure: 13 values checked. 1 error: A5 segment area 8.45 → 8.46 cm² (early rounding of the triangle area). 3 tidies: A6 19.31 → 19.3 cm, A8 28.16 → 28.2 cm² (3 s.f.), A9 now tests theta = 1.475 to justify 1.48 to 2 d.p.
