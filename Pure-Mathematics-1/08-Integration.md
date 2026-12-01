@@ -54,7 +54,7 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-This is the last Pure 1 topic, and it's genuinely the reverse of the second-to-last one: every integration rule here **undoes** a [Differentiation](07-Differentiation.md) rule you already know, so most of the "new" content is really "read Differentiation backwards." The area and volume applications then reuse the entire toolkit built across the course — factorising and the discriminant from [Quadratics](01-Quadratics.md) to find where curves cross, and the same $(ax+b)^n$ patterns from Differentiation's chain rule, just run in reverse.
+This is the last Pure 1 topic, and it is the reverse of the one before. Every integration rule here **undoes** a [Differentiation](07-Differentiation.md) rule you already know, so most of the "new" content is Differentiation read backwards. The area and volume questions then use skills from the whole course: factorising and the discriminant from [Quadratics](01-Quadratics.md) to find where curves cross, and the $(ax+b)^n$ chain-rule pattern from Differentiation, run in reverse.
 
 **Connections to other topics:**
 - **Differentiation** — every integration rule is that topic's rule read backwards; if $\frac{d}{dx}$ turns $x^{n+1}$ into $(n+1)x^n$, then $\int$ must turn $x^n$ back into $\frac{x^{n+1}}{n+1}$.
@@ -67,7 +67,7 @@ This is the last Pure 1 topic, and it's genuinely the reverse of the second-to-l
 
 ### Step 1 — Integration as the reverse of differentiation
 
-If $\dfrac{d}{dx}[F(x)]=f(x)$, then $\displaystyle\int f(x)\,dx=F(x)+c$. The "$+c$" (**constant of integration**) is essential: since the derivative of *any* constant is $0$, differentiating $F(x)$ or $F(x)+7$ or $F(x)-100$ all give exactly the same $f(x)$ back — so reversing the process can never tell you which constant you started with, unless you're given extra information (Step 4).
+If $\dfrac{d}{dx}[F(x)]=f(x)$, then $\displaystyle\int f(x)\,dx=F(x)+c$. The "$+c$" (**constant of integration**) is essential. The derivative of *any* constant is $0$, so $F(x)$, $F(x)+7$ and $F(x)-100$ all differentiate to the same $f(x)$. Integrating can't tell you which constant was there, unless the question gives you extra information (Step 4).
 
 <figure class="graph" id="fig-in-reverse">
 <svg viewBox="0 0 560 410" width="100%" role="img" aria-label="Three curves y equals x cubed minus x plus C for C equal to 2, minus 1 and minus 4, stacked vertically. At x equals 1 each has a short tangent mark of gradient 2, so they share the same gradient function. The middle one, C equal to minus 1, passes through the given point (2, 5).">
@@ -118,7 +118,7 @@ $$\int kf(x)\,dx=k\int f(x)\,dx \qquad\qquad \int[f(x)\pm g(x)]\,dx=\int f(x)\,d
 ### Step 3 — Integrating $(ax+b)^n$ — the reverse chain rule
 
 $$\int(ax+b)^n\,dx=\frac{(ax+b)^{n+1}}{a(n+1)}+c \qquad (n\neq-1)$$
-Compare to Differentiation's chain rule: differentiating $(ax+b)^{n+1}$ brings down a factor of $a(n+1)$ (power rule $\times$ inner derivative $a$) — integration undoes exactly that, so you raise the power by $1$ **and** divide by $a(n+1)$ (not just $n+1$ — forgetting the extra $a$ is the single most common error in this whole topic).
+Compare to Differentiation's chain rule: differentiating $(ax+b)^{n+1}$ multiplies by $a(n+1)$: the power $n+1$ from the power rule, times the inner derivative $a$. Integration undoes this, so you raise the power by $1$ **and** divide by $a(n+1)$, not just by $n+1$. Forgetting the extra $a$ is the most common error in this topic.
 
 **Worked illustration (syllabus's own example):** $\displaystyle\int\frac{1}{(2x+3)^2}\,dx=\int(2x+3)^{-2}\,dx=\frac{(2x+3)^{-1}}{2\times(-1)}+c=-\frac{1}{2(2x+3)}+c$.
 
@@ -143,7 +143,7 @@ Find the antiderivative exactly as before, then substitute the top limit, substi
 
 ### Step 6 — Improper integrals (simple cases)
 
-An integral is called "improper" when either the interval is **infinite**, or the function **blows up (is undefined)** at one of the two endpoints of the interval. There are exactly **four** ways this can happen, and all four are handled the same way — replace the troublesome limit with a letter (say $X$), evaluate the definite integral as normal, then take the limit as $X$ tends to the value you replaced:
+An integral is called "improper" when either the interval is **infinite**, or the function **blows up (is undefined)** at one of the two endpoints of the interval. This can happen in exactly **four** ways, and all four are handled the same way. Replace the problem limit with a letter, say $X$. Work out the definite integral as normal. Then let $X$ tend to the value you replaced:
 
 | Case | What's improper | Method |
 |---|---|---|
@@ -310,7 +310,7 @@ where $a,b$ are the $x$-coordinates where the two graphs intersect (found by set
 
 Sometimes a region's boundary is given by lines like $x=k$ or $y=k$ rather than the axes themselves. Two common adjustments:
 - If the region is bounded by a curve, the $x$-axis, and vertical lines $x=a,\,x=b$ (not necessarily where the curve meets the axis) — just use those as your limits directly in Step 7.
-- If the natural boundary is horizontal (e.g. bounded by a curve, the $y$-axis, and a line $y=k$), it can be easier to **integrate with respect to $y$**: rearrange the curve's equation to $x=g(y)$, then use $\displaystyle\int_c^d x\,dy$ — see Example 15 for this worked in full.
+- If the region's edges are horizontal (for example a curve, the $y$-axis and a line $y=k$), it can be easier to **integrate with respect to $y$**: rearrange the curve's equation to $x=g(y)$, then use $\displaystyle\int_c^d x\,dy$ — see Example 15 for this worked in full.
 
 ### Step 10 — Volume of revolution about the $x$-axis
 
@@ -649,9 +649,9 @@ Since $8^{4/3}=\left(8^{1/3}\right)^4=2^4=16$: $$\text{Area}=\frac34(16)=12$$
 - **Reuse Quadratics for every intersection.** Finding where a curve meets the axis, a line, or another curve is always the Quadratics factorising/formula toolkit — nothing new to learn there.
 - **An improper integral can be improper at *either* end, and for either reason** (the limit itself is infinite, or $f(x)$ is simply undefined there) — **check both endpoints**, not just a quick glance for an "$\infty$" symbol. $f(x)$ blowing up at the upper limit is just as valid a case as at the lower limit (Step 6).
 - **Swapping a definite integral's limits flips its sign** ($\int_a^b=-\int_b^a$) — a quick way to reuse a value you've already computed instead of re-integrating.
-- **"Show two areas are equal" questions often split cleanly via a straight-edged region you can compute without integration.** If one boundary is a chord, tangent, or normal (a straight line), find the trapezium/triangle area under it with the elementary area formula, then subtract the curved area (found by integration) — the two pieces you want are often exactly (whole straight-edged shape) $=$ (area under curve) $+$ (area between curve and line), so proving the split areas equal reduces to one integration and one subtraction (see R13).
-- **When finding the area between a curve and its own tangent (or normal) line, (curve $-$ line) always has a *repeated* root at the point of tangency** — factor it out directly (it must be a perfect-square factor) instead of solving the resulting cubic/quartic from scratch (see R14).
-- **Fractional powers like $x^{2/3}$ are technically defined for negative $x$ too**, via the real cube root — if a question doesn't explicitly restrict to $x>0$, a stationary-point or root-finding equation in $x^{1/3}$ can produce a mirror-image solution at $-x$ as well as $x$ (see R12).
+- **"Show two areas are equal" questions often split cleanly via a straight-edged region you can compute without integration.** If one edge is a straight line (a chord, tangent or normal), find the area of the trapezium or triangle under it with the usual area formula. Then subtract the area under the curve, found by integration. This works because (straight-edged shape) $=$ (area under the curve) $+$ (area between the curve and the line). So you need only one integration and one subtraction (see R13).
+- **When finding the area between a curve and its own tangent (or normal) line, (curve $-$ line) always has a *repeated* root where they touch.** So it has a squared factor there. Take that factor out directly instead of solving the cubic or quartic from scratch (see R14).
+- **Fractional powers like $x^{2/3}$ also work for negative $x$**, using the real cube root. So if a question doesn't say $x>0$, an equation in $x^{1/3}$ can have a mirror-image solution at $-x$ as well as at $x$ (see R12).
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -808,13 +808,13 @@ The end-of-chapter review set for textbook Chapter 9 (which matches syllabus sec
 (b) Both equations give $x$ directly in terms of $y$: line $x=\dfrac{3y+1}2$, curve $x=\dfrac{y^2+1}2$. Line is to the right of the curve for $0<y<3$ (check $y=1$: line $x=2>$ curve $x=1$). Area $=\displaystyle\int_0^3\left(\dfrac{3y+1}2-\dfrac{y^2+1}2\right)dy=\dfrac12\int_0^3(3y-y^2)dy=\dfrac12\left[\dfrac{3y^2}2-\dfrac{y^3}3\right]_0^3=\dfrac12(13.5-9)=\dfrac12(4.5)=\dfrac94$.
 
 **Solution R10.** (a) $B$: $x=0\implies y=\sqrt1=1$, so $B=(0,1)$. $C$: $y=3\implies9=1+2x\implies x=4$, so $C=(4,3)$.
-(b) $\dfrac{dy}{dx}=(1+2x)^{-1/2}$. At $x=4$: $\dfrac1{\sqrt9}=\dfrac13$. Normal gradient $=-3$. Normal: $y-3=-3(x-4)\implies y=-3x+15$, i.e. $3x+y=15$.
+(b) $\dfrac{dy}{dx}=(1+2x)^{-1/2}$. At $x=4$: $\dfrac1{\sqrt9}=\dfrac13$. Normal gradient $=-3$. Normal: $y-3=-3(x-4)\implies y=-3x+15$, which is $3x+y=15$.
 (c) Rearranged: $x=\dfrac{y^2-1}2$. $x^2=\dfrac{(y^2-1)^2}4=\dfrac{y^4-2y^2+1}4$. $\displaystyle\int x^2\,dy=\dfrac14\left(\dfrac{y^5}5-\dfrac{2y^3}3+y\right)$. At $y=3$: $\dfrac{243}5-18+3=\dfrac{168}5$. At $y=1$: $\dfrac15-\dfrac23+1=\dfrac8{15}$. $F(3)-F(1)=\dfrac{168}5-\dfrac8{15}=\dfrac{504-8}{15}=\dfrac{496}{15}$. $V=\dfrac\pi4\cdot\dfrac{496}{15}=\dfrac{124\pi}{15}$.
 
 **Solution R11.** (a) $y=\dfrac2{\sqrt{x+1}}\implies\sqrt{x+1}=\dfrac2y\implies x+1=\dfrac4{y^2}\implies x=\dfrac4{y^2}-1$ ✓.
 (b) $\displaystyle\int(4y^{-2}-1)dy=-\dfrac4y-y+c$. At $y=2$: $-2-2=-4$. At $y=1$: $-4-1=-5$. $\displaystyle\int_1^2=-4-(-5)=1$. Since $x=4/y^2-1\geq0$ throughout $[1,2]$, this integral **is** the area between the curve and the $y$-axis (Step 9): area $=1$.
 
-**Solution R12.** (a) Let $u=x^{1/3}$, so $x^{2/3}=u^2$, $x^{-2/3}=u^{-2}$. $3u^2+3u^{-2}-10=0\implies3u^4-10u^2+3=0\implies(3u^2-1)(u^2-3)=0\implies u^2=\dfrac13$ or $u^2=3$. Taking $x>0$ (the standard domain for this curve type): $u=\dfrac1{\sqrt3}\implies x=u^3=\dfrac1{3\sqrt3}=\dfrac{\sqrt3}9$; $u=\sqrt3\implies x=u^3=3\sqrt3$. *(For completeness: since $x^{1/3}$ is also defined for negative $x$ via the real cube root, $u=-\sqrt3$ and $u=-\frac1{\sqrt3}$ are also solutions of the quartic, giving two further stationary points at $x=-3\sqrt3$ and $x=-\frac{\sqrt3}9$ by symmetry — included here as the mathematically complete picture, though a question restricting to $x>0$ would only expect the first two.)*
+**Solution R12.** (a) Let $u=x^{1/3}$, so $x^{2/3}=u^2$, $x^{-2/3}=u^{-2}$. $3u^2+3u^{-2}-10=0\implies3u^4-10u^2+3=0\implies(3u^2-1)(u^2-3)=0\implies u^2=\dfrac13$ or $u^2=3$. Taking $x>0$ (the standard domain for this curve type): $u=\dfrac1{\sqrt3}\implies x=u^3=\dfrac1{3\sqrt3}=\dfrac{\sqrt3}9$; $u=\sqrt3\implies x=u^3=3\sqrt3$. *(For completeness: $x^{1/3}$ also works for negative $x$, so $u=-\sqrt3$ and $u=-\frac1{\sqrt3}$ also solve the quartic. They give two more stationary points, at $x=-3\sqrt3$ and $x=-\frac{\sqrt3}9$. A question that says $x>0$ expects only the first two.)*
 (b) $f''(x)=2x^{-1/3}-2x^{-5/3}$. At $x=3\sqrt3$: $x^{1/3}=\sqrt3\implies f''=2\left(\dfrac1{\sqrt3}\right)-2\left(\dfrac1{9\sqrt3}\right)>0\implies$ **minimum**. At $x=\dfrac{\sqrt3}9$: $x^{1/3}=\dfrac1{\sqrt3}\implies f''=2\sqrt3-2(9\sqrt3)=-16\sqrt3<0\implies$ **maximum**. *(By the same symmetry, $x=-3\sqrt3$ is a maximum and $x=-\frac{\sqrt3}9$ is a minimum.)*
 (c) $f(x)=\displaystyle\int(3x^{2/3}+3x^{-2/3}-10)dx=\dfrac95x^{5/3}+9x^{1/3}-10x+c$. At $(4,-7)$: $4^{1/3}=\sqrt[3]4$, $4^{5/3}=4\cdot4^{2/3}=8\sqrt[3]2$. $\dfrac95(8\sqrt[3]2)+9\sqrt[3]4-40+c=-7\implies c=33-\dfrac{72\sqrt[3]2}5-9\sqrt[3]4\approx0.571$. $f(x)=\dfrac95x^{5/3}+9x^{1/3}-10x+33-\dfrac{72\sqrt[3]2}5-9\sqrt[3]4$.
 
@@ -832,7 +832,7 @@ The end-of-chapter review set for textbook Chapter 9 (which matches syllabus sec
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q6, Q7, Q9, Q10, Q11, Q12, and R9, R12, R13, R14 cold (the constant of integration, an improper integral at each of the four possible "problem" positions, the area sign-splitting trap, area between a curve and a line, the outer-minus-inner volume method, area computed via $\int x\,dy$ for a curve with two branches, a hidden-quadratic stationary-point problem embedded in integration, and the trapezium-decomposition trick for "show equal areas" — the question types most likely to appear as the hardest questions on the real Paper 1) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q6, Q7, Q9, Q10, Q11, Q12, and R9, R12, R13, R14 cold, without looking at the solutions, before moving on. They cover the constant of integration, improper integrals, areas that must be split at a root, the area between a curve and a line, outer-minus-inner volumes, area using $\int x\,dy$, a hidden quadratic inside an integration question, and the trapezium trick for "show the areas are equal". These are often the hardest questions on Paper 1.
 
 ## Further reading / real past-paper practice
 

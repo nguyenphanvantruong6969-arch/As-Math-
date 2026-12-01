@@ -11,7 +11,7 @@ Scope per chapter: all prose in the note — concept explanations, practice ques
 | P1.3 | Pure-Mathematics-1/03-Coordinate-Geometry.md | pure | expect_coordgeom.py | 18 | done | 10 | 8 | 183/183 |
 | P1.6 | Pure-Mathematics-1/06-Series.md | pure | expect_series.py | 17 | done | 11 | 7 | 182/182 |
 | P1.5 | Pure-Mathematics-1/05-Trigonometry.md | pure | expect_trig.py | 17 | done | 14 | 4 | 234/234 |
-| P1.8 | Pure-Mathematics-1/08-Integration.md | pure | expect_integ.py | 16 | todo | | | |
+| P1.8 | Pure-Mathematics-1/08-Integration.md | pure | expect_integ.py | 16 | done | 11 | 7 | 170/170 |
 | P1.4 | Pure-Mathematics-1/04-Circular-Measure.md | pure | expect_circular.py | 15 | todo | | | |
 | P1.1 | Pure-Mathematics-1/01-Quadratics.md | pure | expect_quadratics.py | 12 | todo | | | |
 | M5 | Mechanics-Paper-4/05-Connected-Particles.md | mech | expect_connected.py | 11 | todo | | | |
