@@ -250,13 +250,36 @@ To find a car's acceleration at a moment when you know its power $P$ and speed $
 <figcaption><strong>Hill at steady speed: drive = weight component + resistance.</strong> mg sin α = 5000 × 0.28 = 1400 N, plus R = 200, so F = 1600 N. At 20 m/s the power is P = Fv = 32 kW. Downhill the weight component helps: F = R − mg sin α, which can be zero or negative.</figcaption>
 </figure>
 
-**Acceleration at a given speed, and the steady speed.** At speed $v$ the driving force is $F=\dfrac Pv$, so Newton's second law along the road gives $ma=\dfrac Pv-R$ (add $mg\sin\alpha$ on a slope). The acceleration is greatest at low speed and falls as $v$ rises. The **steady (maximum) speed** is where $a=0$. Then $F=R$, so $v=\dfrac PR$. Example: $P=24$ kW, $m=1000$ kg, $R=2000$ N: $a=\dfrac{24}{v}-2$, which is $4,\ 2,\ 1$ at $v=4,6,8$ and $0$ at $v=12$ m/s.
+**Acceleration at a given speed, and the steady speed.**
+
+At speed $v$ the driving force is $F=\dfrac Pv$. Newton's second law along the road gives
+
+$$ma=\dfrac Pv-R\qquad(\text{on a slope, also include } mg\sin\alpha)$$
+
+- The acceleration is greatest at low speed and falls as $v$ rises.
+- The **steady (maximum) speed** is where $a=0$. Then $F=R$, so $v=\dfrac PR$.
+
+**Example:** $P=24$ kW, $m=1000$ kg, $R=2000$ N, so $a=\dfrac{24}{v}-2$.
+
+| $v$ (m/s) | 4 | 6 | 8 | 12 |
+|---|---|---|---|---|
+| $a$ (m/s²) | 4 | 2 | 1 | 0 |
 
 **Inverse power conditions.** When two accelerations at two speeds are given, write $ma=\dfrac Pv-R$ twice and subtract to find $P$ and $R$. Example ($1000$ kg): $a=2$ at $6$ m/s and $a=0.5$ at $12$ m/s give $\dfrac P6-R=2000$ and $\dfrac P{12}-R=500$. Subtracting: $\dfrac P{12}=1500$, so $P=18\,000$ W and $R=1000$ N; the maximum speed is $\dfrac{18000}{1000}=18$ m/s.
 
 **Average power from energy.** $\text{average power}=\dfrac{\text{total work done by the driving force}}{\text{time}}$. For the work–energy principle with a constant power over time $t$: $Pt-Rs-mgh=\Delta(\tfrac12mv^2)$. Use this when the *distance* travelled is given; use $F=\dfrac Pv$ with Newton's law when the speed or acceleration at an instant is given.
 
-**Towing.** For a car pulling a trailer with a tow-bar or rope, find the total driving force from $F=\dfrac Pv$, treat the pair as one system for $a$, then take the trailer alone for the tow force. Example: total mass $1500$ kg, total resistance $600$ N, $P=30$ kW at $10$ m/s: $F=3000$ N, $a=\dfrac{3000-600}{1500}=1.6$. Trailer ($500$ kg, resistance $200$ N): $T-200=500(1.6)$, so $T=1000$ N.
+**Towing.** A car pulls a trailer with a tow-bar or rope.
+
+1. Find the total driving force from $F=\dfrac Pv$.
+2. Treat the pair as one system to find $a$.
+3. Take the trailer alone to find the tow force.
+
+**Example:** total mass $1500$ kg, total resistance $600$ N, $P=30$ kW at $10$ m/s.
+
+1. $F=3000$ N.
+2. $a=\dfrac{3000-600}{1500}=1.6$.
+3. Trailer ($500$ kg, resistance $200$ N): $T-200=500(1.6)$, so $T=1000$ N.
 
 **Efficiency.** If only part of the input power does useful work, efficiency $=\dfrac{\text{useful power}}{\text{input power}}$. Lifting a load at a steady speed: useful power $=mgv$; the rest is lost to friction and heat.
 
@@ -805,7 +828,13 @@ Particle $W$, of mass $3\,\text{kg}$, and particle $X$, of mass $5\,\text{kg}$, 
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover constant power compared with constant force, an energy balance with power and resistance, and a car going up and down a hill. These are often the hardest questions on Paper 4.
+Revisit this chapter at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q3, Q5, Q7 and Q8 cold, without looking at the solutions. They cover:
+
+- Constant power compared with constant force.
+- An energy balance with power and resistance.
+- A car going up and down a hill.
+
+These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 

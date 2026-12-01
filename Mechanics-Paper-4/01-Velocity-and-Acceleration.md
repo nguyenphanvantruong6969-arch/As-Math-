@@ -87,7 +87,13 @@ Distance and displacement differ when the object turns back. Distance only ever 
 
 **Acceleration** is how fast the velocity changes. In a straight line it also has a sign.
 
-**Deceleration** means the speed is falling. It does not always mean the acceleration is negative. Suppose an object moves in the negative direction and slows down. Its velocity goes from, say, $-15$ to $-9$. That is an increase, so the acceleration is **positive** (Example 2). Always work out the signed acceleration first. Describe it in words only at the end.
+**Deceleration** means the speed is falling. It does **not** always mean the acceleration is negative.
+
+- Example: an object moves in the negative direction and slows down.
+- Its velocity goes from $-15$ to $-9$. That is an increase.
+- So the acceleration is **positive** (Example 2).
+
+**Rule:** work out the signed acceleration first. Describe it in words only at the end.
 
 ### 1.3 — Equations of constant acceleration (SUVAT)
 
@@ -307,15 +313,70 @@ Sometimes the velocity changes **instantly**, for example when a ball bounces of
 
 To find displacement or distance across a jump, treat it as a multi-stage problem. Split the motion at the jump and work out each stage. The jump itself lasts no time, so it adds no area.
 
-**Average and instantaneous velocity on a curved $s$–$t$ graph.** On a curve the gradient changes from point to point. The **gradient of the chord** between two points is the *average* velocity over that interval; the **gradient of the tangent** at one point is the *instantaneous* velocity at that moment. For $s=t^2$: between $t=2$ and $t=4$ the average velocity is $\dfrac{16-4}{2}=6$ m/s, while at $t=2$ the instantaneous velocity is $\dfrac{ds}{dt}=2t=4$ m/s.
+**Average and instantaneous velocity on a curved $s$–$t$ graph.**
 
-**Constructing a graph from a description.** Sketch one straight piece per stage. For an $s$–$t$ graph the gradient of each piece is that stage's velocity (flat = at rest, downhill = moving back). For a $v$–$t$ graph the gradient is that stage's acceleration and the areas give the displacements. Label the end of each stage with its time and value, and check that the final point agrees with any total given in the question.
+On a curve the gradient changes from point to point.
 
-**Unknown stage from a total-distance condition.** If the total distance is given but the length of one stage is not, the total area under the $v$–$t$ graph equals the total distance. Example: a car accelerates from rest at $2\ \mathrm{m\,s^{-2}}$ for $5$ s (reaching $10$ m/s, distance $25$ m), cruises for $T$ s, then brakes at $5\ \mathrm{m\,s^{-2}}$ (taking $2$ s, distance $10$ m). Total distance $100$ m gives $25+10T+10=100$, so $T=6.5$ s.
+- **Gradient of the chord** between two points = *average* velocity over that interval.
+- **Gradient of the tangent** at one point = *instantaneous* velocity at that moment.
 
-**Inverse conditions and shared end points.** When two motions end at the same place or time, set their displacements equal and solve for the unknown. Example: car $A$ moves at a constant $12\ \mathrm{m\,s^{-1}}$; car $B$ starts from rest at the same point and instant with acceleration $a$. They meet after $8$ s: $12\times8=\tfrac12a\times8^2$, so $96=32a$ and $a=3\ \mathrm{m\,s^{-2}}$. At that moment $B$ has speed $3\times8=24$ m/s, twice $A$'s.
+**Example:** $s=t^2$.
 
-**Vertical motion with a common clock.** Take upward as positive and $a=-10\ \mathrm{m\,s^{-2}}$. Write each particle's height against the *same* time $t$, then equate. Example: $A$ is thrown up at $20$ m/s from the ground and $B$ is dropped from $20$ m at the same instant: $h_A=20t-5t^2$ and $h_B=20-5t^2$, equal when $t=1$ s at height $15$ m. $A$ reaches its highest point when $v=20-10t=0$, at $t=2$ s ($20$ m), and lands at $t=4$ s.
+- Average velocity from $t=2$ to $t=4$: $\dfrac{16-4}{2}=6$ m/s.
+- Instantaneous velocity at $t=2$: $\dfrac{ds}{dt}=2t=4$ m/s.
+
+**Constructing a graph from a description.**
+
+Sketch one straight piece per stage.
+
+| Graph | Gradient of each piece | Also |
+|---|---|---|
+| $s$–$t$ | that stage's velocity | flat = at rest, downhill = moving back |
+| $v$–$t$ | that stage's acceleration | area = displacement |
+
+- Label the end of each stage with its time and value.
+- Check the final point agrees with any total given in the question.
+
+**Unknown stage from a total-distance condition.**
+
+If the total distance is given but one stage's length is not: total area under the $v$–$t$ graph = total distance.
+
+**Example:** a car
+
+1. accelerates from rest at $2\ \mathrm{m\,s^{-2}}$ for $5$ s: reaches $10$ m/s, covers $25$ m;
+2. cruises for $T$ s: covers $10T$ m;
+3. brakes at $5\ \mathrm{m\,s^{-2}}$: takes $2$ s, covers $10$ m.
+
+Total distance is $100$ m:
+
+$$25+10T+10=100 \implies T=6.5\text{ s}$$
+
+**Inverse conditions and shared end points.**
+
+When two motions end at the same place or time, set their displacements equal and solve for the unknown.
+
+**Example:**
+
+- Car $A$: constant $12\ \mathrm{m\,s^{-1}}$.
+- Car $B$: starts from rest at the same point and instant, acceleration $a$.
+- They meet after $8$ s:
+
+$$12\times8=\tfrac12a\times8^2 \implies 96=32a \implies a=3\ \mathrm{m\,s^{-2}}$$
+
+At that moment $B$'s speed is $3\times8=24$ m/s, twice $A$'s.
+
+**Vertical motion with a common clock.**
+
+1. Take upward as positive, so $a=-10\ \mathrm{m\,s^{-2}}$.
+2. Write each particle's height using the *same* time $t$.
+3. Set the heights equal.
+
+**Example:** $A$ is thrown up at $20$ m/s from the ground. $B$ is dropped from $20$ m at the same instant.
+
+- $h_A=20t-5t^2$ and $h_B=20-5t^2$.
+- Equal when $t=1$ s, at height $15$ m.
+- $A$ is highest when $v=20-10t=0$: at $t=2$ s, height $20$ m.
+- $A$ lands at $t=4$ s.
 
 <figure class="graph graph--wide" id="fig-m1-discontinuity">
 <svg viewBox="0 0 740 360" width="100%" role="img" aria-label="Left: a velocity–time graph that jumps instantly from plus 4 to minus 2 metres per second at t equals 3, when a ball hits a wall. Right: the matching displacement–time graph, which rises to 12 m at t equals 3 and then falls back to 0 at t equals 9 with a sharp corner at the wall.">
@@ -955,7 +1016,14 @@ A lion is watching a zebra from $35\,\text{m}$ behind it. Both are stationary. T
 
 **b.** Using the printed model: $\tfrac14t^2-5t+\tfrac{51}2=\tfrac14(t-10)^2+\tfrac12>0$, so the lion never catches the zebra; it is closest at $t=10\,\text{s}$, when the gap is $0.5\,\text{m}$.
 
-**Check against the stated data:** with the numbers as printed, zebra $-$ lion for $t>8$ works out as $\tfrac14t^2-\tfrac72t+\tfrac{63}4$, Its lowest point is at $t=7$, which is before $t=8$. So with the given data the gap is smallest ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) *before* $t=8$, and then it grows. The printed expression seems to use slightly different data. Either way, the lion does **not** catch the zebra. Use this as practice in checking a "show that" result instead of trusting it.
+**Check against the stated data:**
+
+- With the numbers as printed, zebra $-$ lion for $t>8$ is $\tfrac14t^2-\tfrac72t+\tfrac{63}4$.
+- Its lowest point is at $t=7$, which is before $t=8$.
+- So the gap is smallest ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) *before* $t=8$, and then it grows.
+- The printed expression seems to use slightly different data.
+
+Either way, the lion does **not** catch the zebra. Use this as practice in checking a "show that" result instead of trusting it.
 
 </details>
 
@@ -1153,7 +1221,14 @@ The diagram shows the velocity–time graph for a particle $P$ which travels on 
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q2, Q5, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover the sign of a deceleration, graphs with several stages, splitting the area where the velocity changes sign, and a sudden jump in velocity. These are the types most likely to catch you out on Paper 4.
+Revisit this chapter at **+1 day**, **+3 days** and **+7 days**. Each time, re-do these cold, without looking at the solutions:
+
+- **Q2:** the sign of a deceleration.
+- **Q5:** graphs with several stages.
+- **Q7:** splitting the area where the velocity changes sign.
+- **Q8:** a sudden jump in velocity.
+
+These are the types most likely to catch you out on Paper 4.
 
 ## Further reading / real past-paper practice
 

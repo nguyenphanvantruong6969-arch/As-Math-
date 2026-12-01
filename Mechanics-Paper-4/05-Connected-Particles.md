@@ -178,15 +178,66 @@ A car towing a trailer is two connected particles moving in a straight line. The
 1. Treat car and trailer as **one system**: $a=\dfrac{\text{total driving force}-\text{total resistance}}{\text{total mass}}$. The connecting force does not appear, because it acts equally and oppositely inside the system.
 2. Then take **one** of them on its own (usually the trailer) to find the connecting force.
 
-**Choosing the system, and recovering friction.** For two particles joined by a string over a pulley, the string tension is internal to the pair, so write one equation for the whole system along the string: (driving weight) − (friction and other resistances) $=(m_1+m_2)a$. Use it first when you want $a$ or a friction force, then take one particle alone to find $T$. Example: $A$ ($5$ kg) on a rough table, $B$ ($3$ kg) hanging, and $a=2$: $30-F=8\times2$ gives $F=14$ N, and with $R=50$ N the coefficient is $\mu=\dfrac{14}{50}=0.28$.
+**Choosing the system, and recovering friction.**
 
-**Rope or rod: tension or thrust.** A light rope can only pull ($T\geq0$); it goes slack rather than push. A rigid light rod can pull or push. Take "forward on the rear body" as positive: a positive answer is a tension, a negative one a thrust. Example: $A$ ($2$ kg) is pushed by $20$ N through a rod to $B$ ($3$ kg) on a smooth surface: $20=5a$, $a=4$, and the rod pushes $B$ with $3\times4=12$ N, a thrust.
+For two particles joined by a string over a pulley, the tension is internal to the pair.
 
-**Towing numbers.** A car of mass $1200$ kg (driving force $2000$ N, resistance $300$ N) tows a $400$ kg trailer (resistance $100$ N) on a rope. Whole system: $2000-400=1600a$, $a=1$. Trailer: $T-100=400$, so $T=500$ N. If the car brakes instead and a rod joins them, the rod force can become negative. That means the rod is pushing: the trailer pushes on the car.
+1. Write **one** equation for the whole system along the string:
 
-**A cut string or a landing particle.** When the hanging particle lands (or the string is cut) the string goes slack, so the tension is $0$ and the other particle is no longer connected: re-start the equations for each stage. Example: $A$ (4 kg, on a table with $\mu=0.25$) is joined to $B$ (4 kg, hanging). While $B$ falls $1.2$ m: $40-10=8a$, $a=3.75$, giving $v^2=2\times3.75\times1.2=9$, $v=3$ m/s. After $B$ lands only friction acts on $A$: $-10=4a$, $a=-2.5$, so $A$ slides a further $\dfrac{3^2}{2\times2.5}=1.8$ m.
+$$\text{(driving weight)}-\text{(friction and other resistances)}=(m_1+m_2)a$$
 
-**A pulley at the top of a smooth slope.** Resolve along the slope for the particle on it and along the vertical for the hanging one. Example: $A$ ($5$ kg) on a smooth slope with $\sin\theta=0.6$ and $B$ ($5$ kg) hanging: $B$: $50-T=5a$; $A$: $T-30=5a$. Adding gives $20=10a$, $a=2$ and $T=40$ N. Check the direction first: $B$'s weight $50$ N exceeds $A$'s down-slope part $30$ N, so the system moves with $B$ falling.
+2. Use it first to find $a$ or a friction force.
+3. Then take one particle alone to find $T$.
+
+**Example:** $A$ ($5$ kg) on a rough table, $B$ ($3$ kg) hanging, $a=2$.
+
+- System: $30-F=8\times2$, so $F=14$ N.
+- With $R=50$ N: $\mu=\dfrac{14}{50}=0.28$.
+
+**Rope or rod: tension or thrust.**
+
+| Connector | Can it pull? | Can it push? |
+|---|---|---|
+| light rope | yes ($T\geq0$) | no, it goes slack |
+| rigid light rod | yes | yes |
+
+Take "forward on the rear body" as positive. A positive answer is a **tension**; a negative one is a **thrust**.
+
+**Example:** $A$ ($2$ kg) is pushed by $20$ N, and a rod joins it to $B$ ($3$ kg) on a smooth surface.
+
+- System: $20=5a$, so $a=4$.
+- The rod pushes $B$ with $3\times4=12$ N: a thrust.
+
+**Towing numbers.**
+
+A car of mass $1200$ kg (driving force $2000$ N, resistance $300$ N) tows a $400$ kg trailer (resistance $100$ N) on a rope.
+
+1. Whole system: $2000-400=1600a$, so $a=1$.
+2. Trailer alone: $T-100=400$, so $T=500$ N.
+
+**If the car brakes** and a rod joins them, the rod force can come out negative. That means the rod is pushing: the trailer pushes on the car.
+
+**A cut string or a landing particle.**
+
+When the hanging particle lands (or the string is cut), the string goes slack. The tension is $0$, and the particles are no longer connected. Re-start the equations for each stage.
+
+**Example:** $A$ (4 kg, on a table with $\mu=0.25$) is joined to $B$ (4 kg, hanging).
+
+1. While $B$ falls $1.2$ m: $40-10=8a$, so $a=3.75$.
+2. Speed when $B$ lands: $v^2=2\times3.75\times1.2=9$, so $v=3$ m/s.
+3. After $B$ lands, only friction acts on $A$: $-10=4a$, so $a=-2.5$.
+4. $A$ slides a further $\dfrac{3^2}{2\times2.5}=1.8$ m.
+
+**A pulley at the top of a smooth slope.**
+
+Resolve along the slope for the particle on it, and vertically for the hanging one.
+
+**Example:** $A$ ($5$ kg) on a smooth slope with $\sin\theta=0.6$; $B$ ($5$ kg) hanging.
+
+1. **Check the direction first:** $B$'s weight $50$ N is more than $A$'s down-slope part $30$ N, so $B$ falls.
+2. $B$: $50-T=5a$.
+3. $A$: $T-30=5a$.
+4. Add: $20=10a$, so $a=2$ and $T=40$ N.
 
 <figure class="graph graph--wide" id="fig-m5-tow">
 <svg viewBox="0 0 740 270" width="100%" role="img" aria-label="Free-body diagrams, to a scale of 200 N per unit, of a car towing a trailer by a light rope. The car has a 2000 N driving force forward, a 300 N resistance and the 500 N rope tension backward. The trailer has the 500 N tension forward and a 100 N resistance backward.">
@@ -357,7 +408,17 @@ flowchart TD
 
 *Particles of mass $6\,\text{kg}$ and $4\,\text{kg}$ are connected by a light string over a smooth fixed pulley and released from rest. Find (a) the acceleration, (b) the tension.*
 
-The heavier $6\,\text{kg}$ mass descends. The string is light and inextensible and the pulley is smooth, so both particles have the **same** acceleration $a$ and the tension $T$ is the same on both sides. Write $F=ma$ for each particle in its own direction of motion: $6g-T=6a$; $T-4g=4a$. Adding cancels $T$: $2g=10a \implies a=2\,\text{m}\,\text{s}^{-2}$. $T=4a+4g=8+40=48\,\text{N}$ *(check: $6g-T=60-48=12=6\times2$ ✓)*.
+The heavier $6\,\text{kg}$ mass descends.
+
+- The string is light and inextensible and the pulley is smooth.
+- So both particles have the **same** acceleration $a$, and the tension $T$ is the same on both sides.
+
+Write $F=ma$ for each particle in its own direction of motion:
+
+1. $6g-T=6a$
+2. $T-4g=4a$
+3. Add to cancel $T$: $2g=10a \implies a=2\,\text{m}\,\text{s}^{-2}$.
+4. $T=4a+4g=8+40=48\,\text{N}$ *(check: $6g-T=60-48=12=6\times2$ ✓)*.
 
 ### Example 2 — One particle on a smooth table, one hanging
 
@@ -887,7 +948,13 @@ The source screenshot for Question 13 prints exactly the same question as Q11 (9
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover friction in a connected system, spotting a thrust, and the full slope-and-pulley question. These are often the hardest questions on Paper 4.
+Revisit this chapter at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q3, Q5, Q7 and Q8 cold, without looking at the solutions. They cover:
+
+- Friction in a connected system.
+- Spotting a thrust.
+- The full slope-and-pulley question.
+
+These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 

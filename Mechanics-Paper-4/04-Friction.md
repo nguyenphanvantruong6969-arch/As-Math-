@@ -1059,7 +1059,14 @@ Lower: $P=2.536-1.958=0.578$; upper: $P=2.536+1.958=4.49$. So $0.578\le P\le4.49
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover friction while moving, a particle about to slide up, a particle that slows down and then slides back, and showing that a particle does not slide back. These are often the hardest questions on Paper 4.
+Revisit this chapter at **+1 day**, **+3 days** and **+7 days**. Each time, re-do these cold, without looking at the solutions:
+
+- **Q3:** friction while moving.
+- **Q6:** a particle about to slide up.
+- **Q7:** a particle that slows down and then slides back.
+- **Q8:** showing that a particle does not slide back.
+
+These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 

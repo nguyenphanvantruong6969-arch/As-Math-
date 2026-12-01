@@ -5,15 +5,15 @@ One row per round of `prompts/breakdown-loop.md`, top to bottom. Status: todo / 
 
 | # | Note | Page | Expect file | Hits | Status | Broken down | Kept | Checks |
 |---|---|---|---|---|---|---|---|---|
-| M4 | Mechanics-Paper-4/04-Friction.md | mech | expect_friction.py | 9 | done (pilot) | 4 | 5 | 117/117 |
-| M1 | Mechanics-Paper-4/01-Velocity-and-Acceleration.md | mech | expect_kinematics.py | 23 | todo | | | |
-| M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | mech | expect_force.py | 13 | todo | | | |
-| M3 | Mechanics-Paper-4/03-Forces-in-Two-Dimensions.md | mech | expect_forces2d.py | 14 | todo | | | |
-| M5 | Mechanics-Paper-4/05-Connected-Particles.md | mech | expect_connected.py | 17 | todo | | | |
-| M6 | Mechanics-Paper-4/06-General-Motion-in-a-Straight-Line.md | mech | expect_calcmotion.py | 10 | todo | | | |
-| M7 | Mechanics-Paper-4/07-Momentum.md | mech | expect_momentum.py | 17 | todo | | | |
-| M8 | Mechanics-Paper-4/08-Work-and-Energy.md | mech | expect_energy.py | 11 | todo | | | |
-| M9 | Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md | mech | expect_power.py | 13 | todo | | | |
+| M4 | Mechanics-Paper-4/04-Friction.md | mech | expect_friction.py | 9 | done (pilot) | 5 | 4 | 117/117 |
+| M1 | Mechanics-Paper-4/01-Velocity-and-Acceleration.md | mech | expect_kinematics.py | 23 | done | 8 | 15 | 176/176 |
+| M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | mech | expect_force.py | 13 | done | 6 | 7 | 123/123 |
+| M3 | Mechanics-Paper-4/03-Forces-in-Two-Dimensions.md | mech | expect_forces2d.py | 14 | done | 4 | 10 | 85/85 |
+| M5 | Mechanics-Paper-4/05-Connected-Particles.md | mech | expect_connected.py | 17 | done | 7 | 10 | 88/88 |
+| M6 | Mechanics-Paper-4/06-General-Motion-in-a-Straight-Line.md | mech | expect_calcmotion.py | 10 | done | 4 | 6 | 173/173 |
+| M7 | Mechanics-Paper-4/07-Momentum.md | mech | expect_momentum.py | 17 | done | 7 | 10 | 106/106 |
+| M8 | Mechanics-Paper-4/08-Work-and-Energy.md | mech | expect_energy.py | 11 | done | 7 | 4 | 92/92 |
+| M9 | Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md | mech | expect_power.py | 13 | done | 3 | 10 | 94/94 |
 | P1.0 | Pure-Mathematics-1/00-Exam-Technique.md | pure | (none) | 1 | todo | | | |
 | P1.1 | Pure-Mathematics-1/01-Quadratics.md | pure | expect_quadratics.py | 14 | todo | | | |
 | P1.2 | Pure-Mathematics-1/02-Functions.md | pure | expect_functions.py | 18 | todo | | | |

@@ -186,17 +186,70 @@ If a body's final velocity has the opposite sign to its starting velocity, that 
 
 **Sense check:** two bodies cannot pass through each other. After the collision, the body that was behind must not be moving forward faster than the body in front.
 
-**Kinetic energy before and after.** Momentum is conserved in every collision, but kinetic energy $\tfrac12mv^2$ is lost whenever the bodies coalesce or deform. Compute each side separately. Coalescence of $4$ kg at $6$ m/s with $2$ kg at rest: before $\tfrac12(4)(36)=72$ J, after $\tfrac12(6)(4^2)=48$ J, a loss of $24$ J. Separation with $v_A=-3$, $v_B=3$ for $2$ kg and $6$ kg: before $36$ J, after $9+27=36$ J, so nothing is lost (an elastic collision).
+**Kinetic energy before and after.**
 
-**Finding an unknown from a kinetic-energy loss.** Write the speed after in terms of the unknown from momentum, then put it into the energy equation. Example: $4$ kg moving at $6$ m/s coalesces with a particle of mass $m$ at rest, losing $24$ J. After: $v=\dfrac{24}{4+m}$, so $72-\tfrac12(4+m)\dfrac{24^2}{(4+m)^2}=24$, which simplifies to $72-\dfrac{288}{4+m}=24$, giving $4+m=6$ and $m=2$ kg.
+- Momentum is conserved in **every** collision.
+- Kinetic energy $\tfrac12mv^2$ is lost whenever the bodies join (coalesce) or deform.
+- Work out the kinetic energy before and after separately.
 
-**Wall rebounds.** A fixed wall cannot gain momentum noticeably, so the ball simply reverses its velocity and loses some speed. Take towards the wall as positive: a $0.5$ kg ball hits at $8$ m/s and rebounds at $6$ m/s. Change of momentum $=0.5(-6)-0.5(8)=-7$ kg m s$^{-1}$, so the wall exerts an impulse of $7$ N s. After a rebound the ball may meet another moving body, so re-do the momentum equation for each collision in turn (the speeds after the first become the speeds before the second).
+| Collision | KE before | KE after | Lost |
+|---|---|---|---|
+| $4$ kg at $6$ m/s joins $2$ kg at rest | $\tfrac12(4)(36)=72$ J | $\tfrac12(6)(4^2)=48$ J | $24$ J |
+| $2$ kg and $6$ kg separate with $v_A=-3$, $v_B=3$ | $36$ J | $9+27=36$ J | none (elastic) |
 
-**Meeting times and incoming velocities.** Two bodies starting $d$ apart and approaching at speeds $u_1$ and $u_2$ meet after $t=\dfrac{d}{u_1+u_2}$. For $d=20$, $u_1=3$, $u_2=2$: $t=4$ s, at $12$ m from the first start. Use the meeting position and time to find the speeds *at the instant of impact* before applying momentum. If the masses are $2$ kg and $3$ kg, $2(3)+3(-2)=0$, so after coalescing they are at rest.
+**Finding an unknown from a kinetic-energy loss.**
 
-**Post-impact forces and stopping.** After the collision the bodies are acted on by ordinary forces again, so use $F=ma$ and SUVAT with the post-collision speed as the initial speed. A $6$ kg joined body leaving at $4$ m/s onto rough ground with $\mu=0.2$: friction $0.2\times60=12$ N, $a=-2$, so it stops after $2$ s and $\dfrac{4^2}{2\times2}=4$ m.
+1. Use momentum to write the speed after in terms of the unknown.
+2. Put it into the energy equation.
 
-**Inverse collisions: mass and incoming speed.** Express the final velocity through the unknown, then use the extra fact. A particle of mass $m$ at $6$ m/s coalesces with $3$ kg at rest and the pair moves at $2$ m/s: $6m=(m+3)2$, so $m=1.5$ kg. Check with energy: before $\tfrac12(1.5)(36)=27$ J, after $\tfrac12(4.5)(4)=9$ J, a loss of $18$ J.
+**Example:** $4$ kg at $6$ m/s joins a particle of mass $m$ at rest, losing $24$ J.
+
+1. Momentum: $v=\dfrac{24}{4+m}$.
+2. Energy: $72-\tfrac12(4+m)\dfrac{24^2}{(4+m)^2}=24$.
+3. Simplify: $72-\dfrac{288}{4+m}=24$.
+4. So $4+m=6$ and $m=2$ kg.
+
+**Wall rebounds.**
+
+A fixed wall cannot noticeably gain momentum. The ball simply reverses and loses some speed.
+
+**Example:** towards the wall is positive. A $0.5$ kg ball hits at $8$ m/s and rebounds at $6$ m/s.
+
+- Change of momentum $=0.5(-6)-0.5(8)=-7$ kg m s$^{-1}$.
+- So the wall exerts an impulse of $7$ N s.
+
+**Several collisions:** after a rebound the ball may meet another moving body. Re-do the momentum equation for each collision in turn. The speeds after the first become the speeds before the second.
+
+**Meeting times and incoming velocities.**
+
+Two bodies start $d$ apart and approach at speeds $u_1$ and $u_2$. They meet after
+
+$$t=\dfrac{d}{u_1+u_2}$$
+
+**Example:** $d=20$, $u_1=3$, $u_2=2$.
+
+1. They meet at $t=4$ s, $12$ m from the first start.
+2. Use this to find the speeds *at the instant of impact*, then apply momentum.
+3. Masses $2$ kg and $3$ kg: $2(3)+3(-2)=0$, so after joining they are at rest.
+
+**Post-impact forces and stopping.**
+
+After the collision, ordinary forces act again. Use $F=ma$ and SUVAT, with the speed after the collision as the initial speed.
+
+**Example:** a $6$ kg joined body leaves at $4$ m/s onto rough ground with $\mu=0.2$.
+
+1. Friction: $0.2\times60=12$ N, so $a=-2$.
+2. It stops after $2$ s.
+3. Distance: $\dfrac{4^2}{2\times2}=4$ m.
+
+**Inverse collisions: mass and incoming speed.**
+
+Write the final velocity using the unknown, then use the extra fact.
+
+**Example:** mass $m$ at $6$ m/s joins $3$ kg at rest; the pair moves at $2$ m/s.
+
+1. Momentum: $6m=(m+3)2$, so $m=1.5$ kg.
+2. Check with energy: before $\tfrac12(1.5)(36)=27$ J, after $\tfrac12(4.5)(4)=9$ J. Loss $=18$ J.
 
 <figure class="graph" id="fig-m7-ke">
 <svg viewBox="0 0 560 420" width="100%" role="img" aria-label="A bar chart of kinetic energy. For the coalescence of 4 kg at 6 m/s with 2 kg at rest the energy falls from 72 J to 48 J. For the separation of 2 kg at 6 m/s from 6 kg at rest, ending at minus 3 and plus 3 m/s, it stays at 36 J.">
@@ -863,7 +916,13 @@ Final: $X=0.1$, $Y=0.2$, $Z=0.8$ (all positive). Each ball is faster than the on
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, and Q7 cold, without looking at the solutions, before moving on. They cover bodies that join after meeting head-on, a body that bounces back, and deciding whether a body has changed direction. These are where sign errors happen most on Paper 4.
+Revisit this chapter at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q4, Q6 and Q7 cold, without looking at the solutions. They cover:
+
+- Bodies that join after meeting head-on.
+- A body that bounces back.
+- Deciding whether a body has changed direction.
+
+These are where sign errors happen most on Paper 4.
 
 ## Further reading / real past-paper practice
 

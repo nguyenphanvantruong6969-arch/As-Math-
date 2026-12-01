@@ -183,15 +183,58 @@ $$\text{starting KE}+\text{GPE}=\text{final KE}+\text{GPE}+\text{work done again
 <figcaption><strong>KE + GPE is constant when only gravity and smooth contact act.</strong> mg × 5 = 100 J. At h = 2: GPE = 2 × 10 × 2 = 40 J, so KE = 60 J and v = √60. At h = 0: KE = 100 J, v = 10 m/s. Energy changes form but the total does not change.</figcaption>
 </figure>
 
-**Work done by a force that varies with distance.** If the force changes along the line, the work is the area under the force–distance graph (or $\int F\,dx$). A force of $20$ N over the first $4$ m, falling steadily to $0$ at $8$ m, does $20\times4+\tfrac12\times4\times20=120$ J. Split the graph into rectangles and triangles, as with a velocity–time graph.
+**Work done by a force that varies with distance.**
 
-**Conservative transfers and curved paths.** On a smooth curved path the normal reaction is perpendicular to the motion at every instant and does no work, so only the change in height matters. For a $2$ kg ball released from rest at $5$ m, $\tfrac12mv^2=mgh$ gives $v=\sqrt{2gh}=10$ m/s at the bottom, whatever the shape. At a height of $2$ m the energy splits as $40$ J GPE and $60$ J KE, so $v=\sqrt{60}$.
+If the force changes along the line, work done = area under the force–distance graph (or $\int F\,dx$). Split the graph into rectangles and triangles, as with a velocity–time graph.
 
-**Friction, dissipation and a change of direction.** Treat each leg separately: the work done *against* friction is $F\times(\text{distance along the path})$ and it is lost to heat on **every** leg, even when the body turns round. Example: $4$ kg projected up a rough slope ($\sin\theta=0.6$, $\mu=0.5$) at $10$ m/s. Going up a distance $d$: $200=4\times10\times0.6d+16d$, so $d=5$ m (at the top, $120$ J GPE and $80$ J heat). Sliding back down the same $5$ m: KE $=120-80=40$ J, so $v=\sqrt{20}$ m/s. Check that it really slides back: $\tan\theta=0.75>\mu=0.5$.
+**Example:** $20$ N over the first $4$ m, then falling steadily to $0$ at $8$ m.
 
-**Work of every force on a slope.** For a move of $5$ m up a slope of rise $3$ m: pull $60$ N parallel $+300$ J; weight $-40\times3=-120$ J; friction $-16\times5=-80$ J; normal reaction $0$. The sum, $+100$ J, is the change in KE. Always use the vertical height for gravity and the distance along the path for friction and the pull.
+$$W=20\times4+\tfrac12\times4\times20=120\text{ J}$$
 
-**Energy of a connected system.** For particles joined by a taut string, put both particles in one equation: the tension does $+Td$ on one and $-Td$ on the other, so it cancels. $A$ ($1$ kg) on a smooth table joined over a pulley to $B$ ($3$ kg) hanging, released from rest, $B$ falling $h$: $3\times10\times h=\tfrac12(1+3)v^2$, so $v^2=15h$. At $h=0.6$: $v=3$ m/s.
+**Conservative transfers and curved paths.**
+
+On a smooth curved path, the normal reaction is perpendicular to the motion at every instant. It does no work, so only the change in height matters.
+
+**Example:** a $2$ kg ball released from rest at $5$ m.
+
+- At the bottom: $\tfrac12mv^2=mgh$, so $v=\sqrt{2gh}=10$ m/s, whatever the shape.
+- At a height of $2$ m: $40$ J GPE and $60$ J KE, so $v=\sqrt{60}$.
+
+**Friction, dissipation and a change of direction.**
+
+- Treat each leg separately.
+- Work done *against* friction $=F\times(\text{distance along the path})$.
+- It is lost as heat on **every** leg, even when the body turns round.
+
+**Example:** $4$ kg projected up a rough slope ($\sin\theta=0.6$, $\mu=0.5$) at $10$ m/s.
+
+1. **Up** a distance $d$: $200=4\times10\times0.6d+16d$, so $d=5$ m. At the top: $120$ J GPE, $80$ J heat.
+2. **Check it slides back:** $\tan\theta=0.75>\mu=0.5$ ✓
+3. **Back down** the same $5$ m: KE $=120-80=40$ J, so $v=\sqrt{20}$ m/s.
+
+**Work of every force on a slope.**
+
+A move of $5$ m up a slope that rises $3$ m:
+
+| Force | Work done |
+|---|---|
+| pull, $60$ N parallel to slope | $+300$ J |
+| weight, $40$ N | $-40\times3=-120$ J |
+| friction, $16$ N | $-16\times5=-80$ J |
+| normal reaction | $0$ |
+| **total = change in KE** | $+100$ J |
+
+Use the **vertical height** for gravity, and the **distance along the path** for friction and the pull.
+
+**Energy of a connected system.**
+
+For particles joined by a taut string, put both in **one** equation. The tension does $+Td$ on one and $-Td$ on the other, so it cancels.
+
+**Example:** $A$ ($1$ kg) on a smooth table, joined over a pulley to $B$ ($3$ kg) hanging. Released from rest; $B$ falls $h$.
+
+$$3\times10\times h=\tfrac12(1+3)v^2 \implies v^2=15h$$
+
+At $h=0.6$: $v=3$ m/s.
 
 <figure class="graph" id="fig-m8-incline-work">
 <svg viewBox="0 0 500 440" width="100%" role="img" aria-label="A 4 kg block on a rough slope being pulled up it by a 60 N force parallel to the slope, with its 40 N weight, the 32 N normal reaction and 16 N friction down the slope, drawn at 10 N per unit. Each arrow is labelled with the work it does over a 5 m move up the slope.">
@@ -449,7 +492,11 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* rehearsal of the resistance-on-an-incline case, mirroring Example 8. *Watch out for:* using the $6\,\text{m}$ distance along the slope directly as the height, instead of first finding $h=6\sin25°$.
 
 **Q7 — Challenge (synthesis).** A particle of mass $2\,\text{kg}$ is projected up a rough plane inclined at $30°$ to the horizontal with initial speed $8\,\text{m}\,\text{s}^{-1}$, against a constant resistance of $5\,\text{N}$. Use energy methods to find the distance it travels up the slope before momentarily coming to rest.
-*Why it matters:* the hardest question type in this chapter. You use the full energy balance to find a distance, not a speed: initial KE $=$ GPE gained $+$ work against resistance (the final KE is zero). *Watch out for:* the KE at the start. Unlike Examples 7–8, the particle starts moving, so its starting KE is **not** zero. That KE is what gets used up on GPE and resistance.
+*Why it matters:* the hardest question type in this chapter. You use the full energy balance to find a **distance**, not a speed:
+
+$$\text{initial KE}=\text{GPE gained}+\text{work against resistance}\quad(\text{final KE}=0)$$
+
+*Watch out for:* the KE at the start. Unlike Examples 7–8, the particle is already moving, so its starting KE is **not** zero. That KE is what gets used up on GPE and resistance.
 
 ---
 
@@ -841,7 +888,13 @@ Jack has mass $70\,\text{kg}$. He works as a 'human cannon ball'. Jack is projec
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, and Q7 cold, without looking at the solutions, before moving on. They cover changes in both GPE and KE, energy lost to resistance on a slope, and the full energy balance. These are often the hardest questions on Paper 4.
+Revisit this chapter at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q3, Q6 and Q7 cold, without looking at the solutions. They cover:
+
+- Changes in both GPE and KE.
+- Energy lost to resistance on a slope.
+- The full energy balance.
+
+These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 

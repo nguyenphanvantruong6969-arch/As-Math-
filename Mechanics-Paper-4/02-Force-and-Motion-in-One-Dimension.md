@@ -45,7 +45,11 @@ This chapter introduces Newton's second law, $F=ma$. Almost every later calculat
 
 **Second law:** for an object of constant mass $m$, resultant force $F=ma$. The acceleration points in the same direction as the resultant force. You will use this law in almost every question.
 
-**Third law:** if body $A$ pushes or pulls body $B$, then $B$ pushes or pulls $A$ with a force of the same size in the opposite direction. The two forces act on **two different bodies**. For example, a particle presses down on the ground, and the ground presses up on the particle with an equal force (see Example 1 for a common mix-up).
+**Third law:**
+
+- If body $A$ pushes or pulls body $B$, then $B$ pushes or pulls $A$ with a force of the same size in the opposite direction.
+- The two forces act on **two different bodies**.
+- Example: a particle presses down on the ground, and the ground presses up on the particle with an equal force (see Example 1 for a common mix-up).
 
 <figure class="graph graph--wide" id="fig-m2-third-law">
 <svg viewBox="0 0 740 380" width="100%" role="img" aria-label="Left: the two forces on a book resting on a table, its weight downwards and the table's reaction upwards, each 30 units long. Right: their partners under Newton's third law, which act on different bodies: the book pushes down on the table and the book pulls up on the Earth, again equal in size.">
@@ -231,15 +235,52 @@ For an object moving straight up or down (a lift on a cable, or a falling stone)
 
 Sometimes several forces act along the same line: a driving force, a pull and a resistance. You just get more terms in $F_{\text{net}}$. A resistance given as a number is subtracted from the forces that push the object along. (A resistance worked out from a coefficient of friction, $F=\mu R$, belongs to [Chapter 4](04-Friction.md).)
 
-**Contact force on a person in a lift.** The reading on a scale (the contact force $R$ between floor and person) is not the weight when the lift accelerates. For a person of mass $60$ kg, up positive: $R-600=60a$. Accelerating up at $1.8\ \mathrm{m\,s^{-2}}$: $R=60(10+1.8)=708$ N (feels heavier). Accelerating downward at $1.8$: $R=60(10-1.8)=492$ N (feels lighter). In free fall $a=-10$ and $R=0$.
+**Contact force on a person in a lift.**
 
-**Recovering forces and masses from data.** Each run of an experiment gives one equation $F-R=ma$. With two runs you can find both the mass and the unknown resistance: pulls of $60$ N and $90$ N produce accelerations $1.5$ and $3\ \mathrm{m\,s^{-2}}$, so $60-R=1.5m$ and $90-R=3m$. Subtract: $30=1.5m$, so $m=20$ kg and $R=30$ N. Always state the positive direction and check by substituting back into both equations.
+The scale reading (the contact force $R$ between floor and person) is **not** the weight when the lift accelerates.
 
-**Dynamics linked to a motion graph.** On a $v$–$t$ graph the gradient is $a$, and then $F_{\text{net}}=ma$ gives the resultant in each stage; from the resultant you recover an unknown driving or braking force by adding or subtracting the known resistance. Example: an $800$ kg car with $600$ N resistance speeds up at $2\ \mathrm{m\,s^{-2}}$: resultant $1600$ N, so the driving force is $2200$ N; at constant speed the driving force equals the resistance, $600$ N.
+Person of mass $60$ kg, up positive: $R-600=60a$.
+
+| Lift | Contact force | Feels |
+|---|---|---|
+| accelerating up at $1.8\ \mathrm{m\,s^{-2}}$ | $R=60(10+1.8)=708$ N | heavier |
+| accelerating down at $1.8\ \mathrm{m\,s^{-2}}$ | $R=60(10-1.8)=492$ N | lighter |
+| free fall, $a=-10$ | $R=0$ | weightless |
+
+**Recovering forces and masses from data.**
+
+Each run of an experiment gives one equation $F-R=ma$. Two runs let you find both the mass and the unknown resistance.
+
+**Example:** pulls of $60$ N and $90$ N give accelerations $1.5$ and $3\ \mathrm{m\,s^{-2}}$.
+
+1. Write both equations: $60-R=1.5m$ and $90-R=3m$.
+2. Subtract: $30=1.5m$, so $m=20$ kg.
+3. Substitute back: $R=30$ N.
+
+Always state the positive direction, and check by substituting into both equations.
+
+**Dynamics linked to a motion graph.**
+
+1. On a $v$–$t$ graph, the gradient of each stage is $a$.
+2. $F_{\text{net}}=ma$ gives the resultant force in that stage.
+3. Add or subtract the known resistance to find an unknown driving or braking force.
+
+**Example:** an $800$ kg car with $600$ N resistance.
+
+- Speeding up at $2\ \mathrm{m\,s^{-2}}$: resultant $1600$ N, so driving force $=2200$ N.
+- At constant speed: driving force = resistance $=600$ N.
 
 **Inverse dynamics from a stopping condition.** If the stopping distance or time is given, find the (negative) acceleration first, then the force. A $1000$ kg car brakes from $20$ m/s to rest in $40$ m: $0=20^2+2a(40)$ gives $a=-5$, so the (constant) braking resultant is $1000\times5=5000$ N, and the stopping time is $\dfrac{20}{5}=4$ s.
 
-**A cut string or cable.** At the instant the cable is cut the tension is $0$: only the weight acts, so $a=-10\ \mathrm{m\,s^{-2}}$ even if the crate is still moving upward. Example: a crate rising at $5$ m/s at height $10$ m: $h=10+5t-5t^2$. It rises until $v=5-10t=0$ ($t=0.5$ s, $h=11.25$ m) and lands when $h=0$, which gives $t^2-t-2=0$, so $t=2$ s, with $v=-15$ m/s.
+**A cut string or cable.**
+
+At the instant the cable is cut, the tension is $0$. Only the weight acts, so $a=-10\ \mathrm{m\,s^{-2}}$, even if the crate is still moving upward.
+
+**Example:** a crate rising at $5$ m/s at height $10$ m.
+
+- Height: $h=10+5t-5t^2$.
+- It rises until $v=5-10t=0$: $t=0.5$ s, $h=11.25$ m.
+- It lands when $h=0$: $t^2-t-2=0$, so $t=2$ s, with $v=-15$ m/s.
 
 <figure class="graph" id="fig-m2-vt-forces">
 <svg viewBox="0 0 560 400" width="100%" role="img" aria-label="A velocity–time graph for an 800 kg car with a constant 600 N resistance: speeding up at 2 m/s squared for 5 s, cruising at 10 m/s until t equals 15, then braking at 2.5 m/s squared to rest at t equals 19.">
@@ -980,7 +1021,13 @@ Sketch: straight line from $(0,0)$ to $(1,10)$, then a shallower straight line t
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q1, Q4, and Q7 cold, without looking at the solutions, before moving on. They cover Newton's third-law pairs, choosing the positive direction in vertical motion, and several forces along one line. These are where sign errors and mix-ups happen most on Paper 4.
+Revisit this chapter at **+1 day**, **+3 days** and **+7 days**. Each time, re-do these cold, without looking at the solutions:
+
+- **Q1:** Newton's third-law pairs.
+- **Q4:** choosing the positive direction in vertical motion.
+- **Q7:** several forces along one line.
+
+These are where sign errors and mix-ups happen most on Paper 4.
 
 ## Further reading / real past-paper practice
 

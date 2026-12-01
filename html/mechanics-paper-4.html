@@ -787,7 +787,13 @@ ol.flow{ list-style:none; margin:0; padding:0; display:flex; flex-direction:colu
 </figure>
 <h3 id="topic-M1-12--acceleration">1.2 — Acceleration</h3>
 <p><strong>Acceleration</strong> is how fast the velocity changes. In a straight line it also has a sign.</p>
-<p><strong>Deceleration</strong> means the speed is falling. It does not always mean the acceleration is negative. Suppose an object moves in the negative direction and slows down. Its velocity goes from, say, $-15$ to <span class="nobr">$-9$.</span> That is an increase, so the acceleration is <strong>positive</strong> (Example 2). Always work out the signed acceleration first. Describe it in words only at the end.</p>
+<p><strong>Deceleration</strong> means the speed is falling. It does <strong>not</strong> always mean the acceleration is negative.</p>
+<ul>
+<li>Example: an object moves in the negative direction and slows down.</li>
+<li>Its velocity goes from $-15$ to <span class="nobr">$-9$.</span> That is an increase.</li>
+<li>So the acceleration is <strong>positive</strong> (Example 2).</li>
+</ul>
+<p class="callout callout--key"><strong>Rule:</strong> work out the signed acceleration first. Describe it in words only at the end.</p>
 <h3 id="topic-M1-13--equations-of-constant-acceleration-suvat">1.3 — Equations of constant acceleration (SUVAT)</h3>
 <p>When the acceleration $a$ is <strong>constant</strong>, five quantities are linked:
 $s$ = displacement, $u$ = starting velocity, $v$ = final velocity, $a$ = acceleration, $t$ = time.
@@ -994,11 +1000,77 @@ Each equation leaves out one of the five quantities. When you know three of them
 <p>Sometimes the velocity changes <strong>instantly</strong>, for example when a ball bounces off a wall. This is called a <strong>discontinuity</strong>. On a <strong>velocity–time</strong> graph the line jumps straight up or down at that moment.</p>
 <p><strong>Displacement can never jump.</strong> An object cannot teleport, so its position changes smoothly even during a bounce. On a <strong>displacement–time</strong> graph the bounce shows as a <strong>sharp corner</strong>: the gradient changes suddenly, but the line itself is unbroken (Examples 9–10).</p>
 <p>To find displacement or distance across a jump, treat it as a multi-stage problem. Split the motion at the jump and work out each stage. The jump itself lasts no time, so it adds no area.</p>
-<p><strong>Average and instantaneous velocity on a curved $s$–$t$ graph.</strong> On a curve the gradient changes from point to point. The <strong>gradient of the chord</strong> between two points is the <em>average</em> velocity over that interval; the <strong>gradient of the tangent</strong> at one point is the <em>instantaneous</em> velocity at that moment. For <span class="nobr">$s=t^2$:</span> between $t=2$ and $t=4$ the average velocity is $(16-4)/2=6$ m/s, while at $t=2$ the instantaneous velocity is $ds/dt=2t=4$ m/s.</p>
-<p><strong>Constructing a graph from a description.</strong> Sketch one straight piece per stage. For an $s$–$t$ graph the gradient of each piece is that stage's velocity (flat = at rest, downhill = moving back). For a $v$–$t$ graph the gradient is that stage's acceleration and the areas give the displacements. Label the end of each stage with its time and value, and check that the final point agrees with any total given in the question.</p>
-<p><strong>Unknown stage from a total-distance condition.</strong> If the total distance is given but the length of one stage is not, the total area under the $v$–$t$ graph equals the total distance. Example: a car accelerates from rest at $2\ \mathrm{m\,s^{-2}}$ for $5$ s (reaching $10$ m/s, distance $25$ m), cruises for $T$ s, then brakes at $5\ \mathrm{m\,s^{-2}}$ (taking $2$ s, distance $10$ m). Total distance $100$ m gives <span class="nobr">$25+10T+10=100$,</span> so $T=6.5$ s.</p>
-<p><strong>Inverse conditions and shared end points.</strong> When two motions end at the same place or time, set their displacements equal and solve for the unknown. Example: car $A$ moves at a constant <span class="nobr">$12\ \mathrm{m\,s^{-1}}$;</span> car $B$ starts from rest at the same point and instant with acceleration <span class="nobr">$a$.</span> They meet after $8$ s: $12\times8=$ <span class="nobr">$(1/2)a\times8^2$,</span> so $96=32a$ and <span class="nobr">$a=3\ \mathrm{m\,s^{-2}}$.</span> At that moment $B$ has speed $3\times8=24$ m/s, twice $A$'s.</p>
-<p><strong>Vertical motion with a common clock.</strong> Take upward as positive and <span class="nobr">$a= -10\ \mathrm{m\,s^{-2}}$.</span> Write each particle's height against the <em>same</em> time <span class="nobr">$t$,</span> then equate. Example: $A$ is thrown up at $20$ m/s from the ground and $B$ is dropped from $20$ m at the same instant: $h_A=20t-5t^2$ and <span class="nobr">$h_B=20-5t^2$,</span> equal when $t=1$ s at height $15$ m. $A$ reaches its highest point when <span class="nobr">$v=20-10t=0$,</span> at $t=2$ s ($20$ m), and lands at $t=4$ s.</p>
+<p><strong>Average and instantaneous velocity on a curved $s$–$t$ graph.</strong></p>
+<p>On a curve the gradient changes from point to point.</p>
+<ul>
+<li><strong>Gradient of the chord</strong> between two points = <em>average</em> velocity over that interval.</li>
+<li><strong>Gradient of the tangent</strong> at one point = <em>instantaneous</em> velocity at that moment.</li>
+</ul>
+<p><strong>Example:</strong> <span class="nobr">$s=t^2$.</span></p>
+<ul>
+<li>Average velocity from $t=2$ to <span class="nobr">$t=4$:</span> $(16-4)/2=6$ m/s.</li>
+<li>Instantaneous velocity at <span class="nobr">$t=2$:</span> $ds/dt=2t=4$ m/s.</li>
+</ul>
+<p><strong>Constructing a graph from a description.</strong></p>
+<p>Sketch one straight piece per stage.</p>
+<table>
+<thead>
+<tr>
+<th>Graph</th>
+<th>Gradient of each piece</th>
+<th>Also</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$s$–$t$</td>
+<td>that stage's velocity</td>
+<td>flat = at rest, downhill = moving back</td>
+</tr>
+<tr>
+<td>$v$–$t$</td>
+<td>that stage's acceleration</td>
+<td>area = displacement</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Label the end of each stage with its time and value.</li>
+<li>Check the final point agrees with any total given in the question.</li>
+</ul>
+<p><strong>Unknown stage from a total-distance condition.</strong></p>
+<p>If the total distance is given but one stage's length is not: total area under the $v$–$t$ graph = total distance.</p>
+<p><strong>Example:</strong> a car</p>
+<ol>
+<li>accelerates from rest at $2\ \mathrm{m\,s^{-2}}$ for $5$ s: reaches $10$ m/s, covers $25$ m;</li>
+<li>cruises for $T$ s: covers $10T$ m;</li>
+<li>brakes at <span class="nobr">$5\ \mathrm{m\,s^{-2}}$:</span> takes $2$ s, covers $10$ m.</li>
+</ol>
+<p>Total distance is $100$ m:</p>
+<p>$$25+10T+10=100 \implies T=6.5\text{ s}$$</p>
+<p><strong>Inverse conditions and shared end points.</strong></p>
+<p>When two motions end at the same place or time, set their displacements equal and solve for the unknown.</p>
+<p><strong>Example:</strong></p>
+<ul>
+<li>Car <span class="nobr">$A$:</span> constant <span class="nobr">$12\ \mathrm{m\,s^{-1}}$.</span></li>
+<li>Car <span class="nobr">$B$:</span> starts from rest at the same point and instant, acceleration <span class="nobr">$a$.</span></li>
+<li>They meet after $8$ s:</li>
+</ul>
+<p>$$\begin{aligned}12\times8=\tfrac12a\times8^2 &amp;\implies 96=32a \\ &amp;\implies a=3\ \mathrm{m\,s^{-2}}\end{aligned}$$</p>
+<p>At that moment $B$'s speed is $3\times8=24$ m/s, twice $A$'s.</p>
+<p><strong>Vertical motion with a common clock.</strong></p>
+<ol>
+<li>Take upward as positive, so <span class="nobr">$a= -10\ \mathrm{m\,s^{-2}}$.</span></li>
+<li>Write each particle's height using the <em>same</em> time <span class="nobr">$t$.</span></li>
+<li>Set the heights equal.</li>
+</ol>
+<p><strong>Example:</strong> $A$ is thrown up at $20$ m/s from the ground. $B$ is dropped from $20$ m at the same instant.</p>
+<ul>
+<li>$h_A=20t-5t^2$ and <span class="nobr">$h_B=20-5t^2$.</span></li>
+<li>Equal when $t=1$ s, at height $15$ m.</li>
+<li>$A$ is highest when <span class="nobr">$v=20-10t=0$:</span> at $t=2$ s, height $20$ m.</li>
+<li>$A$ lands at $t=4$ s.</li>
+</ul>
 <figure class="graph graph--wide" id="fig-m1-discontinuity">
 <svg viewBox="0 0 740 360" width="100%" role="img" aria-label="Left: a velocity–time graph that jumps instantly from plus 4 to minus 2 metres per second at t equals 3, when a ball hits a wall. Right: the matching displacement–time graph, which rises to 12 m at t equals 3 and then falls back to 0 at t equals 9 with a sharp corner at the wall.">
 <g class="panel" data-frame="-1 10 -3 6 40 56 300 240">
@@ -1429,7 +1501,14 @@ $L= x^2\approx135\,\text{m}$ (134.7 m).</p>
 <summary><span class="sum-closed">Show worked solution</span><span class="sum-open">Hide worked solution</span></summary>
 <p><strong>a.</strong> At <span class="nobr">$t=8$:</span> lion $=37.5+45-2.25=$ <span class="nobr">$80.25\,\text{m}$;</span> zebra <span class="nobr">$=35+49=84\,\text{m}$.</span> Gap <span class="nobr">$=3.75\,\text{m}&gt;0$.</span> (On $5\le t\le8$ the gap is <span class="nobr">$1.25t^2-19.5t+79.75$,</span> least value $3.7\,\text{m}$ at <span class="nobr">$t=7.8$,</span> so the lion has not caught it at any earlier time either.)</p>
 <p><strong>b.</strong> Using the printed model: $(1/4)t^2-5t+51/2=$ <span class="nobr">$(1/4)(t-10)^2+1/2&gt;0$,</span> so the lion never catches the zebra; it is closest at <span class="nobr">$t=10\,\text{s}$,</span> when the gap is <span class="nobr">$0.5\,\text{m}$.</span></p>
-<p><strong>Check against the stated data:</strong> with the numbers as printed, zebra $-$ lion for $t&gt;8$ works out as <span class="nobr">$(1/4)t^2-(7/2)t+63/4$,</span> Its lowest point is at <span class="nobr">$t=7$,</span> which is before <span class="nobr">$t=8$.</span> So with the given data the gap is smallest ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) <em>before</em> <span class="nobr">$t=8$,</span> and then it grows. The printed expression seems to use slightly different data. Either way, the lion does <strong>not</strong> catch the zebra. Use this as practice in checking a &quot;show that&quot; result instead of trusting it.</p>
+<p><strong>Check against the stated data:</strong></p>
+<ul>
+<li>With the numbers as printed, zebra $-$ lion for $t&gt;8$ is <span class="nobr">$(1/4)t^2-(7/2)t+63/4$.</span></li>
+<li>Its lowest point is at <span class="nobr">$t=7$,</span> which is before <span class="nobr">$t=8$.</span></li>
+<li>So the gap is smallest ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) <em>before</em> <span class="nobr">$t=8$,</span> and then it grows.</li>
+<li>The printed expression seems to use slightly different data.</li>
+</ul>
+<p>Either way, the lion does <strong>not</strong> catch the zebra. Use this as practice in checking a &quot;show that&quot; result instead of trusting it.</p>
 </details>
 </div></article>
 <article class="card card--sample" id="topic-M1-sample-q10--overtaking-a-tractor-problem-solving"><header class="card-head"><div class="sq-meta"><span class="badge badge--sample" id="topic-M1-sq10">Q10</span><span class="chip chip--problem">Problem solving</span><a class="chip chip--type" href="#topic-M1-type-c" title="Two bodies: catch-up, meet or overtake">Type C · workflow</a></div><h3>Overtaking a tractor</h3></header><div class="card-body">
@@ -1566,7 +1645,14 @@ $V=230.8$ gives <span class="nobr">$T_2&lt;0$,</span> so <span class="nobr">$V=2
 </div></article>
 </section>
 <section class="blk blk--recall" id="topic-M1-spaced-recall" aria-labelledby="topic-M1-spaced-recall-h"><h2 id="topic-M1-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q2, Q5, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover the sign of a deceleration, graphs with several stages, splitting the area where the velocity changes sign, and a sudden jump in velocity. These are the types most likely to catch you out on Paper 4.</p>
+<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong> and <strong>+7 days</strong>. Each time, re-do these cold, without looking at the solutions:</p>
+<ul>
+<li><strong>Q2:</strong> the sign of a deceleration.</li>
+<li><strong>Q5:</strong> graphs with several stages.</li>
+<li><strong>Q7:</strong> splitting the area where the velocity changes sign.</li>
+<li><strong>Q8:</strong> a sudden jump in velocity.</li>
+</ul>
+<p>These are the types most likely to catch you out on Paper 4.</p>
 </section>
 <section class="blk blk--reading" id="topic-M1-further-reading--real-past-paper-practice" aria-labelledby="topic-M1-further-reading--real-past-paper-practice-h"><h2 id="topic-M1-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
@@ -1670,7 +1756,12 @@ $V=230.8$ gives <span class="nobr">$T_2&lt;0$,</span> so <span class="nobr">$V=2
 <article class="card card--step" id="topic-M2-step-1--newtons-three-laws-of-motion"><header class="card-head"><span class="badge">Step 1</span><h3>Newton's three laws of motion</h3></header><div class="card-body">
 <p><strong>First law:</strong> an object stays at rest, or keeps moving at constant velocity, unless a resultant force acts on it. (The <strong>resultant</strong> force is the single force that has the same effect as all the forces together.)</p>
 <p><strong>Second law:</strong> for an object of constant mass <span class="nobr">$m$,</span> resultant force <span class="nobr">$F=ma$.</span> The acceleration points in the same direction as the resultant force. You will use this law in almost every question.</p>
-<p><strong>Third law:</strong> if body $A$ pushes or pulls body <span class="nobr">$B$,</span> then $B$ pushes or pulls $A$ with a force of the same size in the opposite direction. The two forces act on <strong>two different bodies</strong>. For example, a particle presses down on the ground, and the ground presses up on the particle with an equal force (see Example 1 for a common mix-up).</p>
+<p><strong>Third law:</strong></p>
+<ul>
+<li>If body $A$ pushes or pulls body <span class="nobr">$B$,</span> then $B$ pushes or pulls $A$ with a force of the same size in the opposite direction.</li>
+<li>The two forces act on <strong>two different bodies</strong>.</li>
+<li>Example: a particle presses down on the ground, and the ground presses up on the particle with an equal force (see Example 1 for a common mix-up).</li>
+</ul>
 <figure class="graph graph--wide" id="fig-m2-third-law">
 <svg viewBox="0 0 740 380" width="100%" role="img" aria-label="Left: the two forces on a book resting on a table, its weight downwards and the table's reaction upwards, each 30 units long. Right: their partners under Newton's third law, which act on different bodies: the book pushes down on the table and the book pulls up on the Earth, again equal in size.">
 <g class="panel" data-frame="-3 3 -4 4 40 50 270 270">
@@ -1848,11 +1939,64 @@ $$F_{\text{net}}=ma$$</li>
 </div></article>
 <article class="card card--step" id="topic-M2-step-5--general-straight-line-motion-under-several-forces"><header class="card-head"><span class="badge">Step 5</span><h3>General straight-line motion under several forces</h3></header><div class="card-body">
 <p>Sometimes several forces act along the same line: a driving force, a pull and a resistance. You just get more terms in <span class="nobr">$F_{\text{net}}$.</span> A resistance given as a number is subtracted from the forces that push the object along. (A resistance worked out from a coefficient of friction, <span class="nobr">$F=\mu R$,</span> belongs to <a href="#topic-M4">Chapter 4</a>.)</p>
-<p><strong>Contact force on a person in a lift.</strong> The reading on a scale (the contact force $R$ between floor and person) is not the weight when the lift accelerates. For a person of mass $60$ kg, up positive: <span class="nobr">$R-600=60a$.</span> Accelerating up at <span class="nobr">$1.8\ \mathrm{m\,s^{-2}}$:</span> $R=60(10+1.8)=708$ N (feels heavier). Accelerating downward at <span class="nobr">$1.8$:</span> $R=60(10-1.8)=492$ N (feels lighter). In free fall $a=-10$ and <span class="nobr">$R=0$.</span></p>
-<p><strong>Recovering forces and masses from data.</strong> Each run of an experiment gives one equation <span class="nobr">$F-R=ma$.</span> With two runs you can find both the mass and the unknown resistance: pulls of $60$ N and $90$ N produce accelerations $1.5$ and <span class="nobr">$3\ \mathrm{m\,s^{-2}}$,</span> so $60-R=1.5m$ and <span class="nobr">$90-R=3m$.</span> Subtract: <span class="nobr">$30=1.5m$,</span> so $m=20$ kg and $R=30$ N. Always state the positive direction and check by substituting back into both equations.</p>
-<p><strong>Dynamics linked to a motion graph.</strong> On a $v$–$t$ graph the gradient is <span class="nobr">$a$,</span> and then $F_{\text{net}}=ma$ gives the resultant in each stage; from the resultant you recover an unknown driving or braking force by adding or subtracting the known resistance. Example: an $800$ kg car with $600$ N resistance speeds up at <span class="nobr">$2\ \mathrm{m\,s^{-2}}$:</span> resultant $1600$ N, so the driving force is $2200$ N; at constant speed the driving force equals the resistance, $600$ N.</p>
+<p><strong>Contact force on a person in a lift.</strong></p>
+<p>The scale reading (the contact force $R$ between floor and person) is <strong>not</strong> the weight when the lift accelerates.</p>
+<p>Person of mass $60$ kg, up positive: <span class="nobr">$R-600=60a$.</span></p>
+<table>
+<thead>
+<tr>
+<th>Lift</th>
+<th>Contact force</th>
+<th>Feels</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>accelerating up at $1.8\ \mathrm{m\,s^{-2}}$</td>
+<td>$R=60(10+1.8)=708$ N</td>
+<td>heavier</td>
+</tr>
+<tr>
+<td>accelerating down at $1.8\ \mathrm{m\,s^{-2}}$</td>
+<td>$R=60(10-1.8)=492$ N</td>
+<td>lighter</td>
+</tr>
+<tr>
+<td>free fall, $a=-10$</td>
+<td>$R=0$</td>
+<td>weightless</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Recovering forces and masses from data.</strong></p>
+<p>Each run of an experiment gives one equation <span class="nobr">$F-R=ma$.</span> Two runs let you find both the mass and the unknown resistance.</p>
+<p><strong>Example:</strong> pulls of $60$ N and $90$ N give accelerations $1.5$ and <span class="nobr">$3\ \mathrm{m\,s^{-2}}$.</span></p>
+<ol>
+<li>Write both equations: $60-R=1.5m$ and <span class="nobr">$90-R=3m$.</span></li>
+<li>Subtract: <span class="nobr">$30=1.5m$,</span> so $m=20$ kg.</li>
+<li>Substitute back: $R=30$ N.</li>
+</ol>
+<p>Always state the positive direction, and check by substituting into both equations.</p>
+<p><strong>Dynamics linked to a motion graph.</strong></p>
+<ol>
+<li>On a $v$–$t$ graph, the gradient of each stage is <span class="nobr">$a$.</span></li>
+<li>$F_{\text{net}}=ma$ gives the resultant force in that stage.</li>
+<li>Add or subtract the known resistance to find an unknown driving or braking force.</li>
+</ol>
+<p><strong>Example:</strong> an $800$ kg car with $600$ N resistance.</p>
+<ul>
+<li>Speeding up at <span class="nobr">$2\ \mathrm{m\,s^{-2}}$:</span> resultant $1600$ N, so driving force $=2200$ N.</li>
+<li>At constant speed: driving force = resistance $=600$ N.</li>
+</ul>
 <p><strong>Inverse dynamics from a stopping condition.</strong> If the stopping distance or time is given, find the (negative) acceleration first, then the force. A $1000$ kg car brakes from $20$ m/s to rest in $40$ m: $0=20^2+2a(40)$ gives <span class="nobr">$a=-5$,</span> so the (constant) braking resultant is $1000\times5=5000$ N, and the stopping time is $20/5=4$ s.</p>
-<p><strong>A cut string or cable.</strong> At the instant the cable is cut the tension is <span class="nobr">$0$:</span> only the weight acts, so $a= -10\ \mathrm{m\,s^{-2}}$ even if the crate is still moving upward. Example: a crate rising at $5$ m/s at height $10$ m: <span class="nobr">$h=10+5t-5t^2$.</span> It rises until $v=5-10t=0$ ($t=0.5$ s, $h=11.25$ m) and lands when <span class="nobr">$h=0$,</span> which gives <span class="nobr">$t^2-t-2=0$,</span> so $t=2$ s, with $v=-15$ m/s.</p>
+<p><strong>A cut string or cable.</strong></p>
+<p>At the instant the cable is cut, the tension is <span class="nobr">$0$.</span> Only the weight acts, so <span class="nobr">$a= -10\ \mathrm{m\,s^{-2}}$,</span> even if the crate is still moving upward.</p>
+<p><strong>Example:</strong> a crate rising at $5$ m/s at height $10$ m.</p>
+<ul>
+<li>Height: <span class="nobr">$h=10+5t-5t^2$.</span></li>
+<li>It rises until <span class="nobr">$v=5-10t=0$:</span> $t=0.5$ s, $h=11.25$ m.</li>
+<li>It lands when <span class="nobr">$h=0$:</span> <span class="nobr">$t^2-t-2=0$,</span> so $t=2$ s, with $v=-15$ m/s.</li>
+</ul>
 <figure class="graph" id="fig-m2-vt-forces">
 <svg viewBox="0 0 560 400" width="100%" role="img" aria-label="A velocity–time graph for an 800 kg car with a constant 600 N resistance: speeding up at 2 m/s squared for 5 s, cruising at 10 m/s until t equals 15, then braking at 2.5 m/s squared to rest at t equals 19.">
 <g class="panel" data-frame="-1 21 -2 12 60 40 440 300">
@@ -2369,7 +2513,13 @@ Sketch: straight line from $(0,0)$ to <span class="nobr">$(1,10)$,</span> then a
 </div></article>
 </section>
 <section class="blk blk--recall" id="topic-M2-spaced-recall" aria-labelledby="topic-M2-spaced-recall-h"><h2 id="topic-M2-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q1, Q4, and Q7 cold, without looking at the solutions, before moving on. They cover Newton's third-law pairs, choosing the positive direction in vertical motion, and several forces along one line. These are where sign errors and mix-ups happen most on Paper 4.</p>
+<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong> and <strong>+7 days</strong>. Each time, re-do these cold, without looking at the solutions:</p>
+<ul>
+<li><strong>Q1:</strong> Newton's third-law pairs.</li>
+<li><strong>Q4:</strong> choosing the positive direction in vertical motion.</li>
+<li><strong>Q7:</strong> several forces along one line.</li>
+</ul>
+<p>These are where sign errors and mix-ups happen most on Paper 4.</p>
 </section>
 <section class="blk blk--reading" id="topic-M2-further-reading--real-past-paper-practice" aria-labelledby="topic-M2-further-reading--real-past-paper-practice-h"><h2 id="topic-M2-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
@@ -2710,9 +2860,33 @@ The mass cancels, so every particle slides down a smooth slope with the same acc
 </svg>
 <figcaption><strong>Unbalanced part of the weight: W sin θ.</strong> Across the slope the 80 N parts cancel (R = W cos θ). Along it the only force is W sin θ = 60 N, so 60 = 10a and a = g sin θ = 6 m s⁻² down the slope. The mass cancels, so every block slides at the same rate.</figcaption>
 </figure>
-<p><strong>A closed triangle of forces.</strong> Three forces in equilibrium, placed head to tail, return to the starting point and form a closed triangle. If it is a right-angled or 30°–60°–90° triangle you can read the unknown sides straight from it; otherwise use the sine or cosine rule. For a horizontal push $P$ holding weight $W$ on a smooth slope, the triangle has $W$ vertical and $P$ horizontal, so $P=W\tan\theta$ and <span class="nobr">$R=W/(\cos\theta)$.</span></p>
-<p><strong>Resultant with a prescribed component.</strong> Sometimes the question says what the resultant must look like and asks for a force. Example: forces of $8$ N along the $x$-axis and $P$ N at $60^\circ$ to it have a resultant whose $x$-component is $12$ N. Then <span class="nobr">$8+P\cos60^\circ=12$,</span> so $P=8$ N, and the $y$-component is $8\sin60^\circ=4\sqrt3$ N. Write the component equation for the stated direction first, then solve.</p>
-<p><strong>Recovering a force, an angle and a mass.</strong> A particle hangs from two strings with tensions $30$ N and $40$ N at right angles to each other. Their resultant balances the weight: $W=\sqrt{30^2+40^2}=50$ N, so the mass is $5$ kg. The $40$ N string makes angle $\theta$ with the vertical where <span class="nobr">$\cos\theta=40/50$,</span> so <span class="nobr">$\theta\approx36.9^\circ$.</span> The $30$ N string is then $53.1^\circ$ from the vertical (the two angles add to $90^\circ$). Check by resolving: horizontally $40\sin36.9^\circ= 24=$ <span class="nobr">$30\sin53.1^\circ$,</span> and vertically $40\cos36.9^\circ+30\cos53.1^\circ=$ $32+18= 50$ ✓.</p>
+<p><strong>A closed triangle of forces.</strong></p>
+<p>Three forces in equilibrium, placed head to tail, return to the start and form a <strong>closed triangle</strong>.</p>
+<ul>
+<li>Right-angled or 30°–60°–90° triangle: read the unknown sides straight from it.</li>
+<li>Any other triangle: use the sine or cosine rule.</li>
+</ul>
+<p><strong>Example:</strong> a horizontal push $P$ holds weight $W$ on a smooth slope. The triangle has $W$ vertical and $P$ horizontal, so</p>
+<p>$$\begin{aligned}P &amp;=W\tan\theta,\qquad R \\ &amp;=\dfrac{W}{\cos\theta}\end{aligned}$$</p>
+<p><strong>Resultant with a prescribed component.</strong></p>
+<p>Sometimes the question says what the resultant must look like and asks for a force. Write the component equation for the stated direction first, then solve.</p>
+<p><strong>Example:</strong> $8$ N along the $x$-axis and $P$ N at $60^\circ$ to it. The resultant's $x$-component is $12$ N.</p>
+<ol>
+<li>$x$-components: <span class="nobr">$8+P\cos60^\circ=12$,</span> so $P=8$ N.</li>
+<li>$y$-component: $8\sin60^\circ=4\sqrt3$ N.</li>
+</ol>
+<p><strong>Recovering a force, an angle and a mass.</strong></p>
+<p>A particle hangs from two strings, tensions $30$ N and $40$ N, at right angles to each other.</p>
+<ol>
+<li>Their resultant balances the weight: $W=\sqrt{30^2+40^2}=50$ N, so the mass is $5$ kg.</li>
+<li>The $40$ N string makes angle $\theta$ with the vertical: <span class="nobr">$\cos\theta=40/50$,</span> so <span class="nobr">$\theta\approx36.9^\circ$.</span></li>
+<li>The $30$ N string is $53.1^\circ$ from the vertical (the two angles add to $90^\circ$).</li>
+</ol>
+<p><strong>Check by resolving:</strong></p>
+<ul>
+<li>Horizontally: $40\sin36.9^\circ= 24=$ $30\sin53.1^\circ$ ✓</li>
+<li>Vertically: $40\cos36.9^\circ+30\cos53.1^\circ=$ $32+18= 50$ ✓</li>
+</ul>
 <p><strong>A horizontal push on a smooth slope.</strong> Resolve along and across the slope for a block of weight $W$ pushed horizontally by $P$ on a slope of angle <span class="nobr">$\theta$:</span> along, <span class="nobr">$P\cos\theta=W\sin\theta$;</span> across, <span class="nobr">$R= W\cos\theta+P\sin\theta$.</span> With <span class="nobr">$W=100$,</span> <span class="nobr">$\sin\theta=0.6$:</span> $P=75$ N and $R=80+45=125$ N.</p>
 <figure class="graph graph--wide" id="fig-m3-horizontal-push">
 <svg viewBox="0 0 740 440" width="100%" role="img" aria-label="Left: a block on the smooth slope held by a horizontal push of 75 N into the slope, with its 100 N weight and the 125 N normal reaction. Right: the same three forces head to tail form a closed right-angled triangle with sides 75, 100 and hypotenuse 125.">
@@ -3124,7 +3298,14 @@ $(5/13)T_A+4/5\cdot (20/13)T_A=$ $(21/13)T_A=$ $10.5 \Rightarrow T_A=$ <span cla
 </div></article>
 </section>
 <section class="blk blk--recall" id="topic-M3-spaced-recall" aria-labelledby="topic-M3-spaced-recall-h"><h2 id="topic-M3-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q6, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover two strings at different angles, using a slope's acceleration in SUVAT, a holding force that is not parallel to the slope, and a push combined with gravity. These are often the hardest questions on Paper 4.</p>
+<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong> and <strong>+7 days</strong>. Each time, re-do these cold, without looking at the solutions:</p>
+<ul>
+<li><strong>Q3:</strong> two strings at different angles.</li>
+<li><strong>Q6:</strong> using a slope's acceleration in SUVAT.</li>
+<li><strong>Q7:</strong> a holding force that is not parallel to the slope.</li>
+<li><strong>Q8:</strong> a push combined with gravity.</li>
+</ul>
+<p>These are often the hardest questions on Paper 4.</p>
 </section>
 <section class="blk blk--reading" id="topic-M3-further-reading--real-past-paper-practice" aria-labelledby="topic-M3-further-reading--real-past-paper-practice-h"><h2 id="topic-M3-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
@@ -4004,7 +4185,14 @@ Lower: <span class="nobr">$P=2.536-1.958=0.578$;</span> upper: <span class="nobr
 </div></article>
 </section>
 <section class="blk blk--recall" id="topic-M4-spaced-recall" aria-labelledby="topic-M4-spaced-recall-h"><h2 id="topic-M4-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q6, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover friction while moving, a particle about to slide up, a particle that slows down and then slides back, and showing that a particle does not slide back. These are often the hardest questions on Paper 4.</p>
+<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong> and <strong>+7 days</strong>. Each time, re-do these cold, without looking at the solutions:</p>
+<ul>
+<li><strong>Q3:</strong> friction while moving.</li>
+<li><strong>Q6:</strong> a particle about to slide up.</li>
+<li><strong>Q7:</strong> a particle that slows down and then slides back.</li>
+<li><strong>Q8:</strong> showing that a particle does not slide back.</li>
+</ul>
+<p>These are often the hardest questions on Paper 4.</p>
 </section>
 <section class="blk blk--reading" id="topic-M4-further-reading--real-past-paper-practice" aria-labelledby="topic-M4-further-reading--real-past-paper-practice-h"><h2 id="topic-M4-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
@@ -4234,11 +4422,74 @@ Lower: <span class="nobr">$P=2.536-1.958=0.578$;</span> upper: <span class="nobr
 <li>Treat car and trailer as <strong>one system</strong>: <span class="nobr">$a= (\text{total driving force}-\text{total resistance})/\text{total mass}$.</span> The connecting force does not appear, because it acts equally and oppositely inside the system.</li>
 <li>Then take <strong>one</strong> of them on its own (usually the trailer) to find the connecting force.</li>
 </ol>
-<p><strong>Choosing the system, and recovering friction.</strong> For two particles joined by a string over a pulley, the string tension is internal to the pair, so write one equation for the whole system along the string: (driving weight) − (friction and other resistances) <span class="nobr">$=(m_1+m_2)a$.</span> Use it first when you want $a$ or a friction force, then take one particle alone to find <span class="nobr">$T$.</span> Example: $A$ ($5$ kg) on a rough table, $B$ ($3$ kg) hanging, and <span class="nobr">$a=2$:</span> $30-F=8\times2$ gives $F=14$ N, and with $R=50$ N the coefficient is <span class="nobr">$\mu=14/50=0.28$.</span></p>
-<p><strong>Rope or rod: tension or thrust.</strong> A light rope can only pull ($T\geq0$); it goes slack rather than push. A rigid light rod can pull or push. Take &quot;forward on the rear body&quot; as positive: a positive answer is a tension, a negative one a thrust. Example: $A$ ($2$ kg) is pushed by $20$ N through a rod to $B$ ($3$ kg) on a smooth surface: <span class="nobr">$20=5a$,</span> <span class="nobr">$a=4$,</span> and the rod pushes $B$ with $3\times4=12$ N, a thrust.</p>
-<p><strong>Towing numbers.</strong> A car of mass $1200$ kg (driving force $2000$ N, resistance $300$ N) tows a $400$ kg trailer (resistance $100$ N) on a rope. Whole system: <span class="nobr">$2000-400=1600a$,</span> <span class="nobr">$a=1$.</span> Trailer: <span class="nobr">$T-100=400$,</span> so $T=500$ N. If the car brakes instead and a rod joins them, the rod force can become negative. That means the rod is pushing: the trailer pushes on the car.</p>
-<p><strong>A cut string or a landing particle.</strong> When the hanging particle lands (or the string is cut) the string goes slack, so the tension is $0$ and the other particle is no longer connected: re-start the equations for each stage. Example: $A$ (4 kg, on a table with $\mu=0.25$) is joined to $B$ (4 kg, hanging). While $B$ falls $1.2$ m: <span class="nobr">$40-10=8a$,</span> <span class="nobr">$a=3.75$,</span> giving <span class="nobr">$v^2= 2\times3.75\times1.2= 9$,</span> $v=3$ m/s. After $B$ lands only friction acts on <span class="nobr">$A$:</span> <span class="nobr">$-10=4a$,</span> <span class="nobr">$a=-2.5$,</span> so $A$ slides a further $3^2/(2\times2.5)=1.8$ m.</p>
-<p><strong>A pulley at the top of a smooth slope.</strong> Resolve along the slope for the particle on it and along the vertical for the hanging one. Example: $A$ ($5$ kg) on a smooth slope with $\sin\theta=0.6$ and $B$ ($5$ kg) hanging: <span class="nobr">$B$:</span> <span class="nobr">$50-T=5a$;</span> <span class="nobr">$A$:</span> <span class="nobr">$T-30=5a$.</span> Adding gives <span class="nobr">$20=10a$,</span> $a=2$ and $T=40$ N. Check the direction first: $B$'s weight $50$ N exceeds $A$'s down-slope part $30$ N, so the system moves with $B$ falling.</p>
+<p><strong>Choosing the system, and recovering friction.</strong></p>
+<p>For two particles joined by a string over a pulley, the tension is internal to the pair.</p>
+<ol>
+<li>Write <strong>one</strong> equation for the whole system along the string:</li>
+</ol>
+<p>$$\text{(driving weight)}-\text{(friction and other resistances)}=(m_1+m_2)a$$</p>
+<ol start="2">
+<li>Use it first to find $a$ or a friction force.</li>
+<li>Then take one particle alone to find <span class="nobr">$T$.</span></li>
+</ol>
+<p><strong>Example:</strong> $A$ ($5$ kg) on a rough table, $B$ ($3$ kg) hanging, <span class="nobr">$a=2$.</span></p>
+<ul>
+<li>System: <span class="nobr">$30-F=8\times2$,</span> so $F=14$ N.</li>
+<li>With $R=50$ N: <span class="nobr">$\mu=14/50=0.28$.</span></li>
+</ul>
+<p><strong>Rope or rod: tension or thrust.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Connector</th>
+<th>Can it pull?</th>
+<th>Can it push?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>light rope</td>
+<td>yes ($T\geq0$)</td>
+<td>no, it goes slack</td>
+</tr>
+<tr>
+<td>rigid light rod</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table>
+<p>Take &quot;forward on the rear body&quot; as positive. A positive answer is a <strong>tension</strong>; a negative one is a <strong>thrust</strong>.</p>
+<p><strong>Example:</strong> $A$ ($2$ kg) is pushed by $20$ N, and a rod joins it to $B$ ($3$ kg) on a smooth surface.</p>
+<ul>
+<li>System: <span class="nobr">$20=5a$,</span> so <span class="nobr">$a=4$.</span></li>
+<li>The rod pushes $B$ with $3\times4=12$ N: a thrust.</li>
+</ul>
+<p><strong>Towing numbers.</strong></p>
+<p>A car of mass $1200$ kg (driving force $2000$ N, resistance $300$ N) tows a $400$ kg trailer (resistance $100$ N) on a rope.</p>
+<ol>
+<li>Whole system: <span class="nobr">$2000-400=1600a$,</span> so <span class="nobr">$a=1$.</span></li>
+<li>Trailer alone: <span class="nobr">$T-100=400$,</span> so $T=500$ N.</li>
+</ol>
+<p><strong>If the car brakes</strong> and a rod joins them, the rod force can come out negative. That means the rod is pushing: the trailer pushes on the car.</p>
+<p><strong>A cut string or a landing particle.</strong></p>
+<p>When the hanging particle lands (or the string is cut), the string goes slack. The tension is <span class="nobr">$0$,</span> and the particles are no longer connected. Re-start the equations for each stage.</p>
+<p><strong>Example:</strong> $A$ (4 kg, on a table with $\mu=0.25$) is joined to $B$ (4 kg, hanging).</p>
+<ol>
+<li>While $B$ falls $1.2$ m: <span class="nobr">$40-10=8a$,</span> so <span class="nobr">$a=3.75$.</span></li>
+<li>Speed when $B$ lands: <span class="nobr">$v^2= 2\times3.75\times1.2= 9$,</span> so $v=3$ m/s.</li>
+<li>After $B$ lands, only friction acts on <span class="nobr">$A$:</span> <span class="nobr">$-10=4a$,</span> so <span class="nobr">$a=-2.5$.</span></li>
+<li>$A$ slides a further $3^2/(2\times2.5)=1.8$ m.</li>
+</ol>
+<p><strong>A pulley at the top of a smooth slope.</strong></p>
+<p>Resolve along the slope for the particle on it, and vertically for the hanging one.</p>
+<p><strong>Example:</strong> $A$ ($5$ kg) on a smooth slope with <span class="nobr">$\sin\theta=0.6$;</span> $B$ ($5$ kg) hanging.</p>
+<ol>
+<li><strong>Check the direction first:</strong> $B$'s weight $50$ N is more than $A$'s down-slope part $30$ N, so $B$ falls.</li>
+<li><span class="nobr">$B$:</span> <span class="nobr">$50-T=5a$.</span></li>
+<li><span class="nobr">$A$:</span> <span class="nobr">$T-30=5a$.</span></li>
+<li>Add: <span class="nobr">$20=10a$,</span> so $a=2$ and $T=40$ N.</li>
+</ol>
 <figure class="graph graph--wide" id="fig-m5-tow">
 <svg viewBox="0 0 740 270" width="100%" role="img" aria-label="Free-body diagrams, to a scale of 200 N per unit, of a car towing a trailer by a light rope. The car has a 2000 N driving force forward, a 300 N resistance and the 500 N rope tension backward. The trailer has the 500 N tension forward and a 100 N resistance backward.">
 <g class="panel" data-frame="-5 13 -2 2 20 70 432 96">
@@ -4384,7 +4635,18 @@ Lower: <span class="nobr">$P=2.536-1.958=0.578$;</span> upper: <span class="nobr
 <section class="blk blk--examples" id="topic-M5-worked-examples" aria-labelledby="topic-M5-worked-examples-h"><h2 id="topic-M5-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M5-example-1--two-hanging-masses-atwood-machine"><header class="card-head"><span class="badge">Example 1</span><h3>Two hanging masses (Atwood machine)</h3></header><div class="card-body">
 <p><em>Particles of mass $6\,\text{kg}$ and $4\,\text{kg}$ are connected by a light string over a smooth fixed pulley and released from rest. Find (a) the acceleration, (b) the tension.</em></p>
-<p>The heavier $6\,\text{kg}$ mass descends. The string is light and inextensible and the pulley is smooth, so both particles have the <strong>same</strong> acceleration $a$ and the tension $T$ is the same on both sides. Write $F=ma$ for each particle in its own direction of motion: <span class="nobr">$6g-T=6a$;</span> <span class="nobr">$T-4g=4a$.</span> Adding cancels <span class="nobr">$T$:</span> $2g= 10a \implies a=$ <span class="nobr">$2\,\text{m}\,\text{s}^{-2}$.</span> $T= 4a+4g= 8+40=$ $48\,\text{N}$ <em>(check: $6g-T=60-48=12=6\times2$ ✓)</em>.</p>
+<p>The heavier $6\,\text{kg}$ mass descends.</p>
+<ul>
+<li>The string is light and inextensible and the pulley is smooth.</li>
+<li>So both particles have the <strong>same</strong> acceleration <span class="nobr">$a$,</span> and the tension $T$ is the same on both sides.</li>
+</ul>
+<p>Write $F=ma$ for each particle in its own direction of motion:</p>
+<ol>
+<li>$6g-T=6a$</li>
+<li>$T-4g=4a$</li>
+<li>Add to cancel <span class="nobr">$T$:</span> $2g= 10a \implies a=$ <span class="nobr">$2\,\text{m}\,\text{s}^{-2}$.</span></li>
+<li>$T= 4a+4g= 8+40=$ $48\,\text{N}$ <em>(check: $6g-T=60-48=12=6\times2$ ✓)</em>.</li>
+</ol>
 </div></article>
 <article class="card card--example" id="topic-M5-example-2--one-particle-on-a-smooth-table-one-hanging"><header class="card-head"><span class="badge">Example 2</span><h3>One particle on a smooth table, one hanging</h3></header><div class="card-body">
 <p><em>A particle of mass $5\,\text{kg}$ lies on a smooth horizontal table, connected over a smooth pulley at the edge to a hanging particle of mass <span class="nobr">$3\,\text{kg}$.</span> Find (a) the acceleration, (b) the tension.</em></p>
@@ -4721,7 +4983,13 @@ Deceleration <span class="nobr">$=7.598$;</span> extra distance $=14.13/15.20=$ 
 </div></article>
 </section>
 <section class="blk blk--recall" id="topic-M5-spaced-recall" aria-labelledby="topic-M5-spaced-recall-h"><h2 id="topic-M5-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q5, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover friction in a connected system, spotting a thrust, and the full slope-and-pulley question. These are often the hardest questions on Paper 4.</p>
+<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong> and <strong>+7 days</strong>. Each time, re-do Q3, Q5, Q7 and Q8 cold, without looking at the solutions. They cover:</p>
+<ul>
+<li>Friction in a connected system.</li>
+<li>Spotting a thrust.</li>
+<li>The full slope-and-pulley question.</li>
+</ul>
+<p>These are often the hardest questions on Paper 4.</p>
 </section>
 <section class="blk blk--reading" id="topic-M5-further-reading--real-past-paper-practice" aria-labelledby="topic-M5-further-reading--real-past-paper-practice-h"><h2 id="topic-M5-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
@@ -5112,11 +5380,77 @@ Each integration adds a <strong>constant</strong>, <span class="nobr">$+c$.</spa
 </svg>
 <figcaption><strong>Displacement = area = ∫ v dt.</strong> s = ∫(12t − 3t²) dt = 6t² − t³, so s(4) − s(0) = 96 − 64 = 32 m. Dividing by the time gives the average velocity 32/4 = 8 m/s, less than the maximum 12.</figcaption>
 </figure>
-<p><strong>Reading <span class="nobr">$v$,</span> $s$ and $a$ off one another.</strong> Gradient of $s$–$t$ is <span class="nobr">$v$;</span> gradient of $v$–$t$ is <span class="nobr">$a$;</span> area under $a$–$t$ is the change in <span class="nobr">$v$;</span> area under $v$–$t$ is the change in <span class="nobr">$s$.</span> For <span class="nobr">$s=t^3-6t^2+9t$:</span> $v=3t^2-12t+9=3(t-1)(t-3)$ is zero at $t=1$ and $t=3$ (the particle is instantaneously at rest and turns round), and $a=6t-12$ is zero at $t=2$ where $v$ has its minimum <span class="nobr">$-3$.</span></p>
+<p><strong>Reading <span class="nobr">$v$,</span> $s$ and $a$ off one another.</strong></p>
+<table>
+<thead>
+<tr>
+<th>Graph</th>
+<th>Gradient gives</th>
+<th>Area gives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$s$–$t$</td>
+<td>$v$</td>
+<td>—</td>
+</tr>
+<tr>
+<td>$v$–$t$</td>
+<td>$a$</td>
+<td>change in $s$</td>
+</tr>
+<tr>
+<td>$a$–$t$</td>
+<td>—</td>
+<td>change in $v$</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Example:</strong> <span class="nobr">$s=t^3-6t^2+9t$.</span></p>
+<ul>
+<li><span class="nobr">$v=3t^2-12t+9=3(t-1)(t-3)$.</span> It is zero at $t=1$ and <span class="nobr">$t=3$:</span> the particle is instantaneously at rest and turns round.</li>
+<li><span class="nobr">$a=6t-12$.</span> It is zero at <span class="nobr">$t=2$,</span> where $v$ has its minimum, <span class="nobr">$-3$.</span></li>
+</ul>
 <p><strong>Integration constants from conditions.</strong> Each integration adds one constant and each starting fact fixes one. $a=6t-12$ and &quot;$v=9$ when $t=0$&quot; give <span class="nobr">$v=3t^2-12t+9$;</span> then &quot;$s=0$ when $t=0$&quot; gives <span class="nobr">$s=t^3-6t^2+9t$.</span> If the condition is given at a later time, such as &quot;$s=4$ when $t=1$&quot;, substitute that time and solve for the constant instead.</p>
 <p><strong>Total distance for non-uniform motion.</strong> Distance is the integral of the <strong>speed</strong> <span class="nobr">$|v|$.</span> Find every $t$ with $v=0$ inside the interval, integrate over each piece with its own sign, and add the sizes. For $s=t^3-6t^2+9t$ on <span class="nobr">$0\leq t\leq4$:</span> pieces <span class="nobr">$+4$,</span> <span class="nobr">$-4$,</span> $+4$ give displacement $4$ m but distance $12$ m.</p>
-<p><strong>Fractional-power motion and condition times.</strong> $v=6t^{1/2}$ integrates to $s=4t^{3/2}$ (with $s=0$ at $t=0$) and differentiates to <span class="nobr">$a=3t^{-1/2}$.</span> Condition times come from solving a power equation: $v=12$ gives <span class="nobr">$t^{1/2}=2$,</span> $t=4$ and <span class="nobr">$s=32$;</span> $a=1$ gives <span class="nobr">$t^{-1/2}=1/3$,</span> <span class="nobr">$t=9$.</span> Note $a$ is not defined at $t=0$ and $a\to\infty$ as <span class="nobr">$t\to0^+$,</span> so state the domain $t&gt;0$ if asked about <span class="nobr">$a$.</span></p>
-<p><strong>Two particles on one clock.</strong> For particles $A$ ($s=t^2$) and $B$ ($s=12t-t^2$): equal positions need <span class="nobr">$t^2=12t-t^2$,</span> so $t=0$ or $6$ (they meet again at $s=36$). Equal velocities need <span class="nobr">$2t=12-2t$,</span> so <span class="nobr">$t=3$,</span> when each has $v=6$ and $B$ is $27-9=18$ m ahead, the greatest gap. Read the question carefully: &quot;meet&quot;, &quot;same velocity&quot; and &quot;same acceleration&quot; are three different conditions.</p>
+<p><strong>Fractional-power motion and condition times.</strong></p>
+<p>Start from <span class="nobr">$v=6t^{1/2}$:</span></p>
+<ul>
+<li>Integrate (with $s=0$ at $t=0$): <span class="nobr">$s=4t^{3/2}$.</span></li>
+<li>Differentiate: <span class="nobr">$a=3t^{-1/2}$.</span></li>
+</ul>
+<p>Condition times come from solving a power equation:</p>
+<ul>
+<li><span class="nobr">$v=12$:</span> <span class="nobr">$t^{1/2}=2$,</span> so $t=4$ and <span class="nobr">$s=32$.</span></li>
+<li><span class="nobr">$a=1$:</span> <span class="nobr">$t^{-1/2}=1/3$,</span> so <span class="nobr">$t=9$.</span></li>
+</ul>
+<p><strong>Watch out:</strong> $a$ is not defined at <span class="nobr">$t=0$,</span> and $a\to\infty$ as <span class="nobr">$t\to0^+$.</span> State the domain $t&gt;0$ if asked about <span class="nobr">$a$.</span></p>
+<p><strong>Two particles on one clock.</strong></p>
+<p>Particles $A$ ($s=t^2$) and $B$ ($s=12t-t^2$).</p>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>Equation</th>
+<th>Answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>meet (equal positions)</td>
+<td>$t^2=12t-t^2$</td>
+<td>$t=0$ or $6$ (meet again at $s=36$)</td>
+</tr>
+<tr>
+<td>same velocity</td>
+<td>$2t=12-2t$</td>
+<td><span class="nobr">$t=3$,</span> each $v=6$</td>
+</tr>
+</tbody>
+</table>
+<p>At <span class="nobr">$t=3$,</span> $B$ is $27-9=18$ m ahead: the greatest gap.</p>
+<p>Read the question carefully: &quot;meet&quot;, &quot;same velocity&quot; and &quot;same acceleration&quot; are three different conditions.</p>
 <figure class="graph graph--wide" id="fig-m6-fractional">
 <svg viewBox="0 0 740 380" width="100%" role="img" aria-label="Left: the velocity v equals 6 times the square root of t, rising steeply at first and then more slowly through (1, 6), (4, 12) and (9, 18). Right: the displacement s equals 4 times t to the power 3 over 2, through (1, 4), (4, 32) and (9, 108).">
 <g class="panel" data-frame="-0.5 10 -2 22 40 56 300 260">
@@ -5566,7 +5900,14 @@ Distances: <span class="nobr">$|32-0|=32$,</span> <span class="nobr">$|0-32|=32$
 </div></article>
 </section>
 <section class="blk blk--recall" id="topic-M6-spaced-recall" aria-labelledby="topic-M6-spaced-recall-h"><h2 id="topic-M6-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q5, Q6, and Q8 cold, without looking at the solutions, before moving on. They cover finding the maximum velocity, splitting an integral where the velocity changes sign, the reverse chain rule, and the full total-distance question. These are often the hardest questions on Paper 4.</p>
+<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong> and <strong>+7 days</strong>. Each time, re-do Q3, Q5, Q6 and Q8 cold, without looking at the solutions. They cover:</p>
+<ul>
+<li>Finding the maximum velocity.</li>
+<li>Splitting an integral where the velocity changes sign.</li>
+<li>The reverse chain rule.</li>
+<li>The full total-distance question.</li>
+</ul>
+<p>These are often the hardest questions on Paper 4.</p>
 </section>
 <section class="blk blk--reading" id="topic-M6-further-reading--real-past-paper-practice" aria-labelledby="topic-M6-further-reading--real-past-paper-practice-h"><h2 id="topic-M6-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
@@ -5796,12 +6137,80 @@ There is only one unknown, so you can always solve it.</p>
 <p>Choose the positive direction <strong>before</strong> you put in any numbers. A body moving the other way goes into the equation with a <strong>negative</strong> velocity, before and after the collision.</p>
 <p>If a body's final velocity has the opposite sign to its starting velocity, that body has <strong>turned round</strong>. This often happens, for example when a light ball hits a heavy one and bounces back.</p>
 <p><strong>Sense check:</strong> two bodies cannot pass through each other. After the collision, the body that was behind must not be moving forward faster than the body in front.</p>
-<p><strong>Kinetic energy before and after.</strong> Momentum is conserved in every collision, but kinetic energy $(1/2)mv^2$ is lost whenever the bodies coalesce or deform. Compute each side separately. Coalescence of $4$ kg at $6$ m/s with $2$ kg at rest: before $(1/2)(4)(36)=72$ J, after $(1/2)(6)(4^2)=48$ J, a loss of $24$ J. Separation with <span class="nobr">$v_A=-3$,</span> $v_B=3$ for $2$ kg and $6$ kg: before $36$ J, after $9+27=36$ J, so nothing is lost (an elastic collision).</p>
-<p><strong>Finding an unknown from a kinetic-energy loss.</strong> Write the speed after in terms of the unknown from momentum, then put it into the energy equation. Example: $4$ kg moving at $6$ m/s coalesces with a particle of mass $m$ at rest, losing $24$ J. After: <span class="nobr">$v=24/(4+m)$,</span> so <span class="nobr">$72-(1/2)(4+m)24^2/(4+m)^2= 24$,</span> which simplifies to <span class="nobr">$72-288/(4+m)=24$,</span> giving $4+m=6$ and $m=2$ kg.</p>
-<p><strong>Wall rebounds.</strong> A fixed wall cannot gain momentum noticeably, so the ball simply reverses its velocity and loses some speed. Take towards the wall as positive: a $0.5$ kg ball hits at $8$ m/s and rebounds at $6$ m/s. Change of momentum $=0.5(-6)-0.5(8)=-7$ kg m s<span class="nobr">$^{-1}$,</span> so the wall exerts an impulse of $7$ N s. After a rebound the ball may meet another moving body, so re-do the momentum equation for each collision in turn (the speeds after the first become the speeds before the second).</p>
-<p><strong>Meeting times and incoming velocities.</strong> Two bodies starting $d$ apart and approaching at speeds $u_1$ and $u_2$ meet after <span class="nobr">$t=d/(u_1+u_2)$.</span> For <span class="nobr">$d=20$,</span> <span class="nobr">$u_1=3$,</span> <span class="nobr">$u_2=2$:</span> $t=4$ s, at $12$ m from the first start. Use the meeting position and time to find the speeds <em>at the instant of impact</em> before applying momentum. If the masses are $2$ kg and $3$ kg, <span class="nobr">$2(3)+3(-2)=0$,</span> so after coalescing they are at rest.</p>
-<p><strong>Post-impact forces and stopping.</strong> After the collision the bodies are acted on by ordinary forces again, so use $F=ma$ and SUVAT with the post-collision speed as the initial speed. A $6$ kg joined body leaving at $4$ m/s onto rough ground with <span class="nobr">$\mu=0.2$:</span> friction $0.2\times60=12$ N, <span class="nobr">$a=-2$,</span> so it stops after $2$ s and $4^2/(2\times2)=4$ m.</p>
-<p><strong>Inverse collisions: mass and incoming speed.</strong> Express the final velocity through the unknown, then use the extra fact. A particle of mass $m$ at $6$ m/s coalesces with $3$ kg at rest and the pair moves at $2$ m/s: <span class="nobr">$6m=(m+3)2$,</span> so $m=1.5$ kg. Check with energy: before $(1/2)(1.5)(36)=27$ J, after $(1/2)(4.5)(4)=9$ J, a loss of $18$ J.</p>
+<p><strong>Kinetic energy before and after.</strong></p>
+<ul>
+<li>Momentum is conserved in <strong>every</strong> collision.</li>
+<li>Kinetic energy $(1/2)mv^2$ is lost whenever the bodies join (coalesce) or deform.</li>
+<li>Work out the kinetic energy before and after separately.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Collision</th>
+<th>KE before</th>
+<th>KE after</th>
+<th>Lost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$4$ kg at $6$ m/s joins $2$ kg at rest</td>
+<td>$(1/2)(4)(36)=72$ J</td>
+<td>$(1/2)(6)(4^2)=48$ J</td>
+<td>$24$ J</td>
+</tr>
+<tr>
+<td>$2$ kg and $6$ kg separate with <span class="nobr">$v_A=-3$,</span> $v_B=3$</td>
+<td>$36$ J</td>
+<td>$9+27=36$ J</td>
+<td>none (elastic)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Finding an unknown from a kinetic-energy loss.</strong></p>
+<ol>
+<li>Use momentum to write the speed after in terms of the unknown.</li>
+<li>Put it into the energy equation.</li>
+</ol>
+<p><strong>Example:</strong> $4$ kg at $6$ m/s joins a particle of mass $m$ at rest, losing $24$ J.</p>
+<ol>
+<li>Momentum: <span class="nobr">$v=24/(4+m)$.</span></li>
+<li>Energy: <span class="nobr">$72-(1/2)(4+m)24^2/(4+m)^2= 24$.</span></li>
+<li>Simplify: <span class="nobr">$72-288/(4+m)=24$.</span></li>
+<li>So $4+m=6$ and $m=2$ kg.</li>
+</ol>
+<p><strong>Wall rebounds.</strong></p>
+<p>A fixed wall cannot noticeably gain momentum. The ball simply reverses and loses some speed.</p>
+<p><strong>Example:</strong> towards the wall is positive. A $0.5$ kg ball hits at $8$ m/s and rebounds at $6$ m/s.</p>
+<ul>
+<li>Change of momentum $=0.5(-6)-0.5(8)=-7$ kg m s<span class="nobr">$^{-1}$.</span></li>
+<li>So the wall exerts an impulse of $7$ N s.</li>
+</ul>
+<p><strong>Several collisions:</strong> after a rebound the ball may meet another moving body. Re-do the momentum equation for each collision in turn. The speeds after the first become the speeds before the second.</p>
+<p><strong>Meeting times and incoming velocities.</strong></p>
+<p>Two bodies start $d$ apart and approach at speeds $u_1$ and <span class="nobr">$u_2$.</span> They meet after</p>
+<p>$$t=\dfrac{d}{u_1+u_2}$$</p>
+<p><strong>Example:</strong> <span class="nobr">$d=20$,</span> <span class="nobr">$u_1=3$,</span> <span class="nobr">$u_2=2$.</span></p>
+<ol>
+<li>They meet at $t=4$ s, $12$ m from the first start.</li>
+<li>Use this to find the speeds <em>at the instant of impact</em>, then apply momentum.</li>
+<li>Masses $2$ kg and $3$ kg: <span class="nobr">$2(3)+3(-2)=0$,</span> so after joining they are at rest.</li>
+</ol>
+<p><strong>Post-impact forces and stopping.</strong></p>
+<p>After the collision, ordinary forces act again. Use $F=ma$ and SUVAT, with the speed after the collision as the initial speed.</p>
+<p><strong>Example:</strong> a $6$ kg joined body leaves at $4$ m/s onto rough ground with <span class="nobr">$\mu=0.2$.</span></p>
+<ol>
+<li>Friction: $0.2\times60=12$ N, so <span class="nobr">$a=-2$.</span></li>
+<li>It stops after $2$ s.</li>
+<li>Distance: $4^2/(2\times2)=4$ m.</li>
+</ol>
+<p><strong>Inverse collisions: mass and incoming speed.</strong></p>
+<p>Write the final velocity using the unknown, then use the extra fact.</p>
+<p><strong>Example:</strong> mass $m$ at $6$ m/s joins $3$ kg at rest; the pair moves at $2$ m/s.</p>
+<ol>
+<li>Momentum: <span class="nobr">$6m=(m+3)2$,</span> so $m=1.5$ kg.</li>
+<li>Check with energy: before $(1/2)(1.5)(36)=27$ J, after $(1/2)(4.5)(4)=9$ J. Loss $=18$ J.</li>
+</ol>
 <figure class="graph" id="fig-m7-ke">
 <svg viewBox="0 0 560 420" width="100%" role="img" aria-label="A bar chart of kinetic energy. For the coalescence of 4 kg at 6 m/s with 2 kg at rest the energy falls from 72 J to 48 J. For the separation of 2 kg at 6 m/s from 6 kg at rest, ending at minus 3 and plus 3 m/s, it stays at 36 J.">
 <g class="panel" data-frame="0 8.5 -6 85 60 40 440 300">
@@ -6265,7 +6674,13 @@ Final: <span class="nobr">$X=0.1$,</span> <span class="nobr">$Y=0.2$,</span> $Z=
 </div></article>
 </section>
 <section class="blk blk--recall" id="topic-M7-spaced-recall" aria-labelledby="topic-M7-spaced-recall-h"><h2 id="topic-M7-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q4, Q6, and Q7 cold, without looking at the solutions, before moving on. They cover bodies that join after meeting head-on, a body that bounces back, and deciding whether a body has changed direction. These are where sign errors happen most on Paper 4.</p>
+<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong> and <strong>+7 days</strong>. Each time, re-do Q4, Q6 and Q7 cold, without looking at the solutions. They cover:</p>
+<ul>
+<li>Bodies that join after meeting head-on.</li>
+<li>A body that bounces back.</li>
+<li>Deciding whether a body has changed direction.</li>
+</ul>
+<p>These are where sign errors happen most on Paper 4.</p>
 </section>
 <section class="blk blk--reading" id="topic-M7-further-reading--real-past-paper-practice" aria-labelledby="topic-M7-further-reading--real-past-paper-practice-h"><h2 id="topic-M7-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
@@ -6500,11 +6915,67 @@ $$\text{starting KE}+\text{GPE}=\text{final KE}+\text{GPE}+\text{work done again
 </svg>
 <figcaption><strong>KE + GPE is constant when only gravity and smooth contact act.</strong> mg × 5 = 100 J. At h = 2: GPE = 2 × 10 × 2 = 40 J, so KE = 60 J and v = √60. At h = 0: KE = 100 J, v = 10 m/s. Energy changes form but the total does not change.</figcaption>
 </figure>
-<p><strong>Work done by a force that varies with distance.</strong> If the force changes along the line, the work is the area under the force–distance graph (or $\int F\,dx$). A force of $20$ N over the first $4$ m, falling steadily to $0$ at $8$ m, does $20\times4+1/2\times4\times20= 120$ J. Split the graph into rectangles and triangles, as with a velocity–time graph.</p>
-<p><strong>Conservative transfers and curved paths.</strong> On a smooth curved path the normal reaction is perpendicular to the motion at every instant and does no work, so only the change in height matters. For a $2$ kg ball released from rest at $5$ m, $(1/2)mv^2=mgh$ gives $v=\sqrt{2gh}=10$ m/s at the bottom, whatever the shape. At a height of $2$ m the energy splits as $40$ J GPE and $60$ J KE, so <span class="nobr">$v=\sqrt{60}$.</span></p>
-<p><strong>Friction, dissipation and a change of direction.</strong> Treat each leg separately: the work done <em>against</em> friction is $F\times(\text{distance along the path})$ and it is lost to heat on <strong>every</strong> leg, even when the body turns round. Example: $4$ kg projected up a rough slope (<span class="nobr">$\sin\theta=0.6$,</span> $\mu=0.5$) at $10$ m/s. Going up a distance <span class="nobr">$d$:</span> <span class="nobr">$200= 4\times10\times0.6d+16d$,</span> so $d=5$ m (at the top, $120$ J GPE and $80$ J heat). Sliding back down the same $5$ m: KE $=120-80=40$ J, so $v=\sqrt{20}$ m/s. Check that it really slides back: <span class="nobr">$\tan\theta=0.75&gt;\mu=0.5$.</span></p>
-<p><strong>Work of every force on a slope.</strong> For a move of $5$ m up a slope of rise $3$ m: pull $60$ N parallel $+300$ J; weight $-40\times3=-120$ J; friction $-16\times5=-80$ J; normal reaction <span class="nobr">$0$.</span> The sum, $+100$ J, is the change in KE. Always use the vertical height for gravity and the distance along the path for friction and the pull.</p>
-<p><strong>Energy of a connected system.</strong> For particles joined by a taut string, put both particles in one equation: the tension does $+Td$ on one and $-Td$ on the other, so it cancels. $A$ ($1$ kg) on a smooth table joined over a pulley to $B$ ($3$ kg) hanging, released from rest, $B$ falling <span class="nobr">$h$:</span> $3\times10\times h=$ <span class="nobr">$(1/2)(1+3)v^2$,</span> so <span class="nobr">$v^2=15h$.</span> At <span class="nobr">$h=0.6$:</span> $v=3$ m/s.</p>
+<p><strong>Work done by a force that varies with distance.</strong></p>
+<p>If the force changes along the line, work done = area under the force–distance graph (or $\int F\,dx$). Split the graph into rectangles and triangles, as with a velocity–time graph.</p>
+<p><strong>Example:</strong> $20$ N over the first $4$ m, then falling steadily to $0$ at $8$ m.</p>
+<p>$$\begin{aligned}W &amp;=20\times4+\tfrac12\times4\times20 \\ &amp;=120\text{ J}\end{aligned}$$</p>
+<p><strong>Conservative transfers and curved paths.</strong></p>
+<p>On a smooth curved path, the normal reaction is perpendicular to the motion at every instant. It does no work, so only the change in height matters.</p>
+<p><strong>Example:</strong> a $2$ kg ball released from rest at $5$ m.</p>
+<ul>
+<li>At the bottom: <span class="nobr">$(1/2)mv^2=mgh$,</span> so $v=\sqrt{2gh}=10$ m/s, whatever the shape.</li>
+<li>At a height of $2$ m: $40$ J GPE and $60$ J KE, so <span class="nobr">$v=\sqrt{60}$.</span></li>
+</ul>
+<p><strong>Friction, dissipation and a change of direction.</strong></p>
+<ul>
+<li>Treat each leg separately.</li>
+<li>Work done <em>against</em> friction <span class="nobr">$=F\times(\text{distance along the path})$.</span></li>
+<li>It is lost as heat on <strong>every</strong> leg, even when the body turns round.</li>
+</ul>
+<p><strong>Example:</strong> $4$ kg projected up a rough slope (<span class="nobr">$\sin\theta=0.6$,</span> $\mu=0.5$) at $10$ m/s.</p>
+<ol>
+<li><strong>Up</strong> a distance <span class="nobr">$d$:</span> <span class="nobr">$200= 4\times10\times0.6d+16d$,</span> so $d=5$ m. At the top: $120$ J GPE, $80$ J heat.</li>
+<li><strong>Check it slides back:</strong> $\tan\theta=0.75&gt;\mu=0.5$ ✓</li>
+<li><strong>Back down</strong> the same $5$ m: KE $=120-80=40$ J, so $v=\sqrt{20}$ m/s.</li>
+</ol>
+<p><strong>Work of every force on a slope.</strong></p>
+<p>A move of $5$ m up a slope that rises $3$ m:</p>
+<table>
+<thead>
+<tr>
+<th>Force</th>
+<th>Work done</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pull, $60$ N parallel to slope</td>
+<td>$+300$ J</td>
+</tr>
+<tr>
+<td>weight, $40$ N</td>
+<td>$-40\times3=-120$ J</td>
+</tr>
+<tr>
+<td>friction, $16$ N</td>
+<td>$-16\times5=-80$ J</td>
+</tr>
+<tr>
+<td>normal reaction</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td><strong>total = change in KE</strong></td>
+<td>$+100$ J</td>
+</tr>
+</tbody>
+</table>
+<p>Use the <strong>vertical height</strong> for gravity, and the <strong>distance along the path</strong> for friction and the pull.</p>
+<p><strong>Energy of a connected system.</strong></p>
+<p>For particles joined by a taut string, put both in <strong>one</strong> equation. The tension does $+Td$ on one and $-Td$ on the other, so it cancels.</p>
+<p><strong>Example:</strong> $A$ ($1$ kg) on a smooth table, joined over a pulley to $B$ ($3$ kg) hanging. Released from rest; $B$ falls <span class="nobr">$h$.</span></p>
+<p>$$3\times10\times h=\tfrac12(1+3)v^2 \implies v^2=15h$$</p>
+<p>At <span class="nobr">$h=0.6$:</span> $v=3$ m/s.</p>
 <figure class="graph" id="fig-m8-incline-work">
 <svg viewBox="0 0 500 440" width="100%" role="img" aria-label="A 4 kg block on a rough slope being pulled up it by a 60 N force parallel to the slope, with its 40 N weight, the 32 N normal reaction and 16 N friction down the slope, drawn at 10 N per unit. Each arrow is labelled with the work it does over a 5 m move up the slope.">
 <g class="panel" data-frame="-1 13 -2 10 50 40 392 336">
@@ -6730,7 +7201,10 @@ $$\begin{aligned}\text{gain in KE}=68.4-24=44.4\,\text{J}=\tfrac12(5)v^2=2.5v^2 
 <div class="q-card"><div class="q-head"><span class="q-num">Q4</span><span class="q-tag">Intermediate</span></div><div class="q-body"><p>A particle of mass <span class="nobr">$1.5\,\text{kg}$,</span> initially at rest, is acted on by a constant horizontal force of $6\,\text{N}$ over a distance of $4\,\text{m}$ on a smooth horizontal surface. Find its speed after moving <span class="nobr">$4\,\text{m}$.</span></p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>rehearsal of the work–energy theorem for finding a final speed, mirroring Example 6.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>forgetting to double before dividing when rearranging $(1/2)mv^2=W$ for <span class="nobr">$v$.</span></dd></div></dl></div>
 <div class="q-card"><div class="q-head"><span class="q-num">Q5</span><span class="q-tag">Intermediate</span></div><div class="q-body"><p>A skier of mass $60\,\text{kg}$ starts from rest at the top of a smooth curved slope and descends a vertical height of <span class="nobr">$10\,\text{m}$.</span> Find her speed at the bottom.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>a second rehearsal of energy conservation on a curved path, mirroring Example 7.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>trying to use the (irrelevant, and unstated) shape of the slope instead of just the height.</dd></div></dl></div>
 <div class="q-card"><div class="q-head"><span class="q-num">Q6</span><span class="q-tag">Challenge</span></div><div class="q-body"><p>A block of mass $8\,\text{kg}$ slides from rest down a rough plane inclined at $25°$ to the horizontal, travelling $6\,\text{m}$ along the slope, against a constant resistance of <span class="nobr">$10\,\text{N}$.</span> Find its speed at the bottom.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>rehearsal of the resistance-on-an-incline case, mirroring Example 8.</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>using the $6\,\text{m}$ distance along the slope directly as the height, instead of first finding <span class="nobr">$h=6\sin25°$.</span></dd></div></dl></div>
-<div class="q-card"><div class="q-head"><span class="q-num">Q7</span><span class="q-tag">Challenge (synthesis)</span></div><div class="q-body"><p>A particle of mass $2\,\text{kg}$ is projected up a rough plane inclined at $30°$ to the horizontal with initial speed <span class="nobr">$8\,\text{m}\,\text{s}^{-1}$,</span> against a constant resistance of <span class="nobr">$5\,\text{N}$.</span> Use energy methods to find the distance it travels up the slope before momentarily coming to rest.</p></div><dl class="q-meta"><div class="q-why"><dt>Why it matters</dt><dd>the hardest question type in this chapter. You use the full energy balance to find a distance, not a speed: initial KE $=$ GPE gained $+$ work against resistance (the final KE is zero).</dd></div><div class="q-watch"><dt>Watch out for</dt><dd>the KE at the start. Unlike Examples 7–8, the particle starts moving, so its starting KE is <strong>not</strong> zero. That KE is what gets used up on GPE and resistance.</dd></div></dl></div>
+<div class="q-card"><div class="q-head"><span class="q-num">Q7</span><span class="q-tag">Challenge (synthesis)</span></div><div class="q-body"><p>A particle of mass $2\,\text{kg}$ is projected up a rough plane inclined at $30°$ to the horizontal with initial speed <span class="nobr">$8\,\text{m}\,\text{s}^{-1}$,</span> against a constant resistance of <span class="nobr">$5\,\text{N}$.</span> Use energy methods to find the distance it travels up the slope before momentarily coming to rest.
+<em>Why it matters:</em> the hardest question type in this chapter. You use the full energy balance to find a <strong>distance</strong>, not a speed:</p></div></div>
+<p>$$\begin{aligned}\text{initial KE} &amp;=\text{GPE gained}+\text{work against resistance}\quad(\text{final KE} \\ &amp;=0)\end{aligned}$$</p>
+<p><em>Watch out for:</em> the KE at the start. Unlike Examples 7–8, the particle is already moving, so its starting KE is <strong>not</strong> zero. That KE is what gets used up on GPE and resistance.</p>
 </section>
 <section class="blk blk--answers" id="topic-M8-answer-key" aria-labelledby="topic-M8-answer-key-h"><h2 id="topic-M8-answer-key-h">Answer key</h2>
 <details>
@@ -6923,7 +7397,13 @@ $$64=10d+5d=15d \implies d=\frac{64}{15}\approx4.27\,\text{m}$$</p>
 </div></article>
 </section>
 <section class="blk blk--recall" id="topic-M8-spaced-recall" aria-labelledby="topic-M8-spaced-recall-h"><h2 id="topic-M8-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q6, and Q7 cold, without looking at the solutions, before moving on. They cover changes in both GPE and KE, energy lost to resistance on a slope, and the full energy balance. These are often the hardest questions on Paper 4.</p>
+<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong> and <strong>+7 days</strong>. Each time, re-do Q3, Q6 and Q7 cold, without looking at the solutions. They cover:</p>
+<ul>
+<li>Changes in both GPE and KE.</li>
+<li>Energy lost to resistance on a slope.</li>
+<li>The full energy balance.</li>
+</ul>
+<p>These are often the hardest questions on Paper 4.</p>
 </section>
 <section class="blk blk--reading" id="topic-M8-further-reading--real-past-paper-practice" aria-labelledby="topic-M8-further-reading--real-past-paper-practice-h"><h2 id="topic-M8-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
@@ -7223,10 +7703,48 @@ Put this into the energy equation from <a href="#topic-M8">Chapter 8</a>. For ex
 </svg>
 <figcaption><strong>Hill at steady speed: drive = weight component + resistance.</strong> mg sin α = 5000 × 0.28 = 1400 N, plus R = 200, so F = 1600 N. At 20 m/s the power is P = Fv = 32 kW. Downhill the weight component helps: F = R − mg sin α, which can be zero or negative.</figcaption>
 </figure>
-<p><strong>Acceleration at a given speed, and the steady speed.</strong> At speed $v$ the driving force is <span class="nobr">$F=P/v$,</span> so Newton's second law along the road gives $ma=P/v-R$ (add $mg\sin\alpha$ on a slope). The acceleration is greatest at low speed and falls as $v$ rises. The <strong>steady (maximum) speed</strong> is where <span class="nobr">$a=0$.</span> Then <span class="nobr">$F=R$,</span> so <span class="nobr">$v=P/R$.</span> Example: $P=24$ kW, $m=1000$ kg, $R=2000$ N: <span class="nobr">$a=24/v-2$,</span> which is $4,\ 2,\ 1$ at $v=4,6,8$ and $0$ at $v=12$ m/s.</p>
+<p><strong>Acceleration at a given speed, and the steady speed.</strong></p>
+<p>At speed $v$ the driving force is <span class="nobr">$F=P/v$.</span> Newton's second law along the road gives</p>
+<p>$$ma=\dfrac Pv-R\qquad(\text{on a slope, also include } mg\sin\alpha)$$</p>
+<ul>
+<li>The acceleration is greatest at low speed and falls as $v$ rises.</li>
+<li>The <strong>steady (maximum) speed</strong> is where <span class="nobr">$a=0$.</span> Then <span class="nobr">$F=R$,</span> so <span class="nobr">$v=P/R$.</span></li>
+</ul>
+<p><strong>Example:</strong> $P=24$ kW, $m=1000$ kg, $R=2000$ N, so <span class="nobr">$a=24/v-2$.</span></p>
+<table>
+<thead>
+<tr>
+<th>$v$ (m/s)</th>
+<th>4</th>
+<th>6</th>
+<th>8</th>
+<th>12</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$a$ (m/s²)</td>
+<td>4</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
 <p><strong>Inverse power conditions.</strong> When two accelerations at two speeds are given, write $ma=P/v-R$ twice and subtract to find $P$ and <span class="nobr">$R$.</span> Example ($1000$ kg): $a=2$ at $6$ m/s and $a=0.5$ at $12$ m/s give $P/6-R=2000$ and <span class="nobr">$P/12-R=500$.</span> Subtracting: <span class="nobr">$P/12=1500$,</span> so $P=18\,000$ W and $R=1000$ N; the maximum speed is $18000/1000=18$ m/s.</p>
 <p><strong>Average power from energy.</strong> $\text{average power}=$ <span class="nobr">$\text{total work done by the driving force}/\text{time}$.</span> For the work–energy principle with a constant power over time <span class="nobr">$t$:</span> $Pt-Rs-mgh=$ <span class="nobr">$\Delta((1/2)mv^2)$.</span> Use this when the <em>distance</em> travelled is given; use $F=P/v$ with Newton's law when the speed or acceleration at an instant is given.</p>
-<p><strong>Towing.</strong> For a car pulling a trailer with a tow-bar or rope, find the total driving force from <span class="nobr">$F=P/v$,</span> treat the pair as one system for <span class="nobr">$a$,</span> then take the trailer alone for the tow force. Example: total mass $1500$ kg, total resistance $600$ N, $P=30$ kW at $10$ m/s: $F=3000$ N, <span class="nobr">$a=(3000-600)/1500=1.6$.</span> Trailer ($500$ kg, resistance $200$ N): <span class="nobr">$T-200=500(1.6)$,</span> so $T=1000$ N.</p>
+<p><strong>Towing.</strong> A car pulls a trailer with a tow-bar or rope.</p>
+<ol>
+<li>Find the total driving force from <span class="nobr">$F=P/v$.</span></li>
+<li>Treat the pair as one system to find <span class="nobr">$a$.</span></li>
+<li>Take the trailer alone to find the tow force.</li>
+</ol>
+<p><strong>Example:</strong> total mass $1500$ kg, total resistance $600$ N, $P=30$ kW at $10$ m/s.</p>
+<ol>
+<li>$F=3000$ N.</li>
+<li><span class="nobr">$a=(3000-600)/1500=1.6$.</span></li>
+<li>Trailer ($500$ kg, resistance $200$ N): <span class="nobr">$T-200=500(1.6)$,</span> so $T=1000$ N.</li>
+</ol>
 <p><strong>Efficiency.</strong> If only part of the input power does useful work, efficiency <span class="nobr">$=\text{useful power}/\text{input power}$.</span> Lifting a load at a steady speed: useful power <span class="nobr">$=mgv$;</span> the rest is lost to friction and heat.</p>
 <figure class="graph" id="fig-m9-efficiency">
 <svg viewBox="0 0 560 400" width="100%" role="img" aria-label="A bar chart of power for a crane lifting 200 kg at 0.5 m/s: the engine puts in 1250 W, of which 1000 W is useful (lifting the load) and 250 W is wasted, so the efficiency is 80 per cent.">
@@ -7568,7 +8086,13 @@ $\Rightarrow (u+v)/2=$ <span class="nobr">$(4\sqrt3+1)T/80-6.25\approx0.0991T-6.
 </div></article>
 </section>
 <section class="blk blk--recall" id="topic-M9-spaced-recall" aria-labelledby="topic-M9-spaced-recall-h"><h2 id="topic-M9-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q5, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover constant power compared with constant force, an energy balance with power and resistance, and a car going up and down a hill. These are often the hardest questions on Paper 4.</p>
+<p>Revisit this chapter at <strong>+1 day</strong>, <strong>+3 days</strong> and <strong>+7 days</strong>. Each time, re-do Q3, Q5, Q7 and Q8 cold, without looking at the solutions. They cover:</p>
+<ul>
+<li>Constant power compared with constant force.</li>
+<li>An energy balance with power and resistance.</li>
+<li>A car going up and down a hill.</li>
+</ul>
+<p>These are often the hardest questions on Paper 4.</p>
 </section>
 <section class="blk blk--reading" id="topic-M9-further-reading--real-past-paper-practice" aria-labelledby="topic-M9-further-reading--real-past-paper-practice-h"><h2 id="topic-M9-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
