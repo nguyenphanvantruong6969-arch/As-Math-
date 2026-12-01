@@ -50,11 +50,11 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-"Series" bundles two genuinely different skills under one syllabus heading: expanding $(a+b)^n$ (a counting/algebra skill), and working with number patterns that grow by constant addition (arithmetic) or constant multiplication (geometric). They don't depend on each other, but exam papers often test them together in the same question, and both reuse skills you already have — binomial coefficients are pure combinatorics-flavoured algebra, while AP/GP conditions ($2b=a+c$, $b^2=ac$) turn into ordinary simultaneous equations, sometimes quadratics, solved exactly like [Quadratics](01-Quadratics.md).
+"Series" puts two different skills under one syllabus heading. The first is expanding $(a+b)^n$, which is an algebra skill. The second is working with number patterns that grow by adding the same amount each time (arithmetic) or multiplying by the same amount each time (geometric). The two skills don't depend on each other, but exam questions often test both together. Both use skills you already have: binomial coefficients are algebra with counting, and the AP and GP conditions ($2b=a+c$, $b^2=ac$) become ordinary simultaneous equations, sometimes quadratics, solved as in [Quadratics](01-Quadratics.md).
 
 **Connections to other topics:**
 - **Quadratics** — the AP/GP conditions frequently produce a quadratic to solve (see Example 9), and binomial coefficient equations sometimes do too.
-- **Differentiation & Integration (later)** — those topics don't revisit the binomial expansion directly, but the same "expand a bracket into separate power-of-$x$ terms" instinct you build here is exactly what you'll need before differentiating or integrating any product, such as $x(20-2x)^2$.
+- **Differentiation & Integration (later)** — those topics don't use the binomial expansion directly. But the habit you build here, expanding a bracket into separate powers of $x$, is exactly what you need before differentiating or integrating a product such as $x(20-2x)^2$.
 
 ---
 
@@ -179,15 +179,15 @@ The $(r+1)$th term (careful: term number is $r+1$, not $r$, since the first term
 $$(a+b)^n=\binom n0a^n+\binom n1a^{n-1}b+\binom n2a^{n-2}b^2+\cdots+\binom nnb^n$$
 The $(r+1)$th term is $\dbinom nra^{n-r}b^r$ — notice the powers of $a$ **count down** from $n$ while the powers of $b$ **count up** from $0$, always summing to $n$. This is the version you actually need for most exam questions, since $(1+x)^n$ is really just the special case $a=1,b=x$.
 
-**To find one specific term** (e.g. "the term in $x^3$"), don't expand everything — substitute the required value of $r$ directly into $\dbinom nra^{n-r}b^r$.
+**To find one specific term** (for example "the term in $x^3$"), don't expand everything — substitute the required value of $r$ directly into $\dbinom nra^{n-r}b^r$.
 
-**Finding a coefficient in a *product* of two expansions:** if asked for the coefficient of $x^k$ in $(1+ax)^m(1+bx)^n$ (or similar), expand each factor only as far as $x^k$, then multiply the two partial expansions and collect every pair of terms whose powers of $x$ **add up to** $k$ — the higher-degree terms from each factor never contribute to $x^k$ or below, so there's no need to find them. See Example 10.
+**Finding a coefficient in a *product* of two expansions:** if asked for the coefficient of $x^k$ in $(1+ax)^m(1+bx)^n$ (or similar), expand each factor only as far as the $x^k$ term. Then multiply the two short expansions and collect every pair of terms whose powers of $x$ **add up to** $k$. Terms with higher powers can never produce $x^k$, so you don't need to find them. See Example 10.
 
 ### Step 4 — Arithmetic progressions (AP): constant *difference*
 
 A sequence where each term is the previous term **plus a constant** $d$ (the common difference): $a,\ a+d,\ a+2d,\ a+3d,\dots$
 $$k\text{th term}=a+(k-1)d \qquad\qquad S_n=\frac n2(a+l)=\frac n2[2a+(n-1)d]$$
-where $l=a+(n-1)d$ is the last (i.e. $n$th) term. The sum formula is really just "average of first and last term, times how many terms there are."
+where $l=a+(n-1)d$ is the last term (the $n$th term). The sum formula simply says: the average of the first and last terms, times the number of terms.
 
 <figure class="graph graph--wide" id="fig-se-ap">
 <svg viewBox="0 0 740 360" width="100%" role="img" aria-label="Left: the terms of the arithmetic progression with first term 20 and common difference minus 4 plotted against n, falling along a straight line through (6, 0); the first negative term is the seventh. Right: the sums of the first n terms, which rise to 60 at n equals 5 and 6, then fall to 0 at n equals 11.">
@@ -368,7 +368,7 @@ $$S_\infty=\frac{a}{1-r}$$
 
 **The first negative term, and when a sum is positive.** For $a=20$, $d=-4$: $u_n=24-4n<0$ gives $n>6$, so the first negative term is $u_7=-4$. For the sum, $S_n=\dfrac n2[40-4(n-1)]=22n-2n^2=2n(11-n)$. Solve the inequality $S_n>0$: $0<n<11$, so the sums are positive up to $n=10$ and $S_{11}=0$. The largest sum is at the terms just before the first negative one: $S_5=S_6=60$. Remember $n$ must be a positive integer, so answer an inequality like $n>6$ as "$n\geq7$".
 
-**Parameter restrictions for convergence.** When the common ratio contains $x$, the condition $-1<r<1$ becomes a condition on $x$. Example: $1+2x+(2x)^2+\cdots$ has $r=2x$, so it converges only when $-1<2x<1$, i.e. $-\tfrac12<x<\tfrac12$, and then $S_\infty=\dfrac1{1-2x}$. For $r=\dfrac{x-1}{3}$: $-1<\dfrac{x-1}3<1$ gives $-2<x<4$.
+**Parameter restrictions for convergence.** When the common ratio contains $x$, the condition $-1<r<1$ becomes a condition on $x$. Example: $1+2x+(2x)^2+\cdots$ has $r=2x$, so it converges only when $-1<2x<1$, that is, when $-\tfrac12<x<\tfrac12$. Then $S_\infty=\dfrac1{1-2x}$. For $r=\dfrac{x-1}{3}$: $-1<\dfrac{x-1}3<1$ gives $-2<x<4$.
 
 **Linked arithmetic and geometric progressions.** When terms of an AP are also consecutive terms of a GP, write both facts in $a$ and $d$. Example: the 1st, 2nd and 6th terms of an AP are in GP. Then $(a+d)^2=a(a+5d)$, so $d^2=3ad$ and, since $d\neq0$, $d=3a$. With $a=2$ the AP is $2,8,14,20,26,32,\dots$ and the three terms $2,8,32$ have common ratio $4$. Always reject the root that makes the progression constant ($d=0$) when the question says the terms are distinct.
 
@@ -604,7 +604,7 @@ AP terms: $1\text{st}=5$, $4\text{th}=5+3d$, $8\text{th}=5+7d$.
 
 These three form a GP, so by Step 7's test: $(5+3d)^2=5(5+7d)$.
 $$25+30d+9d^2=25+35d \implies 9d^2-5d=0 \implies d(9d-5)=0 \implies d=0 \text{ or } d=\frac59$$
-Rejecting the trivial $d=0$ (which would make all AP terms equal $5$, technically also a degenerate GP but not the intended answer): $$d=\frac59$$
+We reject $d=0$, because then every term would be $5$. That is technically a GP with ratio $1$, but it is not the "non-zero" answer the question asks for: $$d=\frac59$$
 
 *(Check: terms become $5,\ \frac{20}3,\ \frac{80}9$ — ratio $\frac{20/3}{5}=\frac43$, and $\frac{80/9}{20/3}=\frac{80}9\times\frac3{20}=\frac{240}{180}=\frac43$ ✓ — confirmed a genuine GP.)*
 
@@ -627,7 +627,7 @@ $$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
 - **For three given terms, jump straight to $2b=a+c$ or $b^2=ac$** — there's no need to introduce $d$ or $r$ explicitly if you're only given three specific expressions and asked to find an unknown.
 - **Always sanity-check $S_\infty$ with the convergence condition first.** If a question gives $r=1.5$ or $r=-2$ and still asks for a "sum to infinity," something in your working (or reading of the question) has gone wrong — re-check before computing.
 - **When finding one binomial term, substitute $r$ directly** — don't write out the whole expansion and then pick out the term you need; it wastes time and invites arithmetic slips.
-- **"Possible values" in an AP/GP or binomial-coefficient question is a strong hint you're heading for a quadratic** (from squaring in the GP condition, or from $a^2$-type coefficient equations) — but don't assume the quadratic's two roots both survive: Example 9 rejects one as trivial, and Q8 rejects both, so always check each root against the question's conditions before reporting it.
+- **"Possible values" in an AP, GP or binomial question is a strong hint that a quadratic is coming.** It comes from the square in the GP condition, or from an equation in $a^2$. But don't assume both roots are valid: Example 9 rejects one root, and Q8 rejects both. Always check each root against the question before you give it.
 - **Double-check which sum formula variant avoids a negative or awkward denominator.** $S_n=\dfrac{a(1-r^n)}{1-r}$ and $\dfrac{a(r^n-1)}{r-1}$ are identical — pick whichever keeps your numbers positive.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
@@ -635,7 +635,7 @@ $$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
 - **Confusing the term number with $r$.** The $(r+1)$th term uses $\dbinom nr$, not $\dbinom n{(r+1)}$ — an easy off-by-one slip when asked for, say, "the 4th term" (that's $r=3$).
 - **Using $S_\infty=\dfrac{a}{1-r}$ without checking $-1<r<1$** — the formula gives a numerical answer even when it's mathematically meaningless for a divergent series.
 - **Sign errors in the AP/GP three-term conditions**, especially $2b=a+c$ written or rearranged incorrectly.
-- **Only reporting one root when a quadratic from an AP/GP or binomial condition has two genuinely valid values** (as in Examples 3 and 7) — and the reverse mistake, keeping a root that should be rejected as trivial or invalid (Example 9 rejects $d=0$; Q8 rejects both roots outright).
+- **Giving only one root when both roots are valid** (as in Examples 3 and 7). The opposite mistake is keeping a root that should be rejected (Example 9 rejects $d=0$, and Q8 rejects both roots).
 - **Factorial/coefficient arithmetic slips** — miscomputing $n!$ or $\dbinom nr$ by hand under time pressure; a quick Pascal's-triangle cross-check catches most of these for small $n$.
 - **Mixing up $a^{n-r}b^r$ the wrong way round** in $(a+b)^n$ — the power of $a$ decreases as $r$ increases, not the reverse.
 
@@ -682,7 +682,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* a compact version of Example 9's mixed-progression technique. *Watch out for:* not rejecting the trivial (all-terms-equal) solution when the question asks for a non-zero answer.
 
 **Q9 — Challenge (synthesis).** The coefficients of $x$ and $x^2$ in the expansion of $(1+x)^n$ are in the ratio $1:3$. Find the value of $n$.
-*Why it matters:* forming a ratio (rather than a single equation) from two binomial coefficients is a step up in abstraction, and simplifies to a clean linear equation in $n$. *Watch out for:* setting the ratio up upside down.
+*Why it matters:* here you divide one binomial coefficient by another instead of writing a single equation. It is harder to see, but it simplifies to a simple linear equation in $n$. *Watch out for:* setting the ratio up upside down.
 
 ---
 
@@ -785,7 +785,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Two questi
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q7, Q8, Q9, and R10(b)/R19 cold (solving for an unknown binomial coefficient, working backwards from $S_\infty$, the mixed-progression technique including recognising a "no non-zero solution" outcome, a binomial-coefficient ratio question, the product-of-two-expansions technique, and an AP/GP question dressed in trig identities) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q7, Q8, Q9, and R10(b)/R19 cold, without looking at the solutions, before moving on. They cover finding an unknown in a binomial coefficient, working backwards from $S_\infty$, mixed AP–GP questions (including one with no non-zero answer), a ratio of binomial coefficients, a product of two expansions, and an AP/GP question written with trig.
 
 ## Further reading / real past-paper practice
 

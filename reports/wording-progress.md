@@ -9,7 +9,7 @@ Scope per chapter: all prose in the note — concept explanations, practice ques
 | P1.2 | Pure-Mathematics-1/02-Functions.md | pure | expect_functions.py | 37 | done | 25 | 11 | 229/229 |
 | P1.7 | Pure-Mathematics-1/07-Differentiation.md | pure | expect_diff.py | 33 | done | 24 | 11 | 190/190 |
 | P1.3 | Pure-Mathematics-1/03-Coordinate-Geometry.md | pure | expect_coordgeom.py | 18 | done | 10 | 8 | 183/183 |
-| P1.6 | Pure-Mathematics-1/06-Series.md | pure | expect_series.py | 17 | todo | | | |
+| P1.6 | Pure-Mathematics-1/06-Series.md | pure | expect_series.py | 17 | done | 11 | 7 | 182/182 |
 | P1.5 | Pure-Mathematics-1/05-Trigonometry.md | pure | expect_trig.py | 17 | todo | | | |
 | P1.8 | Pure-Mathematics-1/08-Integration.md | pure | expect_integ.py | 16 | todo | | | |
 | P1.4 | Pure-Mathematics-1/04-Circular-Measure.md | pure | expect_circular.py | 15 | todo | | | |
