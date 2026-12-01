@@ -517,7 +517,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A2.** $R=\sqrt{9^2+12^2}=15\,\text{N}$, $\theta=\arctan\!\left(\dfrac{12}9\right)\approx53.1°$ north of east.
 
-**A3.** $T_1\cos40°=T_2\cos50° \implies T_1\approx0.8394\,T_2$. Vertical: $T_1\sin40°+T_2\sin50°=36 \implies 1.3056T_2\approx36 \implies T_2\approx27.6\,\text{N}$, $T_1\approx23.1\,\text{N}$.
+**A3.** $T_1\cos40°=T_2\cos50° \implies T_1=\dfrac{\cos50°}{\cos40°}T_2\approx0.8391\,T_2$. Vertical: $T_1\sin40°+T_2\sin50°=36 \implies 1.3054T_2\approx36 \implies T_2\approx27.6\,\text{N}$, $T_1\approx23.1\,\text{N}$.
 
 **A4.** By symmetry $T_1=T_2=T$: $2T\sin60°=50 \implies T=\dfrac{50}{2\times\frac{\sqrt3}2}=\dfrac{50}{\sqrt3}\approx28.9\,\text{N}$.
 

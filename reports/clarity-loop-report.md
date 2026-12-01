@@ -75,3 +75,4 @@ One line per chapter, written by the loop in `prompts/clarity-loop.md` (tracker:
 ## Rounding rounds
 One line per chapter, written by the loop in `prompts/rounding-loop.md` (tracker: `reports/rounding-progress.md`).
 
+- M3 Forces in two dimensions: 42 values checked (8 practice answers, 13 sample questions). 0 errors. 1 tidy: A3 intermediate 0.8394 → 0.8391 and 1.3054 (final tensions unchanged).
