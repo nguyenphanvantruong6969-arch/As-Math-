@@ -550,7 +550,7 @@ $$(1+x)^5=1+5x+10x^2+10x^3+5x^4+x^5$$
 
 Using the $(r+1)$th term $=\dbinom 6ra^{6-r}b^r$ with $a=2,\ b=3x$: the term in $x^3$ needs $r=3$.
 $$\binom 63(2)^{6-3}(3x)^3=20\times8\times27x^3=4320x^3$$
-So the coefficient is $4320$.
+So the coefficient is $4320$. (Cube the whole of $3x$: $(3x)^3=27x^3$, not $3x^3$. This is the most common slip.)
 
 ### Example 3 — Solving for an unknown coefficient
 
@@ -562,6 +562,8 @@ The term in $x^2$ is $\dbinom72(ax)^2=21a^2x^2$. So $21a^2=84 \implies a^2=4 \im
 
 *The first term of an AP is $5$ and the common difference is $3$. Find the $20$th term and the sum of the first $20$ terms.*
 
+Use $u_n=a+(n-1)d$ and $S_n=\dfrac n2(a+l)$, where $l$ is the last term.
+
 $20\text{th term}=5+19(3)=5+57=62$.
 
 $S_{20}=\dfrac{20}2(5+62)=10(67)=670$.
@@ -570,11 +572,13 @@ $S_{20}=\dfrac{20}2(5+62)=10(67)=670$.
 
 *The numbers $5,\ x,\ 17$ are in arithmetic progression. Find $x$.*
 
-$2x=5+17=22 \implies x=11$.
+The common difference is the same each step: $x-5=17-x$, so $2x=5+17=22 \implies x=11$.
 
 ### Example 6 — GP: $n$th term and sum
 
 *The first term of a GP is $3$ and the common ratio is $2$. Find the $6$th term and the sum of the first $6$ terms.*
+
+Use $u_n=ar^{n-1}$ and $S_n=\dfrac{a(r^n-1)}{r-1}$ (this form is neater when $r>1$).
 
 $6\text{th term}=3(2)^5=3(32)=96$.
 
@@ -584,7 +588,7 @@ $S_6=\dfrac{3(2^6-1)}{2-1}=3(63)=189$.
 
 *The numbers $4,\ x,\ 9$ are in geometric progression. Find the possible values of $x$.*
 
-$x^2=4(9)=36 \implies x=\pm6$.
+The common ratio is the same each step: $\dfrac x4=\dfrac9x$, so $x^2=4(9)=36 \implies x=\pm6$. Both work: $4,6,9$ has ratio $\frac32$, and $4,-6,9$ has ratio $-\frac32$.
 
 ### Example 8 — Sum to infinity
 
@@ -610,6 +614,7 @@ Rejecting the trivial $d=0$ (which would make all AP terms equal $5$, technicall
 
 Expand each factor only as far as $x^2$ (Step 1/2):
 $$(1+2x)^5=1+10x+40x^2+\cdots \qquad\qquad (3-x)^5=243-405x+270x^2+\cdots$$
+(For example: $\binom51(2x)=10x$, $\binom52(2x)^2=10\times4x^2=40x^2$; $\binom51(3^4)(-x)=-405x$, $\binom52(3^3)(-x)^2=270x^2$.)
 
 The coefficient of $x^2$ in the product comes from every pairing of powers that adds to $2$: $(x^0\times x^2)+(x^1\times x^1)+(x^2\times x^0)$:
 $$(1)(270)+(10)(-405)+(40)(243)=270-4050+9720=5940$$
