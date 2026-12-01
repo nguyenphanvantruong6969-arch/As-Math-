@@ -290,7 +290,7 @@ The mass cancels, so every particle slides down a smooth slope with the same acc
 
 **Resultant with a prescribed component.** Sometimes the question says what the resultant must look like and asks for a force. Example: forces of $8$ N along the $x$-axis and $P$ N at $60^\circ$ to it have a resultant whose $x$-component is $12$ N. Then $8+P\cos60^\circ=12$, so $P=8$ N, and the $y$-component is $8\sin60^\circ=4\sqrt3$ N. Write the component equation for the stated direction first, then solve.
 
-**Recovering a force, an angle and a mass.** A particle hangs from two strings with tensions $30$ N and $40$ N at right angles to each other. Their resultant balances the weight: $W=\sqrt{30^2+40^2}=50$ N, so the mass is $5$ kg. The $40$ N string makes angle $\theta$ with the vertical where $\cos\theta=\dfrac{40}{50}$, i.e. $\theta\approx36.9^\circ$. The $30$ N string is then $53.1^\circ$ from the vertical (the two angles add to $90^\circ$). Check by resolving: horizontally $40\sin36.9^\circ=24=30\sin53.1^\circ$, and vertically $40\cos36.9^\circ+30\cos53.1^\circ=32+18=50$ ✓.
+**Recovering a force, an angle and a mass.** A particle hangs from two strings with tensions $30$ N and $40$ N at right angles to each other. Their resultant balances the weight: $W=\sqrt{30^2+40^2}=50$ N, so the mass is $5$ kg. The $40$ N string makes angle $\theta$ with the vertical where $\cos\theta=\dfrac{40}{50}$, so $\theta\approx36.9^\circ$. The $30$ N string is then $53.1^\circ$ from the vertical (the two angles add to $90^\circ$). Check by resolving: horizontally $40\sin36.9^\circ=24=30\sin53.1^\circ$, and vertically $40\cos36.9^\circ+30\cos53.1^\circ=32+18=50$ ✓.
 
 **A horizontal push on a smooth slope.** Resolve along and across the slope for a block of weight $W$ pushed horizontally by $P$ on a slope of angle $\theta$: along, $P\cos\theta=W\sin\theta$; across, $R=W\cos\theta+P\sin\theta$. With $W=100$, $\sin\theta=0.6$: $P=75$ N and $R=80+45=125$ N.
 
@@ -488,7 +488,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q2 — Foundation.** Forces of $9\,\text{N}$ due east and $12\,\text{N}$ due north act on a particle. Find the resultant.
 *Why it matters:* direct rehearsal of the component method for a resultant. *Watch out for:* giving the angle from the wrong reference direction.
 
-**Q3 — Intermediate.** A particle of weight $36\,\text{N}$ hangs in equilibrium, supported by two strings inclined at $40°$ and $50°$ to the horizontal. Find the tension in each.
+**Q3 — Intermediate.** A particle of weight $36\,\text{N}$ hangs in equilibrium, supported by two strings inclined at $40°$ and $50°$ to the horizontal. Find the tension $T_1$ in the string at $40°$ and the tension $T_2$ in the string at $50°$.
 *Why it matters:* a non-symmetric two-string case, mirroring Example 4. *Watch out for:* an early rounding error compounding through the simultaneous equations.
 
 **Q4 — Intermediate.** A particle of weight $50\,\text{N}$ hangs in equilibrium, supported symmetrically by two strings each inclined at $60°$ to the horizontal. Find the tension in each.
@@ -923,7 +923,7 @@ $\tfrac5{13}T_A+\tfrac45\cdot\tfrac{20}{13}T_A=\tfrac{21}{13}T_A=10.5 \Rightarro
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, and Q8 cold (the non-symmetric two-string case, combining an incline's acceleration with SUVAT, a non-parallel holding force, and an applied force plus gravity together — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover two strings at different angles, using a slope's acceleration in SUVAT, a holding force that is not parallel to the slope, and a push combined with gravity. These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 
