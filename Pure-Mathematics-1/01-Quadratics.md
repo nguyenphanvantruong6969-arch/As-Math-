@@ -887,6 +887,7 @@ flowchart TD
 
 **Workflow:** Step 2 (complete the square) → read off the vertex → state the range.
 
+Halve the $x$-coefficient ($6\to3$) to get $(x+3)^2$. Expanding that gives an extra $3^2=9$, so take $9$ away again:
 $$x^2+6x-10 = (x+3)^2 - 9 - 10 = (x+3)^2-19$$
 
 Since $(x+3)^2 \geq 0$ for all real $x$, the least value of $f(x)$ is $-19$, occurring at $x=-3$. So $f(x) \geq -19$.
@@ -898,6 +899,7 @@ Since $(x+3)^2 \geq 0$ for all real $x$, the least value of $f(x)$ is $-19$, occ
 *Express $f(x)=x^2-2x+5$ and $g(x)=x^2+4x+13$ in completed square form, then express $g(x)$ in the form $f(x)+p x+q$.*
 
 $$f(x) = (x-1)^2+4 \qquad g(x)=(x+2)^2+9$$
+(For $f$: half of $-2$ is $-1$, and $5-1^2=4$. For $g$: half of $4$ is $2$, and $13-2^2=9$.)
 
 To write $g(x)$ in terms of $f(x)$: $g(x)-f(x) = (x^2+4x+13)-(x^2-2x+5) = 6x+8$, so $g(x)=f(x)+6x+8$.
 
@@ -914,6 +916,7 @@ Substitute: $mx-3 = 2x^2+5 \implies 2x^2-mx+8=0$.
 For the line **not** to meet the curve, this quadratic must have **no real roots**, i.e. $\Delta<0$:
 $$\Delta = (-m)^2-4(2)(8) = m^2-64$$
 $$m^2-64<0 \implies m^2<64 \implies -8<m<8$$
+($m^2-64=(m-8)(m+8)$ is a U-shape in $m$, so it is negative only between its roots $-8$ and $8$. Don't write $m<\pm8$.)
 
 *(Style note: this is the actual structure of 9709/11/O/N/20 Q1 — a superb template for "does a line meet a curve" questions.)*
 
@@ -921,7 +924,7 @@ $$m^2-64<0 \implies m^2<64 \implies -8<m<8$$
 
 *Find the set of values of $x$ for which $2x^2-3x-9\leq 0$.*
 
-Solve $2x^2-3x-9=0$: using the formula, $x=\dfrac{3\pm\sqrt{9+72}}{4}=\dfrac{3\pm 9}{4}$, giving $x=3$ or $x=-1.5$.
+Solve $2x^2-3x-9=0$: here $a=2,\ b=-3,\ c=-9$, so $b^2-4ac=9-4(2)(-9)=9+72=81$. Using the formula, $x=\dfrac{3\pm\sqrt{9+72}}{4}=\dfrac{3\pm 9}{4}$, giving $x=3$ or $x=-1.5$.
 
 Since $a=2>0$ (u-shape) and the inequality is $\leq 0$ ("below the axis"), the solution is **between** the roots, endpoints included:
 $$-1.5 \leq x \leq 3$$
@@ -962,7 +965,7 @@ $$u=\frac13 \implies \sqrt{x}=\frac13 \implies x=\frac19$$
 
 *Solve $2^{2x}-3(2^x)+2=0$.*
 
-Let $u=2^x$ (Step 8). Then $u^2-3u+2=0 \implies (u-1)(u-2)=0 \implies u=1$ or $u=2$.
+Let $u=2^x$ (Step 8). Since $2^{2x}=\left(2^x\right)^2=u^2$, the equation becomes $u^2-3u+2=0 \implies (u-1)(u-2)=0 \implies u=1$ or $u=2$.
 
 Check both are achievable: $2^x>0$ always, so both $u=1$ and $u=2$ are valid.
 
@@ -975,8 +978,10 @@ Check both are achievable: $2^x>0$ always, so both $u=1$ and $u=2$ are valid.
 
 Rearrange the line: $y=\dfrac{1-2x}{5}$. Substitute into the curve:
 $$\frac{1-2x}{5}=\frac2x+5$$
-Multiply through by $5x$:
+Multiply through by $5x$ to clear both fractions ($x\neq0$, as the curve is undefined there):
 $$x(1-2x)=10+25x \implies x-2x^2=10+25x \implies 2x^2+24x+10=0 \implies x^2+12x+5=0$$
+
+Its discriminant is $12^2-4(1)(5)=124>0$, so there really are two intersection points $A$ and $B$.
 
 **Don't solve this for the individual roots** — for $x^2+12x+5=0$, the sum of the two roots is $-\dfrac{12}{1}=-12$ (sum of roots $=-\dfrac ba$, from Step 3), so:
 $$x_{\text{mid}}=\frac{x_A+x_B}{2}=\frac{-12}{2}=-6$$

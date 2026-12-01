@@ -1756,13 +1756,15 @@ For example, the roots of $x^2+12x+5=0$ add up to $-12$ and multiply to $5$, wit
 <article class="card card--example" id="topic-1-1-example-1--completing-the-square-to-find-a-range"><header class="card-head"><span class="badge">Example 1</span><h3>Completing the square to find a range</h3></header><div class="card-body">
 <p><em>Find the range of values taken by $f(x)=x^2+6x-10$ for all real $x$.</em></p>
 <p class="workflow-tag"><strong>Workflow:</strong> Step 2 (complete the square) → read off the vertex → state the range.</p>
-<p>$$\begin{aligned}x^2+6x-10 &amp;= (x+3)^2 - 9 - 10 \\ &amp;= (x+3)^2-19\end{aligned}$$</p>
+<p>Halve the $x$-coefficient ($6\to3$) to get $(x+3)^2$. Expanding that gives an extra $3^2=9$, so take $9$ away again:
+$$\begin{aligned}x^2+6x-10 &amp;= (x+3)^2 - 9 - 10 \\ &amp;= (x+3)^2-19\end{aligned}$$</p>
 <p>Since $(x+3)^2 \geq 0$ for all real $x$, the least value of $f(x)$ is $-19$, occurring at $x=-3$. So $f(x) \geq -19$.</p>
 <p class="note"><em>(Style note: this mirrors the structure of 9709/13/M/J/24, which asked exactly this kind of &quot;find the range by completing the square&quot; question.)</em></p>
 </div></article>
 <article class="card card--example" id="topic-1-1-example-2--comparing-two-completed-squares"><header class="card-head"><span class="badge">Example 2</span><h3>Comparing two completed squares</h3></header><div class="card-body">
 <p><em>Express $f(x)=x^2-2x+5$ and $g(x)=x^2+4x+13$ in completed square form, then express $g(x)$ in the form $f(x)+p x+q$.</em></p>
-<p>$$\begin{aligned}f(x) &amp;= (x-1)^2+4 \qquad g(x) \\ &amp;=(x+2)^2+9\end{aligned}$$</p>
+<p>$$\begin{aligned}f(x) &amp;= (x-1)^2+4 \qquad g(x) \\ &amp;=(x+2)^2+9\end{aligned}$$
+(For $f$: half of $-2$ is $-1$, and $5-1^2=4$. For $g$: half of $4$ is $2$, and $13-2^2=9$.)</p>
 <p>To write $g(x)$ in terms of $f(x)$: $g(x)-f(x) =$ $(x^2+4x+13)-(x^2-2x+5) = 6x+8$, so $g(x)=f(x)+6x+8$.</p>
 <p class="note"><em>(Style note: modeled on the comparison-of-two-quadratics structure used in 9709/13/M/J/21.)</em></p>
 </div></article>
@@ -1772,12 +1774,13 @@ For example, the roots of $x^2+12x+5=0$ add up to $-12$ and multiply to $5$, wit
 <p>Substitute: $mx-3 =$ $2x^2+5 \implies$ $2x^2-mx+8= 0$.</p>
 <p>For the line <strong>not</strong> to meet the curve, this quadratic must have <strong>no real roots</strong>, i.e. $\Delta&lt;0$:
 $$\Delta = (-m)^2-4(2)(8) = m^2-64$$
-$$\begin{aligned}m^2-64&lt;0 &amp;\implies m^2&lt;64 \\ &amp;\implies -8&lt;m&lt;8\end{aligned}$$</p>
+$$\begin{aligned}m^2-64&lt;0 &amp;\implies m^2&lt;64 \\ &amp;\implies -8&lt;m&lt;8\end{aligned}$$
+($m^2-64=(m-8)(m+8)$ is a U-shape in $m$, so it is negative only between its roots $-8$ and $8$. Don't write $m&lt;\pm8$.)</p>
 <p class="note"><em>(Style note: this is the actual structure of 9709/11/O/N/20 Q1 — a superb template for &quot;does a line meet a curve&quot; questions.)</em></p>
 </div></article>
 <article class="card card--example" id="topic-1-1-example-4--quadratic-inequality"><header class="card-head"><span class="badge">Example 4</span><h3>Quadratic inequality</h3></header><div class="card-body">
 <p><em>Find the set of values of $x$ for which $2x^2-3x-9\leq 0$.</em></p>
-<p>Solve $2x^2-3x-9=0$: using the formula, $x= \dfrac{3\pm\sqrt{9+72}}{4}=$ $\dfrac{3\pm 9}{4}$, giving $x=3$ or $x=-1.5$.</p>
+<p>Solve $2x^2-3x-9=0$: here $a=2,\ b=-3,\ c=-9$, so $b^2-4ac=$ $9-4(2)(-9)= 9+72= 81$. Using the formula, $x= \dfrac{3\pm\sqrt{9+72}}{4}=$ $\dfrac{3\pm 9}{4}$, giving $x=3$ or $x=-1.5$.</p>
 <p>Since $a=2&gt;0$ (u-shape) and the inequality is $\leq 0$ (&quot;below the axis&quot;), the solution is <strong>between</strong> the roots, endpoints included:
 $$-1.5 \leq x \leq 3$$</p>
 </div></article>
@@ -1806,7 +1809,7 @@ Formula: $u= \dfrac{-1\pm\sqrt{1+24}}{12}=$ $\dfrac{-1\pm 5}{12}$, giving $u=\df
 </div></article>
 <article class="card card--example" id="topic-1-1-example-7--hidden-quadratic-exponential-disguise"><header class="card-head"><span class="badge">Example 7</span><h3>Hidden quadratic (exponential disguise)</h3></header><div class="card-body">
 <p><em>Solve $2^{2x}-3(2^x)+2=0$.</em></p>
-<p>Let $u=2^x$ (Step 8). Then $u^2-3u+2=$ $0 \implies$ $(u-1)(u-2)=$ $0 \implies u= 1$ or $u=2$.</p>
+<p>Let $u=2^x$ (Step 8). Since $2^{2x}=$ $\left(2^x\right)^2= u^2$, the equation becomes $u^2-3u+2=$ $0 \implies$ $(u-1)(u-2)=$ $0 \implies u= 1$ or $u=2$.</p>
 <p>Check both are achievable: $2^x&gt;0$ always, so both $u=1$ and $u=2$ are valid.</p>
 <ul>
 <li>$u= 1 \implies 2^x=$ $1 \implies x= 0$</li>
@@ -1817,8 +1820,9 @@ Formula: $u= \dfrac{-1\pm\sqrt{1+24}}{12}=$ $\dfrac{-1\pm 5}{12}$, giving $u=\df
 <p><em>A curve has equation $y=\dfrac2x+5$ and a line has equation $2x+5y=1$. The curve and the line intersect at points $A$ and $B$. Find the coordinates of the midpoint of $AB$.</em></p>
 <p>Rearrange the line: $y=\dfrac{1-2x}{5}$. Substitute into the curve:
 $$\frac{1-2x}{5}=\frac2x+5$$
-Multiply through by $5x$:
+Multiply through by $5x$ to clear both fractions ($x\neq0$, as the curve is undefined there):
 $$\begin{aligned}x(1-2x)=10+25x &amp;\implies x-2x^2=10+25x \\ &amp;\implies 2x^2+24x+10=0 \\ &amp;\implies x^2+12x+5=0\end{aligned}$$</p>
+<p>Its discriminant is $12^2-4(1)(5)=124&gt;0$, so there really are two intersection points $A$ and $B$.</p>
 <p><strong>Don't solve this for the individual roots</strong> — for $x^2+12x+5=0$, the sum of the two roots is $-\dfrac{12}{1}=-12$ (sum of roots $=-\dfrac ba$, from Step 3), so:
 $$\begin{aligned}x_{\text{mid}} &amp;=\frac{x_A+x_B}{2} \\ &amp;=\frac{-12}{2} \\ &amp;=-6\end{aligned}$$</p>
 <p>For the $y$-coordinate, use the (linear) line equation for <strong>both</strong> points and add: $2x_A+5y_A=1$ and $2x_B+5y_B=1$, so $2(x_A+x_B)+5(y_A+y_B)=2$. Since $x_A+x_B=-12$:
