@@ -87,3 +87,4 @@ One line per chapter, written by the loop in `prompts/rounding-loop.md` (tracker
 - M1 Velocity and acceleration: 6 values checked (5 sample questions, including the lion-and-zebra gap minimum 3.7 m at t = 7.8 s). 0 errors, 0 tidies.
 - M6 General motion in a straight line: 6 values checked (5 sample questions). 0 errors. 1 tidy: sample Q2 total distance 110.9 → 111 m (3 s.f.).
 - P1.8 Integration: 5 values checked (A8, A9, a constant of integration, R15 angle 46.3°). 0 errors, 0 tidies.
+- P1.7 Differentiation: 4 values checked (R8, S1, S2, S-track maximum area). 0 errors. 1 tidy: maximum area 12732 → 12 700 m² (3 s.f.).

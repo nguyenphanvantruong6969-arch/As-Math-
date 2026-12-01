@@ -1003,7 +1003,7 @@ The end-of-chapter review set for textbook Chapter 8: twelve questions, eight ca
 (b) $\dfrac{dy}{dx}=0\implies3x^2+2x-5=0\implies(3x+5)(x-1)=0\implies x=1$ or $x=-\dfrac53$. At $x=1$: $y=1+1-5+7=4$; $\dfrac{d^2y}{dx^2}=6x+2=8>0\implies$ **minimum** at $(1,4)$. At $x=-\dfrac53$: $y=-\dfrac{125}{27}+\dfrac{25}9+\dfrac{25}3+7=\dfrac{364}{27}$; $\dfrac{d^2y}{dx^2}=6\left(-\dfrac53\right)+2=-8<0\implies$ **maximum** at $\left(-\dfrac53,\dfrac{364}{27}\right)$.
 
 **Solution S12.** (a) Perimeter: $2x+2\pi r=400\implies x=200-\pi r$. Area $=2rx+\pi r^2=2r(200-\pi r)+\pi r^2=400r-2\pi r^2+\pi r^2=400r-\pi r^2$ ✓.
-(b) $\dfrac{dA}{dr}=400-2\pi r=0\implies r=\dfrac{200}\pi$. Then $x=200-\pi\left(\dfrac{200}\pi\right)=200-200=0$ — **no straight sections**, as required. $\dfrac{d^2A}{dr^2}=-2\pi<0\implies$ this stationary value is a **maximum** (worth $\dfrac{40000}\pi\approx12732\text{ m}^2$).
+(b) $\dfrac{dA}{dr}=400-2\pi r=0\implies r=\dfrac{200}\pi$. Then $x=200-\pi\left(\dfrac{200}\pi\right)=200-200=0$ — **no straight sections**, as required. $\dfrac{d^2A}{dr^2}=-2\pi<0\implies$ this stationary value is a **maximum** (worth $\dfrac{40000}\pi\approx12\,700\text{ m}^2\text{ (3 s.f.)}$).
 
 </details>
 
