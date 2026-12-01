@@ -955,7 +955,7 @@ A lion is watching a zebra from $35\,\text{m}$ behind it. Both are stationary. T
 
 **b.** Using the printed model: $\tfrac14t^2-5t+\tfrac{51}2=\tfrac14(t-10)^2+\tfrac12>0$, so the lion never catches the zebra; it is closest at $t=10\,\text{s}$, when the gap is $0.5\,\text{m}$.
 
-**Check against the stated data:** with the numbers as printed, zebra $-$ lion for $t>8$ works out as $\tfrac14t^2-\tfrac72t+\tfrac{63}4$, whose vertex ($t=7$) is before $t=8$ — so from the given data the gap is least ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) *before* $t=8$ and then grows. The printed expression appears to rest on slightly different data; either way the lion does **not** catch the zebra. Use this as practice in verifying a "show that" rather than trusting it.
+**Check against the stated data:** with the numbers as printed, zebra $-$ lion for $t>8$ works out as $\tfrac14t^2-\tfrac72t+\tfrac{63}4$, Its lowest point is at $t=7$, which is before $t=8$. So with the given data the gap is smallest ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) *before* $t=8$, and then it grows. The printed expression seems to use slightly different data. Either way, the lion does **not** catch the zebra. Use this as practice in checking a "show that" result instead of trusting it.
 
 </details>
 
@@ -1153,7 +1153,7 @@ The diagram shows the velocity–time graph for a particle $P$ which travels on 
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q2, Q5, Q7, and Q8 cold (the deceleration sign nuance, the multi-stage graph method, the sign-splitting trap, and handling a discontinuity — the question types most likely to trip you up on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q2, Q5, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover the sign of a deceleration, graphs with several stages, splitting the area where the velocity changes sign, and a sudden jump in velocity. These are the types most likely to catch you out on Paper 4.
 
 ## Further reading / real past-paper practice
 
