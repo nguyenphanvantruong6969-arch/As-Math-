@@ -337,7 +337,8 @@ $$W=Fd=25\times8=200\,\text{J}$$
 
 *A force of $30\,\text{N}$ acts at $40°$ to the direction of motion of a particle, which moves $5\,\text{m}$. Find the work done.*
 
-$$W=30\times5\times\cos40°=150\times0.7660\approx114.9\,\text{J}$$
+Only the part of the force along the motion, $30\cos40°$, does work, so $W=Fd\cos\theta$:
+$$W=30\times5\times\cos40°=150\times0.7660\ldots\approx115\,\text{J}\ (3\text{ s.f.})$$
 
 ### Example 3 — Positive vs. negative work
 
@@ -357,6 +358,7 @@ The normal reaction acts straight up, at right angles ($\theta=90°$) to the hor
 
 *A particle of mass $3\,\text{kg}$ is raised $4\,\text{m}$ while its speed increases from $2\,\text{m}\,\text{s}^{-1}$ to $5\,\text{m}\,\text{s}^{-1}$. Find the change in GPE and the change in KE.*
 
+GPE gained $=mgh$ for a rise of $h$. KE $=\tfrac12mv^2$, so the change is final KE $-$ initial KE $=\tfrac12m(v^2-u^2)$:
 $$\Delta(\text{GPE})=mgh=3\times10\times4=120\,\text{J} \qquad\qquad \Delta(\text{KE})=\tfrac12(3)(5^2-2^2)=1.5\times21=31.5\,\text{J}$$
 
 ### Example 6 — Work–energy theorem, finding a final speed
@@ -378,7 +380,8 @@ The mass cancels, so every child reaches the same speed from the same height on 
 
 *A block of mass $5\,\text{kg}$ slides from rest down a rough plane inclined at $20°$ to the horizontal, travelling $4\,\text{m}$ along the slope, against a constant resistance of $6\,\text{N}$. Find its speed at the bottom.*
 
-Height dropped: $h=4\sin20°\approx1.368\,\text{m}$. Loss in GPE: $mgh=5(10)(1.368)\approx68.4\,\text{J}$. Work done against resistance: $6\times4=24\,\text{J}$.
+GPE uses the **vertical** drop, not the distance along the slope: $h=4\sin20°\approx1.368\,\text{m}$. Loss in GPE: $mgh=5(10)(1.368)\approx68.4\,\text{J}$. Work done against resistance: $6\times4=24\,\text{J}$.
+Energy balance: the GPE lost goes partly into KE and partly into work against the resistance, so KE gained $=$ GPE lost $-$ work against resistance:
 $$\text{gain in KE}=68.4-24=44.4\,\text{J}=\tfrac12(5)v^2=2.5v^2 \implies v^2=17.76 \implies v\approx4.21\,\text{m}\,\text{s}^{-1}$$
 
 ---
