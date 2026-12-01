@@ -1145,14 +1145,17 @@ Each equation leaves out one of the five quantities. When you know three of them
 </div></article>
 <article class="card card--example" id="topic-M1-example-3--basic-suvat-13"><header class="card-head"><span class="badge">Example 3</span><h3>Basic SUVAT (§1.3)</h3></header><div class="card-body">
 <p><em>A particle starts at $4\,\text{m}\,\text{s}^{-1}$ and accelerates at $3\,\text{m}\,\text{s}^{-2}$ for <span class="nobr">$5\,\text{s}$.</span> Find its final velocity and the distance travelled.</em></p>
-<p>$$\begin{aligned}v &amp;=u+at \\ &amp;=4+3(5) \\ &amp;=19\,\text{m}\,\text{s}^{-1} \qquad\qquad s \\ &amp;=ut+\tfrac12at^2 \\ &amp;=4(5)+\tfrac12(3)(25) \\ &amp;=20+37.5 \\ &amp;=57.5\,\text{m}\end{aligned}$$</p>
+<p>Known: <span class="nobr">$u=4$,</span> <span class="nobr">$a=3$,</span> <span class="nobr">$t=5$.</span> For <span class="nobr">$v$,</span> use the equation without <span class="nobr">$s$;</span> for <span class="nobr">$s$,</span> use the one without <span class="nobr">$v$,</span> so an early slip in $v$ cannot spoil <span class="nobr">$s$.</span>
+$$\begin{aligned}v &amp;=u+at \\ &amp;=4+3(5) \\ &amp;=19\,\text{m}\,\text{s}^{-1} \qquad\qquad s \\ &amp;=ut+\tfrac12at^2 \\ &amp;=4(5)+\tfrac12(3)(25) \\ &amp;=20+37.5 \\ &amp;=57.5\,\text{m}\end{aligned}$$</p>
 </div></article>
 <article class="card card--example" id="topic-M1-example-4--suvat-braking-time-and-distance-13"><header class="card-head"><span class="badge">Example 4</span><h3>SUVAT: braking time and distance (§1.3)</h3></header><div class="card-body">
 <p><em>A cyclist travelling at $12\,\text{m}\,\text{s}^{-1}$ brakes with a constant deceleration of <span class="nobr">$2.5\,\text{m}\,\text{s}^{-2}$.</span> Find (a) the time to stop, (b) the distance travelled while braking.</em></p>
-<p>(a) $0= 12-2.5t \implies t=$ <span class="nobr">$4.8\,\text{s}$.</span> (b) $s= \dfrac{(12+0)}2\times4.8=$ $6\times4.8=$ <span class="nobr">$28.8\,\text{m}$.</span></p>
+<p>Take the direction of motion as positive: <span class="nobr">$u=12$,</span> $v=0$ (it stops), and $a=-2.5$ (a deceleration is a negative acceleration).</p>
+<p>(a) <span class="nobr">$v=u+at$:</span> $0= 12-2.5t \implies t=$ <span class="nobr">$4.8\,\text{s}$.</span> (b) Now <span class="nobr">$u$,</span> $v$ and $t$ are all known, so use <span class="nobr">$s=\dfrac{(u+v)}2t$:</span> $s= \dfrac{(12+0)}2\times4.8=$ $6\times4.8=$ <span class="nobr">$28.8\,\text{m}$.</span></p>
 </div></article>
 <article class="card card--example" id="topic-M1-example-5--multi-stage-displacementtime-graph-14"><header class="card-head"><span class="badge">Example 5</span><h3>Multi-stage displacement–time graph (§1.4)</h3></header><div class="card-body">
 <p><em>A particle's displacement from $O$ rises from $0$ to $20\,\text{m}$ over the first <span class="nobr">$4\,\text{s}$,</span> stays at $20\,\text{m}$ for the next <span class="nobr">$3\,\text{s}$,</span> then falls to $-10\,\text{m}$ over the next <span class="nobr">$6\,\text{s}$.</span> Find the velocity in each phase, and the total distance travelled.</em></p>
+<p>Velocity is the gradient of a displacement–time graph: change in displacement $\div$ time taken.</p>
 <p>Phase 1: $v= \dfrac{20}4=$ <span class="nobr">$5\,\text{m}\,\text{s}^{-1}$.</span> Phase 2: $v=0$ (at rest). Phase 3: $v= \dfrac{-10-20}6=$ <span class="nobr">$-5\,\text{m}\,\text{s}^{-1}$.</span></p>
 <p>Total distance $=\underbrace{20}_{\text{phase 1}}+\underbrace{0}_{\text{phase 2}}+\underbrace{30}_{\text{phase 3, }|-10-20|}=$ $50\,\text{m}$ (final displacement is only $-10\,\text{m}$).</p>
 </div></article>
@@ -1162,11 +1165,12 @@ Each equation leaves out one of the five quantities. When you know three of them
 </div></article>
 <article class="card card--example" id="topic-M1-example-7--multi-stage-velocitytime-graph-area-for-displacement-15"><header class="card-head"><span class="badge">Example 7</span><h3>Multi-stage velocity–time graph, area for displacement (§1.5)</h3></header><div class="card-body">
 <p><em>A car accelerates uniformly from rest to $15\,\text{m}\,\text{s}^{-1}$ in <span class="nobr">$5\,\text{s}$,</span> holds $15\,\text{m}\,\text{s}^{-1}$ for <span class="nobr">$8\,\text{s}$,</span> then decelerates uniformly to rest in <span class="nobr">$3\,\text{s}$.</span> Find the total distance travelled.</em></p>
-<p>$$\begin{aligned}\underbrace{\tfrac12(5)(15)}_{37.5}+\underbrace{8(15)}_{120}+\underbrace{\tfrac12(3)(15)}_{22.5} &amp;=37.5+120+22.5 \\ &amp;=180\,\text{m}\end{aligned}$$</p>
+<p>Distance is the area under the velocity–time graph. Here that area is a triangle, then a rectangle, then a triangle:
+$$\begin{aligned}\underbrace{\tfrac12(5)(15)}_{37.5}+\underbrace{8(15)}_{120}+\underbrace{\tfrac12(3)(15)}_{22.5} &amp;=37.5+120+22.5 \\ &amp;=180\,\text{m}\end{aligned}$$</p>
 </div></article>
 <article class="card card--example" id="topic-M1-example-8--sign-splitting-displacement-vs-distance-15"><header class="card-head"><span class="badge">Example 8</span><h3>Sign-splitting: displacement vs. distance (§1.5)</h3></header><div class="card-body">
 <p><em>A particle's velocity is $v= 9-3t\,\text{m}\,\text{s}^{-1}$ for <span class="nobr">$0\leq t\leq5$.</span> Find (a) its displacement after <span class="nobr">$5\,\text{s}$,</span> (b) the total distance travelled after <span class="nobr">$5\,\text{s}$.</span></em></p>
-<p>$v=0$ at <span class="nobr">$t=3$.</span> On <span class="nobr">$[0,3]$:</span> area $=\tfrac12(3)(9)=13.5$ (positive). On <span class="nobr">$[3,5]$:</span> <span class="nobr">$v(5)=9-15=-6$;</span> area $=\tfrac12(2)(6)=6$ (negative, so $-6$).</p>
+<p>Solve <span class="nobr">$9-3t=0$:</span> $v=0$ at <span class="nobr">$t=3$.</span> That is where the particle turns round, so split the area there. On <span class="nobr">$[0,3]$:</span> area $=\tfrac12(3)(9)=13.5$ (positive). On <span class="nobr">$[3,5]$:</span> <span class="nobr">$v(5)=9-15=-6$;</span> area $=\tfrac12(2)(6)=6$ (negative, so $-6$).</p>
 <p>(a) displacement <span class="nobr">$=13.5-6=7.5\,\text{m}$.</span> (b) total distance <span class="nobr">$=13.5+6=19.5\,\text{m}$.</span></p>
 </div></article>
 <article class="card card--example" id="topic-M1-example-9--a-discontinuity-instantaneous-collision-16"><header class="card-head"><span class="badge">Example 9</span><h3>A discontinuity: instantaneous collision (§1.6)</h3></header><div class="card-body">
