@@ -17,7 +17,7 @@ One row per loop round, done top to bottom. Status: todo / done / blocked (with 
 | M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | mech | expect_force.py | done | 5 | 0 | 123/123 |
 | M3 | Mechanics-Paper-4/03-Forces-in-Two-Dimensions.md | mech | expect_forces2d.py | done | 6 | 1 | 85/85 |
 | M4 | Mechanics-Paper-4/04-Friction.md | mech | expect_friction.py | done | 6 | 0 | 117/117 |
-| M5 | Mechanics-Paper-4/05-Connected-Particles.md | mech | expect_connected.py | todo | | | |
+| M5 | Mechanics-Paper-4/05-Connected-Particles.md | mech | expect_connected.py | done | 5 | 1 | 88/88 |
 | M6 | Mechanics-Paper-4/06-General-Motion-in-a-Straight-Line.md | mech | expect_calcmotion.py | todo | | | |
 | M7 | Mechanics-Paper-4/07-Momentum.md | mech | expect_momentum.py | todo | | | |
 | M8 | Mechanics-Paper-4/08-Work-and-Energy.md | mech | expect_energy.py | todo | | | |

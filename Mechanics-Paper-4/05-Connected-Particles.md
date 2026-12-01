@@ -357,13 +357,13 @@ flowchart TD
 
 *Particles of mass $6\,\text{kg}$ and $4\,\text{kg}$ are connected by a light string over a smooth fixed pulley and released from rest. Find (a) the acceleration, (b) the tension.*
 
-The $6\,\text{kg}$ mass descends. $6g-T=6a$; $T-4g=4a$. Adding: $2g=10a \implies a=2\,\text{m}\,\text{s}^{-2}$. $T=4a+4g=8+40=48\,\text{N}$ *(check: $6g-T=60-48=12=6\times2$ ✓)*.
+The heavier $6\,\text{kg}$ mass descends. The string is light and inextensible and the pulley is smooth, so both particles have the **same** acceleration $a$ and the tension $T$ is the same on both sides. Write $F=ma$ for each particle in its own direction of motion: $6g-T=6a$; $T-4g=4a$. Adding cancels $T$: $2g=10a \implies a=2\,\text{m}\,\text{s}^{-2}$. $T=4a+4g=8+40=48\,\text{N}$ *(check: $6g-T=60-48=12=6\times2$ ✓)*.
 
 ### Example 2 — One particle on a smooth table, one hanging
 
 *A particle of mass $5\,\text{kg}$ lies on a smooth horizontal table, connected over a smooth pulley at the edge to a hanging particle of mass $3\,\text{kg}$. Find (a) the acceleration, (b) the tension.*
 
-Hanging: $3g-T=3a$. Table: $T=5a$. So $3g=8a \implies a=\dfrac{30}8=3.75\,\text{m}\,\text{s}^{-2}$; $T=5(3.75)=18.75\,\text{N}$.
+Hanging: $3g-T=3a$. Table (smooth, so the only horizontal force is the tension): $T=5a$. Adding cancels $T$: $3g=8a \implies a=\dfrac{30}8=3.75\,\text{m}\,\text{s}^{-2}$; $T=5(3.75)=18.75\,\text{N}$.
 
 ### Example 3 — One particle on a rough table, one hanging
 
@@ -377,7 +377,7 @@ Adding: $30-10=8a \implies a=2.5\,\text{m}\,\text{s}^{-2}$; $T=5(2.5)+10=22.5\,\
 
 *A car of mass $900\,\text{kg}$ tows a trailer of mass $300\,\text{kg}$ with a light rope. Driving force $2400\,\text{N}$; resistances $300\,\text{N}$ (car), $100\,\text{N}$ (trailer). Find (a) the acceleration, (b) the tension.*
 
-Whole system: $a=\dfrac{2400-300-100}{1200}=\dfrac{2000}{1200}=\dfrac53\approx1.67\,\text{m}\,\text{s}^{-2}$.
+Treat car and trailer as one body: the tension is an internal force (it pulls the car back and the trailer forward equally), so it cancels. Whole system: $a=\dfrac{2400-300-100}{1200}=\dfrac{2000}{1200}=\dfrac53\approx1.67\,\text{m}\,\text{s}^{-2}$.
 Trailer alone: $T-100=300a \implies T=100+300\left(\dfrac53\right)=100+500=600\,\text{N}$.
 
 ### Example 5 — Towing with a rigid tow-bar: a thrust
@@ -393,7 +393,7 @@ $F$ is negative, so the bar pushes the trailer backwards. It is a **thrust** of 
 *A car of mass $1200\,\text{kg}$ tows a trailer of mass $500\,\text{kg}$ with a rigid tow-bar, driving force $3000\,\text{N}$, resistances $400\,\text{N}$ (car) and $200\,\text{N}$ (trailer). Find (a) the acceleration, (b) the force in the bar, stating tension or thrust.*
 
 Whole system: $a=\dfrac{3000-400-200}{1700}=\dfrac{2400}{1700}\approx1.41\,\text{m}\,\text{s}^{-2}$.
-Trailer alone: $-200+F=500(1.41) \implies F\approx905.9\,\text{N}$ — **positive**, so the bar pulls the trailer forward: it is in **tension**.
+Trailer alone, using the exact $a=\dfrac{24}{17}$ (not the rounded $1.41$): $-200+F=500\left(\dfrac{24}{17}\right) \implies F\approx905.9\,\text{N}$ — **positive**, so the bar pulls the trailer forward: it is in **tension**.
 
 ### Example 7 — Pulley at the top of a smooth incline
 
@@ -409,7 +409,7 @@ Adding: $10=10a \implies a=1\,\text{m}\,\text{s}^{-2}$; $T=6(1)+30=36\,\text{N}$
 
 $R_B=6g\cos30°\approx51.96\,\text{N}$; friction $\approx0.2(51.96)\approx10.39\,\text{N}$. Check the direction first. $A$'s weight is $5g=50\,\text{N}$. Against it: $B$'s pull down the slope plus friction, $6g\sin30°+10.39\approx40.39\,\text{N}$. Since $50>40.39$, $A$ goes down and $B$ moves up the slope, so friction on $B$ acts down the slope.
 $$A:\ 50-T=5a \qquad\qquad B:\ T-30-10.39=6a$$
-Adding: $50-40.39=11a \implies a\approx0.874\,\text{m}\,\text{s}^{-2}$; $T=50-5(0.874)\approx45.6\,\text{N}$.
+Adding: $50-40.39=11a \implies a=\dfrac{9.6077\ldots}{11}\approx0.873\,\text{m}\,\text{s}^{-2}$; $T=50-5(0.8734\ldots)\approx45.6\,\text{N}$.
 
 ---
 
