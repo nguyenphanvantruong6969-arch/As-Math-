@@ -53,3 +53,4 @@ The "Diagram in words" lines stay, because GitHub's Markdown view does not show 
 One line per chapter, written by the loop in `prompts/clarity-loop.md` (tracker: `reports/clarity-progress.md`).
 
 - P1.8 Integration: 10 fixes (term-by-term rule, reverse chain rule divisor shown, why integrals are improper, sign test values, top-minus-bottom check, disc radius explained for x- and y-axis volumes, expansion shown, limit X for an undefined end). 0 errors; all 15 examples checked with SymPy.
+- P1.7 Differentiation: 10 fixes (power-rule sign, chain rule stated, why the normal gradient is -1/4, why "between the roots", meaning of the second-derivative sign, rates linked by the chain rule, clearing fractions, box domain 0 < x < 10, cylinder surface area explained, sign of dx/dt). 0 errors; all 11 examples checked.

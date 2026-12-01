@@ -555,13 +555,14 @@ flowchart TD
 *Find $\dfrac{dy}{dx}$ given $y=3x^4-\dfrac2{x^2}+\sqrt x$.*
 
 Rewrite first: $y=3x^4-2x^{-2}+x^{1/2}$.
+Power rule on each term: multiply by the power, then lower the power by $1$. Watch the middle term: $-2\times(-2)=+4$, and $-2-1=-3$.
 $$\frac{dy}{dx}=12x^3+4x^{-3}+\frac12x^{-1/2}=12x^3+\frac{4}{x^3}+\frac{1}{2\sqrt x}$$
 
 ### Example 2 — Chain rule
 
 *Find $\dfrac{dy}{dx}$ given $y=(2x+3)^4$.*
 
-Let $u=2x+3$, so $y=u^4$. $\dfrac{dy}{du}=4u^3$, $\dfrac{du}{dx}=2$.
+Let $u=2x+3$, so $y=u^4$. $\dfrac{dy}{du}=4u^3$, $\dfrac{du}{dx}=2$. The chain rule says $\dfrac{dy}{dx}=\dfrac{dy}{du}\times\dfrac{du}{dx}$: differentiate the outside, then multiply by the derivative of the inside.
 $$\frac{dy}{dx}=4u^3\times2=8(2x+3)^3$$
 
 ### Example 3 — Tangent and normal at a point
@@ -572,7 +573,7 @@ At $x=1$: $y=1+2-3=0$, so the point is $(1,0)$. $\dfrac{dy}{dx}=2x+2$, at $x=1$:
 
 Tangent: $y-0=4(x-1) \implies y=4x-4$.
 
-Normal: gradient $=-\dfrac14$. $y-0=-\dfrac14(x-1) \implies 4y=-(x-1) \implies x+4y=1$.
+Normal: it is perpendicular to the tangent, so its gradient is the negative reciprocal of $4$: $-\dfrac14$ (check: $4\times\left(-\dfrac14\right)=-1$). $y-0=-\dfrac14(x-1) \implies 4y=-(x-1) \implies x+4y=1$ (multiply both sides by $4$ to clear the fraction).
 
 ### Example 4 — Increasing/decreasing (a Quadratics-style inequality)
 
@@ -580,7 +581,7 @@ Normal: gradient $=-\dfrac14$. $y-0=-\dfrac14(x-1) \implies 4y=-(x-1) \implies x
 
 $\dfrac{dy}{dx}=6x^2-6x-12=6(x^2-x-2)=6(x-2)(x+1)$.
 
-Decreasing $\implies \dfrac{dy}{dx}<0$: $(x-2)(x+1)<0 \implies$ between the roots (Quadratics Step 6): $$-1<x<2$$
+Decreasing $\implies \dfrac{dy}{dx}<0$: $(x-2)(x+1)<0 \implies$ between the roots, because $(x-2)(x+1)$ is a U-shaped parabola that is below the axis only between its roots (Quadratics Step 6): $$-1<x<2$$
 
 ### Example 5 — Stationary points and their nature
 
@@ -588,7 +589,7 @@ Decreasing $\implies \dfrac{dy}{dx}<0$: $(x-2)(x+1)<0 \implies$ between the root
 
 $\dfrac{dy}{dx}=3x^2-12x+9=3(x-1)(x-3)=0 \implies x=1$ or $x=3$.
 
-$\dfrac{d^2y}{dx^2}=6x-12$.
+$\dfrac{d^2y}{dx^2}=6x-12$. A negative value means the curve bends downwards there (a maximum); a positive value means it bends upwards (a minimum).
 - At $x=1$: $6-12=-6<0 \implies$ **maximum**. $y=1-6+9+1=5$. Point $(1,5)$.
 - At $x=3$: $18-12=6>0 \implies$ **minimum**. $y=27-54+27+1=1$. Point $(3,1)$.
 
@@ -598,7 +599,7 @@ $\dfrac{d^2y}{dx^2}=6x-12$.
 
 $V=\dfrac43\pi r^3 \implies \dfrac{dV}{dr}=4\pi r^2$.
 
-$\dfrac{dV}{dt}=\dfrac{dV}{dr}\times\dfrac{dr}{dt} \implies 8\pi=4\pi r^2\times\dfrac{dr}{dt}$.
+Link the rates with the chain rule: $\dfrac{dV}{dt}=\dfrac{dV}{dr}\times\dfrac{dr}{dt}$. We know $\dfrac{dV}{dt}=8\pi$ and want $\dfrac{dr}{dt}$: $8\pi=4\pi r^2\times\dfrac{dr}{dt}$.
 
 At $r=2$: $8\pi=4\pi(4)\times\dfrac{dr}{dt}=16\pi\dfrac{dr}{dt} \implies \dfrac{dr}{dt}=\dfrac{8\pi}{16\pi}=\dfrac12 \text{ cm/s}$.
 
@@ -623,6 +624,7 @@ $y=3-10x^{-1} \implies \dfrac{dy}{dx}=10x^{-2}=\dfrac{10}{x^2}$. At $x=5$: $\dfr
 Normal: $y-1=-\dfrac52(x-5) \implies 2y-2=-5x+25 \implies 5x+2y=27$ ✓.
 
 To find where this meets the curve again, substitute $y=\dfrac{27-5x}2$ into $y=3-\dfrac{10}x$:
+Multiply both sides by $2x$ to clear both fractions ($x\neq0$, since the curve is not defined there):
 $$\frac{27-5x}2=3-\frac{10}x \implies x(27-5x)=2x\left(3-\frac{10}x\right)=6x-20 \implies -5x^2+21x+20=0 \implies 5x^2-21x-20=0$$
 
 **Don't reach for the quadratic formula.** $x=5$ (point $P$) must already be a root, since the normal passes through $P$ by construction — factor it out directly: $5x^2-21x-20=(x-5)(5x+4)$. The other root is $x=-\dfrac45$.
@@ -633,7 +635,7 @@ $$y=3-\frac{10}{-4/5}=3+\frac{50}4=\frac{31}2 \implies Q=\left(-\frac45,\ \frac{
 
 *An open-topped box is made from a square sheet of card of side $20$ cm, by cutting a square of side $x$ cm from each corner and folding up the sides. Find the value of $x$ that maximises the volume, and find this maximum volume.*
 
-Base side becomes $20-2x$, height $x$: $V=x(20-2x)^2$. **Expand first** (no product rule at this level):
+Base side becomes $20-2x$, height $x$: $V=x(20-2x)^2$. For a real box, $0<x<10$ (the base side must stay positive). **Expand first** (no product rule at this level):
 $$V=x(400-80x+4x^2)=400x-80x^2+4x^3$$
 $$\frac{dV}{dx}=400-160x+12x^2$$
 Set $=0$: $12x^2-160x+400=0 \implies 3x^2-40x+100=0$ (dividing by $4$). Formula: $x=\dfrac{40\pm\sqrt{1600-1200}}{6}=\dfrac{40\pm20}{6}=10$ or $\dfrac{10}3$.
@@ -650,6 +652,7 @@ $$V=\frac{10}3\left(20-\frac{20}3\right)^2=\frac{10}3\left(\frac{40}3\right)^2=\
 
 $V=\pi r^2h=54\pi \implies h=\dfrac{54}{r^2}$ (the constraint, used to eliminate $h$).
 
+The surface is two circular ends ($2\pi r^2$) plus the curved side, which unrolls to a rectangle $2\pi r$ by $h$ ($2\pi rh$):
 $S=2\pi r^2+2\pi rh=2\pi r^2+2\pi r\left(\dfrac{54}{r^2}\right)=2\pi r^2+\dfrac{108\pi}{r}$ — already a sum of two power-of-$r$ terms, no expansion needed.
 
 $$\frac{dS}{dr}=4\pi r-\frac{108\pi}{r^2}$$
@@ -669,6 +672,7 @@ Rearrange to make $y$ the subject (Step 12): $y=\sqrt{25-x^2}=(25-x^2)^{1/2}$.
 $$\frac{dy}{dx}=\frac12(25-x^2)^{-1/2}(-2x)=\frac{-x}{\sqrt{25-x^2}}=-\frac{x}{y}$$
 At $x=3$: $y=\sqrt{25-9}=4$, so $\dfrac{dy}{dx}=-\dfrac34$.
 
+The foot moves away from the wall, so $x$ is increasing: $\dfrac{dx}{dt}=+0.2$.
 $$\frac{dy}{dt}=\frac{dy}{dx}\times\frac{dx}{dt}=\left(-\frac34\right)(0.2)=-0.15\text{ m/s}$$
 
 The negative sign shows $y$ (the height) is *decreasing* — the top of the ladder slides down at $0.15$ m/s.
