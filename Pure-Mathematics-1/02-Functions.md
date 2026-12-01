@@ -753,7 +753,7 @@ As $x$ increases from $1$ towards $\infty$, $\frac1x$ decreases from $1$ towards
 
 *Find the range of $g:x\mapsto x^2+1$ for $x\in\mathbb{R}$.*
 
-$x^2\geq 0$ for all real $x$, with minimum $0$ at $x=0$, so $g(x)\geq 1$.
+$x^2\geq 0$ for all real $x$, with minimum $0$ at $x=0$. Adding $1$ lifts every value by $1$, so the least value is $1$ and the range is $g(x)\geq 1$.
 
 ### Example 3 — Composite functions, and why the existence check matters
 
@@ -777,6 +777,7 @@ $$gf(x)=g(\sqrt{x})=\sqrt{x}-3, \qquad x\geq 0$$
 $$y+4=(2x+3)^2 \implies 2x+3=\pm\sqrt{y+4}$$
 Since $x<-\frac32$, we know $2x+3<0$, so we must take the **negative** root:
 $$2x+3=-\sqrt{y+4} \implies x=\frac{-3-\sqrt{y+4}}{2}$$
+Finally swap the letters, writing $x$ for the input of the inverse:
 $$h^{-1}(x)=\frac{-3-\sqrt{x+4}}{2}$$
 
 **Domain of $h^{-1}$ — the trap:** it's tempting to say "$x>-4$ so the square root is real" and stop there, but the true requirement is $\text{domain of }h^{-1}=\text{range of }h$. Since $h$ is decreasing on $x<-\frac32$, as $x\to-\frac32^-$, $h(x)\to -4$ (not reached), and as $x\to-\infty$, $h(x)\to\infty$. So the range of $h$ is $(-4,\infty)$, giving:
@@ -796,7 +797,7 @@ Since $(a,b)$ on $y=h(x)$ implies $(b,a)$ on $y=h^{-1}(x)$: from $h(-2)=-3$, the
 (a) Translation, vector $\binom{0}{2}$ (up 2 units).
 (b) Translation, vector $\binom{90}{0}$ (right 90°) — note $x-90°$ shifts **right**, the opposite trap to the usual $f(x+a)$ case.
 (c) Stretch, scale factor 3, parallel to the $y$-axis.
-(d) Stretch, scale factor $\frac12$, parallel to the $x$-axis.
+(d) Stretch, scale factor $\frac12$, parallel to the $x$-axis. (Replacing $x$ by $2x$ means each $y$-value now happens at **half** the $x$-value, so the graph is squashed towards the $y$-axis, not stretched by $2$.)
 
 *(This kind of trig-graph transformation question is exactly what the syllabus notes flag: "Questions may involve algebraic or trigonometric functions.")*
 
@@ -843,9 +844,11 @@ Check Order B directly: $f(-x+3)=f(3-x)$ ✓. Both orders are fully correct, but
 
 Union: the overall range of $f$ is $-5\leq f(x)\leq 4$.
 
+**Why an inverse exists:** both pieces are increasing, and their ranges $[-5,1]$ and $(1,4]$ do not overlap, so no output is repeated: $f$ is one-one.
+
 **Inverse, piece by piece:**
 - First piece: $y=3x-2 \implies x=\dfrac{y+2}{3}$. This piece of $f^{-1}$ takes the domain equal to the range of this piece of $f$, i.e. $-5\leq x\leq 1$: $\quad f^{-1}(x)=\dfrac{x+2}{3}$ for $-5\leq x\leq 1$.
-- Second piece: $y=\dfrac{4}{5-x} \implies y(5-x)=4 \implies x=5-\dfrac4y$. Domain of this piece of $f^{-1}$ is the range of this piece of $f$, i.e. $1<x\leq4$: $\quad f^{-1}(x)=5-\dfrac4x$ for $1<x\leq4$.
+- Second piece: $y=\dfrac{4}{5-x} \implies y(5-x)=4 \implies 5-x=\dfrac4y \implies x=5-\dfrac4y$. Domain of this piece of $f^{-1}$ is the range of this piece of $f$, i.e. $1<x\leq4$: $\quad f^{-1}(x)=5-\dfrac4x$ for $1<x\leq4$.
 
 $$f^{-1}(x)=\begin{cases}\dfrac{x+2}{3} & -5\leq x\leq 1\\[4pt] 5-\dfrac4x & 1<x\leq4\end{cases}$$
 

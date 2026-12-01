@@ -2801,7 +2801,7 @@ $$\begin{aligned}2(-12)+5(y_A+y_B)=2 &amp;\implies 5(y_A+y_B)=26 \\ &amp;\implie
 </div></article>
 <article class="card card--example" id="topic-1-2-example-2--range-of-a-function-on-all-of-syllabus-example"><header class="card-head"><span class="badge">Example 2</span><h3>Range of a function on all of $\mathbb{R}$ (syllabus example)</h3></header><div class="card-body">
 <p><em>Find the range of $g:x\mapsto x^2+1$ for $x\in\mathbb{R}$.</em></p>
-<p>$x^2\geq 0$ for all real $x$, with minimum $0$ at $x=0$, so $g(x)\geq 1$.</p>
+<p>$x^2\geq 0$ for all real $x$, with minimum $0$ at $x=0$. Adding $1$ lifts every value by $1$, so the least value is $1$ and the range is $g(x)\geq 1$.</p>
 </div></article>
 <article class="card card--example" id="topic-1-2-example-3--composite-functions-and-why-the-existence-check-matters"><header class="card-head"><span class="badge">Example 3</span><h3>Composite functions, and why the existence check matters</h3></header><div class="card-body">
 <p><em>$f:x\mapsto\sqrt{x}$ for $x\geq 0$, and $g:x\mapsto x-3$ for $x\in\mathbb{R}$. Find $fg(x)$ and $gf(x)$, stating any domain restriction needed.</em></p>
@@ -2818,6 +2818,7 @@ $$\begin{aligned}gf(x) &amp;=g(\sqrt{x}) \\ &amp;=\sqrt{x}-3, \qquad x\geq 0\end
 $$y+4=(2x+3)^2 \implies 2x+3=\pm\sqrt{y+4}$$
 Since $x&lt;-\frac32$, we know $2x+3&lt;0$, so we must take the <strong>negative</strong> root:
 $$2x+3=-\sqrt{y+4} \implies x=\frac{-3-\sqrt{y+4}}{2}$$
+Finally swap the letters, writing $x$ for the input of the inverse:
 $$h^{-1}(x)=\frac{-3-\sqrt{x+4}}{2}$$</p>
 <p><strong>Domain of $h^{-1}$ — the trap:</strong> it's tempting to say &quot;$x&gt;-4$ so the square root is real&quot; and stop there, but the true requirement is $\text{domain of }h^{-1}=$ $\text{range of }h$. Since $h$ is decreasing on $x&lt;-\frac32$, as $x\to-\frac32^-$, $h(x)\to -4$ (not reached), and as $x\to-\infty$, $h(x)\to\infty$. So the range of $h$ is $(-4,\infty)$, giving:
 $$\text{domain of } h^{-1}: \quad x&gt;-4$$
@@ -2832,7 +2833,7 @@ Here it happens to <em>nearly</em> match the &quot;square root is real&quot; con
 <p>(a) Translation, vector $\binom{0}{2}$ (up 2 units).
 (b) Translation, vector $\binom{90}{0}$ (right 90°) — note $x-90°$ shifts <strong>right</strong>, the opposite trap to the usual $f(x+a)$ case.
 (c) Stretch, scale factor 3, parallel to the $y$-axis.
-(d) Stretch, scale factor $\frac12$, parallel to the $x$-axis.</p>
+(d) Stretch, scale factor $\frac12$, parallel to the $x$-axis. (Replacing $x$ by $2x$ means each $y$-value now happens at <strong>half</strong> the $x$-value, so the graph is squashed towards the $y$-axis, not stretched by $2$.)</p>
 <p><em>(This kind of trig-graph transformation question is exactly what the syllabus notes flag: &quot;Questions may involve algebraic or trigonometric functions.&quot;)</em></p>
 </div></article>
 <article class="card card--example" id="topic-1-2-example-7--combined-transformation-different-axes-real-past-paper-style"><header class="card-head"><span class="badge">Example 7</span><h3>Combined transformation, different axes (real past-paper style)</h3></header><div class="card-body">
@@ -2865,10 +2866,11 @@ Here it happens to <em>nearly</em> match the &quot;square root is real&quot; con
 <li>Second piece, $\frac{4}{5-x}$ on $(1,4]$: as $x$ increases, $5-x$ decreases (from $4$ towards $1$), so $\frac{4}{5-x}$ <em>increases</em> (from just above $1$ up to $\frac44=4$). Range: $(1,4]$.</li>
 </ul>
 <p>Union: the overall range of $f$ is $-5\leq f(x)\leq 4$.</p>
+<p><strong>Why an inverse exists:</strong> both pieces are increasing, and their ranges $[-5,1]$ and $(1,4]$ do not overlap, so no output is repeated: $f$ is one-one.</p>
 <p><strong>Inverse, piece by piece:</strong></p>
 <ul>
 <li>First piece: $y= 3x-2 \implies x=$ $\dfrac{y+2}{3}$. This piece of $f^{-1}$ takes the domain equal to the range of this piece of $f$, i.e. $-5\leq x\leq 1$: $\quad f^{-1}(x)=$ $\dfrac{x+2}{3}$ for $-5\leq x\leq 1$.</li>
-<li>Second piece: $y= \dfrac{4}{5-x} \implies$ $y(5-x)=$ $4 \implies x=$ $5-\dfrac4y$. Domain of this piece of $f^{-1}$ is the range of this piece of $f$, i.e. $1&lt;x\leq4$: $\quad f^{-1}(x)=$ $5-\dfrac4x$ for $1&lt;x\leq4$.</li>
+<li>Second piece: $y= \dfrac{4}{5-x} \implies$ $y(5-x)=$ $4 \implies 5-x=$ $\dfrac4y \implies x=$ $5-\dfrac4y$. Domain of this piece of $f^{-1}$ is the range of this piece of $f$, i.e. $1&lt;x\leq4$: $\quad f^{-1}(x)=$ $5-\dfrac4x$ for $1&lt;x\leq4$.</li>
 </ul>
 <p>$$f^{-1}(x)=\begin{cases}\dfrac{x+2}{3} &amp; -5\leq x\leq 1\\[4pt] 5-\dfrac4x &amp; 1&lt;x\leq4\end{cases}$$</p>
 <p><em>(This is a real, verified Cambridge 9709 Paper 11 Q10, June 2014 — see the Verified real exam-style questions section below.)</em></p>
