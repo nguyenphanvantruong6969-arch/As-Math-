@@ -182,7 +182,7 @@ A car towing a trailer is two connected particles moving in a straight line. The
 
 **Rope or rod: tension or thrust.** A light rope can only pull ($T\geq0$); it goes slack rather than push. A rigid light rod can pull or push. Take "forward on the rear body" as positive: a positive answer is a tension, a negative one a thrust. Example: $A$ ($2$ kg) is pushed by $20$ N through a rod to $B$ ($3$ kg) on a smooth surface: $20=5a$, $a=4$, and the rod pushes $B$ with $3\times4=12$ N, a thrust.
 
-**Towing numbers.** A car of mass $1200$ kg (driving force $2000$ N, resistance $300$ N) tows a $400$ kg trailer (resistance $100$ N) on a rope. Whole system: $2000-400=1600a$, $a=1$. Trailer: $T-100=400$, so $T=500$ N. If the car brakes instead and a rod joins them, the rod force can become negative, i.e. the trailer pushes the car.
+**Towing numbers.** A car of mass $1200$ kg (driving force $2000$ N, resistance $300$ N) tows a $400$ kg trailer (resistance $100$ N) on a rope. Whole system: $2000-400=1600a$, $a=1$. Trailer: $T-100=400$, so $T=500$ N. If the car brakes instead and a rod joins them, the rod force can become negative. That means the rod is pushing: the trailer pushes on the car.
 
 **A cut string or a landing particle.** When the hanging particle lands (or the string is cut) the string goes slack, so the tension is $0$ and the other particle is no longer connected: re-start the equations for each stage. Example: $A$ (4 kg, on a table with $\mu=0.25$) is joined to $B$ (4 kg, hanging). While $B$ falls $1.2$ m: $40-10=8a$, $a=3.75$, giving $v^2=2\times3.75\times1.2=9$, $v=3$ m/s. After $B$ lands only friction acts on $A$: $-10=4a$, $a=-2.5$, so $A$ slides a further $\dfrac{3^2}{2\times2.5}=1.8$ m.
 
@@ -457,10 +457,10 @@ Adding: $50-40.39=11a \implies a=\dfrac{9.6077\ldots}{11}\approx0.873\,\text{m}\
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.
 
-**Q1 — Foundation.** Particles of mass $7\,\text{kg}$ and $5\,\text{kg}$ are connected by a light string over a smooth pulley and released from rest. Find (a) the acceleration, (b) the tension.
+**Q1 — Foundation.** Particles of mass $7\,\text{kg}$ and $5\,\text{kg}$ are connected by a light inextensible string over a smooth pulley and released from rest. Find (a) the acceleration, (b) the tension.
 *Why it matters:* direct rehearsal of the two-hanging-masses method, mirroring Example 1. *Watch out for:* adding the masses instead of subtracting them in the driving term.
 
-**Q2 — Foundation.** A particle of mass $6\,\text{kg}$ lies on a smooth table, connected over a smooth pulley at the edge to a hanging particle of mass $2\,\text{kg}$. Find (a) the acceleration, (b) the tension.
+**Q2 — Foundation.** A particle of mass $6\,\text{kg}$ lies on a smooth table, connected by a light inextensible string over a smooth pulley at the edge to a hanging particle of mass $2\,\text{kg}$. Find (a) the acceleration, (b) the tension.
 *Why it matters:* direct rehearsal of the table-plus-hanging case, mirroring Example 2. *Watch out for:* including the table particle's weight in the driving term (it plays no role — the table supports it entirely).
 
 **Q3 — Intermediate.** Repeat Q2, but the table is rough with $\mu=0.25$.
@@ -887,7 +887,7 @@ The source screenshot for Question 13 prints exactly the same question as Q11 (9
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q7, and Q8 cold (friction inside a connected-particle system, correctly identifying a thrust, and the full incline-plus-pulley synthesis — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover friction in a connected system, spotting a thrust, and the full slope-and-pulley question. These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 
