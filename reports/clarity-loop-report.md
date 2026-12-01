@@ -89,3 +89,6 @@ One line per chapter, written by the loop in `prompts/rounding-loop.md` (tracker
 - P1.8 Integration: 5 values checked (A8, A9, a constant of integration, R15 angle 46.3°). 0 errors, 0 tidies.
 - P1.7 Differentiation: 4 values checked (R8, S1, S2, S-track maximum area). 0 errors. 1 tidy: maximum area 12732 → 12 700 m² (3 s.f.).
 - M7 Momentum: 3 values checked (two sample questions). 0 errors, 0 tidies.
+- P1.3 Coordinate geometry: 1 value checked (A8 area 169/6). 0 errors, 0 tidies.
+
+**Rounding loop finished:** 15 chapters checked (Functions and Series have no decimal answers), 204 values recomputed at full precision. 1 error corrected (P1.4 A5: 8.45 → 8.46 cm²) and 12 tidies (early-rounded intermediates, answers given to too many figures, and the R5 double-rounding trap). Both pages: 0 MathJax errors, 0 raw LaTeX, 0 broken links.

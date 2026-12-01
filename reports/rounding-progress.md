@@ -20,6 +20,6 @@ Scope per chapter: everything from "## Answer key" to the end of the note (pract
 | P1.8 | Pure-Mathematics-1/08-Integration.md | pure | expect_integ.py | 5 | done | 5 | 0 | 0 | 170/170 |
 | P1.7 | Pure-Mathematics-1/07-Differentiation.md | pure | expect_diff.py | 2 | done | 4 | 0 | 1 | 190/190 |
 | M7 | Mechanics-Paper-4/07-Momentum.md | mech | expect_momentum.py | 2 | done | 3 | 0 | 0 | 106/106 |
-| P1.3 | Pure-Mathematics-1/03-Coordinate-Geometry.md | pure | expect_coordgeom.py | 1 | todo | | | | |
+| P1.3 | Pure-Mathematics-1/03-Coordinate-Geometry.md | pure | expect_coordgeom.py | 1 | done | 1 | 0 | 0 | 183/183 |
 | P1.2 | Pure-Mathematics-1/02-Functions.md | pure | expect_functions.py | 0 | n/a | 0 | 0 | 0 | |
 | P1.6 | Pure-Mathematics-1/06-Series.md | pure | expect_series.py | 0 | n/a | 0 | 0 | 0 | |
