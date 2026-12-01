@@ -412,20 +412,20 @@ flowchart TD
 
 *A block of weight $50\,\text{N}$ on rough horizontal ground is pulled by a force of $20\,\text{N}$ at $30°$ above the horizontal, in limiting equilibrium. Find $\mu$.*
 
-$R=50-20\sin30°=40\,\text{N}$. $F=20\cos30°=10\sqrt3\,\text{N}=\mu R$:
+Vertically: the pull's upward part $20\sin30°$ takes some of the weight, so $R=50-20\sin30°=40\,\text{N}$. Horizontally: friction balances the pull's horizontal part, $F=20\cos30°=10\sqrt3\,\text{N}$. Limiting equilibrium means friction is at its maximum, so $F=\mu R$:
 $$\mu=\frac{10\sqrt3}{40}=\frac{\sqrt3}4\approx0.433$$
 
 ### Example 2 — Horizontal plane, not limiting
 
 *A block of weight $60\,\text{N}$ on rough ground ($\mu=0.4$) is pulled by $15\,\text{N}$ at $20°$ above the horizontal, and stays at rest. Find the friction force, and confirm equilibrium is possible.*
 
-$R=60-15\sin20°\approx54.9\,\text{N}$. $F=15\cos20°\approx14.1\,\text{N}$. $\mu R\approx0.4(54.9)\approx21.9\,\text{N}$. Since $F(14.1)<\mu R(21.9)$, equilibrium is confirmed.
+$R=60-15\sin20°\approx54.9\,\text{N}$. $F=15\cos20°\approx14.1\,\text{N}$. $\mu R\approx0.4(54.9)\approx21.9\,\text{N}$. Friction can be **at most** $\mu R$. The friction needed ($14.1$) is less than this maximum ($21.9$), so the ground can supply it and equilibrium is confirmed.
 
 ### Example 3 — Horizontal plane, moving (kinetic friction)
 
 *A block of mass $4\,\text{kg}$ on rough ground ($\mu=0.3$) is pulled by a $25\,\text{N}$ force at $25°$ above the horizontal, and is moving. Find its acceleration.*
 
-$R=40-25\sin25°\approx29.4\,\text{N}$. Kinetic friction $F=\mu R\approx0.3(29.4)\approx8.83\,\text{N}$, opposing the motion.
+Weight $=mg=4(10)=40\,\text{N}$. $R=40-25\sin25°\approx29.4\,\text{N}$. Kinetic friction $F=\mu R\approx0.3(29.4)\approx8.83\,\text{N}$, opposing the motion.
 $$a=\frac{25\cos25°-8.83}4=\frac{22.66-8.83}4=\frac{13.83}4\approx3.46\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 4 — Rough incline, at rest, not limiting
@@ -438,6 +438,7 @@ $R=55\cos22°\approx51.0\,\text{N}$; $F=55\sin22°\approx20.6\,\text{N}$; $\mu R
 
 *A particle rests in limiting equilibrium on a rough plane inclined at $18°$, no other forces acting. Find $\mu$.*
 
+Resolve: $R=W\cos18°$ and, at the point of slipping, $F=W\sin18°=\mu R$. So $\mu W\cos18°=W\sin18°$, and dividing by $W\cos18°$:
 $$\mu=\tan18°\approx0.325$$
 
 ### Example 6 — Rough incline, limiting equilibrium (about to slide up)
@@ -451,13 +452,14 @@ $$P=W\sin28°+\mu W\cos28°=45(0.4695)+0.35(45)(0.8829)\approx21.1+13.9\approx35
 
 *A particle is projected up a rough plane inclined at $24°$ ($\mu=0.3$). Find its deceleration while moving up.*
 
+While it moves up, **both** the weight's component and friction act down the slope, so both slow it. $R=mg\cos24°$, so friction $=\mu mg\cos24°$; dividing by $m$:
 $$a_{\text{up}}=g\sin24°+\mu g\cos24°=10(0.4067)+0.3(10)(0.9135)\approx4.07+2.74\approx6.81\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 8 — Same incline: does it slide back down?
 
 *For the particle in Example 7, determine whether it slides back down once it momentarily stops, and if so, find its acceleration down the plane.*
 
-$\tan24°\approx0.445>\mu=0.3$, so it **does** slide back down. On the way down, friction acts up the slope:
+At rest it slides only if the pull down the slope beats the maximum friction: $mg\sin24°>\mu mg\cos24°$, which is the same as $\tan24°>\mu$. Here $\tan24°\approx0.445>\mu=0.3$, so it **does** slide back down. On the way down, friction acts up the slope:
 $$a_{\text{down}}=g\sin24°-\mu g\cos24°\approx4.07-2.74\approx1.33\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 9 — More friction: it does *not* slide back
