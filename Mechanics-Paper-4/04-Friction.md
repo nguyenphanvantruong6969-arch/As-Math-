@@ -523,7 +523,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q2 — Foundation.** A block of weight $48\,\text{N}$ on rough ground ($\mu=0.35$) is pulled by $12\,\text{N}$ at $15°$ above the horizontal, and stays at rest. Find the friction force, and confirm equilibrium is possible.
 *Why it matters:* rehearsal of the non-limiting horizontal case, mirroring Example 2. *Watch out for:* assuming $F=\mu R$ here.
 
-**Q3 — Intermediate.** A block of mass $3\,\text{kg}$ on rough ground ($\mu=0.25$) is pulled by a $18\,\text{N}$ force at $20°$ above the horizontal, and is moving. Find its acceleration.
+**Q3 — Intermediate.** A block of mass $3\,\text{kg}$ on rough ground ($\mu=0.25$) is pulled by an $18\,\text{N}$ force at $20°$ above the horizontal, and is moving in the direction of the pull. Find its acceleration.
 *Why it matters:* rehearsal of the kinetic-friction case, mirroring Example 3. *Watch out for:* using the static inequality $F\leq\mu R$ instead of the equality that holds once the block is actually moving.
 
 **Q4 — Intermediate.** A particle of weight $38\,\text{N}$ rests on a rough plane inclined at $19°$ ($\mu=0.4$). Find the friction force, and confirm equilibrium is possible.
@@ -1013,7 +1013,7 @@ Lower: $P=2.536-1.958=0.578$; upper: $P=2.536+1.958=4.49$. So $0.578\le P\le4.49
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, and Q8 cold (kinetic friction during motion, an "about to slide up" case, the combined deceleration-then-slide-back question, and correctly ruling out a slide-back — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover friction while moving, a particle about to slide up, a particle that slows down and then slides back, and showing that a particle does not slide back. These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 
