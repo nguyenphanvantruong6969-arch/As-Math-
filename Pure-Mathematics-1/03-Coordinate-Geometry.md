@@ -48,7 +48,7 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-Coordinate geometry is where algebra and pictures become the same thing: every line and circle *is* an equation, and every equation *is* a picture. This topic also directly **reuses your entire Quadratics toolkit** — solving a line-meets-circle problem is nothing more than substituting to form a quadratic and reading its discriminant, exactly as in [`01-Quadratics.md`](01-Quadratics.md) Step 4/Step 9, and finding a chord's midpoint reuses the sum-of-roots shortcut from that file's Example 8. If Quadratics felt solid, most of this topic is that same machinery pointed at a new picture.
+Coordinate geometry is where algebra and pictures become the same thing: every line and circle *is* an equation, and every equation *is* a picture. This topic also **reuses your whole Quadratics toolkit**. To see where a line meets a circle, you substitute to get a quadratic and look at its discriminant, as in [`01-Quadratics.md`](01-Quadratics.md) Steps 4 and 9. To find a chord's midpoint, you use the sum-of-roots shortcut from Quadratics Example 8. If Quadratics felt solid, most of this topic is the same methods applied to a new picture.
 
 **Connections to other topics:**
 - **Quadratics** — line-circle and line-curve intersection is a direct application of the discriminant ($\Delta>0$ two points, $\Delta=0$ tangent, $\Delta<0$ no intersection) and the sum-of-roots midpoint trick.
@@ -263,8 +263,8 @@ So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact
 ### Step 7 — Elementary circle geometry facts (your tools for Step 8–9)
 
 - **Tangent ⊥ radius:** the tangent to a circle at any point is always perpendicular to the radius drawn to that point.
-- **Angle in a semicircle $=90°$:** if $AB$ is a diameter of a circle, then for **any** other point $C$ on the circle, $\angle ACB=90°$ (and the converse: if $\angle ACB=90°$, then $AB$ must be a diameter of the circle through $A,B,C$).
-- **Symmetry:** the perpendicular bisector of **any** chord of a circle always passes through the centre (the centre is equidistant from every point on the circle, so it must lie on the set of points equidistant from the chord's two endpoints — exactly the definition of that chord's perpendicular bisector).
+- **Angle in a semicircle $=90°$:** if $AB$ is a diameter of a circle, then for **any** other point $C$ on the circle, $\angle ACB=90°$. It also works the other way round: if $\angle ACB=90°$, then $AB$ is a diameter of the circle through $A$, $B$ and $C$.
+- **Symmetry:** the perpendicular bisector of **any** chord passes through the centre. The reason: the centre is the same distance from both ends of the chord, and the perpendicular bisector is exactly the set of points that are the same distance from both ends.
 
 <figure class="graph" id="fig-cg-tangent-point">
 <svg viewBox="0 0 450 430" width="100%" role="img" aria-label="A circle with centre C(1, 2) and radius 5. A dashed radius goes to T(4, 6) with gradient 4 over 3, and the blue tangent line at T has gradient minus 3 over 4, perpendicular to the radius.">
@@ -305,7 +305,7 @@ So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact
 ### Step 8 — Finding a circle's equation from geometric information
 
 - **Given the centre and radius directly:** just write $(x-a)^2+(y-b)^2=r^2$.
-- **Given the endpoints of a diameter, $P$ and $Q$:** centre $=$ midpoint of $PQ$ (Step 2), radius $=$ half of $|PQ|$ (Step 1). *Alternative, using the semicircle property directly:* since any point $(x,y)$ on the circle sees the diameter at a right angle, the vectors from $(x,y)$ to $P$ and to $Q$ are perpendicular, giving the equation directly as $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$ — this expands to exactly the same circle as the standard method (see Example 6), and is often faster.
+- **Given the endpoints of a diameter, $P$ and $Q$:** centre $=$ midpoint of $PQ$ (Step 2), radius $=$ half of $|PQ|$ (Step 1). *Alternative, using the semicircle property:* any point $(x,y)$ on the circle sees the diameter at a right angle. So the lines from $(x,y)$ to $P$ and to $Q$ are perpendicular, which gives the equation $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$ straight away. It expands to the same circle as the standard method (see Example 4), and is often faster.
 - **Given three points on the circumference:** the centre is equidistant from all three, so it lies on the perpendicular bisector of *any* chord joining two of them. Find the perpendicular bisectors of two different chords (Steps 2–5) and solve them simultaneously — their intersection is the centre. Then find the radius as the distance from the centre to any one of the three points.
 
 <figure class="graph" id="fig-cg-diameter">
@@ -353,7 +353,7 @@ So centre $=(-g,-f)$ (note the **negative** sign — easy to miss, and the exact
 1. Substitute the line's equation into the circle's (or curve's) equation.
 2. Rearrange into a single quadratic equation (usually in $x$, occasionally cleaner in $y$).
 3. Compute the discriminant $\Delta$: $\Delta>0$ → two intersection points; $\Delta=0$ → the line is a **tangent**; $\Delta<0$ → the line **does not meet** the circle/curve.
-4. For a **chord's midpoint**, don't solve the quadratic — use the sum-of-roots shortcut from [Quadratics Example 8](01-Quadratics.md): sum of roots $=x_1+x_2=-\dfrac{B}{A}$, so the midpoint's $x$-coordinate is **half** that, $x_{mid}=-\dfrac{B}{2A}$ (don't skip the halving step) — then substitute into the (linear) line equation to get the midpoint's $y$-coordinate directly.
+4. For a **chord's midpoint**, don't solve the quadratic — use the sum-of-roots shortcut from [Quadratics Example 8](01-Quadratics.md): sum of roots $=x_1+x_2=-\dfrac{B}{A}$, so the midpoint's $x$-coordinate is **half** of that: $x_{mid}=-\dfrac{B}{2A}$. Don't forget to halve. Then substitute $x_{mid}$ into the straight line's equation to get the midpoint's $y$-coordinate.
 
 **Two different tangent techniques — don't mix them up:**
 - **Tangent at a known point on the circle:** use Step 7's perpendicular-to-radius fact directly — fast, no discriminant needed.
@@ -636,20 +636,20 @@ $$m=\pm\frac{5}{12}$$
 
 ## Tips & tricks (exam speed)
 
-- **Read the centre and radius straight off the expanded form** as a self-check: $x^2+y^2+2gx+2fy+c=0$ gives centre $(-g,-f)$, radius $\sqrt{g^2+f^2-c}$ instantly — still *show* the completing-the-square working for method marks, but use the shortcut to check your answer in seconds.
+- **Read the centre and radius straight off the expanded form** as a self-check: $x^2+y^2+2gx+2fy+c=0$ gives centre $(-g,-f)$ and radius $\sqrt{g^2+f^2-c}$. Still *show* the completing-the-square working for the method marks, and use this shortcut to check your answer.
 - **Perpendicular gradient = flip and negate**, always, in one motion — $\frac23 \to -\frac32$, $-4 \to \frac14$, $5 \to -\frac15$.
 - **Diameter vs radius — say it out loud.** If you're given the two *endpoints of a diameter*, the distance between them is the **diameter**; halve it before calling it the radius.
 - **Chord midpoint? Reuse sum-of-roots.** Don't solve the intersection quadratic for its individual roots if you only need the midpoint — see [Quadratics Example 8](01-Quadratics.md) and Example 6/Diagram C above.
 - **Chord length? There's a shortcut for that too.** $|x_2-x_1|=\dfrac{\sqrt\Delta}{|A|}$ from the same intersection quadratic, then $AB=|x_2-x_1|\sqrt{1+m^2}$ using the line's gradient $m$ — see the addendum after Example 6. Skips finding the coordinates entirely when only the length is asked for.
 - **A line can fail to meet ANY curve, not just circles and quadratics.** The discriminant method works for a curve with a $\sqrt{x}$, a fraction, anything — clear any fractions/roots first to get a polynomial, then apply the same $\Delta>0/=0/<0$ logic (see the Verified real exam-style questions section, R1).
 - **Match the tangent method to what you're given.** Point *on* the circle → perpendicular-to-radius (fast). Point *not* on the circle, or point of contact unknown → discriminant $=0$ (Example 8) — trying to use the radius-perpendicular method when you don't yet know the contact point is a dead end.
-- **For "circle through 3 points," pick the two chords that make the arithmetic easiest** — e.g. a pair of points sharing an $x$- or $y$-coordinate gives an instantly horizontal or vertical perpendicular bisector (see Example 5), saving real time.
+- **For "circle through 3 points," pick the two chords that make the arithmetic easiest.** For example, two points with the same $x$-coordinate (or the same $y$-coordinate) give a perpendicular bisector that is simply horizontal (or vertical). See Example 5.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
 - **Centre sign error.** Reading the centre of $x^2+y^2+2gx+2fy+c=0$ as $(g,f)$ instead of $(-g,-f)$ — the single most common error in this whole topic.
 - **Diameter/radius confusion.** Using the distance between two given points as the radius when they are actually the endpoints of a diameter (so that distance is the diameter — halve it).
-- **Tangent gradient errors.** Finding a line *parallel* to the radius instead of perpendicular to it, or only inverting (or only negating) the radius's gradient rather than doing both.
+- **Tangent gradient errors.** Finding a line *parallel* to the radius instead of perpendicular to it. Or only turning the radius's gradient upside down, or only changing its sign: you must do both.
 - **Assuming a given point is the centre** without justification — always derive the centre from the given information; never assume it.
 - **Sign errors in the midpoint/distance/gradient formulae**, especially subtracting coordinates in an inconsistent order between the $x$- and $y$-parts.
 - **Insufficient working shown**, especially on "show that" parts — Cambridge mark schemes award process marks for each algebraic step (substituting, expanding, completing the square), not just for a correct final answer.
@@ -788,7 +788,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Three ques
 (b) On the bisector: $q=2p-2$. Distance from $O$: $p^2+q^2=4$. Substituting: $p^2+(2p-2)^2=4 \implies 5p^2-8p=0 \implies p(5p-8)=0 \implies p=0$ or $p=\dfrac85$. $p=0\implies q=-2$; $p=\dfrac85\implies q=\dfrac65$. Possible $C$: $(0,-2)$ or $\left(\dfrac85,\dfrac65\right)$.
 
 **Solution R12.** (a) $M=(1,4)$; gradient $AC=\dfrac12$; perpendicular gradient $=-2$. Line $MB$: $y=-2x+6$. On the $x$-axis: $x=3$, so $B=(3,0)$.
-(b) Gradient $AB=\dfrac{0-2}{3-(-3)}=-\dfrac13$; gradient $BC=\dfrac{6-0}{5-3}=3$. Product $=-1$ ✓, so $AB\perp BC$. *(Bonus insight: since $B$ is on the perpendicular bisector of $AC$, $BA=BC$; combined with the right angle at $B$, this means $AC$ must be a diameter of the circle through $A$, $B$, $C$ — the converse of Step 7's angle-in-a-semicircle fact, even though the question never mentions a circle.)*
+(b) Gradient $AB=\dfrac{0-2}{3-(-3)}=-\dfrac13$; gradient $BC=\dfrac{6-0}{5-3}=3$. Product $=-1$ ✓, so $AB\perp BC$. *(Extra: because the angle at $B$ is $90°$, $AC$ is a diameter of the circle through $A$, $B$ and $C$. This is the angle-in-a-semicircle fact from Step 7 used the other way round, even though the question never mentions a circle.)*
 
 </details>
 
@@ -796,7 +796,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Three ques
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, Q8, Q9, and R1/R4 cold (completing the square for a circle, spotting the semicircle-theorem shortcut, tangent-at-a-known-point, tangent-from-an-external-point, and line-meets-a-general-curve — the question types most likely to reappear embedded inside later topics, and the two tangent methods most often confused with each other) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, Q8, Q9, and R1/R4 cold, without looking at the solutions, before moving on. They cover completing the square for a circle, the semicircle shortcut, a tangent at a known point, a tangent from a point outside the circle, and a line meeting a curve. The two tangent methods are the ones students mix up most.
 
 ## Further reading / real past-paper practice
 
