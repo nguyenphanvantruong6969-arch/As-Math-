@@ -10,7 +10,7 @@ Scope per chapter: everything from "## Answer key" to the end of the note (pract
 | M4 | Mechanics-Paper-4/04-Friction.md | mech | expect_friction.py | 40 | done | 40 | 0 | 1 | 117/117 |
 | M5 | Mechanics-Paper-4/05-Connected-Particles.md | mech | expect_connected.py | 24 | done | 24 | 0 | 2 | 88/88 |
 | M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | mech | expect_force.py | 16 | done | 16 | 0 | 0 | 123/123 |
-| M8 | Mechanics-Paper-4/08-Work-and-Energy.md | mech | expect_energy.py | 14 | todo | | | | |
+| M8 | Mechanics-Paper-4/08-Work-and-Energy.md | mech | expect_energy.py | 14 | done | 14 | 0 | 0 | 92/92 |
 | P1.4 | Pure-Mathematics-1/04-Circular-Measure.md | pure | expect_circular.py | 13 | todo | | | | |
 | P1.5 | Pure-Mathematics-1/05-Trigonometry.md | pure | expect_trig.py | 12 | todo | | | | |
 | M9 | Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md | mech | expect_power.py | 11 | todo | | | | |
