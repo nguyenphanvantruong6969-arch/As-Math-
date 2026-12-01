@@ -250,7 +250,7 @@ To find a car's acceleration at a moment when you know its power $P$ and speed $
 <figcaption><strong>Hill at steady speed: drive = weight component + resistance.</strong> mg sin α = 5000 × 0.28 = 1400 N, plus R = 200, so F = 1600 N. At 20 m/s the power is P = Fv = 32 kW. Downhill the weight component helps: F = R − mg sin α, which can be zero or negative.</figcaption>
 </figure>
 
-**Acceleration at a given speed, and the steady speed.** At speed $v$ the driving force is $F=\dfrac Pv$, so Newton's second law along the road gives $ma=\dfrac Pv-R$ (add $mg\sin\alpha$ on a slope). The acceleration is greatest at low speed and falls as $v$ rises. The **steady (maximum) speed** is where $a=0$, i.e. $F=R$ and $v=\dfrac PR$. Example: $P=24$ kW, $m=1000$ kg, $R=2000$ N: $a=\dfrac{24}{v}-2$, which is $4,\ 2,\ 1$ at $v=4,6,8$ and $0$ at $v=12$ m/s.
+**Acceleration at a given speed, and the steady speed.** At speed $v$ the driving force is $F=\dfrac Pv$, so Newton's second law along the road gives $ma=\dfrac Pv-R$ (add $mg\sin\alpha$ on a slope). The acceleration is greatest at low speed and falls as $v$ rises. The **steady (maximum) speed** is where $a=0$. Then $F=R$, so $v=\dfrac PR$. Example: $P=24$ kW, $m=1000$ kg, $R=2000$ N: $a=\dfrac{24}{v}-2$, which is $4,\ 2,\ 1$ at $v=4,6,8$ and $0$ at $v=12$ m/s.
 
 **Inverse power conditions.** When two accelerations at two speeds are given, write $ma=\dfrac Pv-R$ twice and subtract to find $P$ and $R$. Example ($1000$ kg): $a=2$ at $6$ m/s and $a=0.5$ at $12$ m/s give $\dfrac P6-R=2000$ and $\dfrac P{12}-R=500$. Subtracting: $\dfrac P{12}=1500$, so $P=18\,000$ W and $R=1000$ N; the maximum speed is $\dfrac{18000}{1000}=18$ m/s.
 
@@ -354,7 +354,7 @@ $$180\,000=\tfrac12(900)v^2-0 \implies v^2=\frac{360\,000}{900}=400 \implies v=2
 
 ### Example 5 — Power and the work–energy principle, with resistance
 
-*A car of mass $900\,\text{kg}$ starts from rest and its engine works at an average power of $18\,\text{kW}$ for $10\,\text{s}$, during which it travels $150\,\text{m}$ against a constant resistance of $300\,\text{N}$. Find its speed at the end of the $10\,\text{s}$.*
+*A car of mass $900\,\text{kg}$ starts from rest on a level road and its engine works at an average power of $18\,\text{kW}$ for $10\,\text{s}$, during which it travels $150\,\text{m}$ against a constant resistance of $300\,\text{N}$. Find its speed at the end of the $10\,\text{s}$.*
 
 Work done by the engine: $18\,000\times10=180\,000\,\text{J}$. Work done against resistance: $300\times150=45\,000\,\text{J}$.
 Work–energy principle: KE gained $=$ work done by the engine $-$ work done against resistance (the road is level, so there is no GPE change):
@@ -446,7 +446,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q4 — Intermediate.** A car of mass $800\,\text{kg}$ starts from rest on a smooth, level road. Its engine works at an average power of $16\,\text{kW}$ for $8\,\text{s}$. Find its speed at the end of the $8\,\text{s}$.
 *Why it matters:* rehearsal of combining $W=Pt$ with the work–energy principle, mirroring Example 4. *Watch out for:* forgetting to double before dividing when solving for $v$.
 
-**Q5 — Intermediate.** A car of mass $1100\,\text{kg}$ starts from rest and its engine works at an average power of $22\,\text{kW}$ for $12\,\text{s}$, during which it travels $200\,\text{m}$ against a constant resistance of $250\,\text{N}$. Find its speed at the end of the $12\,\text{s}$.
+**Q5 — Intermediate.** A car of mass $1100\,\text{kg}$ starts from rest on a level road and its engine works at an average power of $22\,\text{kW}$ for $12\,\text{s}$, during which it travels $200\,\text{m}$ against a constant resistance of $250\,\text{N}$. Find its speed at the end of the $12\,\text{s}$.
 *Why it matters:* rehearsal of the combined power-plus-resistance energy balance, mirroring Example 5. *Watch out for:* forgetting to subtract the work done against resistance before solving for $v$.
 
 **Q6 — Challenge.** A car of mass $1250\,\text{kg}$ travels at a constant $18\,\text{m}\,\text{s}^{-1}$ along a level road, engine working at $9\,\text{kW}$. Find the resistance to motion.
@@ -783,7 +783,7 @@ Particle $W$, of mass $3\,\text{kg}$, and particle $X$, of mass $5\,\text{kg}$, 
 **d.** Explain why the work done by the tension does not need to be included in the work–energy calculation. **[1]**
 
 **Workflow**
-1. Geometry: $AB=BC=3\,\text{m}$; $W$'s part of the string is $3\,\text{m}$, so $X$ starts $1\,\text{m}$ from $B$, i.e. $2\,\text{m}$ from $C$.
+1. Geometry: $AB=BC=3\,\text{m}$; $W$'s part of the string is $3\,\text{m}$, so $X$ starts $1\,\text{m}$ from $B$, which is $2\,\text{m}$ from $C$.
 2. Friction on $X$: $\mu(50\cos45^\circ)$.
 3. GPE: $X$ loses $50x\sin45^\circ$, $W$ gains $30x\sin45^\circ$.
 4. System KE at $x=2$ $=$ net GPE loss $-$ WD against friction.
@@ -805,7 +805,7 @@ Particle $W$, of mass $3\,\text{kg}$, and particle $X$, of mass $5\,\text{kg}$, 
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q7, and Q8 cold (constant power vs. constant force, the combined power-and-resistance energy balance, and both directions of the car-on-a-hill synthesis — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover constant power compared with constant force, an energy balance with power and resistance, and a car going up and down a hill. These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 
