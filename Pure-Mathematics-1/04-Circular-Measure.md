@@ -451,6 +451,8 @@ flowchart TD
 
 *Convert $75°$ to radians (exact form, in terms of $\pi$), and convert $2.5$ radians to degrees (to 1 decimal place).*
 
+Both conversions come from $\pi\text{ rad}=180°$.
+
 $75°$: multiply by $\dfrac{\pi}{180}$: $75\times\dfrac{\pi}{180}=\dfrac{5\pi}{12}$.
 
 $2.5$ radians: multiply by $\dfrac{180}{\pi}$: $2.5\times\dfrac{180}{\pi}\approx143.2°$.
@@ -458,6 +460,8 @@ $2.5$ radians: multiply by $\dfrac{180}{\pi}$: $2.5\times\dfrac{180}{\pi}\approx
 ### Example 2 — Arc length and sector area
 
 *A sector has radius $8$ cm and angle $1.2$ radians. Find the arc length and the sector area.*
+
+Both formulas need $\theta$ in **radians** (it already is here).
 
 Arc length: $s=r\theta=8\times1.2=9.6$ cm.
 
@@ -483,6 +487,8 @@ Perimeter $=2r+s=12+4\pi\approx24.6$ cm.
 
 *A sector $OAB$ has radius $7$ cm and angle $1.4$ radians. Find the length of chord $AB$ and the area of triangle $OAB$.*
 
+Why the chord formula works: the line from $O$ to the midpoint of $AB$ splits triangle $OAB$ into two right-angled triangles, each with hypotenuse $r$ and angle $\frac\theta2$ at $O$, so half the chord is $r\sin\frac\theta2$. Set your calculator to **radians**.
+
 Chord: $AB=2r\sin\left(\dfrac\theta2\right)=2\times7\times\sin(0.7)\approx14\times0.6442\approx9.02$ cm.
 
 Triangle area: $\dfrac12r^2\sin\theta=\dfrac12\times49\times\sin(1.4)\approx24.5\times0.9854\approx24.1$ cm².
@@ -493,7 +499,7 @@ Triangle area: $\dfrac12r^2\sin\theta=\dfrac12\times49\times\sin(1.4)\approx24.5
 
 Sector area: $\dfrac12\times49\times1.4=34.3$ cm².
 
-Segment area $=$ sector area $-$ triangle area $=34.3-24.1=10.2$ cm² (using the triangle area from Example 5).
+Segment area $=$ sector area $-$ triangle area $=34.3-24.14\ldots=10.2$ cm² (3 s.f.), using the triangle area from Example 5. Keep the unrounded triangle area in your calculator, so rounding errors don't build up.
 
 ### Example 7 — Perimeter of a segment
 
@@ -501,7 +507,7 @@ Segment area $=$ sector area $-$ triangle area $=34.3-24.1=10.2$ cm² (using the
 
 Arc length: $s=r\theta=7\times1.4=9.8$ cm.
 
-Perimeter of segment $=$ arc $+$ chord $=9.8+9.02=18.82$ cm (using the chord length from Example 5) — **not** $2r+r\theta$, since the segment's boundary doesn't include the two radii.
+Perimeter of segment $=$ arc $+$ chord $=9.8+9.019\ldots=18.8$ cm (3 s.f.) (using the chord length from Example 5) — **not** $2r+r\theta$, since the segment's boundary doesn't include the two radii.
 
 ### Example 8 — Composite shape
 

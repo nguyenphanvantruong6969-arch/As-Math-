@@ -4213,11 +4213,13 @@ $$\text{Perimeter of segment} = r\theta + 2r\sin\left(\frac\theta2\right)$$</p>
 <section class="blk blk--examples" id="topic-1-4-worked-examples" aria-labelledby="topic-1-4-worked-examples-h"><h2 id="topic-1-4-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-4-example-1--converting-between-degrees-and-radians"><header class="card-head"><span class="badge">Example 1</span><h3>Converting between degrees and radians</h3></header><div class="card-body">
 <p><em>Convert $75°$ to radians (exact form, in terms of $\pi$), and convert $2.5$ radians to degrees (to 1 decimal place).</em></p>
+<p>Both conversions come from $\pi\text{ rad}=180°$.</p>
 <p>$75°$: multiply by $\dfrac{\pi}{180}$: $75\times\dfrac{\pi}{180}=$ $\dfrac{5\pi}{12}$.</p>
 <p>$2.5$ radians: multiply by $\dfrac{180}{\pi}$: $2.5\times\dfrac{180}{\pi}\approx143.2°$.</p>
 </div></article>
 <article class="card card--example" id="topic-1-4-example-2--arc-length-and-sector-area"><header class="card-head"><span class="badge">Example 2</span><h3>Arc length and sector area</h3></header><div class="card-body">
 <p><em>A sector has radius $8$ cm and angle $1.2$ radians. Find the arc length and the sector area.</em></p>
+<p>Both formulas need $\theta$ in <strong>radians</strong> (it already is here).</p>
 <p>Arc length: $s=r\theta=8\times1.2=9.6$ cm.</p>
 <p>Sector area: $A= \dfrac12r^2\theta=$ $\dfrac12\times64\times1.2= 38.4$ cm².</p>
 </div></article>
@@ -4233,18 +4235,19 @@ $$\text{Perimeter of segment} = r\theta + 2r\sin\left(\frac\theta2\right)$$</p>
 </div></article>
 <article class="card card--example" id="topic-1-4-example-5--chord-length-and-the-triangles-area"><header class="card-head"><span class="badge">Example 5</span><h3>Chord length and the triangle's area</h3></header><div class="card-body">
 <p><em>A sector $OAB$ has radius $7$ cm and angle $1.4$ radians. Find the length of chord $AB$ and the area of triangle $OAB$.</em></p>
+<p>Why the chord formula works: the line from $O$ to the midpoint of $AB$ splits triangle $OAB$ into two right-angled triangles, each with hypotenuse $r$ and angle $\frac\theta2$ at $O$, so half the chord is $r\sin\frac\theta2$. Set your calculator to <strong>radians</strong>.</p>
 <p>Chord: $AB= 2r\sin\left(\dfrac\theta2\right)=$ $2\times7\times\sin(0.7)\approx14\times0.6442\approx9.02$ cm.</p>
 <p>Triangle area: $\dfrac12r^2\sin\theta=$ $\dfrac12\times49\times\sin(1.4)\approx24.5\times0.9854\approx24.1$ cm².</p>
 </div></article>
 <article class="card card--example" id="topic-1-4-example-6--area-of-a-segment"><header class="card-head"><span class="badge">Example 6</span><h3>Area of a segment</h3></header><div class="card-body">
 <p><em>Using the same sector as Example 5 (radius $7$ cm, angle $1.4$ radians), find the area of the segment cut off by the chord $AB$.</em></p>
 <p>Sector area: $\dfrac12\times49\times1.4= 34.3$ cm².</p>
-<p>Segment area $=$ sector area $-$ triangle area $=34.3-24.1=10.2$ cm² (using the triangle area from Example 5).</p>
+<p>Segment area $=$ sector area $-$ triangle area $=34.3-24.14\ldots=10.2$ cm² (3 s.f.), using the triangle area from Example 5. Keep the unrounded triangle area in your calculator, so rounding errors don't build up.</p>
 </div></article>
 <article class="card card--example" id="topic-1-4-example-7--perimeter-of-a-segment"><header class="card-head"><span class="badge">Example 7</span><h3>Perimeter of a segment</h3></header><div class="card-body">
 <p><em>Find the perimeter of the segment from Example 6.</em></p>
 <p>Arc length: $s=r\theta=7\times1.4=9.8$ cm.</p>
-<p>Perimeter of segment $=$ arc $+$ chord $=9.8+9.02=18.82$ cm (using the chord length from Example 5) — <strong>not</strong> $2r+r\theta$, since the segment's boundary doesn't include the two radii.</p>
+<p>Perimeter of segment $=$ arc $+$ chord $=9.8+9.019\ldots=18.8$ cm (3 s.f.) (using the chord length from Example 5) — <strong>not</strong> $2r+r\theta$, since the segment's boundary doesn't include the two radii.</p>
 </div></article>
 <article class="card card--example" id="topic-1-4-example-8--composite-shape"><header class="card-head"><span class="badge">Example 8</span><h3>Composite shape</h3></header><div class="card-body">
 <p><em>The diagram (not shown) is made from a sector $OAB$ of radius $10$ cm and angle $0.8$ radians, with an isosceles triangle $OBC$ attached along $OB$, where $OC=OB=10$ cm and angle $BOC=0.5$ radians. Find the total area of the shape $OABC$.</em></p>
