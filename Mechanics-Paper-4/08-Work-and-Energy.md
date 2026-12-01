@@ -449,7 +449,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* rehearsal of the resistance-on-an-incline case, mirroring Example 8. *Watch out for:* using the $6\,\text{m}$ distance along the slope directly as the height, instead of first finding $h=6\sin25°$.
 
 **Q7 — Challenge (synthesis).** A particle of mass $2\,\text{kg}$ is projected up a rough plane inclined at $30°$ to the horizontal with initial speed $8\,\text{m}\,\text{s}^{-1}$, against a constant resistance of $5\,\text{N}$. Use energy methods to find the distance it travels up the slope before momentarily coming to rest.
-*Why it matters:* the hardest question type in this chapter — using the full energy balance (initial KE $=$ GPE gained $+$ work against resistance, since final KE is zero) to find a distance, rather than a speed. *Watch out for:* forgetting the KE at the start is not zero here (unlike Examples 7–8) — the particle begins in motion, and that initial KE is exactly what gets "spent" on GPE and resistance.
+*Why it matters:* the hardest question type in this chapter. You use the full energy balance to find a distance, not a speed: initial KE $=$ GPE gained $+$ work against resistance (the final KE is zero). *Watch out for:* the KE at the start. Unlike Examples 7–8, the particle starts moving, so its starting KE is **not** zero. That KE is what gets used up on GPE and resistance.
 
 ---
 
@@ -789,7 +789,7 @@ A ramp is inclined at an angle $\sin^{-1}0.1$ to the horizontal. A box of mass $
 <details>
 <summary>Worked solution</summary>
 
-**a.** $a=-10(0.1+0.05\sqrt{0.99})=-1.50\,\text{m}\,\text{s}^{-2}$, i.e. $1.50\,\text{m}\,\text{s}^{-2}$ down the ramp.
+**a.** $a=-10(0.1+0.05\sqrt{0.99})=-1.50\,\text{m}\,\text{s}^{-2}$, which means $1.50\,\text{m}\,\text{s}^{-2}$ down the ramp.
 
 **b.** $s=\dfrac{25}{2(1.4975)}\approx8.35\,\text{m}$.
 
@@ -841,7 +841,7 @@ Jack has mass $70\,\text{kg}$. He works as a 'human cannon ball'. Jack is projec
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, and Q7 cold (the combined GPE/KE calculation, energy loss to resistance on an incline, and the full energy-balance verification — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, and Q7 cold, without looking at the solutions, before moving on. They cover changes in both GPE and KE, energy lost to resistance on a slope, and the full energy balance. These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 
