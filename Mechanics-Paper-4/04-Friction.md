@@ -302,13 +302,59 @@ So the same object has different accelerations going up and coming down the same
 <figcaption><strong>The slope is steeper going up than coming down.</strong> Up: friction and gravity both act down the slope, a = −g(sin θ + μ cos θ) = −10(0.6 + 0.4) = −10. Back down (if it can): friction now acts up the slope, a = −g(sin θ − μ cos θ) = −10(0.6 − 0.4) = −2. It slides back only if tan θ &gt; μ (0.75 &gt; 0.5 here).</figcaption>
 </figure>
 
-**The angle of friction.** The contact force $C$ (normal reaction and friction together) leans away from the normal by an angle $\alpha$ with $\tan\alpha=\dfrac FR$. Since $F\leq\mu R$, we need $\tan\alpha\leq\mu$ at all times; in limiting equilibrium $\tan\alpha=\mu$, and the angle $\lambda$ with $\tan\lambda=\mu$ is the **angle of friction**. On a slope of angle $\theta$ a block rests whenever $\tan\theta\leq\mu$.
+**The angle of friction.**
 
-**The largest pull before slipping, when the pull is angled.** An angled pull changes $R$ as well as the driving part. At the point of slipping, resolve horizontally and vertically for a block of weight $W$ pulled at $\theta$ above the horizontal: $P\cos\theta=\mu R$ and $R=W-P\sin\theta$. Eliminate $R$: $P=\dfrac{\mu W}{\cos\theta+\mu\sin\theta}$. For $W=100$, $\cos\theta=0.6$, $\sin\theta=0.8$, $\mu=0.5$: $P=\dfrac{50}{0.6+0.4}=50$ N. For a *push* at an angle below the horizontal the sign flips: $R=W+P\sin\theta$, so a bigger push is needed.
+- The **contact force** $C$ is the normal reaction and friction added together.
+- It leans away from the normal by an angle $\alpha$, where $\tan\alpha=\dfrac FR$.
+- Friction can never be more than $\mu R$, so $\tan\alpha\leq\mu$.
+- When the block is about to slip, $\tan\alpha=\mu$. This largest angle is the **angle of friction** $\lambda$, with $\tan\lambda=\mu$.
 
-**Which way does friction point on a slope?** Friction opposes sliding or the tendency to slide. At rest on a rough slope with nothing else acting it points up the slope; when a pull $P$ up the slope is added it can point either way. Decide by asking which way the block would move without friction: for $P<W\sin\theta$ it tends to slide down (friction up the slope), for $P>W\sin\theta$ it tends to slide up (friction down the slope).
+**Result:** a block rests on a slope of angle $\theta$ whenever $\tan\theta\leq\mu$.
 
-**The complete range of pulls for equilibrium.** On a slope with $W\sin\theta=60$, $R=80$ and $\mu=0.5$ (so $\mu R=40$) and a pull $P$ up the slope, equilibrium needs friction $F=60-P$ (positive = up the slope) with $|F|\leq40$. So $-40\leq60-P\leq40$, giving $20\leq P\leq100$. State both end values and say what is happening at each: $P=20$ about to slide down, $P=100$ about to slide up.
+**The largest pull before slipping, when the pull is angled.**
+
+An angled pull does two things: it pulls the block forward, and it lifts it a little, which changes $R$.
+
+Block of weight $W$, pulled at $\theta$ above the horizontal, about to slip:
+
+1. Resolve horizontally: $P\cos\theta=\mu R$.
+2. Resolve vertically: $R=W-P\sin\theta$.
+3. Put $R$ into the first equation and solve for $P$:
+
+$$P=\dfrac{\mu W}{\cos\theta+\mu\sin\theta}$$
+
+**Example:** $W=100$, $\cos\theta=0.6$, $\sin\theta=0.8$, $\mu=0.5$:
+
+$$P=\dfrac{50}{0.6+0.4}=50\text{ N}$$
+
+**A push instead of a pull** (angled below the horizontal): the push presses the block down, so $R=W+P\sin\theta$. A bigger push is needed.
+
+**Which way does friction point on a slope?**
+
+Friction always acts against sliding, or against the tendency to slide.
+
+- Nothing else acting: friction points **up** the slope.
+- A pull $P$ up the slope: friction can point either way.
+
+To decide, ask: *which way would the block move if there were no friction?*
+
+| Pull | Block tends to | Friction points |
+|---|---|---|
+| $P<W\sin\theta$ | slide down | up the slope |
+| $P>W\sin\theta$ | slide up | down the slope |
+
+**The complete range of pulls for equilibrium.**
+
+Setting: $W\sin\theta=60$, $R=80$, $\mu=0.5$, so the most friction can be is $\mu R=40$. A pull $P$ acts up the slope.
+
+1. Friction needed (positive = up the slope): $F=60-P$.
+2. Friction can be at most 40 either way: $|F|\leq40$.
+3. So $-40\leq60-P\leq40$, which gives $20\leq P\leq100$.
+
+State both ends and what happens at each:
+
+- $P=20$: about to slide **down**.
+- $P=100$: about to slide **up**.
 
 <figure class="graph" id="fig-m4-range">
 <svg viewBox="0 0 620 400" width="100%" role="img" aria-label="A graph of the friction needed to keep a 100 N block at rest on a rough slope against the up-slope pull P: a falling line from 60 N at P equals 0, crossing zero at P equals 60. The block stays at rest only while the line is between the plus and minus 40 N limits, shown thick on the axis from P equals 20 to P equals 100.">
