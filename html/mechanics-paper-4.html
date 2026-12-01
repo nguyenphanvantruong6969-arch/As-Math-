@@ -2765,7 +2765,8 @@ The mass cancels, so every particle slides down a smooth slope with the same acc
 <section class="blk blk--examples" id="topic-M3-worked-examples" aria-labelledby="topic-M3-worked-examples-h"><h2 id="topic-M3-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M3-example-1--resolving-a-single-force"><header class="card-head"><span class="badge">Example 1</span><h3>Resolving a single force</h3></header><div class="card-body">
 <p><em>A force of $20\,\text{N}$ acts at $30°$ above the horizontal. Find its horizontal and vertical components.</em></p>
-<p>$$\begin{aligned}X &amp;=20\cos30° \\ &amp;=10\sqrt3\approx17.3\,\text{N} \qquad\qquad Y \\ &amp;=20\sin30° \\ &amp;=10\,\text{N}\end{aligned}$$</p>
+<p>The component next to the angle uses <span class="nobr">$\cos$;</span> the one opposite the angle uses <span class="nobr">$\sin$.</span>
+$$\begin{aligned}X &amp;=20\cos30° \\ &amp;=10\sqrt3\approx17.3\,\text{N} \qquad\qquad Y \\ &amp;=20\sin30° \\ &amp;=10\,\text{N}\end{aligned}$$</p>
 </div></article>
 <article class="card card--example" id="topic-M3-example-2--resultant-of-two-perpendicular-forces"><header class="card-head"><span class="badge">Example 2</span><h3>Resultant of two perpendicular forces</h3></header><div class="card-body">
 <p><em>Forces of $8\,\text{N}$ due east and $6\,\text{N}$ due north act on a particle. Find the resultant.</em></p>
@@ -2773,12 +2774,13 @@ The mass cancels, so every particle slides down a smooth slope with the same acc
 </div></article>
 <article class="card card--example" id="topic-M3-example-3--resultant-of-two-forces-at-a-general-angle"><header class="card-head"><span class="badge">Example 3</span><h3>Resultant of two forces at a general angle</h3></header><div class="card-body">
 <p><em>Forces of $10\,\text{N}$ (along the $x$-axis) and $10\,\text{N}$ at $60°$ above it act on a particle. Find the resultant.</em></p>
-<p>Components sum to <span class="nobr">$(15,\ 5\sqrt3)$:</span> $R= \sqrt{15^2+(5\sqrt3)^2}=$ $\sqrt{300}=$ <span class="nobr">$10\sqrt3\approx17.3\,\text{N}$,</span> at $\theta=$ <span class="nobr">$\arctan\!\left(\dfrac{5\sqrt3}{15}\right)= 30°$.</span> This is halfway between the two forces, as expected when they are equal in size.</p>
+<p>Add the components: <span class="nobr">$x$:</span> <span class="nobr">$10+10\cos60°=10+5=15$;</span> <span class="nobr">$y$:</span> <span class="nobr">$0+10\sin60°=5\sqrt3$.</span> So the resultant has components <span class="nobr">$(15,\ 5\sqrt3)$:</span> $R= \sqrt{15^2+(5\sqrt3)^2}=$ $\sqrt{300}=$ <span class="nobr">$10\sqrt3\approx17.3\,\text{N}$,</span> at $\theta=$ <span class="nobr">$\arctan\!\left(\dfrac{5\sqrt3}{15}\right)= 30°$.</span> This is halfway between the two forces, as expected when they are equal in size.</p>
 </div></article>
 <article class="card card--example" id="topic-M3-example-4--three-concurrent-forces-in-equilibrium"><header class="card-head"><span class="badge">Example 4</span><h3>Three concurrent forces in equilibrium</h3></header><div class="card-body">
 <p><em>A particle of weight $20\,\text{N}$ hangs in equilibrium, supported by two strings inclined at $30°$ and $60°$ to the horizontal. Find the tension in each.</em></p>
-<p>$$\begin{aligned}T_1\cos30° &amp;=T_2\cos60° \qquad\qquad T_1\sin30°+T_2\sin60° \\ &amp;=20\end{aligned}$$
-From the first: <span class="nobr">$T_2=\sqrt3T_1$.</span> Substituting: $2T_1= 20 \implies T_1=$ <span class="nobr">$10\,\text{N}$,</span> <span class="nobr">$T_2= 10\sqrt3\approx17.3\,\text{N}$.</span></p>
+<p>In equilibrium the forces balance in every direction. Resolve horizontally (the two horizontal parts pull opposite ways) and vertically (the two upward parts hold up the weight):
+$$\begin{aligned}T_1\cos30° &amp;=T_2\cos60° \qquad\qquad T_1\sin30°+T_2\sin60° \\ &amp;=20\end{aligned}$$
+From the first: $T_1\left(\tfrac{\sqrt3}2\right)=$ <span class="nobr">$T_2\left(\tfrac12\right)$,</span> so <span class="nobr">$T_2=\sqrt3T_1$.</span> Substituting: $2T_1= 20 \implies T_1=$ <span class="nobr">$10\,\text{N}$,</span> <span class="nobr">$T_2= 10\sqrt3\approx17.3\,\text{N}$.</span></p>
 </div></article>
 <article class="card card--example" id="topic-M3-example-5--symmetric-two-string-equilibrium"><header class="card-head"><span class="badge">Example 5</span><h3>Symmetric two-string equilibrium</h3></header><div class="card-body">
 <p><em>A particle of weight $40\,\text{N}$ hangs in equilibrium, supported symmetrically by two strings each inclined at $45°$ to the horizontal. Find the tension in each string.</em></p>
@@ -2786,11 +2788,13 @@ From the first: <span class="nobr">$T_2=\sqrt3T_1$.</span> Substituting: $2T_1= 
 </div></article>
 <article class="card card--example" id="topic-M3-example-6--smooth-inclined-plane-equilibrium"><header class="card-head"><span class="badge">Example 6</span><h3>Smooth inclined plane, equilibrium</h3></header><div class="card-body">
 <p><em>A particle of weight $30\,\text{N}$ rests on a smooth plane inclined at <span class="nobr">$40°$,</span> held by a light string parallel to the plane. Find the tension and the normal reaction.</em></p>
-<p>$$\begin{aligned}R &amp;=30\cos40°\approx23.0\,\text{N} \qquad\qquad T \\ &amp;=30\sin40°\approx19.3\,\text{N}\end{aligned}$$</p>
+<p>Resolve perpendicular to the plane (the reaction balances that part of the weight) and parallel to it (the tension balances the part of the weight pulling down the slope):
+$$\begin{aligned}R &amp;=30\cos40°\approx23.0\,\text{N} \qquad\qquad T \\ &amp;=30\sin40°\approx19.3\,\text{N}\end{aligned}$$</p>
 </div></article>
 <article class="card card--example" id="topic-M3-example-7--smooth-inclined-plane-sliding-freely"><header class="card-head"><span class="badge">Example 7</span><h3>Smooth inclined plane, sliding freely</h3></header><div class="card-body">
 <p><em>A particle slides down a smooth plane inclined at <span class="nobr">$25°$,</span> starting from rest. Find its acceleration.</em></p>
-<p>$$\begin{aligned}a &amp;=g\sin25° \\ &amp;=10(0.4226)\approx4.23\,\text{m}\,\text{s}^{-2}\end{aligned}$$</p>
+<p>The only force along the smooth slope is <span class="nobr">$mg\sin25°$,</span> so <span class="nobr">$mg\sin25°=ma$.</span> The mass cancels:
+$$\begin{aligned}a &amp;=g\sin25° \\ &amp;=10(0.4226)\approx4.23\,\text{m}\,\text{s}^{-2}\end{aligned}$$</p>
 </div></article>
 <article class="card card--example" id="topic-M3-example-8--smooth-inclined-plane-equilibrium-via-a-horizontal-force"><header class="card-head"><span class="badge">Example 8</span><h3>Smooth inclined plane, equilibrium via a horizontal force</h3></header><div class="card-body">
 <p><em>A particle of weight $40\,\text{N}$ rests in equilibrium on a smooth plane inclined at <span class="nobr">$30°$,</span> held by a <strong>horizontal</strong> force $P$ pushing into the slope. Find $P$ and the normal reaction <span class="nobr">$R$.</span></em></p>
@@ -2800,7 +2804,9 @@ From the first: <span class="nobr">$T_2=\sqrt3T_1$.</span> Substituting: $2T_1= 
 </div></article>
 <article class="card card--example" id="topic-M3-example-9--smooth-inclined-plane-motion-under-an-applied-force"><header class="card-head"><span class="badge">Example 9</span><h3>Smooth inclined plane, motion under an applied force</h3></header><div class="card-body">
 <p><em>A block of mass $6\,\text{kg}$ on a smooth plane inclined at $20°$ is pushed by a force of $25\,\text{N}$ acting parallel to the plane, up the slope. Find its acceleration.</em></p>
-<p>$$\begin{aligned}25-mg\sin20°=ma &amp;\implies 25-6(10)(0.342)=6a \\ &amp;\implies 25-20.5=6a \\ &amp;\implies a=\frac{4.5}6=0.75\,\text{m}\,\text{s}^{-2}\end{aligned}$$</p>
+<p>Up the slope as positive: the push acts up, the weight's component acts down.
+$$\begin{aligned}25-mg\sin20°=ma &amp;\implies 25-6(10)\sin20°=6a \\ &amp;\implies 25-20.52=6a \\ &amp;\implies a=\frac{4.479\ldots}6\approx0.746\,\text{m}\,\text{s}^{-2}\end{aligned}$$
+(Rounding $60\sin20°$ to $20.5$ too early would give <span class="nobr">$0.75$,</span> which is wrong to 3 s.f.)</p>
 </div></article>
 </section>
 <section class="blk blk--tips" id="topic-M3-tips--tricks-exam-speed" aria-labelledby="topic-M3-tips--tricks-exam-speed-h"><h2 id="topic-M3-tips--tricks-exam-speed-h">Tips &amp; tricks (exam speed)</h2>

@@ -373,6 +373,7 @@ flowchart TD
 
 *A force of $20\,\text{N}$ acts at $30°$ above the horizontal. Find its horizontal and vertical components.*
 
+The component next to the angle uses $\cos$; the one opposite the angle uses $\sin$.
 $$X=20\cos30°=10\sqrt3\approx17.3\,\text{N} \qquad\qquad Y=20\sin30°=10\,\text{N}$$
 
 ### Example 2 — Resultant of two perpendicular forces
@@ -385,14 +386,15 @@ $$R=\sqrt{8^2+6^2}=10\,\text{N} \qquad\qquad \theta=\arctan\!\left(\frac68\right
 
 *Forces of $10\,\text{N}$ (along the $x$-axis) and $10\,\text{N}$ at $60°$ above it act on a particle. Find the resultant.*
 
-Components sum to $(15,\ 5\sqrt3)$: $R=\sqrt{15^2+(5\sqrt3)^2}=\sqrt{300}=10\sqrt3\approx17.3\,\text{N}$, at $\theta=\arctan\!\left(\dfrac{5\sqrt3}{15}\right)=30°$. This is halfway between the two forces, as expected when they are equal in size.
+Add the components: $x$: $10+10\cos60°=10+5=15$; $y$: $0+10\sin60°=5\sqrt3$. So the resultant has components $(15,\ 5\sqrt3)$: $R=\sqrt{15^2+(5\sqrt3)^2}=\sqrt{300}=10\sqrt3\approx17.3\,\text{N}$, at $\theta=\arctan\!\left(\dfrac{5\sqrt3}{15}\right)=30°$. This is halfway between the two forces, as expected when they are equal in size.
 
 ### Example 4 — Three concurrent forces in equilibrium
 
 *A particle of weight $20\,\text{N}$ hangs in equilibrium, supported by two strings inclined at $30°$ and $60°$ to the horizontal. Find the tension in each.*
 
+In equilibrium the forces balance in every direction. Resolve horizontally (the two horizontal parts pull opposite ways) and vertically (the two upward parts hold up the weight):
 $$T_1\cos30°=T_2\cos60° \qquad\qquad T_1\sin30°+T_2\sin60°=20$$
-From the first: $T_2=\sqrt3T_1$. Substituting: $2T_1=20 \implies T_1=10\,\text{N}$, $T_2=10\sqrt3\approx17.3\,\text{N}$.
+From the first: $T_1\left(\tfrac{\sqrt3}2\right)=T_2\left(\tfrac12\right)$, so $T_2=\sqrt3T_1$. Substituting: $2T_1=20 \implies T_1=10\,\text{N}$, $T_2=10\sqrt3\approx17.3\,\text{N}$.
 
 ### Example 5 — Symmetric two-string equilibrium
 
@@ -404,12 +406,14 @@ By symmetry both tensions are equal, $T_1=T_2=T$, and their horizontal parts can
 
 *A particle of weight $30\,\text{N}$ rests on a smooth plane inclined at $40°$, held by a light string parallel to the plane. Find the tension and the normal reaction.*
 
+Resolve perpendicular to the plane (the reaction balances that part of the weight) and parallel to it (the tension balances the part of the weight pulling down the slope):
 $$R=30\cos40°\approx23.0\,\text{N} \qquad\qquad T=30\sin40°\approx19.3\,\text{N}$$
 
 ### Example 7 — Smooth inclined plane, sliding freely
 
 *A particle slides down a smooth plane inclined at $25°$, starting from rest. Find its acceleration.*
 
+The only force along the smooth slope is $mg\sin25°$, so $mg\sin25°=ma$. The mass cancels:
 $$a=g\sin25°=10(0.4226)\approx4.23\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 8 — Smooth inclined plane, equilibrium via a horizontal force
@@ -426,7 +430,9 @@ Perpendicular to the plane: $R=40\cos30°+P\sin30°\approx34.6+23.1(0.5)\approx4
 
 *A block of mass $6\,\text{kg}$ on a smooth plane inclined at $20°$ is pushed by a force of $25\,\text{N}$ acting parallel to the plane, up the slope. Find its acceleration.*
 
-$$25-mg\sin20°=ma \implies 25-6(10)(0.342)=6a \implies 25-20.5=6a \implies a=\frac{4.5}6=0.75\,\text{m}\,\text{s}^{-2}$$
+Up the slope as positive: the push acts up, the weight's component acts down.
+$$25-mg\sin20°=ma \implies 25-6(10)\sin20°=6a \implies 25-20.52=6a \implies a=\frac{4.479\ldots}6\approx0.746\,\text{m}\,\text{s}^{-2}$$
+(Rounding $60\sin20°$ to $20.5$ too early would give $0.75$, which is wrong to 3 s.f.)
 
 ---
 
