@@ -84,3 +84,4 @@ One line per chapter, written by the loop in `prompts/rounding-loop.md` (tracker
 - P1.5 Trigonometry: 12 values checked. 0 errors. 3 tidies to the standard accuracy: A8 71.57°/251.57° → 71.6°/251.6°; R2 1.949 → 1.95; R5 39.35°/129.35° → 39.3°/129.3°, with a note on the double-rounding trap (39.345 must not become 39.4).
 - M9 Work-energy principle and power: 11 values checked (4 practice answers, 5 sample questions). 0 errors, 0 tidies.
 - P1.1 Quadratics: 7 values checked (A9, the hidden tan quadratic). 0 errors, 0 tidies.
+- M1 Velocity and acceleration: 6 values checked (5 sample questions, including the lion-and-zebra gap minimum 3.7 m at t = 7.8 s). 0 errors, 0 tidies.

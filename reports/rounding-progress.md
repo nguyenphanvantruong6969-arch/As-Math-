@@ -15,7 +15,7 @@ Scope per chapter: everything from "## Answer key" to the end of the note (pract
 | P1.5 | Pure-Mathematics-1/05-Trigonometry.md | pure | expect_trig.py | 12 | done | 12 | 0 | 3 | 234/234 |
 | M9 | Mechanics-Paper-4/09-The-Work-Energy-Principle-and-Power.md | mech | expect_power.py | 11 | done | 11 | 0 | 0 | 94/94 |
 | P1.1 | Pure-Mathematics-1/01-Quadratics.md | pure | expect_quadratics.py | 7 | done | 7 | 0 | 0 | 254/254 |
-| M1 | Mechanics-Paper-4/01-Velocity-and-Acceleration.md | mech | expect_kinematics.py | 6 | todo | | | | |
+| M1 | Mechanics-Paper-4/01-Velocity-and-Acceleration.md | mech | expect_kinematics.py | 6 | done | 6 | 0 | 0 | 176/176 |
 | M6 | Mechanics-Paper-4/06-General-Motion-in-a-Straight-Line.md | mech | expect_calcmotion.py | 6 | todo | | | | |
 | P1.8 | Pure-Mathematics-1/08-Integration.md | pure | expect_integ.py | 5 | todo | | | | |
 | P1.7 | Pure-Mathematics-1/07-Differentiation.md | pure | expect_diff.py | 2 | todo | | | | |
