@@ -54,7 +54,7 @@ Cambridge mark schemes use three kinds of mark. Knowing them tells you exactly w
 - **"Show that"** means the answer is given and the marks are for the working.
 - **"State" or "write down"** means little or no working is expected; the mark is usually a B mark.
 - **"Sketch"** means the correct shape with key features labelled (intercepts, turning points, asymptotes), not an accurate plot.
-- **"Exact"** means no decimals, as above.
+- **"Exact"** means no decimals: give fractions, surds or multiples of $\pi$ (see "Accuracy and exact answers").
 - **"Find the set of values"** means an inequality (a range), not the critical values on their own.
 
 ## Time and checking strategy
