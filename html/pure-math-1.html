@@ -932,7 +932,7 @@ ol.flow{ list-style:none; margin:0; padding:0; display:flex; flex-direction:colu
 <p>Keep this box open while you work through examples below — every method on this page reduces to one of these rows.</p>
 </section>
 <section class="blk blk--why" id="topic-1-1-why-this-matters" aria-labelledby="topic-1-1-why-this-matters-h"><h2 id="topic-1-1-why-this-matters-h">Why this matters</h2>
-<p>Quadratics rarely appear only as &quot;solve this equation&quot; questions. They are the <strong>engine</strong> hidden inside most other Pure 1 topics: a line-meets-circle question in coordinate geometry becomes a quadratic; a trig equation like $2\sin^2x+\sin x-1=0$ <em>is</em> a quadratic wearing a disguise; finding a stationary point in differentiation often ends in solving a quadratic. Getting completing-the-square and the discriminant genuinely automatic pays off across the whole syllabus, not just in the 5–8 marks directly labelled &quot;quadratics&quot; on Paper 1.</p>
+<p>Quadratics rarely appear only as &quot;solve this equation&quot; questions. They are hidden inside most other Pure 1 topics. Where a line meets a circle, you solve a quadratic. A trig equation like $2\sin^2x+\sin x-1=0$ <em>is</em> a quadratic in disguise. Finding a stationary point often ends with a quadratic. So if completing the square and the discriminant become automatic, it helps across the whole syllabus, not just in the 5–8 marks on Paper 1 labelled &quot;quadratics&quot;.</p>
 <p><strong>Connections to other topics:</strong></p>
 <ul>
 <li><strong>Coordinate geometry</strong> — deciding if a line intersects, is tangent to, or misses a circle/curve uses exactly the discriminant workflow below.</li>
@@ -988,7 +988,7 @@ so $x=-\dfrac12$ or $x=-3$.</p>
 <p><strong>Goal:</strong> rewrite $ax^2+bx+c$ as $a(x+p)^2+q$.</p>
 <p>Work it out for $a=1$ first, since that's the version you'll do fastest under exam pressure:
 $$x^2+bx+c = \left(x+\frac{b}{2}\right)^2 - \frac{b^2}{4} + c$$</p>
-<p><strong>The rule in words:</strong> halve the coefficient of $x$, put it inside the bracket with $x$, square the bracket, then subtract the square of what you added (because you weren't supposed to add anything) and tidy up with $c$.</p>
+<p><strong>The rule in words:</strong> halve the coefficient of $x$ and put it in a bracket with $x$, then square the bracket. Squaring adds an extra number (the half-coefficient squared), so subtract it again. Finally, combine with $c$.</p>
 <p>When $a\neq 1$, factor $a$ out of the $x^2$ and $x$ terms first:
 $$\begin{aligned}ax^2+bx+c &amp;= a\left(x^2+\frac{b}{a}x\right)+c \\ &amp;= a\left(x+\frac{b}{2a}\right)^2 - \frac{b^2}{4a}+c\end{aligned}$$</p>
 <p>This immediately tells you the <strong>vertex</strong> of $y=ax^2+bx+c$: it's $\left(-\dfrac{b}{2a},\ c-\dfrac{b^2}{4a}\right)$ — a minimum if $a&gt;0$, a maximum if $a&lt;0$. No calculus needed.</p>
@@ -1346,7 +1346,7 @@ For example, the roots of $x^2+12x+5=0$ add up to $-12$ and multiply to $5$, wit
 <figcaption><strong>Sketch, don't memorise.</strong> Same roots, opposite shapes. For “> 0” you want the shaded part of the curve above the axis: outside the roots when a > 0, between them when a &lt; 0. The coloured stretch of the x-axis is the answer.</figcaption>
 </figure>
 <p class="mini"><strong>Mini example:</strong> using the sketch of $y=x^2-2x-3$ from Step 5, the curve is below the axis between its roots, so $x^2-2x-3&lt;0$ exactly when $-1&lt;x&lt;3$.</p>
-<p><strong>If the discriminant of (expression)$=0$ is $\leq0$, there are no two real critical values to sketch between</strong> — the whole parabola lies on one side of the $x$-axis (just touching it once, at the vertex, if $\Delta=0$). In that case the inequality is either true for <strong>every</strong> real $x$ or true for <strong>none</strong>: check with a single test value (e.g. $x=0$), or read the sign directly from $a$ and the vertex.</p>
+<p><strong>If the discriminant is $\leq0$, there are no two critical values to sketch between.</strong> The whole parabola is on one side of the $x$-axis; if $\Delta=0$ it just touches the axis at the vertex. Then the inequality is either true for <strong>every</strong> real $x$ or true for <strong>none</strong>. Check with one test value (for example $x=0$), or read the sign from $a$.</p>
 <p><strong>True for every real $x$.</strong> &quot;Positive for all $x$&quot; needs the whole curve above the axis, so it must be u-shaped ($a&gt;0$) <strong>and</strong> never reach the axis ($\Delta&lt;0$). For &quot;$\geq0$ for all $x$&quot; touching is allowed, so $\Delta\leq0$ is enough. Completing the square gets there faster: $x^2-6x+k=(x-3)^2+(k-9)$ is positive for every $x$ exactly when its least value, $k-9$, is positive, that is $k&gt;9$.</p>
 </div></article>
 <article class="card card--step" id="topic-1-1-step-7--simultaneous-equations-one-linear-one-quadratic"><header class="card-head"><span class="badge">Step 7</span><h3>Simultaneous equations: one linear, one quadratic</h3></header><div class="card-body">
@@ -1514,7 +1514,7 @@ For example, the roots of $x^2+12x+5=0$ add up to $-12$ and multiply to $5$, wit
 <p class="callout callout--plain"><strong>In plain words:</strong> at a meeting point, both equations are true at the same time. Substituting one into the other gives a quadratic, and the number of roots of that quadratic is the number of meeting points.</p>
 <p>Given line $y=mx+c$ and curve $y=f(x)$:</p>
 <ol>
-<li>Substitute the line's $y$ into the curve's equation (or vice versa).</li>
+<li>Substitute the line's $y$ into the curve's equation. (You can also substitute the other way, from the curve into the line.)</li>
 <li>Rearrange into the standard form $Ax^2+Bx+C=0$.</li>
 <li>Compute $\Delta = B^2-4AC$.</li>
 <li>$\Delta&gt;0$: two intersection points. $\Delta=0$: the line is a <strong>tangent</strong>. $\Delta&lt;0$: the line <strong>does not meet</strong> the curve.</li>
@@ -1772,7 +1772,7 @@ $$\begin{aligned}x^2+6x-10 &amp;= (x+3)^2 - 9 - 10 \\ &amp;= (x+3)^2-19\end{alig
 <p><em>Find the set of values of $m$ for which the line $y=mx-3$ and the curve $y=2x^2+5$ do not meet.</em></p>
 <p class="workflow-tag"><strong>Workflow:</strong> Diagram B above.</p>
 <p>Substitute: $mx-3 =$ $2x^2+5 \implies$ $2x^2-mx+8= 0$.</p>
-<p>For the line <strong>not</strong> to meet the curve, this quadratic must have <strong>no real roots</strong>, i.e. $\Delta&lt;0$:
+<p>For the line <strong>not</strong> to meet the curve, this quadratic must have <strong>no real roots</strong>, so $\Delta&lt;0$:
 $$\Delta = (-m)^2-4(2)(8) = m^2-64$$
 $$\begin{aligned}m^2-64&lt;0 &amp;\implies m^2&lt;64 \\ &amp;\implies -8&lt;m&lt;8\end{aligned}$$
 ($m^2-64=(m-8)(m+8)$ is a U-shape in $m$, so it is negative only between its roots $-8$ and $8$. Don't write $m&lt;\pm8$.)</p>
@@ -1875,10 +1875,10 @@ $$\begin{aligned}2(-12)+5(y_A+y_B)=2 &amp;\implies 5(y_A+y_B)=26 \\ &amp;\implie
 <section class="blk blk--mistakes" id="topic-1-1-common-mistakes-from-cambridge-examiner-reports-and-marker-feedback" aria-labelledby="topic-1-1-common-mistakes-from-cambridge-examiner-reports-and-marker-feedback-h"><h2 id="topic-1-1-common-mistakes-from-cambridge-examiner-reports-and-marker-feedback-h">Common mistakes (from Cambridge examiner reports and marker feedback)</h2>
 <ul>
 <li><strong>Only checking one sign of an unknown.</strong> In discriminant-condition questions (like Example 3), many candidates only consider positive values of the parameter and miss the symmetric negative branch — always solve the full inequality/equation, don't eyeball it.</li>
-<li><strong>Discriminant direction confusion.</strong> Setting $\Delta&gt;0$ when the question needs $\Delta&lt;0$ (or vice versa) is one of the most reported errors — reread the question wording (&quot;does not meet&quot; = $\Delta&lt;0$; &quot;meets in two points&quot; = $\Delta&gt;0$; &quot;is a tangent to&quot; = $\Delta=0$) before writing the inequality.</li>
+<li><strong>Discriminant direction confusion.</strong> Using $\Delta&gt;0$ when the question needs $\Delta&lt;0$, or the other way round, is one of the most common errors. Reread the question wording (&quot;does not meet&quot; = $\Delta&lt;0$; &quot;meets in two points&quot; = $\Delta&gt;0$; &quot;is a tangent to&quot; = $\Delta=0$) before writing the inequality.</li>
 <li><strong>Restarting from scratch instead of reusing earlier work.</strong> In multi-part questions, many students re-derive the discriminant expression in a later part instead of reusing the quadratic they already formed — costs time, and sometimes marks if a sign gets changed in the process.</li>
-<li><strong>Sign errors expanding brackets</strong>, especially negative ones, e.g. wrongly expanding $-(x+3)^2$ or losing a minus sign when factoring $a$ out before completing the square.</li>
-<li><strong>Inequality region errors.</strong> Writing $x&lt;p$ <strong>and</strong> $x&gt;q$ (should be <strong>or</strong>) for an &quot;outside the roots&quot; answer, or vice versa — always sanity-check with a single test value.</li>
+<li><strong>Sign errors expanding brackets</strong>, especially with a minus sign in front, for example wrongly expanding $-(x+3)^2$ or losing a minus sign when factoring $a$ out before completing the square.</li>
+<li><strong>Inequality region errors.</strong> Writing $x&lt;p$ <strong>and</strong> $x&gt;q$ for an &quot;outside the roots&quot; answer (it should be <strong>or</strong>), or using <strong>or</strong> for a &quot;between the roots&quot; answer. Always check with one test value.</li>
 <li><strong>Forgetting to reject impossible substitution values.</strong> In hidden-quadratic questions, forgetting that $x^2\geq 0$, $2^x&gt;0$, or $-1\leq \sin x\leq 1$ restricts which roots of $u$ are actually usable.</li>
 </ul>
 </section>
@@ -1981,7 +1981,7 @@ $$\begin{aligned}2(-12)+5(y_A+y_B)=2 &amp;\implies 5(y_A+y_B)=26 \\ &amp;\implie
 </details>
 </section>
 <section class="blk blk--recall" id="topic-1-1-spaced-recall" aria-labelledby="topic-1-1-spaced-recall-h"><h2 id="topic-1-1-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this topic at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q5, Q8, Q9, Q15 and R10/R11 cold (completing the square, line-meets-curve, the two hidden-quadratic variants, and the full &quot;intersect → distance/midpoint → tangent&quot; real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.</p>
+<p>Revisit this topic at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q5, Q8, Q9, Q15 and R10/R11 cold, without looking at the solutions, before moving on. They cover completing the square, where a line meets a curve, the two kinds of hidden quadratic, and the full exam pattern &quot;find the intersections, then a distance or midpoint, then a tangent&quot;. These often reappear inside later topics.</p>
 </section>
 <section class="blk blk--reading" id="topic-1-1-further-reading--real-past-paper-practice" aria-labelledby="topic-1-1-further-reading--real-past-paper-practice-h"><h2 id="topic-1-1-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
