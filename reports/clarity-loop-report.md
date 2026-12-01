@@ -71,3 +71,7 @@ One line per chapter, written by the loop in `prompts/clarity-loop.md` (tracker:
 - M9 Work-energy principle and power: 4 fixes (power as rate of work with units, P = Fv with kW converted, work-energy principle stated, force directions on the hill). 0 errors; all 8 examples checked.
 
 **Worked-example loop finished:** all 17 chapters done, 99 fixes in total, 2 rounding errors corrected (M3 Example 9 and M5 Example 8). Both pages re-render with 0 MathJax errors, 0 raw LaTeX and 0 broken links.
+
+## Rounding rounds
+One line per chapter, written by the loop in `prompts/rounding-loop.md` (tracker: `reports/rounding-progress.md`).
+
