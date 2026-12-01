@@ -188,7 +188,7 @@ If a body's final velocity has the opposite sign to its starting velocity, that 
 
 **Kinetic energy before and after.** Momentum is conserved in every collision, but kinetic energy $\tfrac12mv^2$ is lost whenever the bodies coalesce or deform. Compute each side separately. Coalescence of $4$ kg at $6$ m/s with $2$ kg at rest: before $\tfrac12(4)(36)=72$ J, after $\tfrac12(6)(4^2)=48$ J, a loss of $24$ J. Separation with $v_A=-3$, $v_B=3$ for $2$ kg and $6$ kg: before $36$ J, after $9+27=36$ J, so nothing is lost (an elastic collision).
 
-**Finding an unknown from a kinetic-energy loss.** Write the speed after in terms of the unknown from momentum, then put it into the energy equation. Example: $4$ kg moving at $6$ m/s coalesces with a particle of mass $m$ at rest, losing $24$ J. After: $v=\dfrac{24}{4+m}$, so $72-\tfrac12(4+m)\dfrac{24^2}{(4+m)^2}=24$, i.e. $72-\dfrac{288}{4+m}=24$, giving $4+m=6$ and $m=2$ kg.
+**Finding an unknown from a kinetic-energy loss.** Write the speed after in terms of the unknown from momentum, then put it into the energy equation. Example: $4$ kg moving at $6$ m/s coalesces with a particle of mass $m$ at rest, losing $24$ J. After: $v=\dfrac{24}{4+m}$, so $72-\tfrac12(4+m)\dfrac{24^2}{(4+m)^2}=24$, which simplifies to $72-\dfrac{288}{4+m}=24$, giving $4+m=6$ and $m=2$ kg.
 
 **Wall rebounds.** A fixed wall cannot gain momentum noticeably, so the ball simply reverses its velocity and loses some speed. Take towards the wall as positive: a $0.5$ kg ball hits at $8$ m/s and rebounds at $6$ m/s. Change of momentum $=0.5(-6)-0.5(8)=-7$ kg m s$^{-1}$, so the wall exerts an impulse of $7$ N s. After a rebound the ball may meet another moving body, so re-do the momentum equation for each collision in turn (the speeds after the first become the speeds before the second).
 
@@ -768,7 +768,7 @@ Ball $X$ has mass $0.03\,\text{kg}$. It falls vertically from rest from a window
 <details>
 <summary>Worked solution</summary>
 
-**a.** $20t=30 \Rightarrow t=1.5\,\text{s}$. $X$: $15\,\text{m}\,\text{s}^{-1}$ down → $0.45\,\text{N s}$ down. $Y$: $20-15=5\,\text{m}\,\text{s}^{-1}$ up → $-0.05\,\text{N s}$ downward (i.e. $0.05$ upward).
+**a.** $20t=30 \Rightarrow t=1.5\,\text{s}$. $X$: $15\,\text{m}\,\text{s}^{-1}$ down → $0.45\,\text{N s}$ down. $Y$: $20-15=5\,\text{m}\,\text{s}^{-1}$ up → momentum $0.05\,\text{N s}$ upward. (Taking down as positive, this is $-0.05\,\text{N s}$.)
 
 **b.** $0.04v=0.45-0.05 \Rightarrow v=10\,\text{m}\,\text{s}^{-1}$ down, at height $30-11.25=18.75\,\text{m}$.
 $18.75=10t+5t^2 \Rightarrow t=\dfrac{-2+\sqrt{19}}2\approx1.18\,\text{s}$. Total $1.5+1.18=2.68\,\text{s}$. ✓
@@ -837,7 +837,7 @@ Ball $X$ has mass $30\,\text{g}$ and is moving at $0.51\,\text{m}\,\text{s}^{-1}
 
 **b.** Total momentum $=0.03(0.01)+0.06(-0.125)=-0.0072<0$. After impact $Y$ stays on the positive side of $X$, so $v_Y\ge v_X$; if $v_X\ge0$ then $v_Y\ge0$ too and the total would be $\ge0$ — contradiction. So $X$ moves in the negative direction.
 
-**c.** $-0.0072=0.03(-0.15)+0.06v_Y \Rightarrow v_Y=-0.045\,\text{m}\,\text{s}^{-1}$ (i.e. $0.045\,\text{m}\,\text{s}^{-1}$ in the negative direction).
+**c.** $-0.0072=0.03(-0.15)+0.06v_Y \Rightarrow v_Y=-0.045\,\text{m}\,\text{s}^{-1}$. The minus sign means $Y$ moves at $0.045\,\text{m}\,\text{s}^{-1}$ in the negative direction.
 
 </details>
 
@@ -863,7 +863,7 @@ Final: $X=0.1$, $Y=0.2$, $Z=0.8$ (all positive). Each ball is faster than the on
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, and Q7 cold (coalescing bodies approaching from opposite directions, a direction-reversal after separating, and correctly judging whether a reversal has occurred — the question types most likely to catch out a sign error on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, and Q7 cold, without looking at the solutions, before moving on. They cover bodies that join after meeting head-on, a body that bounces back, and deciding whether a body has changed direction. These are where sign errors happen most on Paper 4.
 
 ## Further reading / real past-paper practice
 
