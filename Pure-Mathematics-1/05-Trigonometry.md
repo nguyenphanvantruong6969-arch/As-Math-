@@ -684,7 +684,7 @@ which is the right-hand side, as required.
 
 *Solve $\cos\theta=-\dfrac12$ for $0°\leq\theta\leq360°$.*
 
-Principal value: $\cos^{-1}\left(-\dfrac12\right)=120°$. Second family (cos): $-120°$, equivalently $360°-120°=240°$ within this range.
+Principal value: $\cos^{-1}\left(-\dfrac12\right)=120°$. Second family (cos): the cosine graph is symmetric about $\theta=0$, so $\cos(-120°)=\cos120°$, and $-120°+360°=240°$ is the value inside this range.
 
 Both lie in $[0°,360°]$: $$\theta=120° \text{ or } 240°$$
 
@@ -694,27 +694,28 @@ Both lie in $[0°,360°]$: $$\theta=120° \text{ or } 240°$$
 
 Isolate: $\sin2x=-\dfrac13$. Let $u=2x$; since $-\pi<x<\pi$, the transformed interval is $-2\pi<u<2\pi$.
 
-Principal value: $u_0=\sin^{-1}\left(-\dfrac13\right)\approx-0.3398$ rad. Second family (sin): $\pi-u_0\approx3.4814$ rad.
+Principal value: $u_0=\sin^{-1}\left(-\dfrac13\right)\approx-0.3398$ rad. Second family (sin): $\sin(\pi-u)=\sin u$, so $\pi-u_0\approx3.4814$ rad gives the same sine.
 
 Generate the full family within $(-2\pi,2\pi)$ by adding/subtracting $2\pi$:
 - From $u_0\approx-0.3398$: also $u_0+2\pi\approx5.9434$ (in range); $u_0-2\pi\approx-6.623$ (out of range).
 - From $\pi-u_0\approx3.4814$: also $(\pi-u_0)-2\pi\approx-2.8018$ (in range); $+2\pi$ takes it out of range.
 
 Four values of $u$ in range: $\approx-2.8018,\ -0.3398,\ 3.4814,\ 5.9434$. Convert back, $x=\dfrac u2$:
-$$x\approx-1.40,\ -0.17,\ 1.74,\ 2.97 \quad(\text{2 d.p., all confirmed inside } -\pi<x<\pi)$$
+$$x\approx-1.40,\ -0.170,\ 1.74,\ 2.97 \quad(\text{3 s.f., all confirmed inside } -\pi<x<\pi)$$
+Keep $4$ or more decimal places for $u$ until the last step, then round.
 
 ### Example 8 — Further trig equation, hidden quadratic (syllabus example)
 
 *Solve $3\sin^2\theta-5\cos\theta-1=0$ for $0°\leq\theta\leq360°$.*
 
-Use $\sin^2\theta=1-\cos^2\theta$ (Step 9): $3(1-\cos^2\theta)-5\cos\theta-1=0 \implies -3\cos^2\theta-5\cos\theta+2=0 \implies 3\cos^2\theta+5\cos\theta-2=0$.
+The equation mixes $\sin$ and $\cos$, so turn it into one ratio. Use $\sin^2\theta=1-\cos^2\theta$ (Step 9): $3(1-\cos^2\theta)-5\cos\theta-1=0 \implies -3\cos^2\theta-5\cos\theta+2=0 \implies 3\cos^2\theta+5\cos\theta-2=0$.
 
 Let $u=\cos\theta$: $3u^2+5u-2=0 \implies (3u-1)(u+2)=0 \implies u=\dfrac13$ or $u=-2$.
 
 **Domain check:** $u=-2$ is impossible since $\cos\theta\in[-1,1]$ always — reject it. Only $u=\dfrac13$ survives.
 
 $\cos\theta=\dfrac13$: principal value $\theta_0=\cos^{-1}\left(\dfrac13\right)\approx70.53°$. Second family (cos): $360°-70.53°=289.47°$. Both lie in $[0°,360°]$:
-$$\theta\approx70.53° \text{ or } 289.47°$$
+$$\theta\approx70.5° \text{ or } 289.5° \quad(\text{1 d.p., the usual accuracy for angles in degrees})$$
 
 ---
 

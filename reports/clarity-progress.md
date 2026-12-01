@@ -11,7 +11,7 @@ One row per loop round, done top to bottom. Status: todo / done / blocked (with 
 | P1.2 | Pure-Mathematics-1/02-Functions.md | pure | expect_functions.py | done | 5 | 0 | 229/229 |
 | P1.3 | Pure-Mathematics-1/03-Coordinate-Geometry.md | pure | expect_coordgeom.py | done | 7 | 0 | 183/183 |
 | P1.4 | Pure-Mathematics-1/04-Circular-Measure.md | pure | expect_circular.py | done | 5 | 0 | 207/207 |
-| P1.5 | Pure-Mathematics-1/05-Trigonometry.md | pure | expect_trig.py | todo | | | |
+| P1.5 | Pure-Mathematics-1/05-Trigonometry.md | pure | expect_trig.py | done | 5 | 0 | 234/234 |
 | P1.6 | Pure-Mathematics-1/06-Series.md | pure | expect_series.py | todo | | | |
 | M1 | Mechanics-Paper-4/01-Velocity-and-Acceleration.md | mech | expect_kinematics.py | todo | | | |
 | M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | mech | expect_force.py | todo | | | |

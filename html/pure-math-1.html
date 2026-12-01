@@ -5215,28 +5215,29 @@ which is the right-hand side, as required.</p>
 </div></article>
 <article class="card card--example" id="topic-1-5-example-6--solving-a-simple-equation-over-an-interval-syllabus-style"><header class="card-head"><span class="badge">Example 6</span><h3>Solving a simple equation over an interval (syllabus-style)</h3></header><div class="card-body">
 <p><em>Solve $\cos\theta=-\dfrac12$ for $0°\leq\theta\leq360°$.</em></p>
-<p>Principal value: $\cos^{-1}\left(-\dfrac12\right)= 120°$. Second family (cos): $-120°$, equivalently $360°-120°=240°$ within this range.</p>
+<p>Principal value: $\cos^{-1}\left(-\dfrac12\right)= 120°$. Second family (cos): the cosine graph is symmetric about $\theta=0$, so $\cos(-120°)=\cos120°$, and $-120°+360°=240°$ is the value inside this range.</p>
 <p>Both lie in $[0°,360°]$: $$\theta=120° \text{ or } 240°$$</p>
 </div></article>
 <article class="card card--example" id="topic-1-5-example-7--compound-argument-multiple-solutions-from-one-period-syllabus-example"><header class="card-head"><span class="badge">Example 7</span><h3>Compound argument, multiple solutions from one period (syllabus example)</h3></header><div class="card-body">
 <p><em>Solve $3\sin2x+1=0$ for $-\pi&lt;x&lt;\pi$.</em></p>
 <p>Isolate: $\sin2x=-\dfrac13$. Let $u=2x$; since $-\pi&lt;x&lt;\pi$, the transformed interval is $-2\pi&lt;u&lt;2\pi$.</p>
-<p>Principal value: $u_0= \sin^{-1}\left(-\dfrac13\right)\approx-0.3398$ rad. Second family (sin): $\pi-u_0\approx3.4814$ rad.</p>
+<p>Principal value: $u_0= \sin^{-1}\left(-\dfrac13\right)\approx-0.3398$ rad. Second family (sin): $\sin(\pi-u)=\sin u$, so $\pi-u_0\approx3.4814$ rad gives the same sine.</p>
 <p>Generate the full family within $(-2\pi,2\pi)$ by adding/subtracting $2\pi$:</p>
 <ul>
 <li>From $u_0\approx-0.3398$: also $u_0+2\pi\approx5.9434$ (in range); $u_0-2\pi\approx-6.623$ (out of range).</li>
 <li>From $\pi-u_0\approx3.4814$: also $(\pi-u_0)-2\pi\approx-2.8018$ (in range); $+2\pi$ takes it out of range.</li>
 </ul>
 <p>Four values of $u$ in range: $\approx-2.8018,\ -0.3398,\ 3.4814,\ 5.9434$. Convert back, $x=\dfrac u2$:
-$$x\approx-1.40,\ -0.17,\ 1.74,\ 2.97 \quad(\text{2 d.p., all confirmed inside } -\pi&lt;x&lt;\pi)$$</p>
+$$x\approx-1.40,\ -0.170,\ 1.74,\ 2.97 \quad(\text{3 s.f., all confirmed inside } -\pi&lt;x&lt;\pi)$$
+Keep $4$ or more decimal places for $u$ until the last step, then round.</p>
 </div></article>
 <article class="card card--example" id="topic-1-5-example-8--further-trig-equation-hidden-quadratic-syllabus-example"><header class="card-head"><span class="badge">Example 8</span><h3>Further trig equation, hidden quadratic (syllabus example)</h3></header><div class="card-body">
 <p><em>Solve $3\sin^2\theta-5\cos\theta-1= 0$ for $0°\leq\theta\leq360°$.</em></p>
-<p>Use $\sin^2\theta=$ $1-\cos^2\theta$ (Step 9): $3(1-\cos^2\theta)-5\cos\theta-1=$ $0 \implies$ $-3\cos^2\theta-5\cos\theta+2=$ $0 \implies$ $3\cos^2\theta+5\cos\theta-2= 0$.</p>
+<p>The equation mixes $\sin$ and $\cos$, so turn it into one ratio. Use $\sin^2\theta=$ $1-\cos^2\theta$ (Step 9): $3(1-\cos^2\theta)-5\cos\theta-1=$ $0 \implies$ $-3\cos^2\theta-5\cos\theta+2=$ $0 \implies$ $3\cos^2\theta+5\cos\theta-2= 0$.</p>
 <p>Let $u=\cos\theta$: $3u^2+5u-2=$ $0 \implies$ $(3u-1)(u+2)=$ $0 \implies u=$ $\dfrac13$ or $u=-2$.</p>
 <p><strong>Domain check:</strong> $u=-2$ is impossible since $\cos\theta\in[-1,1]$ always — reject it. Only $u=\dfrac13$ survives.</p>
 <p>$\cos\theta=\dfrac13$: principal value $\theta_0=$ $\cos^{-1}\left(\dfrac13\right)\approx70.53°$. Second family (cos): $360°-70.53°=289.47°$. Both lie in $[0°,360°]$:
-$$\theta\approx70.53° \text{ or } 289.47°$$</p>
+$$\theta\approx70.5° \text{ or } 289.5° \quad(\text{1 d.p., the usual accuracy for angles in degrees})$$</p>
 </div></article>
 </section>
 <section class="blk blk--tips" id="topic-1-5-tips--tricks-exam-speed" aria-labelledby="topic-1-5-tips--tricks-exam-speed-h"><h2 id="topic-1-5-tips--tricks-exam-speed-h">Tips &amp; tricks (exam speed)</h2>
