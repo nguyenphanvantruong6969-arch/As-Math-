@@ -7,7 +7,7 @@ Scope per chapter: everything from "## Answer key" to the end of the note (pract
 | # | Note | Page | Expect file | Approx. answers | Status | Checked | Errors | Tidied | Checks |
 |---|---|---|---|---|---|---|---|---|---|
 | M3 | Mechanics-Paper-4/03-Forces-in-Two-Dimensions.md | mech | expect_forces2d.py | 42 | done | 42 | 0 | 1 | 85/85 |
-| M4 | Mechanics-Paper-4/04-Friction.md | mech | expect_friction.py | 40 | todo | | | | |
+| M4 | Mechanics-Paper-4/04-Friction.md | mech | expect_friction.py | 40 | done | 40 | 0 | 1 | 117/117 |
 | M5 | Mechanics-Paper-4/05-Connected-Particles.md | mech | expect_connected.py | 24 | todo | | | | |
 | M2 | Mechanics-Paper-4/02-Force-and-Motion-in-One-Dimension.md | mech | expect_force.py | 16 | todo | | | | |
 | M8 | Mechanics-Paper-4/08-Work-and-Energy.md | mech | expect_energy.py | 14 | todo | | | | |

@@ -553,7 +553,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **A2.** $R=48-12\sin15°\approx44.9\,\text{N}$. $F=12\cos15°\approx11.6\,\text{N}$. $\mu R\approx0.35(44.9)\approx15.7\,\text{N}$. Since $F<\mu R$, equilibrium confirmed.
 
 **A3.** $R=30-18\sin20°\approx23.8\,\text{N}$. $F=\mu R\approx0.25(23.8)\approx5.96\,\text{N}$.
-$$a=\frac{18\cos20°-5.96}3=\frac{16.92-5.96}3\approx\frac{10.96}3\approx3.65\,\text{m}\,\text{s}^{-2}$$
+$$a=\frac{18\cos20°-5.96}3=\frac{16.91-5.96}3\approx\frac{10.95}3\approx3.65\,\text{m}\,\text{s}^{-2}$$
 
 **A4.** $R=38\cos19°\approx35.9\,\text{N}$; $F=38\sin19°\approx12.4\,\text{N}$; $\mu R\approx0.4(35.9)\approx14.4\,\text{N}$. Since $F<\mu R$, equilibrium confirmed.
 
