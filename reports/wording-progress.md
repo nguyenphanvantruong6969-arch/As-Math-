@@ -6,7 +6,7 @@ Scope per chapter: all prose in the note — concept explanations, practice ques
 
 | # | Note | Page | Expect file | Candidates | Status | Reworded | Kept | Checks |
 |---|---|---|---|---|---|---|---|---|
-| P1.2 | Pure-Mathematics-1/02-Functions.md | pure | expect_functions.py | 37 | todo | | | |
+| P1.2 | Pure-Mathematics-1/02-Functions.md | pure | expect_functions.py | 37 | done | 25 | 11 | 229/229 |
 | P1.7 | Pure-Mathematics-1/07-Differentiation.md | pure | expect_diff.py | 33 | todo | | | |
 | P1.3 | Pure-Mathematics-1/03-Coordinate-Geometry.md | pure | expect_coordgeom.py | 18 | todo | | | |
 | P1.6 | Pure-Mathematics-1/06-Series.md | pure | expect_series.py | 17 | todo | | | |
