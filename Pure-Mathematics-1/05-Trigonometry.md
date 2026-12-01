@@ -805,7 +805,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A7.** $2(1-\cos^2\theta)+3\cos\theta=0 \implies -2\cos^2\theta+3\cos\theta+2=0 \implies 2\cos^2\theta-3\cos\theta-2=0 \implies (2\cos\theta+1)(\cos\theta-2)=0$. $\cos\theta=2$ is impossible — reject. $\cos\theta=-\dfrac12$: principal value $120°$; second family $360°-120°=240°$. $$\theta=120° \text{ or } 240°$$
 
-**A8.** $(\tan x-3)(\tan x+1)=0 \implies \tan x=3 \text{ or } \tan x=-1$. No domain restriction to check (tan can be any real number). $\tan x=3$: principal value $\approx71.57°$; tan repeats every $180°$, so also $71.57°+180°=251.57°$. $\tan x=-1$: principal value $-45°$ (out of range, used for reference); solutions at $180°-45°=135°$ and $135°+180°=315°$. All four, in $[0°,360°]$: $$x\approx71.57°,\ 135°,\ 251.57°,\ 315°$$
+**A8.** $(\tan x-3)(\tan x+1)=0 \implies \tan x=3 \text{ or } \tan x=-1$. No domain restriction to check (tan can be any real number). $\tan x=3$: principal value $\approx71.565°$; tan repeats every $180°$, so also $71.565°+180°=251.565°$. $\tan x=-1$: principal value $-45°$ (out of range, used for reference); solutions at $180°-45°=135°$ and $135°+180°=315°$. All four, in $[0°,360°]$: $$x\approx71.6°,\ 135°,\ 251.6°,\ 315° \quad(1\text{ d.p.})$$
 
 **A9.** $2(1-\sin^2x)+\sin x=1 \implies -2\sin^2x+\sin x+1=0 \implies 2\sin^2x-\sin x-1=0 \implies (2\sin x+1)(\sin x-1)=0$. $\sin x=1$: $x=90°$ (within range). $\sin x=-\dfrac12$: principal value $-30°$; solutions at $-30°$ itself and at $180°-(-30°)=210°$, which is out of $[-180°,180°]$ — its equivalent inside the range is $210°-360°=-150°$. Checking both fit $-180°\leq x\leq180°$: $-30°$ ✓, $-150°$ ✓. $$x=-150°,\ -30°,\ 90°$$
 
@@ -887,13 +887,13 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 
 **Solution R1.** Reading the graph: maximum $\approx3$, minimum $\approx-1$. Since $y=a+b\sin x$ has max $=a+b$ and min $=a-b$ (taking $b>0$): $a+b=3$ and $a-b=-1$. Adding: $2a=2\implies a=1$; then $b=2$. So $a=1,\ b=2$.
 
-**Solution R2.** Let $\alpha=\tan^{-1}(3)$, so $\tan\alpha=3$ with $\alpha\in\left(0,\frac\pi2\right)$. In a right triangle with opposite $3$, adjacent $1$: hypotenuse $=\sqrt{10}$, so $\sin\alpha=\dfrac{3}{\sqrt{10}}$. Then $\sin^{-1}(x-1)=\alpha \implies x-1=\dfrac{3}{\sqrt{10}} \implies x=1+\dfrac{3}{\sqrt{10}}=1+\dfrac{3\sqrt{10}}{10}\approx1.949$. *(Check: $x-1\approx0.949\in[-1,1]$ ✓, valid for $\sin^{-1}$.)*
+**Solution R2.** Let $\alpha=\tan^{-1}(3)$, so $\tan\alpha=3$ with $\alpha\in\left(0,\frac\pi2\right)$. In a right triangle with opposite $3$, adjacent $1$: hypotenuse $=\sqrt{10}$, so $\sin\alpha=\dfrac{3}{\sqrt{10}}$. Then $\sin^{-1}(x-1)=\alpha \implies x-1=\dfrac{3}{\sqrt{10}} \implies x=1+\dfrac{3}{\sqrt{10}}=1+\dfrac{3\sqrt{10}}{10}\approx1.95$ (3 s.f.). *(Check: $x-1\approx0.949\in[-1,1]$ ✓, valid for $\sin^{-1}$.)*
 
 **Solution R3.** (a) $\sin\theta=\sqrt{1-k^2}$ (positive, since $\theta$ is acute). (b) $\tan\theta=\dfrac{\sin\theta}{\cos\theta}=\dfrac{\sqrt{1-k^2}}{k}$. (c) $\cos(\pi-\theta)=-\cos\theta=-k$ (quadrant 2 reference-angle result).
 
 **Solution R4.** $\cos^{-1}(y)=\pi \implies y=\cos\pi=-1$ (using the boundary-value shortcut, Tips above). So $8x^4+14x^2-16=-1 \implies 8x^4+14x^2-15=0$. Let $u=x^2$: $8u^2+14u-15=0$; $\Delta=196+480=676=26^2$; $u=\dfrac{-14\pm26}{16}=\dfrac34$ or $-\dfrac52$. Reject $u=-\dfrac52$ (impossible, $u=x^2\geq0$). $u=\dfrac34 \implies x=\pm\dfrac{\sqrt3}{2}$.
 
-**Solution R5.** $\cos2x\neq0$ here (if it were, $\sin2x$ would also have to be $0$, impossible simultaneously since $\sin^2+\cos^2=1$), so divide: $\tan2x=5$. Let $u=2x$; $x\in[0°,180°]\implies u\in[0°,360°]$. Principal value $\tan^{-1}5\approx78.69°$; tan repeats every $180°$: $u\approx78.69°$ or $258.69°$. $x=\dfrac u2\approx39.35°$ or $129.35°$.
+**Solution R5.** $\cos2x\neq0$ here (if it were, $\sin2x$ would also have to be $0$, impossible simultaneously since $\sin^2+\cos^2=1$), so divide: $\tan2x=5$. Let $u=2x$; $x\in[0°,180°]\implies u\in[0°,360°]$. Principal value $\tan^{-1}5\approx78.69°$; tan repeats every $180°$: $u\approx78.690°$ or $258.690°$. $x=\dfrac u2\approx39.3°$ or $129.3°$ (1 d.p.). Watch the double-rounding trap: $x=39.345\ldots°$, so rounding first to $39.35$ and then to $39.4$ would be wrong.
 
 **Solution R6.** Multiply by $(2+\cos\theta)$ (never zero, since $\cos\theta\geq-1$ makes $2+\cos\theta\geq1$): $13\sin^2\theta+\cos\theta(2+\cos\theta)=2(2+\cos\theta) \implies 13\sin^2\theta+2\cos\theta+\cos^2\theta=4+2\cos\theta \implies 13\sin^2\theta+\cos^2\theta=4$ (the $2\cos\theta$ cancels). Using $\sin^2\theta=1-\cos^2\theta$: $13(1-\cos^2\theta)+\cos^2\theta=4 \implies 13-12\cos^2\theta=4 \implies \cos^2\theta=\dfrac34 \implies \cos\theta=\pm\dfrac{\sqrt3}2$. In $[0°,180°]$: $\theta=30°$ or $150°$.
 
