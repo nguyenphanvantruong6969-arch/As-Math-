@@ -480,13 +480,17 @@ flowchart TD
 
 *A particle moves so that $s=t^3-9t^2+24t$ ($t\geq0$). Find (a) $v$ and $a$, (b) the times when the particle is at rest, (c) the acceleration at those times.*
 
+Differentiate to go "down the chain": $v=\dfrac{ds}{dt}$ and $a=\dfrac{dv}{dt}$.
+
 (a) $v=3t^2-18t+24$, $\quad a=6t-18$.
-(b) $v=0$: $3(t^2-6t+8)=3(t-2)(t-4)=0 \implies t=2,4$.
+(b) "At rest" means $v=0$: $3(t^2-6t+8)=3(t-2)(t-4)=0 \implies t=2,4$.
 (c) $a(2)=12-18=-6\,\text{m}\,\text{s}^{-2}$; $a(4)=24-18=6\,\text{m}\,\text{s}^{-2}$.
 
 ### Example 2 — Integration: velocity and displacement from acceleration
 
 *A particle has initial velocity $2\,\text{m}\,\text{s}^{-1}$ at $O$, and acceleration $a=(6t-4)\,\text{m}\,\text{s}^{-2}$. Find $v(t)$ and $s(t)$.*
+
+Integrate to go "up the chain", and use the starting values to find each constant: "initial velocity $2$" gives $v=2$ at $t=0$, and "at $O$" gives $s=0$ at $t=0$.
 
 $v=\displaystyle\int(6t-4)\,dt=3t^2-4t+c_1$; at $t=0$, $v=2\implies c_1=2$: $v=3t^2-4t+2$.
 $s=\displaystyle\int(3t^2-4t+2)\,dt=t^3-2t^2+2t+c_2$; at $t=0$, $s=0\implies c_2=0$: $s=t^3-2t^2+2t$.
@@ -495,7 +499,7 @@ $s=\displaystyle\int(3t^2-4t+2)\,dt=t^3-2t^2+2t+c_2$; at $t=0$, $s=0\implies c_2
 
 *A particle's velocity is $v=12t-3t^2\,\text{m}\,\text{s}^{-1}$ for $0\leq t\leq4$. Find the maximum velocity and when it occurs.*
 
-$\dfrac{dv}{dt}=12-6t=0$, so $t=2$. The second derivative is $-6<0$, so this is a maximum. $v(2)=24-12=12\,\text{m}\,\text{s}^{-1}$. (Check: at the ends, $v(0)=v(4)=0$, which is smaller.)
+Velocity is greatest where its rate of change, the acceleration, is zero: $\dfrac{dv}{dt}=12-6t=0$, so $t=2$. The second derivative is $-6<0$, so this is a maximum. $v(2)=24-12=12\,\text{m}\,\text{s}^{-1}$. (Check: at the ends, $v(0)=v(4)=0$, which is smaller.)
 
 ### Example 4 — Displacement via a definite integral (no sign change)
 
@@ -507,7 +511,7 @@ $$\int_1^3(4t+2)\,dt=\left[2t^2+2t\right]_1^3=(18+6)-(2+2)=24-4=20\,\text{m}$$
 
 *A particle's velocity is $v=(8-2t)\,\text{m}\,\text{s}^{-1}$ for $0\leq t\leq6$. Find (a) its displacement, (b) the total distance travelled.*
 
-$v=0$ at $t=4$. $\displaystyle\int_0^4(8-2t)\,dt=\left[8t-t^2\right]_0^4=32-16=16$. $\displaystyle\int_4^6(8-2t)\,dt=\left[8t-t^2\right]_4^6=(48-36)-(32-16)=12-16=-4$.
+Solve $8-2t=0$: $v=0$ at $t=4$. The particle turns round there, so integrate each part separately. $\displaystyle\int_0^4(8-2t)\,dt=\left[8t-t^2\right]_0^4=32-16=16$. $\displaystyle\int_4^6(8-2t)\,dt=\left[8t-t^2\right]_4^6=(48-36)-(32-16)=12-16=-4$.
 
 (a) displacement $=16+(-4)=12\,\text{m}$. (b) total distance $=16+4=20\,\text{m}$.
 
@@ -516,7 +520,7 @@ $v=0$ at $t=4$. $\displaystyle\int_0^4(8-2t)\,dt=\left[8t-t^2\right]_0^4=32-16=1
 *A particle starts from rest and has acceleration $a=6(2t+1)^2\,\text{m}\,\text{s}^{-2}$. Find $v(t)$.*
 
 $$v=\int6(2t+1)^2\,dt=6\times\frac{(2t+1)^3}{2\times3}+c=(2t+1)^3+c$$
-At $t=0$, $v=0$: $0=1+c\implies c=-1$, so $v=(2t+1)^3-1$.
+(Reverse chain rule: divide by the new power $3$ and by the inner derivative $2$.) "Starts from rest" means $v=0$ at $t=0$: $0=1+c\implies c=-1$, so $v=(2t+1)^3-1$.
 
 ### Example 7 — A fractional power
 

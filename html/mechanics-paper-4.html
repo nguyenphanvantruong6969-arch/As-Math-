@@ -5168,18 +5168,20 @@ Each integration adds a <strong>constant</strong>, <span class="nobr">$+c$.</spa
 <section class="blk blk--examples" id="topic-M6-worked-examples" aria-labelledby="topic-M6-worked-examples-h"><h2 id="topic-M6-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-M6-example-1--differentiation-velocity-acceleration-and-rest-points"><header class="card-head"><span class="badge">Example 1</span><h3>Differentiation: velocity, acceleration, and rest points</h3></header><div class="card-body">
 <p><em>A particle moves so that $s=t^3-9t^2+24t$ ($t\geq0$). Find (a) $v$ and <span class="nobr">$a$,</span> (b) the times when the particle is at rest, (c) the acceleration at those times.</em></p>
+<p>Differentiate to go &quot;down the chain&quot;: $v=\dfrac{ds}{dt}$ and <span class="nobr">$a=\dfrac{dv}{dt}$.</span></p>
 <p>(a) <span class="nobr">$v=3t^2-18t+24$,</span> <span class="nobr">$\quad a=6t-18$.</span>
-(b) <span class="nobr">$v=0$:</span> $3(t^2-6t+8)=$ $3(t-2)(t-4)=$ <span class="nobr">$0 \implies t= 2,4$.</span>
+(b) &quot;At rest&quot; means <span class="nobr">$v=0$:</span> $3(t^2-6t+8)=$ $3(t-2)(t-4)=$ <span class="nobr">$0 \implies t= 2,4$.</span>
 (c) $a(2)= 12-18=$ <span class="nobr">$-6\,\text{m}\,\text{s}^{-2}$;</span> $a(4)= 24-18=$ <span class="nobr">$6\,\text{m}\,\text{s}^{-2}$.</span></p>
 </div></article>
 <article class="card card--example" id="topic-M6-example-2--integration-velocity-and-displacement-from-acceleration"><header class="card-head"><span class="badge">Example 2</span><h3>Integration: velocity and displacement from acceleration</h3></header><div class="card-body">
 <p><em>A particle has initial velocity $2\,\text{m}\,\text{s}^{-1}$ at <span class="nobr">$O$,</span> and acceleration <span class="nobr">$a= (6t-4)\,\text{m}\,\text{s}^{-2}$.</span> Find $v(t)$ and <span class="nobr">$s(t)$.</span></em></p>
+<p>Integrate to go &quot;up the chain&quot;, and use the starting values to find each constant: &quot;initial velocity $2$&quot; gives $v=2$ at <span class="nobr">$t=0$,</span> and &quot;at $O$&quot; gives $s=0$ at <span class="nobr">$t=0$.</span></p>
 <p>$v= \displaystyle\int(6t-4)\,dt=$ <span class="nobr">$3t^2-4t+c_1$;</span> at <span class="nobr">$t=0$,</span> <span class="nobr">$v=2\implies c_1=2$:</span> <span class="nobr">$v=3t^2-4t+2$.</span>
 $s= \displaystyle\int(3t^2-4t+2)\,dt=$ <span class="nobr">$t^3-2t^2+2t+c_2$;</span> at <span class="nobr">$t=0$,</span> <span class="nobr">$s=0\implies c_2=0$:</span> <span class="nobr">$s=t^3-2t^2+2t$.</span></p>
 </div></article>
 <article class="card card--example" id="topic-M6-example-3--maximum-velocity"><header class="card-head"><span class="badge">Example 3</span><h3>Maximum velocity</h3></header><div class="card-body">
 <p><em>A particle's velocity is $v= 12t-3t^2\,\text{m}\,\text{s}^{-1}$ for <span class="nobr">$0\leq t\leq4$.</span> Find the maximum velocity and when it occurs.</em></p>
-<p><span class="nobr">$\dfrac{dv}{dt}=12-6t=0$,</span> so <span class="nobr">$t=2$.</span> The second derivative is <span class="nobr">$-6&lt;0$,</span> so this is a maximum. $v(2)= 24-12=$ <span class="nobr">$12\,\text{m}\,\text{s}^{-1}$.</span> (Check: at the ends, <span class="nobr">$v(0)=v(4)=0$,</span> which is smaller.)</p>
+<p>Velocity is greatest where its rate of change, the acceleration, is zero: <span class="nobr">$\dfrac{dv}{dt}=12-6t=0$,</span> so <span class="nobr">$t=2$.</span> The second derivative is <span class="nobr">$-6&lt;0$,</span> so this is a maximum. $v(2)= 24-12=$ <span class="nobr">$12\,\text{m}\,\text{s}^{-1}$.</span> (Check: at the ends, <span class="nobr">$v(0)=v(4)=0$,</span> which is smaller.)</p>
 </div></article>
 <article class="card card--example" id="topic-M6-example-4--displacement-via-a-definite-integral-no-sign-change"><header class="card-head"><span class="badge">Example 4</span><h3>Displacement via a definite integral (no sign change)</h3></header><div class="card-body">
 <p><em>A particle's velocity is <span class="nobr">$v= (4t+2)\,\text{m}\,\text{s}^{-1}$.</span> Find its displacement between $t=1$ and <span class="nobr">$t=3$.</span></em></p>
@@ -5187,13 +5189,13 @@ $s= \displaystyle\int(3t^2-4t+2)\,dt=$ <span class="nobr">$t^3-2t^2+2t+c_2$;</sp
 </div></article>
 <article class="card card--example" id="topic-M6-example-5--displacement-and-distance-sign-splitting-via-integration"><header class="card-head"><span class="badge">Example 5</span><h3>Displacement and distance, sign-splitting via integration</h3></header><div class="card-body">
 <p><em>A particle's velocity is $v= (8-2t)\,\text{m}\,\text{s}^{-1}$ for <span class="nobr">$0\leq t\leq6$.</span> Find (a) its displacement, (b) the total distance travelled.</em></p>
-<p>$v=0$ at <span class="nobr">$t=4$.</span> $\displaystyle\int_0^4(8-2t)\,dt=$ $\left[8t-t^2\right]_0^4=$ <span class="nobr">$32-16= 16$.</span> $\displaystyle\int_4^6(8-2t)\,dt=$ $\left[8t-t^2\right]_4^6=$ $(48-36)-(32-16)=$ <span class="nobr">$12-16= -4$.</span></p>
+<p>Solve <span class="nobr">$8-2t=0$:</span> $v=0$ at <span class="nobr">$t=4$.</span> The particle turns round there, so integrate each part separately. $\displaystyle\int_0^4(8-2t)\,dt=$ $\left[8t-t^2\right]_0^4=$ <span class="nobr">$32-16= 16$.</span> $\displaystyle\int_4^6(8-2t)\,dt=$ $\left[8t-t^2\right]_4^6=$ $(48-36)-(32-16)=$ <span class="nobr">$12-16= -4$.</span></p>
 <p>(a) displacement <span class="nobr">$=16+(-4)=12\,\text{m}$.</span> (b) total distance <span class="nobr">$=16+4=20\,\text{m}$.</span></p>
 </div></article>
 <article class="card card--example" id="topic-M6-example-6--integration-with-the-reverse-chain-rule"><header class="card-head"><span class="badge">Example 6</span><h3>Integration with the reverse chain rule</h3></header><div class="card-body">
 <p><em>A particle starts from rest and has acceleration <span class="nobr">$a= 6(2t+1)^2\,\text{m}\,\text{s}^{-2}$.</span> Find <span class="nobr">$v(t)$.</span></em></p>
 <p>$$\begin{aligned}v &amp;=\int6(2t+1)^2\,dt \\ &amp;=6\times\frac{(2t+1)^3}{2\times3}+c \\ &amp;=(2t+1)^3+c\end{aligned}$$
-At <span class="nobr">$t=0$,</span> <span class="nobr">$v=0$:</span> <span class="nobr">$0=1+c\implies c=-1$,</span> so <span class="nobr">$v=(2t+1)^3-1$.</span></p>
+(Reverse chain rule: divide by the new power $3$ and by the inner derivative <span class="nobr">$2$.</span>) &quot;Starts from rest&quot; means $v=0$ at <span class="nobr">$t=0$:</span> <span class="nobr">$0=1+c\implies c=-1$,</span> so <span class="nobr">$v=(2t+1)^3-1$.</span></p>
 </div></article>
 <article class="card card--example" id="topic-M6-example-7--a-fractional-power"><header class="card-head"><span class="badge">Example 7</span><h3>A fractional power</h3></header><div class="card-body">
 <p><em>A particle moves so that $s=4t^{3/2}$ ($t\geq0$). Find $v(t)$ and <span class="nobr">$a(t)$.</span></em></p>
