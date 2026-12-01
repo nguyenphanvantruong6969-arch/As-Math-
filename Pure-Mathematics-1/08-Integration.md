@@ -511,19 +511,22 @@ flowchart TD
 
 *Find $\displaystyle\int(2x^3-5x+1)\,dx$.*
 
+Integrate term by term: add $1$ to each power and divide by the new power; the constant $1$ becomes $x$. Always add $+c$.
 $$\int(2x^3-5x+1)\,dx=\frac{2x^4}4-\frac{5x^2}2+x+c=\frac{x^4}2-\frac{5x^2}2+x+c$$
 
 ### Example 2 — Reverse chain rule (syllabus example)
 
 *Find $\displaystyle\int\frac{1}{(2x+3)^2}\,dx$.*
 
+Write it as a power, then use the reverse chain rule: add $1$ to the power ($-2\to-1$) and divide by the new power **and** by the $2$ in front of $x$ (the inner derivative).
 $$\int(2x+3)^{-2}\,dx=\frac{(2x+3)^{-1}}{2(-1)}+c=-\frac1{2(2x+3)}+c$$
 
 ### Example 3 — Constant of integration (syllabus example)
 
 *Find the equation of the curve through $(1,-2)$ for which $\dfrac{dy}{dx}=\sqrt{2x+1}$.*
 
-$$y=\int(2x+1)^{1/2}dx=\frac{(2x+1)^{3/2}}{3}+c$$
+$$y=\int(2x+1)^{1/2}dx=\frac{(2x+1)^{3/2}}{\frac32\times2}+c=\frac{(2x+1)^{3/2}}{3}+c$$
+(The new power $\frac32$, times the inner derivative $2$, gives the $3$ underneath.)
 At $(1,-2)$: $-2=\dfrac{3^{3/2}}3+c=\sqrt3+c \implies c=-2-\sqrt3$.
 $$y=\frac{(2x+1)^{3/2}}3-2-\sqrt3$$
 
@@ -539,12 +542,13 @@ $$\left[\frac{x^3}3+x\right]_0^2=\left(\frac83+2\right)-0=\frac83+\frac63=\frac{
 
 $$\int_0^1x^{-1/2}dx=\Big[2x^{1/2}\Big]_0^1=2-0=2$$
 $$\int_1^\infty x^{-2}dx=\left[-\frac1x\right]_1^\infty=0-(-1)=1$$
+Why these are "improper": $x^{-1/2}=\frac1{\sqrt x}$ is undefined at $x=0$, and the second integral has no upper end. In both, the awkward end gives a term that tends to $0$ ($2\sqrt x\to0$ as $x\to0$; $-\frac1x\to0$ as $x\to\infty$), so each integral has a finite value.
 
 ### Example 6 — Area under a curve, and the sign trap
 
 *Find the total area enclosed between the curve $y=x^3-x$ and the $x$-axis, for $-1\leq x\leq1$.*
 
-Roots: $x^3-x=x(x-1)(x+1)=0 \implies x=-1,0,1$. Testing signs: the curve is **above** the axis on $(-1,0)$ and **below** it on $(0,1)$ — it must be split.
+Roots: $x^3-x=x(x-1)(x+1)=0 \implies x=-1,0,1$. Testing signs with one value in each gap: at $x=-\frac12$, $y=-\frac18+\frac12=\frac38>0$; at $x=\frac12$, $y=\frac18-\frac12=-\frac38<0$. So the curve is **above** the axis on $(-1,0)$ and **below** it on $(0,1)$ — it must be split.
 
 $$\int x^3-x\,dx=\frac{x^4}4-\frac{x^2}2$$
 On $[-1,0]$: $F(0)-F(-1)=0-\left(\dfrac14-\dfrac12\right)=0-\left(-\dfrac14\right)=\dfrac14$.
@@ -565,7 +569,7 @@ $$\left[\frac{x^2}2+2x-\frac{x^3}3\right]_{-1}^2=\left(2+4-\frac83\right)-\left(
 
 *Find the area of the region enclosed between the curves $y=x^2$ and $y=8-x^2$.*
 
-Intersections: $x^2=8-x^2 \implies 2x^2=8 \implies x=\pm2$.
+Intersections: $x^2=8-x^2 \implies 2x^2=8 \implies x=\pm2$. Between them $y=8-x^2$ is on top (check $x=0$: $8>0$), so subtract top minus bottom.
 
 Area $=\displaystyle\int_{-2}^2\left[(8-x^2)-x^2\right]dx=\int_{-2}^2(8-2x^2)\,dx$. Using symmetry (even function), $=2\displaystyle\int_0^2(8-2x^2)dx=2\left[8x-\dfrac{2x^3}3\right]_0^2=2\left[16-\dfrac{16}3\right]=2\left[\dfrac{32}3\right]=\dfrac{64}3$
 
@@ -573,6 +577,7 @@ Area $=\displaystyle\int_{-2}^2\left[(8-x^2)-x^2\right]dx=\int_{-2}^2(8-2x^2)\,d
 
 *The region under $y=\sqrt x$, between $x=1$ and $x=4$, is rotated fully about the $x$-axis. Find the volume generated.*
 
+Each thin slice is a disc of radius $y$, so its area is $\pi y^2$; here $y^2=(\sqrt x)^2=x$.
 $$V=\pi\int_1^4y^2\,dx=\pi\int_1^4x\,dx=\pi\left[\frac{x^2}2\right]_1^4=\pi\left(8-\frac12\right)=\frac{15\pi}2$$
 
 ### Example 10 — Volume of revolution about the $y$-axis
@@ -581,6 +586,7 @@ $$V=\pi\int_1^4y^2\,dx=\pi\int_1^4x\,dx=\pi\left[\frac{x^2}2\right]_1^4=\pi\left
 
 Rearrange for $x$: $x^2=y \implies x=\sqrt y$ (taking the positive root, since $x\geq0$).
 
+Now the discs are horizontal, with radius $x$, so integrate $\pi x^2$ with respect to $y$, using $x^2=y$ and the $y$-limits $0$ to $4$.
 $$V=\pi\int_0^4x^2\,dy=\pi\int_0^4y\,dy=\pi\left[\frac{y^2}2\right]_0^4=\pi(8-0)=8\pi$$
 
 ### Example 11 — Volume of revolution, region not touching the axis (syllabus example)
@@ -599,6 +605,7 @@ $$V=\pi\left[F(2)-F(-2)\right]=\pi\left(\frac{352}5+\frac{352}5\right)=\pi\cdot\
 
 Intersections: $x^2+1=5 \implies x=\pm2$. Here the **line** $y=5$ is the outer boundary and the **curve** $y=x^2+1$ is the inner one (check $x=0$: line $=5>$ curve $=1$).
 $$V=\pi\int_{-2}^2\left[25-(x^2+1)^2\right]dx=\pi\int_{-2}^2\left(24-2x^2-x^4\right)dx$$
+(expanding $(x^2+1)^2=x^4+2x^2+1$ and taking it from $25$.)
 Antiderivative: $24x-\dfrac{2x^3}3-\dfrac{x^5}5$. At $x=2$: $48-\dfrac{16}3-\dfrac{32}5=\dfrac{720-80-96}{15}=\dfrac{544}{15}$. By symmetry, $F(-2)=-\dfrac{544}{15}$.
 $$V=\pi\left(\frac{544}{15}+\frac{544}{15}\right)=\frac{1088\pi}{15}$$
 
@@ -617,6 +624,7 @@ $$\left[-\frac1x\right]_{-\infty}^{-1}=\left(-\frac1{-1}\right)-\lim_{X\to-\inft
 
 Using the reverse chain rule (Step 3) with $a=-1,\,b=4,\,n=-\frac12$:
 $$\int(4-x)^{-1/2}\,dx=\frac{(4-x)^{1/2}}{-1\times\frac12}+c=-2(4-x)^{1/2}+c=-2\sqrt{4-x}+c$$
+Because the integrand is undefined at $x=4$, stop at $X$ just below $4$, then let $X\to4$:
 $$\left[-2\sqrt{4-x}\right]_0^X=\left(-2\sqrt{4-X}\right)-\left(-2\sqrt4\right)=4-2\sqrt{4-X}$$
 As $X\to4^-$, $\sqrt{4-X}\to0$, so the integral $\to4-0=4$.
 

@@ -52,3 +52,4 @@ The "Diagram in words" lines stay, because GitHub's Markdown view does not show 
 ## Worked-example rounds
 One line per chapter, written by the loop in `prompts/clarity-loop.md` (tracker: `reports/clarity-progress.md`).
 
+- P1.8 Integration: 10 fixes (term-by-term rule, reverse chain rule divisor shown, why integrals are improper, sign test values, top-minus-bottom check, disc radius explained for x- and y-axis volumes, expansion shown, limit X for an undefined end). 0 errors; all 15 examples checked with SymPy.

@@ -5,7 +5,7 @@ One row per loop round, done top to bottom. Status: todo / done / blocked (with 
 
 | # | Note | Page | Expect file | Status | Fixes | Errors | Checks |
 |---|---|---|---|---|---|---|---|
-| P1.8 | Pure-Mathematics-1/08-Integration.md | pure | expect_integ.py | todo | | | |
+| P1.8 | Pure-Mathematics-1/08-Integration.md | pure | expect_integ.py | done | 10 | 0 | 170/170 |
 | P1.7 | Pure-Mathematics-1/07-Differentiation.md | pure | expect_diff.py | todo | | | |
 | P1.1 | Pure-Mathematics-1/01-Quadratics.md | pure | expect_quadratics.py | todo | | | |
 | P1.2 | Pure-Mathematics-1/02-Functions.md | pure | expect_functions.py | todo | | | |
