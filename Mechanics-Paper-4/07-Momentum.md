@@ -398,6 +398,7 @@ flowchart TD
 
 *A ball of mass $0.5\,\text{kg}$ moves at $6\,\text{m}\,\text{s}^{-1}$. Find its momentum. It is then brought to rest and rebounds, moving at $4\,\text{m}\,\text{s}^{-1}$ in the opposite direction. Find its momentum in this second case.*
 
+Momentum is mass $\times$ velocity, $p=mv$. Velocity has a direction, so momentum does too; its unit is $\text{kg}\,\text{m}\,\text{s}^{-1}$ (the same as $\text{N}\,\text{s}$).
 $$p_1=0.5\times6=3\,\text{kg}\,\text{m}\,\text{s}^{-1}$$
 Taking the original direction as positive, the rebound velocity is $-4\,\text{m}\,\text{s}^{-1}$:
 $$p_2=0.5\times(-4)=-2\,\text{kg}\,\text{m}\,\text{s}^{-1}$$
@@ -407,12 +408,14 @@ The minus sign shows the momentum now points the opposite way.
 
 *A trolley of mass $3\,\text{kg}$ moving at $4\,\text{m}\,\text{s}^{-1}$ collides with a stationary trolley of mass $2\,\text{kg}$, and they couple together. Find their common velocity immediately after the collision.*
 
+Conservation of momentum: in a collision the two bodies push on each other equally and oppositely, so total momentum before $=$ total momentum after. Once coupled, they move as one $5\,\text{kg}$ body with velocity $v$:
 $$3\times4+2\times0=(3+2)v \implies 12=5v \implies v=2.4\,\text{m}\,\text{s}^{-1}$$
 
 ### Example 3 — Coalescing bodies, both moving in the same direction
 
 *A car of mass $800\,\text{kg}$ moving at $20\,\text{m}\,\text{s}^{-1}$ collides with a car of mass $1200\,\text{kg}$ moving at $5\,\text{m}\,\text{s}^{-1}$ in the same direction just ahead of it, and the two lock together on impact. Find their common velocity immediately after the collision.*
 
+Both cars move the same way, so both velocities are positive:
 $$800\times20+1200\times5=(800+1200)v \implies 16000+6000=2000v \implies v=\frac{22000}{2000}=11\,\text{m}\,\text{s}^{-1}$$
 
 ### Example 4 — Coalescing bodies moving towards each other
@@ -427,6 +430,7 @@ Positive, so the combined mass moves at $1.2\,\text{m}\,\text{s}^{-1}$ in the di
 
 *A ball of mass $2\,\text{kg}$ moving at $5\,\text{m}\,\text{s}^{-1}$ collides with a stationary ball of mass $3\,\text{kg}$. After the collision, the $2\,\text{kg}$ ball continues in the same direction at $1\,\text{m}\,\text{s}^{-1}$. Find the velocity of the $3\,\text{kg}$ ball after the collision.*
 
+The $2\,\text{kg}$ ball keeps going the same way, so its final velocity is $+1$ (no sign change). Total momentum before $=$ total after:
 $$2\times5+3\times0=2\times1+3v_2 \implies 10=2+3v_2 \implies v_2=\frac83\approx2.67\,\text{m}\,\text{s}^{-1}$$
 
 ### Example 6 — Separating bodies, with a direction reversal
