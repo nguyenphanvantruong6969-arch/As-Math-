@@ -54,7 +54,12 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-This is the last Pure 1 topic, and it is the reverse of the one before. Every integration rule here **undoes** a [Differentiation](07-Differentiation.md) rule you already know, so most of the "new" content is Differentiation read backwards. The area and volume questions then use skills from the whole course: factorising and the discriminant from [Quadratics](01-Quadratics.md) to find where curves cross, and the $(ax+b)^n$ chain-rule pattern from Differentiation, run in reverse.
+This is the last Pure 1 topic, and it is the reverse of the one before.
+
+- Every integration rule **undoes** a [Differentiation](07-Differentiation.md) rule you already know. Most of the "new" content is Differentiation read backwards.
+- Area and volume questions use skills from the whole course:
+  - factorising and the discriminant from [Quadratics](01-Quadratics.md), to find where curves cross;
+  - the $(ax+b)^n$ chain-rule pattern from Differentiation, run in reverse.
 
 **Connections to other topics:**
 - **Differentiation** — every integration rule is that topic's rule read backwards; if $\frac{d}{dx}$ turns $x^{n+1}$ into $(n+1)x^n$, then $\int$ must turn $x^n$ back into $\frac{x^{n+1}}{n+1}$.
@@ -143,7 +148,16 @@ Find the antiderivative exactly as before, then substitute the top limit, substi
 
 ### Step 6 — Improper integrals (simple cases)
 
-An integral is called "improper" when either the interval is **infinite**, or the function **blows up (is undefined)** at one of the two endpoints of the interval. This can happen in exactly **four** ways, and all four are handled the same way. Replace the problem limit with a letter, say $X$. Work out the definite integral as normal. Then let $X$ tend to the value you replaced:
+An integral is called **"improper"** when either:
+
+- the interval is **infinite**, or
+- the function **blows up (is undefined)** at one of the two ends of the interval.
+
+This can happen in exactly **four** ways, and all four are handled the same way:
+
+1. Replace the problem limit with a letter, say $X$.
+2. Work out the definite integral as normal.
+3. Let $X$ tend to the value you replaced:
 
 | Case | What's improper | Method |
 |---|---|---|
@@ -197,7 +211,15 @@ $$\int_1^\infty x^{-2}\,dx=\left[-\frac1x\right]_1^\infty=\left(-\frac1\infty\ri
 ### Step 7 — Area under a curve, and the sign trap
 
 $$\text{Area}=\int_a^b y\,dx$$
-This works directly when the curve stays on **one side** of the $x$-axis throughout $[a,b]$. **If the curve crosses the $x$-axis inside the interval**, a single integral straight across will let positive and negative regions **cancel**, silently reporting too small a value for the true area — in the worst case, exactly $0$. The fix: find where the curve crosses zero, **split the integral there**, and take the **absolute value** of each piece before adding.
+This works directly when the curve stays on **one side** of the $x$-axis throughout $[a,b]$.
+
+**If the curve crosses the $x$-axis inside the interval**, one integral straight across lets positive and negative regions **cancel**. It silently gives too small a value, in the worst case exactly $0$.
+
+**The fix:**
+
+1. Find where the curve crosses zero.
+2. **Split the integral there.**
+3. Take the **absolute value** of each piece, then add.
 
 <figure class="graph" id="fig-in-signed">
 <svg viewBox="0 0 560 410" width="100%" role="img" aria-label="The graph of y equals x squared minus 4x between x equals 0 and x equals 5. It dips below the x-axis from 0 to 4, shaded orange, and rises above it from 4 to 5, shaded blue. A single integral from 0 to 5 would let the two regions cancel.">
@@ -395,9 +417,36 @@ This needs the curve's equation rearranged to make $x$ the subject first.
 If the region being spun is trapped **between two curves/lines** (neither of which is the axis itself), the solid has a "hole" down its middle. Find the volume by revolving the **outer** boundary and the **inner** boundary separately (both about the same axis, over the same limits), then subtract:
 $$V=\pi\int_a^b(\text{outer})^2\,dx-\pi\int_a^b(\text{inner})^2\,dx=\pi\int_a^b\left[(\text{outer})^2-(\text{inner})^2\right]dx$$
 
-**When the graphs cross, split the area.** The "upper minus lower" order flips wherever the graphs intersect, so find every intersection and integrate piece by piece. Example: $y=x^3$ and $y=x$ meet at $x=-1,0,1$. On $(-1,0)$ the cubic is above the line, on $(0,1)$ the line is above the cubic: area $=\displaystyle\int_{-1}^0(x^3-x)\,dx+\int_0^1(x-x^3)\,dx=\dfrac14+\dfrac14=\dfrac12$. A single integral over $[-1,1]$ would cancel to $0$.
+**When the graphs cross, split the area.**
 
-**Unknown bounds and inverse area problems.** The area (or value of the integral) is given and a limit or a parameter is unknown: integrate first, then solve the resulting equation, and use the context to reject impossible roots. Examples: (i) $\displaystyle\int_0^k(2x+1)\,dx=12$ gives $k^2+k=12$, $(k-3)(k+4)=0$, and $k=3$ because the upper limit must be positive here. (ii) The region between $y=kx$ and $y=x^2$ for $k>0$ lies between $x=0$ and $x=k$: area $=\displaystyle\int_0^k(kx-x^2)\,dx=\dfrac{k^3}{2}-\dfrac{k^3}{3}=\dfrac{k^3}{6}$; if the area is $36$ then $k^3=216$ and $k=6$.
+The "upper minus lower" order flips wherever the graphs meet. Find every intersection and integrate piece by piece.
+
+**Example:** $y=x^3$ and $y=x$ meet at $x=-1,0,1$.
+
+- On $(-1,0)$ the cubic is above the line.
+- On $(0,1)$ the line is above the cubic.
+
+$$\text{area}=\int_{-1}^0(x^3-x)\,dx+\int_0^1(x-x^3)\,dx=\dfrac14+\dfrac14=\dfrac12$$
+
+One integral over $[-1,1]$ would cancel to $0$.
+
+**Unknown bounds and inverse area problems.**
+
+The area (or the value of the integral) is given, and a limit or a parameter is unknown:
+
+1. Integrate first.
+2. Solve the resulting equation.
+3. Use the context to reject impossible roots.
+
+**Example (i):** $\displaystyle\int_0^k(2x+1)\,dx=12$.
+
+- $k^2+k=12$, so $(k-3)(k+4)=0$.
+- $k=3$, because the upper limit must be positive here.
+
+**Example (ii):** the region between $y=kx$ and $y=x^2$ ($k>0$) lies between $x=0$ and $x=k$.
+
+- Area $=\displaystyle\int_0^k(kx-x^2)\,dx=\dfrac{k^3}{2}-\dfrac{k^3}{3}=\dfrac{k^3}{6}$.
+- If the area is $36$, then $k^3=216$ and $k=6$.
 
 **Volumes: choose the slice that matches the axis.** About the $x$-axis a vertical slice is a disc, $V=\pi\int y^2\,dx$; for a region between $y=2x$ and $y=x^2$ ($0\leq x\leq2$) each slice is a ring (washer), $V=\pi\int_0^2\left[(2x)^2-(x^2)^2\right]dx=\dfrac{64\pi}{15}$. About the $y$-axis slice horizontally and write $x$ in terms of $y$: for $y=x^2$ between $y=0$ and $y=4$, $V=\pi\int_0^4y\,dy=8\pi$.
 
@@ -814,7 +863,16 @@ The end-of-chapter review set for textbook Chapter 9 (which matches syllabus sec
 **Solution R11.** (a) $y=\dfrac2{\sqrt{x+1}}\implies\sqrt{x+1}=\dfrac2y\implies x+1=\dfrac4{y^2}\implies x=\dfrac4{y^2}-1$ ✓.
 (b) $\displaystyle\int(4y^{-2}-1)dy=-\dfrac4y-y+c$. At $y=2$: $-2-2=-4$. At $y=1$: $-4-1=-5$. $\displaystyle\int_1^2=-4-(-5)=1$. Since $x=4/y^2-1\geq0$ throughout $[1,2]$, this integral **is** the area between the curve and the $y$-axis (Step 9): area $=1$.
 
-**Solution R12.** (a) Let $u=x^{1/3}$, so $x^{2/3}=u^2$, $x^{-2/3}=u^{-2}$. $3u^2+3u^{-2}-10=0\implies3u^4-10u^2+3=0\implies(3u^2-1)(u^2-3)=0\implies u^2=\dfrac13$ or $u^2=3$. Taking $x>0$ (the standard domain for this curve type): $u=\dfrac1{\sqrt3}\implies x=u^3=\dfrac1{3\sqrt3}=\dfrac{\sqrt3}9$; $u=\sqrt3\implies x=u^3=3\sqrt3$. *(For completeness: $x^{1/3}$ also works for negative $x$, so $u=-\sqrt3$ and $u=-\frac1{\sqrt3}$ also solve the quartic. They give two more stationary points, at $x=-3\sqrt3$ and $x=-\frac{\sqrt3}9$. A question that says $x>0$ expects only the first two.)*
+**Solution R12.** (a)
+
+1. Let $u=x^{1/3}$, so $x^{2/3}=u^2$ and $x^{-2/3}=u^{-2}$.
+2. $3u^2+3u^{-2}-10=0\implies3u^4-10u^2+3=0\implies(3u^2-1)(u^2-3)=0$.
+3. So $u^2=\dfrac13$ or $u^2=3$.
+4. Taking $x>0$ (the standard domain for this curve type):
+   - $u=\dfrac1{\sqrt3}\implies x=u^3=\dfrac1{3\sqrt3}=\dfrac{\sqrt3}9$;
+   - $u=\sqrt3\implies x=u^3=3\sqrt3$.
+
+*(For completeness: $x^{1/3}$ also works for negative $x$, so $u=-\sqrt3$ and $u=-\frac1{\sqrt3}$ also solve the quartic. They give two more stationary points, at $x=-3\sqrt3$ and $x=-\frac{\sqrt3}9$. A question that says $x>0$ expects only the first two.)*
 (b) $f''(x)=2x^{-1/3}-2x^{-5/3}$. At $x=3\sqrt3$: $x^{1/3}=\sqrt3\implies f''=2\left(\dfrac1{\sqrt3}\right)-2\left(\dfrac1{9\sqrt3}\right)>0\implies$ **minimum**. At $x=\dfrac{\sqrt3}9$: $x^{1/3}=\dfrac1{\sqrt3}\implies f''=2\sqrt3-2(9\sqrt3)=-16\sqrt3<0\implies$ **maximum**. *(By the same symmetry, $x=-3\sqrt3$ is a maximum and $x=-\frac{\sqrt3}9$ is a minimum.)*
 (c) $f(x)=\displaystyle\int(3x^{2/3}+3x^{-2/3}-10)dx=\dfrac95x^{5/3}+9x^{1/3}-10x+c$. At $(4,-7)$: $4^{1/3}=\sqrt[3]4$, $4^{5/3}=4\cdot4^{2/3}=8\sqrt[3]2$. $\dfrac95(8\sqrt[3]2)+9\sqrt[3]4-40+c=-7\implies c=33-\dfrac{72\sqrt[3]2}5-9\sqrt[3]4\approx0.571$. $f(x)=\dfrac95x^{5/3}+9x^{1/3}-10x+33-\dfrac{72\sqrt[3]2}5-9\sqrt[3]4$.
 
@@ -832,7 +890,18 @@ The end-of-chapter review set for textbook Chapter 9 (which matches syllabus sec
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q6, Q7, Q9, Q10, Q11, Q12, and R9, R12, R13, R14 cold, without looking at the solutions, before moving on. They cover the constant of integration, improper integrals, areas that must be split at a root, the area between a curve and a line, outer-minus-inner volumes, area using $\int x\,dy$, a hidden quadratic inside an integration question, and the trapezium trick for "show the areas are equal". These are often the hardest questions on Paper 1.
+Revisit this topic at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q3, Q5, Q6, Q7, Q9, Q10, Q11, Q12, and R9, R12, R13, R14 cold, without looking at the solutions. They cover:
+
+- The constant of integration.
+- Improper integrals.
+- Areas that must be split at a root.
+- The area between a curve and a line.
+- Outer-minus-inner volumes.
+- Area using $\int x\,dy$.
+- A hidden quadratic inside an integration question.
+- The trapezium trick for "show the areas are equal".
+
+These are often the hardest questions on Paper 1.
 
 ## Further reading / real past-paper practice
 

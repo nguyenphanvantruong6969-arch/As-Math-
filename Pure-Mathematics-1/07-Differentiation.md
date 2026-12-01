@@ -53,7 +53,11 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-Differentiation is the payoff for almost everything so far. The chain rule is literally **composite functions** ([Functions](02-Functions.md)) run through a derivative. Finding a tangent or normal reuses **the exact same gradient/perpendicular-gradient machinery** as [Coordinate Geometry](03-Coordinate-Geometry.md) — you're just getting the gradient from calculus instead of from two given points. And "find where a function is increasing" turns $\dfrac{dy}{dx}$ into a quadratic inequality, solved with the identical sketch-based method from [Quadratics](01-Quadratics.md).
+Differentiation is the payoff for almost everything so far:
+
+- The **chain rule** is **composite functions** ([Functions](02-Functions.md)) run through a derivative.
+- **Tangents and normals** reuse the same gradient and perpendicular-gradient method as [Coordinate Geometry](03-Coordinate-Geometry.md). Only now the gradient comes from calculus, not from two given points.
+- **"Where is a function increasing?"** turns $\dfrac{dy}{dx}$ into a quadratic inequality, solved with the same sketch method as [Quadratics](01-Quadratics.md).
 
 **Connections to other topics:**
 - **Functions** — the chain rule is composition ($y=f(g(x))$) differentiated; recognising the "inner" and "outer" function is exactly Functions Step 3's skill.
@@ -66,7 +70,14 @@ Differentiation is the payoff for almost everything so far. The chain rule is li
 
 ### Step 1 — The gradient of a curve, informally, as a limit
 
-A straight line has one fixed gradient everywhere; a curve's gradient **changes** from point to point, so "the gradient of the curve at a point" needs a careful definition. The idea: pick a point on the curve, then a second point nearby, draw the **chord** joining them, and compute that chord's gradient. As the second point slides closer and closer to the first, the chord's gradient settles down (converges) to a fixed number — that number **is** the gradient of the curve at that point. You are not expected to prove this rigorously — just to understand the picture.
+A straight line has one fixed gradient everywhere. A curve's gradient **changes** from point to point, so "the gradient of the curve at a point" needs a careful definition:
+
+1. Pick a point on the curve, and a second point nearby.
+2. Draw the **chord** joining them and work out its gradient.
+3. Slide the second point closer and closer to the first. The chord's gradient settles down (converges) to a fixed number.
+4. That number **is** the gradient of the curve at that point.
+
+You don't need to prove this rigorously. Just understand the picture.
 
 **Worked illustration (the syllabus's own example):** for $y=x^3$, consider the chord joining the points with $x$-coordinates $2$ and $2+h$.
 $$\text{gradient of chord}=\frac{f(2+h)-f(2)}{h}=\frac{(2+h)^3-8}{h}=\frac{8+12h+6h^2+h^3-8}{h}=\frac{12h+6h^2+h^3}{h}=12+6h+h^2$$
@@ -385,7 +396,11 @@ These word problems dress Steps 7–8 up as a real (if idealised) scenario: a bo
 4. **Differentiate, set $\dfrac{dQ}{dx}=0$, and solve** — exactly Step 8's method.
 5. **Check the second derivative** (or a sign check) to confirm maximum vs minimum, **and** check the value of $x$ actually makes sense in context (a length can't be negative, or bigger than the sheet you're cutting it from).
 
-**Important scope note:** 9709 Pure 1 does **not** include the product or quotient rule (only the four rules in the Quick-reference box). So if step 2 gives you a *product* of two expressions in $x$, such as $V=x(20-2x)^2$, **expand it into a single polynomial first**. Then differentiate term by term (Step 4). Don't try to differentiate the product directly.
+**Important scope note:** 9709 Pure 1 does **not** include the product or quotient rule (only the four rules in the Quick-reference box).
+
+- If step 2 gives a *product* of two expressions in $x$, such as $V=x(20-2x)^2$, **expand it into one polynomial first**.
+- Then differentiate term by term (Step 4).
+- Don't try to differentiate the product directly.
 
 <figure class="graph graph--wide" id="fig-di-optimise">
 <svg viewBox="0 0 740 400" width="100%" role="img" aria-label="Left: a rectangle with its top corners on the parabola y equals 12 minus x squared and its base on the x-axis; the solid rectangle has x equals 2 and area 32, the dashed one x equals 1 and area 22. Right: the area A equals 24x minus 2x cubed against x, peaking at 32 when x equals 2.">
@@ -459,9 +474,28 @@ The syllabus's own example (Step 9) has one variable as an *explicit* function o
 2. **Differentiate to find $\dfrac{dy}{dx}$** using the chain rule (Step 5) as usual.
 3. **Apply the chain rule for rates**: $\dfrac{dy}{dt}=\dfrac{dy}{dx}\times\dfrac{dx}{dt}$, substituting the given rate and the specific value needed — identical in structure to Step 9, just with an extra rearranging step first.
 
-**A stationary point that is not a maximum or minimum.** $\dfrac{dy}{dx}=0$ only says the tangent is horizontal. For $y=(2x-1)^3$, $\dfrac{dy}{dx}=6(2x-1)^2=0$ at $x=\tfrac12$, yet $\dfrac{dy}{dx}\geq0$ on both sides, so the curve keeps rising: a **stationary point of inflexion**. Always check the sign of $\dfrac{dy}{dx}$ either side (or $\dfrac{d^2y}{dx^2}$, but if that is $0$ the test is inconclusive).
+**A stationary point that is not a maximum or minimum.**
 
-**Optimisation of a rectangle under a curve.** A rectangle has its base on the $x$-axis and its top corners $(\pm x,\,y)$ on $y=12-x^2$. Width $2x$, height $12-x^2$, so $A=2x(12-x^2)=24x-2x^3$ for $0<x<\sqrt{12}$. $\dfrac{dA}{dx}=24-6x^2=0$ gives $x=2$ (the root $-2$ is rejected because $x$ is a half-width), $\dfrac{d^2A}{dx^2}=-12x=-24<0$, a maximum, and $A_{\max}=32$. State the domain so the end values ($A=0$) are clearly smaller.
+$\dfrac{dy}{dx}=0$ only says the tangent is horizontal.
+
+**Example:** $y=(2x-1)^3$.
+
+- $\dfrac{dy}{dx}=6(2x-1)^2=0$ at $x=\tfrac12$.
+- But $\dfrac{dy}{dx}\geq0$ on both sides, so the curve keeps rising.
+- This is a **stationary point of inflexion**.
+
+Always check the sign of $\dfrac{dy}{dx}$ on either side. (You can use $\dfrac{d^2y}{dx^2}$, but if it is $0$ the test tells you nothing.)
+
+**Optimisation of a rectangle under a curve.**
+
+A rectangle has its base on the $x$-axis and its top corners $(\pm x,\,y)$ on $y=12-x^2$.
+
+1. Width $2x$, height $12-x^2$, so $A=2x(12-x^2)=24x-2x^3$, for $0<x<\sqrt{12}$.
+2. $\dfrac{dA}{dx}=24-6x^2=0$ gives $x=2$. (Reject $-2$: $x$ is a half-width.)
+3. $\dfrac{d^2A}{dx^2}=-12x=-24<0$: a maximum.
+4. $A_{\max}=32$.
+
+State the domain, so it is clear the end values ($A=0$) are smaller.
 
 **Connected rates for a point moving along a curve.** A point moves on $y=x^2$ with $\dfrac{dx}{dt}=2$. Then $\dfrac{dy}{dt}=\dfrac{dy}{dx}\times\dfrac{dx}{dt}=2x\times2$; at $x=3$ this is $12$. If instead $\dfrac{dy}{dt}$ is given, divide: $\dfrac{dx}{dt}=\dfrac{dy/dt}{dy/dx}$ (valid only where $\dfrac{dy}{dx}\neq0$).
 
@@ -888,7 +922,14 @@ An end-of-chapter review set for textbook Chapter 7, taken from the textbook. Th
 
 ## Verified real exam-style questions — Chapter 8 (practical maximum/minimum & connected rates of change)
 
-The end-of-chapter review set for textbook Chapter 8: twelve questions, eight carrying exact Cambridge past-paper citations. This set focuses on **connected rates of change** and **optimisation from a detailed diagram**. It showed four exam skills, now added to the Tips and Common mistakes above: checking whether the question asks you to verify a maximum, counting every inside fence-line, building a formula from a diagram before finding a rate, and interpreting a stationary result in the quantity the question asks about.
+The end-of-chapter review set for textbook Chapter 8: twelve questions, eight with exact Cambridge past-paper citations. It focuses on **connected rates of change** and **optimisation from a detailed diagram**.
+
+It showed four exam skills, now added to the Tips and Common mistakes above:
+
+- checking whether the question asks you to verify a maximum;
+- counting every inside fence-line;
+- building a formula from a diagram before finding a rate;
+- interpreting a stationary result in the quantity the question asks about.
 
 **S1.** The volume of a spherical balloon is increasing at a constant rate of $40\text{ cm}^3$ per second. Find the rate of increase of the radius of the balloon when the radius is $15$ cm. *(Volume of a sphere, radius $r$: $V=\dfrac43\pi r^3$.)*
 
@@ -990,7 +1031,20 @@ The end-of-chapter review set for textbook Chapter 8: twelve questions, eight ca
 
 **Solution S7.** $y=\dfrac{600}x$ (from $xy=600$). $z=3x+2y=3x+2\left(\dfrac{600}x\right)=3x+\dfrac{1200}x$ ✓.
 
-**Solution S8.** (a) The garden decomposes into a base rectangle ($4x$ wide, $y$ tall) with a narrower tower ($x$ wide, $2y$ tall) sitting flush on its right end, leaving an exposed step of width $3x$ along the top of the base. Going round the edge gives six sides: $4x$ (bottom), $3y$ (the whole right edge, $y+2y$), $x$ (top of the tower), $2y$ (down the step), $3x$ (top of the base) and $y$ (left edge). So the perimeter is $8x+6y=48\implies y=8-\dfrac43x$.
+**Solution S8.** (a) The garden is a base rectangle ($4x$ wide, $y$ tall) with a narrower tower ($x$ wide, $2y$ tall) flush on its right end. This leaves an exposed step of width $3x$ along the top of the base.
+
+Going round the edge gives six sides:
+
+| Side | Length |
+|---|---|
+| bottom | $4x$ |
+| whole right edge | $3y$ ($y+2y$) |
+| top of the tower | $x$ |
+| down the step | $2y$ |
+| top of the base | $3x$ |
+| left edge | $y$ |
+
+So the perimeter is $8x+6y=48\implies y=8-\dfrac43x$.
 (b) The area is base $+$ tower: $A=4xy+x(2y)=6xy=6x\left(8-\dfrac43x\right)=48x-8x^2$ ✓.
 (c) $\dfrac{dA}{dx}=48-16x=0\implies x=3$. $\dfrac{d^2A}{dx^2}=-16<0\implies$ **maximum**. $A=48(3)-8(9)=144-72=\mathbf{72\text{ m}^2}$.
 
@@ -1014,7 +1068,17 @@ The end-of-chapter review set for textbook Chapter 8: twelve questions, eight ca
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, Q8, Q10, Q13, R9/R11, and S3, S6, S8, S10, S12 cold, without looking at the solutions, before moving on. Together they cover the chain rule, classifying stationary points, connected rates of change, what to do when the second derivative is zero, where two tangents meet, the "known root" trick for a normal meeting its curve again, building a formula from a diagram, proving a value is a maximum, and interpreting a stationary result.
+Revisit this topic at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q3, Q6, Q7, Q8, Q10, Q13, R9/R11, and S3, S6, S8, S10, S12 cold, without looking at the solutions. Together they cover:
+
+- The chain rule.
+- Classifying stationary points.
+- Connected rates of change.
+- What to do when the second derivative is zero.
+- Where two tangents meet.
+- The "known root" trick for a normal meeting its curve again.
+- Building a formula from a diagram.
+- Proving a value is a maximum.
+- Interpreting a stationary result.
 
 ## Further reading / real past-paper practice
 

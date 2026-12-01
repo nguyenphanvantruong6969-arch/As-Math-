@@ -46,7 +46,13 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-This is a short topic, with just two main formulas. But it is the one place in Pure 1 where circle geometry, radians and triangle trigonometry (area $=\frac12ab\sin C$, the cosine rule) all meet in one question. Exam questions rarely test $s=r\theta$ or $A=\frac12r^2\theta$ on their own. Instead they build a shape from several pieces, such as a segment, two sectors, or a triangle with a sector cut out. Your job is to split it into pieces you already know how to handle.
+This is a short topic, with just two main formulas. But it is the one place in Pure 1 where three things meet in one question:
+
+- circle geometry;
+- radians;
+- triangle trigonometry (area $=\frac12ab\sin C$, the cosine rule).
+
+Exam questions rarely test $s=r\theta$ or $A=\frac12r^2\theta$ on their own. They build a shape from several pieces, such as a segment, two sectors, or a triangle with a sector cut out. Your job is to split it into pieces you already know.
 
 **Connections to other topics:**
 - **Trigonometry (next topic)** — Trigonometry itself does **not** re-derive the cosine rule or the $\frac12ab\sin C$ area formula; both are assumed prior knowledge (from IGCSE). Circular measure is where you'll actually *use* them, for chords and segments — make sure they're solid now.
@@ -244,15 +250,58 @@ Real questions dress this up as an irregular figure: two sectors sharing a centr
 2. Find each piece's area (or perimeter contribution) **separately**, using Steps 3–7.
 3. **Add or subtract** the pieces to match what the question asks for — read carefully whether it wants the shape made by *combining* pieces or the region *left over* after removing one from another.
 
-**A recurring real-exam construction worth recognising on sight:** a sector $OAB$ (radius $r$, angle $\theta$ at $O$) combined with a right-angled triangle built on one of its radii. Suppose a line from $B$ meets the line $OA$ (or a line through $O$ perpendicular to $OA$) at a right angle, at a point $C$. Then $OB=r$ is the **hypotenuse** of the right-angled triangle $OCB$. Call the angle between $OB$ and that line $\varphi$. Then the two shorter sides are $OC=r\cos\varphi$ and $CB=r\sin\varphi$. Once you spot this, no extra construction is needed. Verified questions R4 and R5 below both use it, with different figures.
+**A recurring real-exam construction worth recognising on sight:** a sector $OAB$ (radius $r$, angle $\theta$ at $O$) with a right-angled triangle built on one of its radii.
+
+- A line from $B$ meets the line $OA$ (or a line through $O$ perpendicular to $OA$) at a right angle, at $C$.
+- Then $OB=r$ is the **hypotenuse** of the right-angled triangle $OCB$.
+- Call the angle between $OB$ and that line $\varphi$. The two shorter sides are
+
+$$OC=r\cos\varphi,\qquad CB=r\sin\varphi$$
+
+Once you spot this, no extra construction is needed. Verified questions R4 and R5 below both use it, with different figures.
 
 **Annular sectors (a piece of a ring).** Two arcs share a centre, radii $R>r$, angle $\theta$. Area = big sector − small sector $=\tfrac12\theta(R^2-r^2)$. The perimeter has **four** parts: both arcs $\theta R+\theta r$, and the two straight edges, each of length $R-r$ (not $R$). Example: $R=9$, $r=5$, $\theta=\dfrac\pi3$: area $=\tfrac12\times\dfrac\pi3\times56=\dfrac{28\pi}3\approx29.3$; perimeter $=\dfrac{14\pi}3+2\times4=\dfrac{14\pi}3+8\approx22.7$.
 
-**A triangle with an internal arc.** When an arc is drawn about a vertex of a triangle, the shaded region is *triangle − sector*, and its boundary uses only what is left of the sides. Example: equilateral triangle $ABC$ of side $8$, arc $DE$ of radius $5$ centred at $A$ (so $D$ on $AB$, $E$ on $AC$, angle $\dfrac\pi3$). Area $=\tfrac12\times8^2\sin\dfrac\pi3-\tfrac12\times5^2\times\dfrac\pi3=16\sqrt3-\dfrac{25\pi}6\approx14.6$. Perimeter of the shaded region $=BD+CE+BC+\text{arc }DE=3+3+8+\dfrac{5\pi}3\approx19.2$.
+**A triangle with an internal arc.**
 
-**A region bounded by two arcs.** Join the two intersection points: the region is two *equal* segments back to back (if the radii are equal), so find the angle at each centre first. Example: two circles of radius $5$ with centres $6$ apart meet at $P(3,4)$ and $Q(3,-4)$ (a 3–4–5 triangle). Half the angle at each centre is $\alpha$ with $\cos\alpha=\dfrac35$, so $\alpha=0.927$ and the angle at each centre is $2\alpha=1.855$. Area $=2\times\tfrac12r^2(2\alpha-\sin2\alpha)=25(1.855-0.96)\approx22.4$ (using $\sin2\alpha=\dfrac{24}{25}$); perimeter $=2\times r\times2\alpha\approx18.5$. For unequal radii, the two segments use different radii and different angles.
+When an arc is drawn about a vertex of a triangle:
 
-**Reconstructing $r$ and $\theta$ from given measurements.** Write each given fact as an equation in $r$ and $\theta$, eliminate $\theta$ using $r\theta$ (the arc), and solve a quadratic in $r$. Example: a sector has perimeter $20$ cm and area $25$ cm². Then $2r+r\theta=20$ gives $r\theta=20-2r$, so $A=\tfrac12r(r\theta)=10r-r^2=25$, which gives $(r-5)^2=0$: $r=5$, $\theta=2$ rad. (For area $24$ there are two sectors, $r=4,\ \theta=3$ and $r=6,\ \theta=\tfrac43$.) Always check that $\theta$ is positive and, for a sector inside a circle, below $2\pi$.
+- shaded area $=$ *triangle − sector*;
+- its boundary uses only what is left of the sides.
+
+**Example:** equilateral triangle $ABC$ of side $8$; arc $DE$ of radius $5$ centred at $A$ ($D$ on $AB$, $E$ on $AC$, angle $\dfrac\pi3$).
+
+- Area $=\tfrac12\times8^2\sin\dfrac\pi3-\tfrac12\times5^2\times\dfrac\pi3=16\sqrt3-\dfrac{25\pi}6\approx14.6$.
+- Perimeter $=BD+CE+BC+\text{arc }DE=3+3+8+\dfrac{5\pi}3\approx19.2$.
+
+**A region bounded by two arcs.**
+
+Join the two intersection points. If the radii are equal, the region is two *equal* segments back to back. Find the angle at each centre first.
+
+**Example:** two circles of radius $5$, centres $6$ apart, meet at $P(3,4)$ and $Q(3,-4)$ (a 3–4–5 triangle).
+
+1. Half the angle at each centre is $\alpha$, with $\cos\alpha=\dfrac35$, so $\alpha=0.927$.
+2. Angle at each centre: $2\alpha=1.855$.
+3. Area $=2\times\tfrac12r^2(2\alpha-\sin2\alpha)=25(1.855-0.96)\approx22.4$ (using $\sin2\alpha=\dfrac{24}{25}$).
+4. Perimeter $=2\times r\times2\alpha\approx18.5$.
+
+For unequal radii, the two segments use different radii and different angles.
+
+**Reconstructing $r$ and $\theta$ from given measurements.**
+
+1. Write each given fact as an equation in $r$ and $\theta$.
+2. Eliminate $\theta$ using $r\theta$ (the arc).
+3. Solve a quadratic in $r$.
+
+**Example:** a sector has perimeter $20$ cm and area $25$ cm².
+
+1. $2r+r\theta=20$, so $r\theta=20-2r$.
+2. $A=\tfrac12r(r\theta)=10r-r^2=25$.
+3. $(r-5)^2=0$, so $r=5$ and $\theta=2$ rad.
+
+(For area $24$ there are two sectors: $r=4,\ \theta=3$ and $r=6,\ \theta=\tfrac43$.)
+
+Always check that $\theta$ is positive and, for a sector inside a circle, below $2\pi$.
 
 <figure class="graph" id="fig-cm-annular">
 <svg viewBox="0 0 460 400" width="100%" role="img" aria-label="A shaded piece of a ring between two arcs with the same centre O. The outer arc AB has radius 9, the inner arc CD has radius 5, and the angle at O is pi over 3. The two straight edges AC and BD are each 4 long.">
@@ -606,7 +655,20 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A8.** Sector area $=\dfrac12\times36\times1.0=18$ cm². Triangle area $=\dfrac12\times36\times\sin(0.6)\approx18\times0.5646\approx10.16$ cm². Total $\approx18+10.164\approx28.2$ cm² (3 s.f.).
 
-**A9.** $\dfrac12(5)^2(\theta-\sin\theta)=6 \implies \theta-\sin\theta=0.48$. This equation cannot be rearranged algebraically for $\theta$ (it mixes a polynomial term with a trig term), so solve numerically. Trying values (calculator in radian mode): $\theta=1.47 \implies 1.47-\sin(1.47)\approx1.47-0.9949=0.4751$ (target is $0.48$, so this is too small); $\theta=1.48 \implies 1.48-\sin(1.48)\approx1.48-0.9959=0.4841$ (too big). The root lies between $1.47$ and $1.48$, much closer to $1.48$ (interpolating: $\theta\approx1.47+0.01\times\frac{0.48-0.4751}{0.4841-0.4751}\approx1.475$). To be sure of the second decimal place, test the halfway value: $1.475-\sin(1.475)\approx0.4796<0.48$, so the root is above $1.475$. So $\theta\approx1.48$ radians (2 d.p.).
+**A9.**
+
+1. $\dfrac12(5)^2(\theta-\sin\theta)=6 \implies \theta-\sin\theta=0.48$.
+2. This cannot be rearranged for $\theta$ (it mixes a polynomial term with a trig term), so solve numerically. Calculator in radian mode.
+
+| $\theta$ | $\theta-\sin\theta$ | Compared with $0.48$ |
+|---|---|---|
+| $1.47$ | $1.47-0.9949=0.4751$ | too small |
+| $1.48$ | $1.48-0.9959=0.4841$ | too big |
+| $1.475$ | $0.4796$ | too small |
+
+3. The root is above $1.475$ and below $1.48$. (Testing the halfway value $1.475$ settles the second decimal place.)
+
+So $\theta\approx1.48$ radians (2 d.p.).
 
 </details>
 
@@ -719,7 +781,11 @@ An end-of-chapter review set for this topic, taken from the textbook. Four quest
 <details>
 <summary>Click to reveal full worked solutions</summary>
 
-**Solution R1.** Since $PQR$ is equilateral and $M$ is the midpoint of $QR$, $PM$ is also the altitude from $P$ — and since the arc (centre $P$) is *tangent* to $QR$ at $M$, the radius equals this perpendicular distance: $r=PM=\dfrac{\sqrt3}{2}(5)=\dfrac{5\sqrt3}{2}$. The angle at $P$ between $PQ$ and $PR$ is $60°=\dfrac\pi3$ (equilateral triangle), and this is also the angle of the arc $XY$ (with $M$ its midpoint by symmetry).
+**Solution R1.**
+
+- $PQR$ is equilateral and $M$ is the midpoint of $QR$, so $PM$ is the altitude from $P$.
+- The arc (centre $P$) is *tangent* to $QR$ at $M$, so the radius equals this perpendicular distance: $r=PM=\dfrac{\sqrt3}{2}(5)=\dfrac{5\sqrt3}{2}$.
+- The angle at $P$ is $60°=\dfrac\pi3$ (equilateral triangle). This is also the angle of the arc $XY$, with $M$ its midpoint by symmetry.
 
 *(a)* $XQ=YR=5-r=5-\dfrac{5\sqrt3}2$; $QM=MR=\dfrac52$; arc $XM=$ arc $YM=$ half the total arc $=\dfrac12\cdot r\cdot\dfrac\pi3=\dfrac{5\sqrt3\pi}{12}$. Total perimeter (both corner pieces, meeting only at the single point $M$):
 $$2\left(5-\frac{5\sqrt3}2\right)+2\left(\frac52\right)+2\left(\frac{5\sqrt3\pi}{12}\right)=(10-5\sqrt3)+5+\frac{5\sqrt3\pi}{6}=15-5\sqrt3+\frac{5\sqrt3}{6}\pi$$
@@ -745,7 +811,14 @@ $$\text{Total}=\frac{4\pi}3+(2\sqrt3-2)+\pi=\frac{7\pi}3+2\sqrt3-2$$
 (b) $12r-r^2=-(r^2-12r)=-[(r-6)^2-36]=36-(r-6)^2$: $a=36,\ b=6$.
 (c) Greatest $A$ occurs when $(r-6)^2=0$, that is, when $r=6$, giving $A=36$ cm². Then $\theta=\dfrac{24-2(6)}{6}=\dfrac{12}{6}=2$ radians.
 
-**Solution R7.** $C,D$ and $B,E$ are each endpoints of diameters through $A$, so $AB=AC=AD=r$ (all radii of the small circle), and since the two diameters are perpendicular, angle $BAC=\dfrac\pi2$. By Pythagoras in triangle $ABC$: $BC=\sqrt{AB^2+AC^2}=\sqrt{r^2+r^2}=r\sqrt2$. Since the larger circle is centred at $B$ and passes through $C$, its radius is $BC=r\sqrt2$ ✓. *(The same argument applies to $BD$, confirming the circle also passes through $D$ with the same radius.)*
+**Solution R7.**
+
+1. $C,D$ and $B,E$ are each ends of diameters through $A$, so $AB=AC=AD=r$ (all radii of the small circle).
+2. The two diameters are perpendicular, so angle $BAC=\dfrac\pi2$.
+3. Pythagoras in triangle $ABC$: $BC=\sqrt{AB^2+AC^2}=\sqrt{r^2+r^2}=r\sqrt2$.
+4. The larger circle is centred at $B$ and passes through $C$, so its radius is $BC=r\sqrt2$ ✓.
+
+*(The same argument for $BD$ confirms the circle also passes through $D$.)*
 
 </details>
 
@@ -753,7 +826,15 @@ $$\text{Total}=\frac{4\pi}3+(2\sqrt3-2)+\pi=\frac{7\pi}3+2\sqrt3-2$$
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q5, Q7, Q9, and R4/R5 cold, without looking at the solutions, before moving on. They cover chord length and triangle area, segment area, a sector problem with simultaneous equations, an equation that can't be solved with algebra, and the sector-plus-right-triangle pattern. These often reappear inside Trigonometry questions.
+Revisit this topic at **+1 day**, **+3 days** and **+7 days**. Each time, re-do Q4, Q5, Q7, Q9 and R4/R5 cold, without looking at the solutions. They cover:
+
+- Chord length and triangle area.
+- Segment area.
+- A sector problem with simultaneous equations.
+- An equation that can't be solved with algebra.
+- The sector-plus-right-triangle pattern.
+
+These often reappear inside Trigonometry questions.
 
 ## Further reading / real past-paper practice
 
