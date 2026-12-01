@@ -9,7 +9,7 @@ One row per loop round, done top to bottom. Status: todo / done / blocked (with 
 | P1.7 | Pure-Mathematics-1/07-Differentiation.md | pure | expect_diff.py | done | 10 | 0 | 190/190 |
 | P1.1 | Pure-Mathematics-1/01-Quadratics.md | pure | expect_quadratics.py | done | 7 | 0 | 254/254 |
 | P1.2 | Pure-Mathematics-1/02-Functions.md | pure | expect_functions.py | done | 5 | 0 | 229/229 |
-| P1.3 | Pure-Mathematics-1/03-Coordinate-Geometry.md | pure | expect_coordgeom.py | todo | | | |
+| P1.3 | Pure-Mathematics-1/03-Coordinate-Geometry.md | pure | expect_coordgeom.py | done | 7 | 0 | 183/183 |
 | P1.4 | Pure-Mathematics-1/04-Circular-Measure.md | pure | expect_circular.py | todo | | | |
 | P1.5 | Pure-Mathematics-1/05-Trigonometry.md | pure | expect_trig.py | todo | | | |
 | P1.6 | Pure-Mathematics-1/06-Series.md | pure | expect_series.py | todo | | | |

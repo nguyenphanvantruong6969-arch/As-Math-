@@ -3565,6 +3565,7 @@ So centre $=(-g,-f)$ (note the <strong>negative</strong> sign — easy to miss, 
 <section class="blk blk--examples" id="topic-1-3-worked-examples" aria-labelledby="topic-1-3-worked-examples-h"><h2 id="topic-1-3-worked-examples-h">Worked examples</h2>
 <article class="card card--example" id="topic-1-3-example-1--distance-midpoint-gradient"><header class="card-head"><span class="badge">Example 1</span><h3>Distance, midpoint, gradient</h3></header><div class="card-body">
 <p><em>Points $A(-1,4)$ and $B(5,-2)$. Find the distance $AB$, the midpoint of $AB$, and the gradient of $AB$.</em></p>
+<p>Use distance $=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$, midpoint $=$ the average of the coordinates, and gradient $=\dfrac{y_2-y_1}{x_2-x_1}$. Keep the brackets round negative coordinates.</p>
 <p>Distance: $\sqrt{(5-(-1))^2+(-2-4)^2}=$ $\sqrt{36+36}=$ $\sqrt{72}=$ $6\sqrt2$.
 Midpoint: $\left(\dfrac{-1+5}{2},\dfrac{4-2}{2}\right)= (2,1)$.
 Gradient: $\dfrac{-2-4}{5-(-1)}=$ $\dfrac{-6}{6}= -1$.</p>
@@ -3577,16 +3578,17 @@ Gradient: $\dfrac{-2-4}{5-(-1)}=$ $\dfrac{-6}{6}= -1$.</p>
 </div></article>
 <article class="card card--example" id="topic-1-3-example-3--expanded-circle-equation--centre-radius-form"><header class="card-head"><span class="badge">Example 3</span><h3>Expanded circle equation → centre-radius form</h3></header><div class="card-body">
 <p><em>Find the centre and radius of the circle $x^2+y^2-8x+2y+8=0$.</em></p>
-<p>Complete the square twice: $(x-4)^2-16+(y+1)^2-1+8=$ $0 \implies$ $(x-4)^2+(y+1)^2= 9$.</p>
+<p>Complete the square twice: $x^2-8x=(x-4)^2-16$ and $y^2+2y=(y+1)^2-1$, so $(x-4)^2-16+(y+1)^2-1+8=$ $0 \implies$ $(x-4)^2+(y+1)^2= 9$.</p>
 <p>Centre $(4,-1)$, radius $3$. <em>(Read directly from the expanded form as a shortcut check: centre $=(-g,-f)=(4,-1)$ ✓, radius $=\sqrt{g^2+f^2-c}=$ $\sqrt{16+1-8}=$ $\sqrt9= 3$ ✓.)</em></p>
 </div></article>
 <article class="card card--example" id="topic-1-3-example-4--circle-from-diameter-endpoints-two-methods"><header class="card-head"><span class="badge">Example 4</span><h3>Circle from diameter endpoints, two methods</h3></header><div class="card-body">
 <p><em>Find the equation of the circle with diameter endpoints $(1,2)$ and $(7,10)$.</em></p>
 <p><strong>Standard method:</strong> centre $=$ midpoint $=(4,6)$. Diameter $=\sqrt{6^2+8^2}=$ $\sqrt{100}= 10$, so radius $=5$. Equation: $(x-4)^2+(y-6)^2=25$.</p>
-<p><strong>Semicircle-property method:</strong> $(x-1)(x-7)+(y-2)(y-10)=0$. Expanding: $x^2-8x+7+y^2-12y+20=$ $0 \implies$ $x^2+y^2-8x-12y+27= 0$. Checking this matches the standard answer: $(x-4)^2+(y-6)^2=$ $25 \implies$ $x^2-8x+16+y^2-12y+36=$ $25 \implies$ $x^2+y^2-8x-12y+27= 0$ ✓ — identical.</p>
+<p><strong>Semicircle-property method:</strong> any point $(x,y)$ on the circle sees the diameter at a right angle (angle in a semicircle), so the two lines to the ends are perpendicular. Their gradients multiply to $-1$: $\dfrac{y-2}{x-1}\times\dfrac{y-10}{x-7}= -1$, which rearranges to $(x-1)(x-7)+(y-2)(y-10)=0$. Expanding: $x^2-8x+7+y^2-12y+20=$ $0 \implies$ $x^2+y^2-8x-12y+27= 0$. Checking this matches the standard answer: $(x-4)^2+(y-6)^2=$ $25 \implies$ $x^2-8x+16+y^2-12y+36=$ $25 \implies$ $x^2+y^2-8x-12y+27= 0$ ✓ — identical.</p>
 </div></article>
 <article class="card card--example" id="topic-1-3-example-5--circle-through-three-points"><header class="card-head"><span class="badge">Example 5</span><h3>Circle through three points</h3></header><div class="card-body">
 <p><em>Find the centre and radius of the circle through $A(-1,0)$, $B(3,4)$, $C(3,-4)$.</em></p>
+<p>The centre is the same distance from $A$, $B$ and $C$, so it lies on the perpendicular bisector of every chord. Find two of them and intersect.</p>
 <p>Perpendicular bisector of $BC$: since $B$ and $C$ share $x=3$, $BC$ is vertical, so its perpendicular bisector is the horizontal line through their midpoint $(3,0)$: the line $y=0$.</p>
 <p>Perpendicular bisector of $AB$: midpoint $(1,2)$; gradient of $AB=\dfrac{4-0}{3-(-1)}=1$, so perpendicular gradient $=-1$. Line: $y-2= -(x-1) \implies y= -x+3$.</p>
 <p>Solve simultaneously: $y=0$ and $y=-x+3 \implies x=3$. Centre $=(3,0)$.</p>
@@ -3595,7 +3597,7 @@ Gradient: $\dfrac{-2-4}{5-(-1)}=$ $\dfrac{-6}{6}= -1$.</p>
 <article class="card card--example" id="topic-1-3-example-6--line-meets-circle-surd-coordinates-exact-chord-length"><header class="card-head"><span class="badge">Example 6</span><h3>Line meets circle (surd coordinates, exact chord length)</h3></header><div class="card-body">
 <p><em>The line $y=2x+5$ intersects the circle $x^2+y^2=30$ at points $A$ and $B$. Find the coordinates of $A$ and $B$ in surd form, and the exact length of $AB$.</em></p>
 <p>Substitute: $x^2+(2x+5)^2=$ $30 \implies$ $x^2+4x^2+20x+25=$ $30 \implies$ $5x^2+20x-5=$ $0 \implies$ $x^2+4x-1= 0$.</p>
-<p>Formula: $x= \dfrac{-4\pm\sqrt{16+4}}{2}=$ $\dfrac{-4\pm\sqrt{20}}{2}=$ $-2\pm\sqrt5$.</p>
+<p>Formula, with $b^2-4ac=16-4(1)(-1)=20$: $x= \dfrac{-4\pm\sqrt{16+4}}{2}=$ $\dfrac{-4\pm\sqrt{20}}{2}=$ $-2\pm\sqrt5$.</p>
 <p>$y=2x+5$: for $x=-2+\sqrt5$, $y= 2(-2+\sqrt5)+5=$ $1+2\sqrt5$; for $x=-2-\sqrt5$, $y=1-2\sqrt5$.</p>
 <p>$$\begin{aligned}A &amp;=(-2+\sqrt5,\ 1+2\sqrt5), \qquad B \\ &amp;=(-2-\sqrt5,\ 1-2\sqrt5)\end{aligned}$$</p>
 <p>Chord length: $\Delta x=2\sqrt5$, $\Delta y=4\sqrt5$. $AB= \sqrt{(2\sqrt5)^2+(4\sqrt5)^2}=$ $\sqrt{20+80}=$ $\sqrt{100}= 10$.</p>
@@ -3615,8 +3617,8 @@ Checking against the example above: $A=1$, $\Delta=20$, $m= 2 \implies AB=$ $\sq
 <article class="card card--example" id="topic-1-3-example-8--tangent-from-a-point-not-on-the-circle"><header class="card-head"><span class="badge">Example 8</span><h3>Tangent from a point <em>not</em> on the circle</h3></header><div class="card-body">
 <p><em>Find the two values of $m$ for which the line through $(13,0)$ with gradient $m$ is a tangent to the circle $x^2+y^2=25$.</em></p>
 <p>Here you don't know the point of contact, so Step 7's perpendicular-radius trick has nothing to anchor to — use the discriminant method instead.</p>
-<p>Line: $y=m(x-13)$. Substitute: $x^2+m^2(x-13)^2=$ $25 \implies$ $(1+m^2)x^2-26m^2x+(169m^2-25)= 0$.</p>
-<p>Tangent $\implies \Delta=0$: $(26m^2)^2-4(1+m^2)(169m^2-25)= 0$.</p>
+<p>Line: $y=m(x-13)$. Substitute, using $(x-13)^2=x^2-26x+169$: $x^2+m^2(x-13)^2=$ $25 \implies$ $(1+m^2)x^2-26m^2x+(169m^2-25)= 0$.</p>
+<p>A tangent touches the circle at exactly <strong>one</strong> point, so this quadratic must have one repeated root. Tangent $\implies \Delta=0$: $(26m^2)^2-4(1+m^2)(169m^2-25)= 0$.</p>
 <p>Expand: $676m^4-4\left[169m^4+144m^2-25\right]=$ $0 \implies$ $676m^4-676m^4-576m^2+100=$ $0 \implies$ $576m^2=$ $100 \implies m^2=$ $\dfrac{25}{144}$</p>
 <p>$$m=\pm\frac{5}{12}$$</p>
 </div></article>

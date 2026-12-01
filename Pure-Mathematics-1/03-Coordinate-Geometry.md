@@ -538,6 +538,8 @@ flowchart TD
 
 *Points $A(-1,4)$ and $B(5,-2)$. Find the distance $AB$, the midpoint of $AB$, and the gradient of $AB$.*
 
+Use distance $=\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$, midpoint $=$ the average of the coordinates, and gradient $=\dfrac{y_2-y_1}{x_2-x_1}$. Keep the brackets round negative coordinates.
+
 Distance: $\sqrt{(5-(-1))^2+(-2-4)^2}=\sqrt{36+36}=\sqrt{72}=6\sqrt2$.
 Midpoint: $\left(\dfrac{-1+5}{2},\dfrac{4-2}{2}\right)=(2,1)$.
 Gradient: $\dfrac{-2-4}{5-(-1)}=\dfrac{-6}{6}=-1$.
@@ -556,7 +558,7 @@ Perpendicular bisector: midpoint of $PQ$ is $(4,3)$; perpendicular gradient $=\d
 
 *Find the centre and radius of the circle $x^2+y^2-8x+2y+8=0$.*
 
-Complete the square twice: $(x-4)^2-16+(y+1)^2-1+8=0 \implies (x-4)^2+(y+1)^2=9$.
+Complete the square twice: $x^2-8x=(x-4)^2-16$ and $y^2+2y=(y+1)^2-1$, so $(x-4)^2-16+(y+1)^2-1+8=0 \implies (x-4)^2+(y+1)^2=9$.
 
 Centre $(4,-1)$, radius $3$. *(Read directly from the expanded form as a shortcut check: centre $=(-g,-f)=(4,-1)$ ✓, radius $=\sqrt{g^2+f^2-c}=\sqrt{16+1-8}=\sqrt9=3$ ✓.)*
 
@@ -566,11 +568,13 @@ Centre $(4,-1)$, radius $3$. *(Read directly from the expanded form as a shortcu
 
 **Standard method:** centre $=$ midpoint $=(4,6)$. Diameter $=\sqrt{6^2+8^2}=\sqrt{100}=10$, so radius $=5$. Equation: $(x-4)^2+(y-6)^2=25$.
 
-**Semicircle-property method:** $(x-1)(x-7)+(y-2)(y-10)=0$. Expanding: $x^2-8x+7+y^2-12y+20=0 \implies x^2+y^2-8x-12y+27=0$. Checking this matches the standard answer: $(x-4)^2+(y-6)^2=25 \implies x^2-8x+16+y^2-12y+36=25 \implies x^2+y^2-8x-12y+27=0$ ✓ — identical.
+**Semicircle-property method:** any point $(x,y)$ on the circle sees the diameter at a right angle (angle in a semicircle), so the two lines to the ends are perpendicular. Their gradients multiply to $-1$: $\dfrac{y-2}{x-1}\times\dfrac{y-10}{x-7}=-1$, which rearranges to $(x-1)(x-7)+(y-2)(y-10)=0$. Expanding: $x^2-8x+7+y^2-12y+20=0 \implies x^2+y^2-8x-12y+27=0$. Checking this matches the standard answer: $(x-4)^2+(y-6)^2=25 \implies x^2-8x+16+y^2-12y+36=25 \implies x^2+y^2-8x-12y+27=0$ ✓ — identical.
 
 ### Example 5 — Circle through three points
 
 *Find the centre and radius of the circle through $A(-1,0)$, $B(3,4)$, $C(3,-4)$.*
+
+The centre is the same distance from $A$, $B$ and $C$, so it lies on the perpendicular bisector of every chord. Find two of them and intersect.
 
 Perpendicular bisector of $BC$: since $B$ and $C$ share $x=3$, $BC$ is vertical, so its perpendicular bisector is the horizontal line through their midpoint $(3,0)$: the line $y=0$.
 
@@ -586,7 +590,7 @@ Radius $=$ distance from $(3,0)$ to $A(-1,0)$: $\sqrt{(3-(-1))^2+0^2}=4$. *(Chec
 
 Substitute: $x^2+(2x+5)^2=30 \implies x^2+4x^2+20x+25=30 \implies 5x^2+20x-5=0 \implies x^2+4x-1=0$.
 
-Formula: $x=\dfrac{-4\pm\sqrt{16+4}}{2}=\dfrac{-4\pm\sqrt{20}}{2}=-2\pm\sqrt5$.
+Formula, with $b^2-4ac=16-4(1)(-1)=20$: $x=\dfrac{-4\pm\sqrt{16+4}}{2}=\dfrac{-4\pm\sqrt{20}}{2}=-2\pm\sqrt5$.
 
 $y=2x+5$: for $x=-2+\sqrt5$, $y=2(-2+\sqrt5)+5=1+2\sqrt5$; for $x=-2-\sqrt5$, $y=1-2\sqrt5$.
 
@@ -620,9 +624,9 @@ $x$-intercept ($y=0$): $x=9$. $y$-intercept ($x=0$): $y=12$. Area of the right-a
 
 Here you don't know the point of contact, so Step 7's perpendicular-radius trick has nothing to anchor to — use the discriminant method instead.
 
-Line: $y=m(x-13)$. Substitute: $x^2+m^2(x-13)^2=25 \implies (1+m^2)x^2-26m^2x+(169m^2-25)=0$.
+Line: $y=m(x-13)$. Substitute, using $(x-13)^2=x^2-26x+169$: $x^2+m^2(x-13)^2=25 \implies (1+m^2)x^2-26m^2x+(169m^2-25)=0$.
 
-Tangent $\implies \Delta=0$: $(26m^2)^2-4(1+m^2)(169m^2-25)=0$.
+A tangent touches the circle at exactly **one** point, so this quadratic must have one repeated root. Tangent $\implies \Delta=0$: $(26m^2)^2-4(1+m^2)(169m^2-25)=0$.
 
 Expand: $676m^4-4\left[169m^4+144m^2-25\right]=0 \implies 676m^4-676m^4-576m^2+100=0 \implies 576m^2=100 \implies m^2=\dfrac{25}{144}$
 
