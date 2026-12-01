@@ -83,3 +83,4 @@ One line per chapter, written by the loop in `prompts/rounding-loop.md` (tracker
 - P1.4 Circular measure: 13 values checked. 1 error: A5 segment area 8.45 → 8.46 cm² (early rounding of the triangle area). 3 tidies: A6 19.31 → 19.3 cm, A8 28.16 → 28.2 cm² (3 s.f.), A9 now tests theta = 1.475 to justify 1.48 to 2 d.p.
 - P1.5 Trigonometry: 12 values checked. 0 errors. 3 tidies to the standard accuracy: A8 71.57°/251.57° → 71.6°/251.6°; R2 1.949 → 1.95; R5 39.35°/129.35° → 39.3°/129.3°, with a note on the double-rounding trap (39.345 must not become 39.4).
 - M9 Work-energy principle and power: 11 values checked (4 practice answers, 5 sample questions). 0 errors, 0 tidies.
+- P1.1 Quadratics: 7 values checked (A9, the hidden tan quadratic). 0 errors, 0 tidies.
