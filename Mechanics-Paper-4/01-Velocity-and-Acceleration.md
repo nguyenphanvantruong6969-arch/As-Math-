@@ -510,17 +510,22 @@ $u=-15$ and $v=-9$ (still negative, but smaller in size). $a=\dfrac{v-u}t=\dfrac
 
 *A particle starts at $4\,\text{m}\,\text{s}^{-1}$ and accelerates at $3\,\text{m}\,\text{s}^{-2}$ for $5\,\text{s}$. Find its final velocity and the distance travelled.*
 
+Known: $u=4$, $a=3$, $t=5$. For $v$, use the equation without $s$; for $s$, use the one without $v$, so an early slip in $v$ cannot spoil $s$.
 $$v=u+at=4+3(5)=19\,\text{m}\,\text{s}^{-1} \qquad\qquad s=ut+\tfrac12at^2=4(5)+\tfrac12(3)(25)=20+37.5=57.5\,\text{m}$$
 
 ### Example 4 — SUVAT: braking time and distance (§1.3)
 
 *A cyclist travelling at $12\,\text{m}\,\text{s}^{-1}$ brakes with a constant deceleration of $2.5\,\text{m}\,\text{s}^{-2}$. Find (a) the time to stop, (b) the distance travelled while braking.*
 
-(a) $0=12-2.5t \implies t=4.8\,\text{s}$. (b) $s=\dfrac{(12+0)}2\times4.8=6\times4.8=28.8\,\text{m}$.
+Take the direction of motion as positive: $u=12$, $v=0$ (it stops), and $a=-2.5$ (a deceleration is a negative acceleration).
+
+(a) $v=u+at$: $0=12-2.5t \implies t=4.8\,\text{s}$. (b) Now $u$, $v$ and $t$ are all known, so use $s=\dfrac{(u+v)}2t$: $s=\dfrac{(12+0)}2\times4.8=6\times4.8=28.8\,\text{m}$.
 
 ### Example 5 — Multi-stage displacement–time graph (§1.4)
 
 *A particle's displacement from $O$ rises from $0$ to $20\,\text{m}$ over the first $4\,\text{s}$, stays at $20\,\text{m}$ for the next $3\,\text{s}$, then falls to $-10\,\text{m}$ over the next $6\,\text{s}$. Find the velocity in each phase, and the total distance travelled.*
+
+Velocity is the gradient of a displacement–time graph: change in displacement $\div$ time taken.
 
 Phase 1: $v=\dfrac{20}4=5\,\text{m}\,\text{s}^{-1}$. Phase 2: $v=0$ (at rest). Phase 3: $v=\dfrac{-10-20}6=-5\,\text{m}\,\text{s}^{-1}$.
 
@@ -536,13 +541,14 @@ Stage 2 distance $=3.2-1.2=2.0\,\text{km}$ in $10$ minutes $=\dfrac16\,\text{h}$
 
 *A car accelerates uniformly from rest to $15\,\text{m}\,\text{s}^{-1}$ in $5\,\text{s}$, holds $15\,\text{m}\,\text{s}^{-1}$ for $8\,\text{s}$, then decelerates uniformly to rest in $3\,\text{s}$. Find the total distance travelled.*
 
+Distance is the area under the velocity–time graph. Here that area is a triangle, then a rectangle, then a triangle:
 $$\underbrace{\tfrac12(5)(15)}_{37.5}+\underbrace{8(15)}_{120}+\underbrace{\tfrac12(3)(15)}_{22.5}=37.5+120+22.5=180\,\text{m}$$
 
 ### Example 8 — Sign-splitting: displacement vs. distance (§1.5)
 
 *A particle's velocity is $v=9-3t\,\text{m}\,\text{s}^{-1}$ for $0\leq t\leq5$. Find (a) its displacement after $5\,\text{s}$, (b) the total distance travelled after $5\,\text{s}$.*
 
-$v=0$ at $t=3$. On $[0,3]$: area $=\tfrac12(3)(9)=13.5$ (positive). On $[3,5]$: $v(5)=9-15=-6$; area $=\tfrac12(2)(6)=6$ (negative, so $-6$).
+Solve $9-3t=0$: $v=0$ at $t=3$. That is where the particle turns round, so split the area there. On $[0,3]$: area $=\tfrac12(3)(9)=13.5$ (positive). On $[3,5]$: $v(5)=9-15=-6$; area $=\tfrac12(2)(6)=6$ (negative, so $-6$).
 
 (a) displacement $=13.5-6=7.5\,\text{m}$. (b) total distance $=13.5+6=19.5\,\text{m}$.
 
@@ -949,7 +955,7 @@ A lion is watching a zebra from $35\,\text{m}$ behind it. Both are stationary. T
 
 **b.** Using the printed model: $\tfrac14t^2-5t+\tfrac{51}2=\tfrac14(t-10)^2+\tfrac12>0$, so the lion never catches the zebra; it is closest at $t=10\,\text{s}$, when the gap is $0.5\,\text{m}$.
 
-**Check against the stated data:** with the numbers as printed, zebra $-$ lion for $t>8$ works out as $\tfrac14t^2-\tfrac72t+\tfrac{63}4$, whose vertex ($t=7$) is before $t=8$ — so from the given data the gap is least ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) *before* $t=8$ and then grows. The printed expression appears to rest on slightly different data; either way the lion does **not** catch the zebra. Use this as practice in verifying a "show that" rather than trusting it.
+**Check against the stated data:** with the numbers as printed, zebra $-$ lion for $t>8$ works out as $\tfrac14t^2-\tfrac72t+\tfrac{63}4$, Its lowest point is at $t=7$, which is before $t=8$. So with the given data the gap is smallest ($\approx3.7\,\text{m}$ at $t=7.8\,\text{s}$) *before* $t=8$, and then it grows. The printed expression seems to use slightly different data. Either way, the lion does **not** catch the zebra. Use this as practice in checking a "show that" result instead of trusting it.
 
 </details>
 
@@ -1147,7 +1153,7 @@ The diagram shows the velocity–time graph for a particle $P$ which travels on 
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q2, Q5, Q7, and Q8 cold (the deceleration sign nuance, the multi-stage graph method, the sign-splitting trap, and handling a discontinuity — the question types most likely to trip you up on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q2, Q5, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover the sign of a deceleration, graphs with several stages, splitting the area where the velocity changes sign, and a sudden jump in velocity. These are the types most likely to catch you out on Paper 4.
 
 ## Further reading / real past-paper practice
 

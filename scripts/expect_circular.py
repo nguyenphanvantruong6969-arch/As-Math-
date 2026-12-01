@@ -3,7 +3,7 @@
 Coordinates come from r(cos a, sin a) for the stated angles (30/60/90 degree values worked on paper);
 function strings: circ:h,k,r2 (centre, squared radius) and poly:. Used by scripts/check_figures.py.
 """
-from math import cos, sin, sqrt
+from math import cos, sin, sqrt, tan
 
 CI = lambda h, k, r2: f"circ:{h:g},{k:g},{r2:g}"
 P = lambda *c: "poly:" + ",".join(f"{v:g}" for v in c)
@@ -46,4 +46,20 @@ EXPECT = {
     # 2r + r theta = 20 => A = 1/2 r (20 - 2r) = 10 r - r^2; A = 24: r^2 - 10 r + 24 = 0, r = 4, 6; vertex (5, 25)
     "fig-cm-reconstruct": [{"curves": [P(-1, 10, 0)],
         "points": {"r4": (4, 24, [P(-1, 10, 0)]), "r6": (6, 24, [P(-1, 10, 0)]), "peak": (5, 25, [P(-1, 10, 0)])}}],
+    # review R1 with P at the origin: Q(-2.5, -h), R(2.5, -h), h = PM = 5 sqrt3/2, arc r^2 = 75/4; X, Y at 240, 300 degrees
+    "fig-cm-rev-r1": [{"curves": [CI(0, 0, 18.75)],
+        "points": {"P": (0, 0, []), "Q": (-2.5, -2.5 * S3, []), "R": (2.5, -2.5 * S3, []),
+                   "M": (0, -2.5 * S3, [CI(0, 0, 18.75)]),
+                   "X": (-1.25 * S3, -3.75, [CI(0, 0, 18.75)]), "Y": (1.25 * S3, -3.75, [CI(0, 0, 18.75)])},
+        "shades": [(-2.5, 0), (0, 2.5)]}],
+    # review R3 drawn at alpha = 0.8: B(4,0), C(4, 4 tan 0.8); arc radius 2: E(2,0), D = 2(cos 0.8, sin 0.8)
+    "fig-cm-rev-r3": [{"curves": [CI(0, 0, 4)],
+        "points": {"A": (0, 0, []), "B": (4, 0, []), "C": (4, 4 * tan(0.8), []), "E": (2, 0, [CI(0, 0, 4)]),
+                   "D": (2 * cos(0.8), 2 * sin(0.8), [CI(0, 0, 4)])},
+        "shades": [(2 * cos(0.8), 4)]}],
+    # review R5 with theta = pi/3, r = 4: B(2, 2 sqrt3), C(2,0), AC = 2 so D = (2, 2)
+    "fig-cm-rev-r5": [{"curves": [CI(0, 0, 16), CI(2, 0, 4)],
+        "points": {"O": (0, 0, []), "A": (4, 0, [CI(0, 0, 16), CI(2, 0, 4)]), "B": (2, 2 * S3, [CI(0, 0, 16)]),
+                   "C": (2, 0, []), "D": (2, 2, [CI(2, 0, 4)])},
+        "shades": [(2, 4)]}],
 }

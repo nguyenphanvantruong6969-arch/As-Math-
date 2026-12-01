@@ -337,7 +337,8 @@ $$W=Fd=25\times8=200\,\text{J}$$
 
 *A force of $30\,\text{N}$ acts at $40°$ to the direction of motion of a particle, which moves $5\,\text{m}$. Find the work done.*
 
-$$W=30\times5\times\cos40°=150\times0.7660\approx114.9\,\text{J}$$
+Only the part of the force along the motion, $30\cos40°$, does work, so $W=Fd\cos\theta$:
+$$W=30\times5\times\cos40°=150\times0.7660\ldots\approx115\,\text{J}\ (3\text{ s.f.})$$
 
 ### Example 3 — Positive vs. negative work
 
@@ -357,6 +358,7 @@ The normal reaction acts straight up, at right angles ($\theta=90°$) to the hor
 
 *A particle of mass $3\,\text{kg}$ is raised $4\,\text{m}$ while its speed increases from $2\,\text{m}\,\text{s}^{-1}$ to $5\,\text{m}\,\text{s}^{-1}$. Find the change in GPE and the change in KE.*
 
+GPE gained $=mgh$ for a rise of $h$. KE $=\tfrac12mv^2$, so the change is final KE $-$ initial KE $=\tfrac12m(v^2-u^2)$:
 $$\Delta(\text{GPE})=mgh=3\times10\times4=120\,\text{J} \qquad\qquad \Delta(\text{KE})=\tfrac12(3)(5^2-2^2)=1.5\times21=31.5\,\text{J}$$
 
 ### Example 6 — Work–energy theorem, finding a final speed
@@ -378,7 +380,8 @@ The mass cancels, so every child reaches the same speed from the same height on 
 
 *A block of mass $5\,\text{kg}$ slides from rest down a rough plane inclined at $20°$ to the horizontal, travelling $4\,\text{m}$ along the slope, against a constant resistance of $6\,\text{N}$. Find its speed at the bottom.*
 
-Height dropped: $h=4\sin20°\approx1.368\,\text{m}$. Loss in GPE: $mgh=5(10)(1.368)\approx68.4\,\text{J}$. Work done against resistance: $6\times4=24\,\text{J}$.
+GPE uses the **vertical** drop, not the distance along the slope: $h=4\sin20°\approx1.368\,\text{m}$. Loss in GPE: $mgh=5(10)(1.368)\approx68.4\,\text{J}$. Work done against resistance: $6\times4=24\,\text{J}$.
+Energy balance: the GPE lost goes partly into KE and partly into work against the resistance, so KE gained $=$ GPE lost $-$ work against resistance:
 $$\text{gain in KE}=68.4-24=44.4\,\text{J}=\tfrac12(5)v^2=2.5v^2 \implies v^2=17.76 \implies v\approx4.21\,\text{m}\,\text{s}^{-1}$$
 
 ---
@@ -446,7 +449,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 *Why it matters:* rehearsal of the resistance-on-an-incline case, mirroring Example 8. *Watch out for:* using the $6\,\text{m}$ distance along the slope directly as the height, instead of first finding $h=6\sin25°$.
 
 **Q7 — Challenge (synthesis).** A particle of mass $2\,\text{kg}$ is projected up a rough plane inclined at $30°$ to the horizontal with initial speed $8\,\text{m}\,\text{s}^{-1}$, against a constant resistance of $5\,\text{N}$. Use energy methods to find the distance it travels up the slope before momentarily coming to rest.
-*Why it matters:* the hardest question type in this chapter — using the full energy balance (initial KE $=$ GPE gained $+$ work against resistance, since final KE is zero) to find a distance, rather than a speed. *Watch out for:* forgetting the KE at the start is not zero here (unlike Examples 7–8) — the particle begins in motion, and that initial KE is exactly what gets "spent" on GPE and resistance.
+*Why it matters:* the hardest question type in this chapter. You use the full energy balance to find a distance, not a speed: initial KE $=$ GPE gained $+$ work against resistance (the final KE is zero). *Watch out for:* the KE at the start. Unlike Examples 7–8, the particle starts moving, so its starting KE is **not** zero. That KE is what gets used up on GPE and resistance.
 
 ---
 
@@ -786,7 +789,7 @@ A ramp is inclined at an angle $\sin^{-1}0.1$ to the horizontal. A box of mass $
 <details>
 <summary>Worked solution</summary>
 
-**a.** $a=-10(0.1+0.05\sqrt{0.99})=-1.50\,\text{m}\,\text{s}^{-2}$, i.e. $1.50\,\text{m}\,\text{s}^{-2}$ down the ramp.
+**a.** $a=-10(0.1+0.05\sqrt{0.99})=-1.50\,\text{m}\,\text{s}^{-2}$, which means $1.50\,\text{m}\,\text{s}^{-2}$ down the ramp.
 
 **b.** $s=\dfrac{25}{2(1.4975)}\approx8.35\,\text{m}$.
 
@@ -838,7 +841,7 @@ Jack has mass $70\,\text{kg}$. He works as a 'human cannon ball'. Jack is projec
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, and Q7 cold (the combined GPE/KE calculation, energy loss to resistance on an incline, and the full energy-balance verification — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, and Q7 cold, without looking at the solutions, before moving on. They cover changes in both GPE and KE, energy lost to resistance on a slope, and the full energy balance. These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 

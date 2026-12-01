@@ -188,7 +188,7 @@ If a body's final velocity has the opposite sign to its starting velocity, that 
 
 **Kinetic energy before and after.** Momentum is conserved in every collision, but kinetic energy $\tfrac12mv^2$ is lost whenever the bodies coalesce or deform. Compute each side separately. Coalescence of $4$ kg at $6$ m/s with $2$ kg at rest: before $\tfrac12(4)(36)=72$ J, after $\tfrac12(6)(4^2)=48$ J, a loss of $24$ J. Separation with $v_A=-3$, $v_B=3$ for $2$ kg and $6$ kg: before $36$ J, after $9+27=36$ J, so nothing is lost (an elastic collision).
 
-**Finding an unknown from a kinetic-energy loss.** Write the speed after in terms of the unknown from momentum, then put it into the energy equation. Example: $4$ kg moving at $6$ m/s coalesces with a particle of mass $m$ at rest, losing $24$ J. After: $v=\dfrac{24}{4+m}$, so $72-\tfrac12(4+m)\dfrac{24^2}{(4+m)^2}=24$, i.e. $72-\dfrac{288}{4+m}=24$, giving $4+m=6$ and $m=2$ kg.
+**Finding an unknown from a kinetic-energy loss.** Write the speed after in terms of the unknown from momentum, then put it into the energy equation. Example: $4$ kg moving at $6$ m/s coalesces with a particle of mass $m$ at rest, losing $24$ J. After: $v=\dfrac{24}{4+m}$, so $72-\tfrac12(4+m)\dfrac{24^2}{(4+m)^2}=24$, which simplifies to $72-\dfrac{288}{4+m}=24$, giving $4+m=6$ and $m=2$ kg.
 
 **Wall rebounds.** A fixed wall cannot gain momentum noticeably, so the ball simply reverses its velocity and loses some speed. Take towards the wall as positive: a $0.5$ kg ball hits at $8$ m/s and rebounds at $6$ m/s. Change of momentum $=0.5(-6)-0.5(8)=-7$ kg m s$^{-1}$, so the wall exerts an impulse of $7$ N s. After a rebound the ball may meet another moving body, so re-do the momentum equation for each collision in turn (the speeds after the first become the speeds before the second).
 
@@ -398,6 +398,7 @@ flowchart TD
 
 *A ball of mass $0.5\,\text{kg}$ moves at $6\,\text{m}\,\text{s}^{-1}$. Find its momentum. It is then brought to rest and rebounds, moving at $4\,\text{m}\,\text{s}^{-1}$ in the opposite direction. Find its momentum in this second case.*
 
+Momentum is mass $\times$ velocity, $p=mv$. Velocity has a direction, so momentum does too; its unit is $\text{kg}\,\text{m}\,\text{s}^{-1}$ (the same as $\text{N}\,\text{s}$).
 $$p_1=0.5\times6=3\,\text{kg}\,\text{m}\,\text{s}^{-1}$$
 Taking the original direction as positive, the rebound velocity is $-4\,\text{m}\,\text{s}^{-1}$:
 $$p_2=0.5\times(-4)=-2\,\text{kg}\,\text{m}\,\text{s}^{-1}$$
@@ -407,12 +408,14 @@ The minus sign shows the momentum now points the opposite way.
 
 *A trolley of mass $3\,\text{kg}$ moving at $4\,\text{m}\,\text{s}^{-1}$ collides with a stationary trolley of mass $2\,\text{kg}$, and they couple together. Find their common velocity immediately after the collision.*
 
+Conservation of momentum: in a collision the two bodies push on each other equally and oppositely, so total momentum before $=$ total momentum after. Once coupled, they move as one $5\,\text{kg}$ body with velocity $v$:
 $$3\times4+2\times0=(3+2)v \implies 12=5v \implies v=2.4\,\text{m}\,\text{s}^{-1}$$
 
 ### Example 3 — Coalescing bodies, both moving in the same direction
 
 *A car of mass $800\,\text{kg}$ moving at $20\,\text{m}\,\text{s}^{-1}$ collides with a car of mass $1200\,\text{kg}$ moving at $5\,\text{m}\,\text{s}^{-1}$ in the same direction just ahead of it, and the two lock together on impact. Find their common velocity immediately after the collision.*
 
+Both cars move the same way, so both velocities are positive:
 $$800\times20+1200\times5=(800+1200)v \implies 16000+6000=2000v \implies v=\frac{22000}{2000}=11\,\text{m}\,\text{s}^{-1}$$
 
 ### Example 4 — Coalescing bodies moving towards each other
@@ -427,6 +430,7 @@ Positive, so the combined mass moves at $1.2\,\text{m}\,\text{s}^{-1}$ in the di
 
 *A ball of mass $2\,\text{kg}$ moving at $5\,\text{m}\,\text{s}^{-1}$ collides with a stationary ball of mass $3\,\text{kg}$. After the collision, the $2\,\text{kg}$ ball continues in the same direction at $1\,\text{m}\,\text{s}^{-1}$. Find the velocity of the $3\,\text{kg}$ ball after the collision.*
 
+The $2\,\text{kg}$ ball keeps going the same way, so its final velocity is $+1$ (no sign change). Total momentum before $=$ total after:
 $$2\times5+3\times0=2\times1+3v_2 \implies 10=2+3v_2 \implies v_2=\frac83\approx2.67\,\text{m}\,\text{s}^{-1}$$
 
 ### Example 6 — Separating bodies, with a direction reversal
@@ -764,7 +768,7 @@ Ball $X$ has mass $0.03\,\text{kg}$. It falls vertically from rest from a window
 <details>
 <summary>Worked solution</summary>
 
-**a.** $20t=30 \Rightarrow t=1.5\,\text{s}$. $X$: $15\,\text{m}\,\text{s}^{-1}$ down → $0.45\,\text{N s}$ down. $Y$: $20-15=5\,\text{m}\,\text{s}^{-1}$ up → $-0.05\,\text{N s}$ downward (i.e. $0.05$ upward).
+**a.** $20t=30 \Rightarrow t=1.5\,\text{s}$. $X$: $15\,\text{m}\,\text{s}^{-1}$ down → $0.45\,\text{N s}$ down. $Y$: $20-15=5\,\text{m}\,\text{s}^{-1}$ up → momentum $0.05\,\text{N s}$ upward. (Taking down as positive, this is $-0.05\,\text{N s}$.)
 
 **b.** $0.04v=0.45-0.05 \Rightarrow v=10\,\text{m}\,\text{s}^{-1}$ down, at height $30-11.25=18.75\,\text{m}$.
 $18.75=10t+5t^2 \Rightarrow t=\dfrac{-2+\sqrt{19}}2\approx1.18\,\text{s}$. Total $1.5+1.18=2.68\,\text{s}$. ✓
@@ -833,7 +837,7 @@ Ball $X$ has mass $30\,\text{g}$ and is moving at $0.51\,\text{m}\,\text{s}^{-1}
 
 **b.** Total momentum $=0.03(0.01)+0.06(-0.125)=-0.0072<0$. After impact $Y$ stays on the positive side of $X$, so $v_Y\ge v_X$; if $v_X\ge0$ then $v_Y\ge0$ too and the total would be $\ge0$ — contradiction. So $X$ moves in the negative direction.
 
-**c.** $-0.0072=0.03(-0.15)+0.06v_Y \Rightarrow v_Y=-0.045\,\text{m}\,\text{s}^{-1}$ (i.e. $0.045\,\text{m}\,\text{s}^{-1}$ in the negative direction).
+**c.** $-0.0072=0.03(-0.15)+0.06v_Y \Rightarrow v_Y=-0.045\,\text{m}\,\text{s}^{-1}$. The minus sign means $Y$ moves at $0.045\,\text{m}\,\text{s}^{-1}$ in the negative direction.
 
 </details>
 
@@ -859,7 +863,7 @@ Final: $X=0.1$, $Y=0.2$, $Z=0.8$ (all positive). Each ball is faster than the on
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, and Q7 cold (coalescing bodies approaching from opposite directions, a direction-reversal after separating, and correctly judging whether a reversal has occurred — the question types most likely to catch out a sign error on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q6, and Q7 cold, without looking at the solutions, before moving on. They cover bodies that join after meeting head-on, a body that bounces back, and deciding whether a body has changed direction. These are where sign errors happen most on Paper 4.
 
 ## Further reading / real past-paper practice
 

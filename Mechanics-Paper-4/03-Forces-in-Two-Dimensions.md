@@ -290,7 +290,7 @@ The mass cancels, so every particle slides down a smooth slope with the same acc
 
 **Resultant with a prescribed component.** Sometimes the question says what the resultant must look like and asks for a force. Example: forces of $8$ N along the $x$-axis and $P$ N at $60^\circ$ to it have a resultant whose $x$-component is $12$ N. Then $8+P\cos60^\circ=12$, so $P=8$ N, and the $y$-component is $8\sin60^\circ=4\sqrt3$ N. Write the component equation for the stated direction first, then solve.
 
-**Recovering a force, an angle and a mass.** A particle hangs from two strings with tensions $30$ N and $40$ N at right angles to each other. Their resultant balances the weight: $W=\sqrt{30^2+40^2}=50$ N, so the mass is $5$ kg. The $40$ N string makes angle $\theta$ with the vertical where $\cos\theta=\dfrac{40}{50}$, i.e. $\theta\approx36.9^\circ$. The $30$ N string is then $53.1^\circ$ from the vertical (the two angles add to $90^\circ$). Check by resolving: horizontally $40\sin36.9^\circ=24=30\sin53.1^\circ$, and vertically $40\cos36.9^\circ+30\cos53.1^\circ=32+18=50$ ✓.
+**Recovering a force, an angle and a mass.** A particle hangs from two strings with tensions $30$ N and $40$ N at right angles to each other. Their resultant balances the weight: $W=\sqrt{30^2+40^2}=50$ N, so the mass is $5$ kg. The $40$ N string makes angle $\theta$ with the vertical where $\cos\theta=\dfrac{40}{50}$, so $\theta\approx36.9^\circ$. The $30$ N string is then $53.1^\circ$ from the vertical (the two angles add to $90^\circ$). Check by resolving: horizontally $40\sin36.9^\circ=24=30\sin53.1^\circ$, and vertically $40\cos36.9^\circ+30\cos53.1^\circ=32+18=50$ ✓.
 
 **A horizontal push on a smooth slope.** Resolve along and across the slope for a block of weight $W$ pushed horizontally by $P$ on a slope of angle $\theta$: along, $P\cos\theta=W\sin\theta$; across, $R=W\cos\theta+P\sin\theta$. With $W=100$, $\sin\theta=0.6$: $P=75$ N and $R=80+45=125$ N.
 
@@ -373,6 +373,7 @@ flowchart TD
 
 *A force of $20\,\text{N}$ acts at $30°$ above the horizontal. Find its horizontal and vertical components.*
 
+The component next to the angle uses $\cos$; the one opposite the angle uses $\sin$.
 $$X=20\cos30°=10\sqrt3\approx17.3\,\text{N} \qquad\qquad Y=20\sin30°=10\,\text{N}$$
 
 ### Example 2 — Resultant of two perpendicular forces
@@ -385,14 +386,15 @@ $$R=\sqrt{8^2+6^2}=10\,\text{N} \qquad\qquad \theta=\arctan\!\left(\frac68\right
 
 *Forces of $10\,\text{N}$ (along the $x$-axis) and $10\,\text{N}$ at $60°$ above it act on a particle. Find the resultant.*
 
-Components sum to $(15,\ 5\sqrt3)$: $R=\sqrt{15^2+(5\sqrt3)^2}=\sqrt{300}=10\sqrt3\approx17.3\,\text{N}$, at $\theta=\arctan\!\left(\dfrac{5\sqrt3}{15}\right)=30°$. This is halfway between the two forces, as expected when they are equal in size.
+Add the components: $x$: $10+10\cos60°=10+5=15$; $y$: $0+10\sin60°=5\sqrt3$. So the resultant has components $(15,\ 5\sqrt3)$: $R=\sqrt{15^2+(5\sqrt3)^2}=\sqrt{300}=10\sqrt3\approx17.3\,\text{N}$, at $\theta=\arctan\!\left(\dfrac{5\sqrt3}{15}\right)=30°$. This is halfway between the two forces, as expected when they are equal in size.
 
 ### Example 4 — Three concurrent forces in equilibrium
 
 *A particle of weight $20\,\text{N}$ hangs in equilibrium, supported by two strings inclined at $30°$ and $60°$ to the horizontal. Find the tension in each.*
 
+In equilibrium the forces balance in every direction. Resolve horizontally (the two horizontal parts pull opposite ways) and vertically (the two upward parts hold up the weight):
 $$T_1\cos30°=T_2\cos60° \qquad\qquad T_1\sin30°+T_2\sin60°=20$$
-From the first: $T_2=\sqrt3T_1$. Substituting: $2T_1=20 \implies T_1=10\,\text{N}$, $T_2=10\sqrt3\approx17.3\,\text{N}$.
+From the first: $T_1\left(\tfrac{\sqrt3}2\right)=T_2\left(\tfrac12\right)$, so $T_2=\sqrt3T_1$. Substituting: $2T_1=20 \implies T_1=10\,\text{N}$, $T_2=10\sqrt3\approx17.3\,\text{N}$.
 
 ### Example 5 — Symmetric two-string equilibrium
 
@@ -404,12 +406,14 @@ By symmetry both tensions are equal, $T_1=T_2=T$, and their horizontal parts can
 
 *A particle of weight $30\,\text{N}$ rests on a smooth plane inclined at $40°$, held by a light string parallel to the plane. Find the tension and the normal reaction.*
 
+Resolve perpendicular to the plane (the reaction balances that part of the weight) and parallel to it (the tension balances the part of the weight pulling down the slope):
 $$R=30\cos40°\approx23.0\,\text{N} \qquad\qquad T=30\sin40°\approx19.3\,\text{N}$$
 
 ### Example 7 — Smooth inclined plane, sliding freely
 
 *A particle slides down a smooth plane inclined at $25°$, starting from rest. Find its acceleration.*
 
+The only force along the smooth slope is $mg\sin25°$, so $mg\sin25°=ma$. The mass cancels:
 $$a=g\sin25°=10(0.4226)\approx4.23\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 8 — Smooth inclined plane, equilibrium via a horizontal force
@@ -426,7 +430,9 @@ Perpendicular to the plane: $R=40\cos30°+P\sin30°\approx34.6+23.1(0.5)\approx4
 
 *A block of mass $6\,\text{kg}$ on a smooth plane inclined at $20°$ is pushed by a force of $25\,\text{N}$ acting parallel to the plane, up the slope. Find its acceleration.*
 
-$$25-mg\sin20°=ma \implies 25-6(10)(0.342)=6a \implies 25-20.5=6a \implies a=\frac{4.5}6=0.75\,\text{m}\,\text{s}^{-2}$$
+Up the slope as positive: the push acts up, the weight's component acts down.
+$$25-mg\sin20°=ma \implies 25-6(10)\sin20°=6a \implies 25-20.52=6a \implies a=\frac{4.479\ldots}6\approx0.746\,\text{m}\,\text{s}^{-2}$$
+(Rounding $60\sin20°$ to $20.5$ too early would give $0.75$, which is wrong to 3 s.f.)
 
 ---
 
@@ -482,7 +488,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 **Q2 — Foundation.** Forces of $9\,\text{N}$ due east and $12\,\text{N}$ due north act on a particle. Find the resultant.
 *Why it matters:* direct rehearsal of the component method for a resultant. *Watch out for:* giving the angle from the wrong reference direction.
 
-**Q3 — Intermediate.** A particle of weight $36\,\text{N}$ hangs in equilibrium, supported by two strings inclined at $40°$ and $50°$ to the horizontal. Find the tension in each.
+**Q3 — Intermediate.** A particle of weight $36\,\text{N}$ hangs in equilibrium, supported by two strings inclined at $40°$ and $50°$ to the horizontal. Find the tension $T_1$ in the string at $40°$ and the tension $T_2$ in the string at $50°$.
 *Why it matters:* a non-symmetric two-string case, mirroring Example 4. *Watch out for:* an early rounding error compounding through the simultaneous equations.
 
 **Q4 — Intermediate.** A particle of weight $50\,\text{N}$ hangs in equilibrium, supported symmetrically by two strings each inclined at $60°$ to the horizontal. Find the tension in each.
@@ -511,7 +517,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A2.** $R=\sqrt{9^2+12^2}=15\,\text{N}$, $\theta=\arctan\!\left(\dfrac{12}9\right)\approx53.1°$ north of east.
 
-**A3.** $T_1\cos40°=T_2\cos50° \implies T_1\approx0.8394\,T_2$. Vertical: $T_1\sin40°+T_2\sin50°=36 \implies 1.3056T_2\approx36 \implies T_2\approx27.6\,\text{N}$, $T_1\approx23.1\,\text{N}$.
+**A3.** $T_1\cos40°=T_2\cos50° \implies T_1=\dfrac{\cos50°}{\cos40°}T_2\approx0.8391\,T_2$. Vertical: $T_1\sin40°+T_2\sin50°=36 \implies 1.3054T_2\approx36 \implies T_2\approx27.6\,\text{N}$, $T_1\approx23.1\,\text{N}$.
 
 **A4.** By symmetry $T_1=T_2=T$: $2T\sin60°=50 \implies T=\dfrac{50}{2\times\frac{\sqrt3}2}=\dfrac{50}{\sqrt3}\approx28.9\,\text{N}$.
 
@@ -747,7 +753,9 @@ A girl can drag a stone block of mass $18\,\text{kg}$ up a slope at an angle of 
 <details>
 <summary>Worked solution</summary>
 
-$P=12.6+180\sin13^\circ\approx53.1\,\text{N}$; $M=\dfrac{53.1}{10\sin13^\circ}\approx23.6\,\text{kg}$.
+Her force: $P-18(10)\sin13^\circ=18(0.7) \Rightarrow P=12.6+180\sin13^\circ\approx53.1\,\text{N}$.
+
+The heaviest block she can still move has acceleration only just zero, so her force just balances its weight down the slope: $53.1=M(10)\sin13^\circ \Rightarrow M=\dfrac{53.1}{10\sin13^\circ}\approx23.6\,\text{kg}$.
 
 </details>
 
@@ -915,7 +923,7 @@ $\tfrac5{13}T_A+\tfrac45\cdot\tfrac{20}{13}T_A=\tfrac{21}{13}T_A=10.5 \Rightarro
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, and Q8 cold (the non-symmetric two-string case, combining an incline's acceleration with SUVAT, a non-parallel holding force, and an applied force plus gravity together — the question types most likely to appear as the hardest on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q6, Q7, and Q8 cold, without looking at the solutions, before moving on. They cover two strings at different angles, using a slope's acceleration in SUVAT, a holding force that is not parallel to the slope, and a push combined with gravity. These are often the hardest questions on Paper 4.
 
 ## Further reading / real past-paper practice
 

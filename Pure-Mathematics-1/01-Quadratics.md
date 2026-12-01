@@ -68,7 +68,7 @@ Keep this box open while you work through examples below — every method on thi
 
 ## Why this matters
 
-Quadratics rarely appear only as "solve this equation" questions. They are the **engine** hidden inside most other Pure 1 topics: a line-meets-circle question in coordinate geometry becomes a quadratic; a trig equation like $2\sin^2x+\sin x-1=0$ *is* a quadratic wearing a disguise; finding a stationary point in differentiation often ends in solving a quadratic. Getting completing-the-square and the discriminant genuinely automatic pays off across the whole syllabus, not just in the 5–8 marks directly labelled "quadratics" on Paper 1.
+Quadratics rarely appear only as "solve this equation" questions. They are hidden inside most other Pure 1 topics. Where a line meets a circle, you solve a quadratic. A trig equation like $2\sin^2x+\sin x-1=0$ *is* a quadratic in disguise. Finding a stationary point often ends with a quadratic. So if completing the square and the discriminant become automatic, it helps across the whole syllabus, not just in the 5–8 marks on Paper 1 labelled "quadratics".
 
 **Connections to other topics:**
 - **Coordinate geometry** — deciding if a line intersects, is tangent to, or misses a circle/curve uses exactly the discriminant workflow below.
@@ -120,7 +120,7 @@ so $x=-\dfrac12$ or $x=-3$.
 Work it out for $a=1$ first, since that's the version you'll do fastest under exam pressure:
 $$x^2+bx+c = \left(x+\frac{b}{2}\right)^2 - \frac{b^2}{4} + c$$
 
-**The rule in words:** halve the coefficient of $x$, put it inside the bracket with $x$, square the bracket, then subtract the square of what you added (because you weren't supposed to add anything) and tidy up with $c$.
+**The rule in words:** halve the coefficient of $x$ and put it in a bracket with $x$, then square the bracket. Squaring adds an extra number (the half-coefficient squared), so subtract it again. Finally, combine with $c$.
 
 When $a\neq 1$, factor $a$ out of the $x^2$ and $x$ terms first:
 $$ax^2+bx+c = a\left(x^2+\frac{b}{a}x\right)+c = a\left(x+\frac{b}{2a}\right)^2 - \frac{b^2}{4a}+c$$
@@ -464,7 +464,7 @@ Use $\leq/\geq$ (include the endpoints) whenever the original inequality was non
 
 **Mini example:** using the sketch of $y=x^2-2x-3$ from Step 5, the curve is below the axis between its roots, so $x^2-2x-3<0$ exactly when $-1<x<3$.
 
-**If the discriminant of (expression)$=0$ is $\leq0$, there are no two real critical values to sketch between** — the whole parabola lies on one side of the $x$-axis (just touching it once, at the vertex, if $\Delta=0$). In that case the inequality is either true for **every** real $x$ or true for **none**: check with a single test value (e.g. $x=0$), or read the sign directly from $a$ and the vertex.
+**If the discriminant is $\leq0$, there are no two critical values to sketch between.** The whole parabola is on one side of the $x$-axis; if $\Delta=0$ it just touches the axis at the vertex. Then the inequality is either true for **every** real $x$ or true for **none**. Check with one test value (for example $x=0$), or read the sign from $a$.
 
 **True for every real $x$.** "Positive for all $x$" needs the whole curve above the axis, so it must be u-shaped ($a>0$) **and** never reach the axis ($\Delta<0$). For "$\geq0$ for all $x$" touching is allowed, so $\Delta\leq0$ is enough. Completing the square gets there faster: $x^2-6x+k=(x-3)^2+(k-9)$ is positive for every $x$ exactly when its least value, $k-9$, is positive, that is $k>9$.
 
@@ -596,7 +596,7 @@ The graph below shows the filter at work. On the left, the quadratic in $u$ from
 **In plain words:** at a meeting point, both equations are true at the same time. Substituting one into the other gives a quadratic, and the number of roots of that quadratic is the number of meeting points.
 
 Given line $y=mx+c$ and curve $y=f(x)$:
-1. Substitute the line's $y$ into the curve's equation (or vice versa).
+1. Substitute the line's $y$ into the curve's equation. (You can also substitute the other way, from the curve into the line.)
 2. Rearrange into the standard form $Ax^2+Bx+C=0$.
 3. Compute $\Delta = B^2-4AC$.
 4. $\Delta>0$: two intersection points. $\Delta=0$: the line is a **tangent**. $\Delta<0$: the line **does not meet** the curve.
@@ -887,6 +887,7 @@ flowchart TD
 
 **Workflow:** Step 2 (complete the square) → read off the vertex → state the range.
 
+Halve the $x$-coefficient ($6\to3$) to get $(x+3)^2$. Expanding that gives an extra $3^2=9$, so take $9$ away again:
 $$x^2+6x-10 = (x+3)^2 - 9 - 10 = (x+3)^2-19$$
 
 Since $(x+3)^2 \geq 0$ for all real $x$, the least value of $f(x)$ is $-19$, occurring at $x=-3$. So $f(x) \geq -19$.
@@ -898,6 +899,7 @@ Since $(x+3)^2 \geq 0$ for all real $x$, the least value of $f(x)$ is $-19$, occ
 *Express $f(x)=x^2-2x+5$ and $g(x)=x^2+4x+13$ in completed square form, then express $g(x)$ in the form $f(x)+p x+q$.*
 
 $$f(x) = (x-1)^2+4 \qquad g(x)=(x+2)^2+9$$
+(For $f$: half of $-2$ is $-1$, and $5-1^2=4$. For $g$: half of $4$ is $2$, and $13-2^2=9$.)
 
 To write $g(x)$ in terms of $f(x)$: $g(x)-f(x) = (x^2+4x+13)-(x^2-2x+5) = 6x+8$, so $g(x)=f(x)+6x+8$.
 
@@ -911,9 +913,10 @@ To write $g(x)$ in terms of $f(x)$: $g(x)-f(x) = (x^2+4x+13)-(x^2-2x+5) = 6x+8$,
 
 Substitute: $mx-3 = 2x^2+5 \implies 2x^2-mx+8=0$.
 
-For the line **not** to meet the curve, this quadratic must have **no real roots**, i.e. $\Delta<0$:
+For the line **not** to meet the curve, this quadratic must have **no real roots**, so $\Delta<0$:
 $$\Delta = (-m)^2-4(2)(8) = m^2-64$$
 $$m^2-64<0 \implies m^2<64 \implies -8<m<8$$
+($m^2-64=(m-8)(m+8)$ is a U-shape in $m$, so it is negative only between its roots $-8$ and $8$. Don't write $m<\pm8$.)
 
 *(Style note: this is the actual structure of 9709/11/O/N/20 Q1 — a superb template for "does a line meet a curve" questions.)*
 
@@ -921,7 +924,7 @@ $$m^2-64<0 \implies m^2<64 \implies -8<m<8$$
 
 *Find the set of values of $x$ for which $2x^2-3x-9\leq 0$.*
 
-Solve $2x^2-3x-9=0$: using the formula, $x=\dfrac{3\pm\sqrt{9+72}}{4}=\dfrac{3\pm 9}{4}$, giving $x=3$ or $x=-1.5$.
+Solve $2x^2-3x-9=0$: here $a=2,\ b=-3,\ c=-9$, so $b^2-4ac=9-4(2)(-9)=9+72=81$. Using the formula, $x=\dfrac{3\pm\sqrt{9+72}}{4}=\dfrac{3\pm 9}{4}$, giving $x=3$ or $x=-1.5$.
 
 Since $a=2>0$ (u-shape) and the inequality is $\leq 0$ ("below the axis"), the solution is **between** the roots, endpoints included:
 $$-1.5 \leq x \leq 3$$
@@ -962,7 +965,7 @@ $$u=\frac13 \implies \sqrt{x}=\frac13 \implies x=\frac19$$
 
 *Solve $2^{2x}-3(2^x)+2=0$.*
 
-Let $u=2^x$ (Step 8). Then $u^2-3u+2=0 \implies (u-1)(u-2)=0 \implies u=1$ or $u=2$.
+Let $u=2^x$ (Step 8). Since $2^{2x}=\left(2^x\right)^2=u^2$, the equation becomes $u^2-3u+2=0 \implies (u-1)(u-2)=0 \implies u=1$ or $u=2$.
 
 Check both are achievable: $2^x>0$ always, so both $u=1$ and $u=2$ are valid.
 
@@ -975,8 +978,10 @@ Check both are achievable: $2^x>0$ always, so both $u=1$ and $u=2$ are valid.
 
 Rearrange the line: $y=\dfrac{1-2x}{5}$. Substitute into the curve:
 $$\frac{1-2x}{5}=\frac2x+5$$
-Multiply through by $5x$:
+Multiply through by $5x$ to clear both fractions ($x\neq0$, as the curve is undefined there):
 $$x(1-2x)=10+25x \implies x-2x^2=10+25x \implies 2x^2+24x+10=0 \implies x^2+12x+5=0$$
+
+Its discriminant is $12^2-4(1)(5)=124>0$, so there really are two intersection points $A$ and $B$.
 
 **Don't solve this for the individual roots** — for $x^2+12x+5=0$, the sum of the two roots is $-\dfrac{12}{1}=-12$ (sum of roots $=-\dfrac ba$, from Step 3), so:
 $$x_{\text{mid}}=\frac{x_A+x_B}{2}=\frac{-12}{2}=-6$$
@@ -1019,10 +1024,10 @@ Let $u=x^{1/3}$, so $x^{2/3}=u^2$ and $x=u^3$. Then $u^2-2u-8=0$, so $(u-4)(u+2)
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
 - **Only checking one sign of an unknown.** In discriminant-condition questions (like Example 3), many candidates only consider positive values of the parameter and miss the symmetric negative branch — always solve the full inequality/equation, don't eyeball it.
-- **Discriminant direction confusion.** Setting $\Delta>0$ when the question needs $\Delta<0$ (or vice versa) is one of the most reported errors — reread the question wording ("does not meet" = $\Delta<0$; "meets in two points" = $\Delta>0$; "is a tangent to" = $\Delta=0$) before writing the inequality.
+- **Discriminant direction confusion.** Using $\Delta>0$ when the question needs $\Delta<0$, or the other way round, is one of the most common errors. Reread the question wording ("does not meet" = $\Delta<0$; "meets in two points" = $\Delta>0$; "is a tangent to" = $\Delta=0$) before writing the inequality.
 - **Restarting from scratch instead of reusing earlier work.** In multi-part questions, many students re-derive the discriminant expression in a later part instead of reusing the quadratic they already formed — costs time, and sometimes marks if a sign gets changed in the process.
-- **Sign errors expanding brackets**, especially negative ones, e.g. wrongly expanding $-(x+3)^2$ or losing a minus sign when factoring $a$ out before completing the square.
-- **Inequality region errors.** Writing $x<p$ **and** $x>q$ (should be **or**) for an "outside the roots" answer, or vice versa — always sanity-check with a single test value.
+- **Sign errors expanding brackets**, especially with a minus sign in front, for example wrongly expanding $-(x+3)^2$ or losing a minus sign when factoring $a$ out before completing the square.
+- **Inequality region errors.** Writing $x<p$ **and** $x>q$ for an "outside the roots" answer (it should be **or**), or using **or** for a "between the roots" answer. Always check with one test value.
 - **Forgetting to reject impossible substitution values.** In hidden-quadratic questions, forgetting that $x^2\geq 0$, $2^x>0$, or $-1\leq \sin x\leq 1$ restricts which roots of $u$ are actually usable.
 
 ## From the examiner reports
@@ -1215,7 +1220,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Two questi
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q8, Q9, Q15 and R10/R11 cold (completing the square, line-meets-curve, the two hidden-quadratic variants, and the full "intersect → distance/midpoint → tangent" real-paper pattern — the question types most likely to reappear embedded inside later topics) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q3, Q5, Q8, Q9, Q15 and R10/R11 cold, without looking at the solutions, before moving on. They cover completing the square, where a line meets a curve, the two kinds of hidden quadratic, and the full exam pattern "find the intersections, then a distance or midpoint, then a tangent". These often reappear inside later topics.
 
 ## Further reading / real past-paper practice
 

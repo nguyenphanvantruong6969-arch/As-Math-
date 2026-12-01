@@ -273,9 +273,27 @@ def f_model():
         "again 13 &lt; t &lt; 17 in the second cycle.", wide=True)
 
 
+def f_rev_r1():
+    """Review R1: y = 1 + 2 sin x on 0..360 degrees (max 3 at 90, min -1 at 270, through (0, 1))."""
+    fr = Frame((-20, 380), (-2, 4), (50, 20, 400, 240))
+    body = "\n".join([
+        axes(fr, xticks=DEG, yticks=[-1, 1, 3]),
+        guide(fr, 0, 3, 360, 3), guide(fr, 0, -1, 360, -1),
+        trig_curve(fr, "sin", 2, 1, 0, 1, 0, 360),
+        point(fr, 0, 1, "point", "start"), point(fr, 90, 3, "point", "max"), point(fr, 270, -1, "point", "min"),
+    ])
+    return figure(
+        "fig-tr-rev-r1", (480, 300),
+        "Part of the graph of y = a + b sin x for x from 0 to 360 degrees. It starts at (0, 1) going up, reaches a maximum "
+        "of 3 at x = 90 and a minimum of minus 1 at x = 270, and is back at 1 at x = 360.",
+        [panel(fr, body)],
+        "<strong>Diagram for R1.</strong> Read the greatest and least values of y from the graph, then use "
+        "max = a + b and min = a − b.")
+
+
 FIGURES = {"unit_circle": f_unit_circle, "exact_triangles": f_exact_triangles, "sin_cos": f_sin_cos, "tan": f_tan,
            "transformed": f_transformed, "inverse": f_inverse, "equation": f_equation, "quadratic": f_quadratic,
-           "reconstruct": f_reconstruct, "model": f_model}
+           "reconstruct": f_reconstruct, "model": f_model, "rev_r1": f_rev_r1}
 
 
 def main(out_dir, apply_to=None):

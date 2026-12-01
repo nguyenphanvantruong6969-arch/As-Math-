@@ -239,7 +239,7 @@ Sometimes several forces act along the same line: a driving force, a pull and a 
 
 **Inverse dynamics from a stopping condition.** If the stopping distance or time is given, find the (negative) acceleration first, then the force. A $1000$ kg car brakes from $20$ m/s to rest in $40$ m: $0=20^2+2a(40)$ gives $a=-5$, so the (constant) braking resultant is $1000\times5=5000$ N, and the stopping time is $\dfrac{20}{5}=4$ s.
 
-**A cut string or cable.** At the instant the cable is cut the tension is $0$: only the weight acts, so $a=-10\ \mathrm{m\,s^{-2}}$ even if the crate is still moving upward. Example: a crate rising at $5$ m/s at height $10$ m: $h=10+5t-5t^2$. It rises until $v=5-10t=0$ ($t=0.5$ s, $h=11.25$ m) and lands when $t^2-t-2=0$, i.e. at $t=2$ s with $v=-15$ m/s.
+**A cut string or cable.** At the instant the cable is cut the tension is $0$: only the weight acts, so $a=-10\ \mathrm{m\,s^{-2}}$ even if the crate is still moving upward. Example: a crate rising at $5$ m/s at height $10$ m: $h=10+5t-5t^2$. It rises until $v=5-10t=0$ ($t=0.5$ s, $h=11.25$ m) and lands when $h=0$, which gives $t^2-t-2=0$, so $t=2$ s, with $v=-15$ m/s.
 
 <figure class="graph" id="fig-m2-vt-forces">
 <svg viewBox="0 0 560 400" width="100%" role="img" aria-label="A velocity–time graph for an 800 kg car with a constant 600 N resistance: speeding up at 2 m/s squared for 5 s, cruising at 10 m/s until t equals 15, then braking at 2.5 m/s squared to rest at t equals 19.">
@@ -415,12 +415,13 @@ The block's weight and the table's normal reaction both act on the **block**, so
 
 ### Example 2 — Mass and weight
 
-*Find the weight of a particle of mass $9\,\text{kg}$.* $\quad W=9\times10=90\,\text{N}$.
+*Find the weight of a particle of mass $9\,\text{kg}$.* $\quad W=mg=9\times10=90\,\text{N}$ (using $g=10$; weight is a force, so the unit is newtons, not kg).
 
 ### Example 3 — Basic equation of motion
 
 *A particle of mass $5\,\text{kg}$ is acted on by a resultant horizontal force of $12\,\text{N}$. Find its acceleration.*
 
+Newton's second law, $F=ma$, rearranged for $a$:
 $$a=\frac Fm=\frac{12}5=2.4\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 4 — Vertical motion: a lift, accelerating and decelerating
@@ -431,18 +432,20 @@ Taking "up" as positive:
 
 (a) $T-mg=ma \implies T=m(g+a)=650(10+1.8)=650(11.8)=7670\,\text{N}$.
 
-(b) Slowing down while moving up means the acceleration points down, so $a=-1.8\,\text{m}\,\text{s}^{-2}$. Then $T=650(10-1.8)=650(8.2)=5330\,\text{N}$.
+(b) Slowing down while moving up means the acceleration points down, so $a=-1.8\,\text{m}\,\text{s}^{-2}$. Then $T-650(10)=650(-1.8)$, so $T=650(10-1.8)=650(8.2)=5330\,\text{N}$.
 
 ### Example 5 — Vertical motion: falling against resistance
 
 *A particle of mass $2.5\,\text{kg}$ falls vertically from rest against a constant resistance of $5\,\text{N}$. Find its acceleration.*
 
+Take **down** as positive (the direction of motion). The weight acts down and the resistance acts up, against the motion:
 $$mg-\text{resistance}=ma \implies 2.5(10)-5=2.5a \implies 20=2.5a \implies a=8\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 6 — Horizontal motion: driving force and resistance together
 
 *A train of mass $4\times10^5\,\text{kg}$ travels along a straight horizontal track. Its engine provides a driving force of $150\,000\,\text{N}$, while resistance to motion totals $30\,000\,\text{N}$. Find its acceleration.*
 
+Resultant force $=$ driving force $-$ resistance (they act in opposite directions). Then $a=\dfrac{F}{m}$:
 $$a=\frac{150\,000-30\,000}{4\times10^5}=\frac{120\,000}{400\,000}=0.3\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 7 — Horizontal motion: several forces along one line
@@ -500,7 +503,7 @@ $$a=\frac{20-8-2}3=\frac{10}3\approx3.33\,\text{m}\,\text{s}^{-2}$$
 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.
 
-**Q1 — Foundation.** A book rests on a table, which rests on the floor. State the Newton's third law pair to the force exerted by the table on the floor.
+**Q1 — Foundation.** A book rests on a table, which rests on the floor. The table pushes down on the floor. State the force that forms a Newton's third law pair with this force.
 *Why it matters:* tests real understanding of the third law, not just the formula. *Watch out for:* naming a force that acts on the book instead of the floor/table pair.
 
 **Q2 — Foundation.** Find the weight of a particle of mass $14\,\text{kg}$.
@@ -977,7 +980,7 @@ Sketch: straight line from $(0,0)$ to $(1,10)$, then a shallower straight line t
 
 ## Spaced recall
 
-Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q1, Q4, and Q7 cold (correctly identifying a Newton's third-law pair, the vertical-motion sign convention, and multiple same-direction forces — the question types most likely to catch out a sign or conceptual error on the real Paper 4) before moving on.
+Revisit this chapter at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q1, Q4, and Q7 cold, without looking at the solutions, before moving on. They cover Newton's third-law pairs, choosing the positive direction in vertical motion, and several forces along one line. These are where sign errors and mix-ups happen most on Paper 4.
 
 ## Further reading / real past-paper practice
 

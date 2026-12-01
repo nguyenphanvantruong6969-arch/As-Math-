@@ -57,7 +57,7 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-This topic is where three earlier files converge. Sketching and transforming trig graphs is the **Functions** toolkit (Step 6/7 there) applied to a new family of curves. Inverse trig functions are literally **Functions Step 4** again — $\sin^{-1}$, $\cos^{-1}$, $\tan^{-1}$ exist *only* because the domain of $\sin$, $\cos$, $\tan$ has been restricted to make each one one-one, exactly the same move as restricting a quadratic's domain. And solving harder trig equations reuses the **hidden-quadratic** substitution from [Quadratics Step 8](01-Quadratics.md) directly — an equation like $3\sin^2\theta-5\cos\theta-1=0$ *is* a quadratic once you substitute $\sin^2\theta=1-\cos^2\theta$.
+This topic is where three earlier files converge. Sketching and transforming trig graphs is the **Functions** toolkit (Step 6/7 there) applied to a new family of curves. Inverse trig functions are **Functions Step 4** again. $\sin^{-1}$, $\cos^{-1}$ and $\tan^{-1}$ exist *only* because the domains of $\sin$, $\cos$ and $\tan$ are restricted to make each one one-one, just as you restrict a quadratic's domain. And harder trig equations use the **hidden-quadratic** substitution from [Quadratics Step 8](01-Quadratics.md). An equation like $3\sin^2\theta-5\cos\theta-1=0$ *is* a quadratic once you substitute $\sin^2\theta=1-\cos^2\theta$.
 
 **Connections to other topics:**
 - **Functions** — transformations of $y=\sin x$/$y=\cos x$/$y=\tan x$ use exactly the four building blocks from that file; inverse trig functions are that file's domain-restriction idea applied to trig functions specifically.
@@ -125,7 +125,7 @@ Picture a point on a circle of radius $1$ (the "unit circle"), at angle $\theta$
 1. Find the **reference angle** — the acute angle between the rotated line and the nearest $x$-axis ($0°/360°$ or $180°$).
 2. Use the **CAST rule** to fix the sign for the quadrant you're in, then the magnitude is just the same ratio of the reference angle.
 
-*E.g. for $210°$ (quadrant 3, between $180°$ and $270°$): reference angle $=210-180=30°$. Quadrant 3 → only Tan is positive. So $\sin210°=-\sin30°=-\dfrac12$, $\cos210°=-\cos30°=-\dfrac{\sqrt3}2$, $\tan210°=+\tan30°=\dfrac{1}{\sqrt3}$.*
+*For example, for $210°$ (quadrant 3, between $180°$ and $270°$): reference angle $=210-180=30°$. Quadrant 3 → only Tan is positive. So $\sin210°=-\sin30°=-\dfrac12$, $\cos210°=-\cos30°=-\dfrac{\sqrt3}2$, $\tan210°=+\tan30°=\dfrac{1}{\sqrt3}$.*
 
 <figure class="graph" id="fig-tr-unit-circle">
 <svg viewBox="0 0 460 400" width="100%" role="img" aria-label="The unit circle with the point P at an angle of 150 degrees, measured anticlockwise from the x-axis. P has x-coordinate minus root 3 over 2 and y-coordinate one half; a dashed vertical drops from P to the x-axis.">
@@ -343,7 +343,7 @@ $\sin x$, $\cos x$, $\tan x$ are all **many-one** over their full domain (they f
 | $\cos x$ | $0\leq x\leq\pi$ | $\cos^{-1}x$ | $-1\leq x\leq1$ | $0\leq\cos^{-1}x\leq\pi$ |
 | $\tan x$ | $-\dfrac\pi2<x<\dfrac\pi2$ | $\tan^{-1}x$ | $x\in\mathbb R$ | $-\dfrac\pi2<\tan^{-1}x<\dfrac\pi2$ |
 
-The syllabus explicitly says no deeper theory is expected here beyond recognising these as ordinary inverse functions — the domain/range swap rule from Functions applies unchanged (domain of the inverse $=$ range of the restricted original, and vice versa).
+The syllabus expects you only to treat these as ordinary inverse functions. The rule from Functions still applies: the domain of the inverse is the range of the restricted original, and the range of the inverse is the domain of the restricted original.
 
 **The value your calculator gives you for $\sin^{-1},\cos^{-1},\tan^{-1}$ is always this one "principal value"** — for equations, it is only the *starting point*, not necessarily the answer the question wants (see Step 8).
 
@@ -401,7 +401,7 @@ Identities are used to **simplify expressions** (replace $\tan\theta\cos\theta$ 
 ### Step 8 — Solving trigonometric equations, finding *all* solutions in a range
 
 1. **Isolate** the trig function: get the equation into the form $\sin(\dots)=k$, $\cos(\dots)=k$, or $\tan(\dots)=k$.
-2. If the argument isn't just $x$ (e.g. it's $2x$ or $x+30°$), **substitute** $u=$ that argument, and transform the given $x$-interval into the matching $u$-interval by applying the same operation to its endpoints.
+2. If the angle inside the trig function isn't just $x$ (for example $2x$ or $x+30°$), **substitute** $u=$ that argument, and transform the given $x$-interval into the matching $u$-interval by applying the same operation to its endpoints.
 3. Find the **principal value** $u_0$ using $\sin^{-1}k$, $\cos^{-1}k$, or $\tan^{-1}k$.
 4. Find the **second family** of solutions within one period, using symmetry:
    - $\sin$: the other solution is $180°-u_0$ (or $\pi-u_0$).
@@ -456,7 +456,7 @@ An equation mixing $\sin^2\theta$ (or $\cos^2\theta$) with $\cos\theta$ (or $\si
 3. **Reject any root of $u$ outside $[-1,1]$** for $\sin$/$\cos$ (no restriction for $\tan$, which can be any real number) — the same domain-check discipline as every hidden-quadratic question.
 4. Convert each valid $u$ back to $\theta$ using Step 8's full method, over the given interval.
 
-**Coordinates on the unit circle.** A point on the unit circle at angle $\theta$ (measured anticlockwise from the positive $x$-axis) is $(\cos\theta,\sin\theta)$, so the signs of $\cos$ and $\sin$ are just the signs of the $x$- and $y$-coordinates in that quadrant, and $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ is the gradient of the radius. For $150^\circ$ the reference angle is $30^\circ$, giving $\left(-\dfrac{\sqrt3}2,\dfrac12\right)$ and $\tan150^\circ=-\dfrac1{\sqrt3}$.
+**Coordinates on the unit circle.** A point on the unit circle at angle $\theta$ (measured anticlockwise from the positive $x$-axis) is $(\cos\theta,\sin\theta)$. So the sign of $\cos\theta$ is the sign of the $x$-coordinate, and the sign of $\sin\theta$ is the sign of the $y$-coordinate. $\tan\theta=\dfrac{\sin\theta}{\cos\theta}$ is the gradient of the radius. For $150^\circ$ the reference angle is $30^\circ$, giving $\left(-\dfrac{\sqrt3}2,\dfrac12\right)$ and $\tan150^\circ=-\dfrac1{\sqrt3}$.
 
 **Greatest and least values.** For $y=a\sin(bx+c)+d$ (or with $\cos$) the greatest value is $d+|a|$ and the least is $d-|a|$, reached when the trig function equals $\pm1$. Example: $y=5-4\cos2x$. Since $-1\leq\cos2x\leq1$, we get $1\leq y\leq9$. The maximum $9$ needs $\cos2x=-1$, so $2x=180^\circ$ and $x=90^\circ$; the minimum $1$ needs $\cos2x=1$, so $x=0^\circ$ or $180^\circ$ (in $0^\circ\leq x\leq180^\circ$).
 
@@ -663,11 +663,11 @@ $\cos^{-1}\left(-\dfrac{\sqrt3}2\right)$: need an angle in $[0,\pi]$ with cosine
 
 ### Example 4 — Transformations of trig graphs (syllabus examples)
 
-*Describe how the graphs of $y=3\sin x$, $y=1-\cos2x$, and $y=\tan\left(x+\dfrac\pi4\right)$ relate to $y=\sin x$, $y=\cos x$, $y=\tan x$ respectively.*
+*Describe how the graphs of $y=3\sin x$, $y=1-\cos2x$, and $y=\tan\left(x+\dfrac\pi4\right)$ relate to $y=\sin x$, $y=\cos x$ and $y=\tan x$, in that order.*
 
 $y=3\sin x$: stretch, scale factor $3$, parallel to the $y$-axis (amplitude becomes $3$).
 
-$y=1-\cos2x$: three combined moves, in this order since it's written outer-to-inner as $1+(-1)\cdot\cos(2x)$: **(1)** stretch $\cos x$ by scale factor $\dfrac12$ parallel to the $x$-axis (period $360°\to180°$), giving $\cos2x$; **(2)** reflect in the $x$-axis, giving $-\cos2x$; **(3)** translate by $\binom01$, giving $1-\cos2x$. Steps (2) and (3) are both $y$-direction operations combined with the one $x$-direction operation from step (1) — no same-axis ordering ambiguity here, since there's only one $x$-type move.
+$y=1-\cos2x$: three combined moves, in this order since it's written outer-to-inner as $1+(-1)\cdot\cos(2x)$: **(1)** stretch $\cos x$ by scale factor $\dfrac12$ parallel to the $x$-axis (period $360°\to180°$), giving $\cos2x$; **(2)** reflect in the $x$-axis, giving $-\cos2x$; **(3)** translate by $\binom01$, giving $1-\cos2x$. Steps (2) and (3) are both in the $y$-direction, and step (1) is the only $x$-direction move. So the order of the $x$-move and the $y$-moves doesn't matter here.
 
 $y=\tan\left(x+\dfrac\pi4\right)$: translation, vector $\binom{-\pi/4}{0}$ (left by $\dfrac\pi4$).
 
@@ -684,7 +684,7 @@ which is the right-hand side, as required.
 
 *Solve $\cos\theta=-\dfrac12$ for $0°\leq\theta\leq360°$.*
 
-Principal value: $\cos^{-1}\left(-\dfrac12\right)=120°$. Second family (cos): $-120°$, equivalently $360°-120°=240°$ within this range.
+Principal value: $\cos^{-1}\left(-\dfrac12\right)=120°$. Second family (cos): the cosine graph is symmetric about $\theta=0$, so $\cos(-120°)=\cos120°$, and $-120°+360°=240°$ is the value inside this range.
 
 Both lie in $[0°,360°]$: $$\theta=120° \text{ or } 240°$$
 
@@ -694,27 +694,28 @@ Both lie in $[0°,360°]$: $$\theta=120° \text{ or } 240°$$
 
 Isolate: $\sin2x=-\dfrac13$. Let $u=2x$; since $-\pi<x<\pi$, the transformed interval is $-2\pi<u<2\pi$.
 
-Principal value: $u_0=\sin^{-1}\left(-\dfrac13\right)\approx-0.3398$ rad. Second family (sin): $\pi-u_0\approx3.4814$ rad.
+Principal value: $u_0=\sin^{-1}\left(-\dfrac13\right)\approx-0.3398$ rad. Second family (sin): $\sin(\pi-u)=\sin u$, so $\pi-u_0\approx3.4814$ rad gives the same sine.
 
 Generate the full family within $(-2\pi,2\pi)$ by adding/subtracting $2\pi$:
 - From $u_0\approx-0.3398$: also $u_0+2\pi\approx5.9434$ (in range); $u_0-2\pi\approx-6.623$ (out of range).
 - From $\pi-u_0\approx3.4814$: also $(\pi-u_0)-2\pi\approx-2.8018$ (in range); $+2\pi$ takes it out of range.
 
 Four values of $u$ in range: $\approx-2.8018,\ -0.3398,\ 3.4814,\ 5.9434$. Convert back, $x=\dfrac u2$:
-$$x\approx-1.40,\ -0.17,\ 1.74,\ 2.97 \quad(\text{2 d.p., all confirmed inside } -\pi<x<\pi)$$
+$$x\approx-1.40,\ -0.170,\ 1.74,\ 2.97 \quad(\text{3 s.f., all confirmed inside } -\pi<x<\pi)$$
+Keep $4$ or more decimal places for $u$ until the last step, then round.
 
 ### Example 8 — Further trig equation, hidden quadratic (syllabus example)
 
 *Solve $3\sin^2\theta-5\cos\theta-1=0$ for $0°\leq\theta\leq360°$.*
 
-Use $\sin^2\theta=1-\cos^2\theta$ (Step 9): $3(1-\cos^2\theta)-5\cos\theta-1=0 \implies -3\cos^2\theta-5\cos\theta+2=0 \implies 3\cos^2\theta+5\cos\theta-2=0$.
+The equation mixes $\sin$ and $\cos$, so turn it into one ratio. Use $\sin^2\theta=1-\cos^2\theta$ (Step 9): $3(1-\cos^2\theta)-5\cos\theta-1=0 \implies -3\cos^2\theta-5\cos\theta+2=0 \implies 3\cos^2\theta+5\cos\theta-2=0$.
 
 Let $u=\cos\theta$: $3u^2+5u-2=0 \implies (3u-1)(u+2)=0 \implies u=\dfrac13$ or $u=-2$.
 
 **Domain check:** $u=-2$ is impossible since $\cos\theta\in[-1,1]$ always — reject it. Only $u=\dfrac13$ survives.
 
 $\cos\theta=\dfrac13$: principal value $\theta_0=\cos^{-1}\left(\dfrac13\right)\approx70.53°$. Second family (cos): $360°-70.53°=289.47°$. Both lie in $[0°,360°]$:
-$$\theta\approx70.53° \text{ or } 289.47°$$
+$$\theta\approx70.5° \text{ or } 289.5° \quad(\text{1 d.p., the usual accuracy for angles in degrees})$$
 
 ---
 
@@ -722,7 +723,7 @@ $$\theta\approx70.53° \text{ or } 289.47°$$
 
 - **Know the exact-values table cold, both directions** — given the angle, state the ratio, *and* given the ratio, recognise the angle. Half of this topic's marks are free once this is automatic.
 - **Draw the CAST diagram every time you need a general angle**, even mentally — trying to remember signs without it is where errors creep in.
-- **A quick self-check for the second family of solutions:** the two base solutions from Step 8.4 should always sum to $180°$ (sin case) or to $0°/360°$ (cos case) — this is a formula check only (it holds by construction, even starting from a wrong principal value), so it catches an arithmetic slip in the "subtract from $180°$" step itself, but it can't catch an incorrect principal value in the first place.
+- **A quick self-check for the second family of solutions:** the two base solutions from Step 8.4 should add up to $180°$ (sin) or to $360°$ (cos). This catches a slip in the "subtract from $180°$" (or $360°$) step. It cannot catch a wrong principal value, because the second solution is built from the first.
 - **Substitute for compound arguments *before* finding solutions, not after.** Trying to solve $\sin(2x)=k$ directly in terms of $x$ skips the crucial step of doubling the interval — always convert to $u$ first (Example 7).
 - **For "further" equations, check which function appears squared** — that's the one to eliminate using the identity, converting to a quadratic in the *other* function.
 - **$\tan$ only ever has one family of solutions per period** — don't go looking for a "second angle" the way you would for sin or cos; just add/subtract $180°$ ($\pi$).
@@ -735,8 +736,8 @@ $$\theta\approx70.53° \text{ or } 289.47°$$
 - **Forgetting solutions outside the "obvious" range** — stopping after finding the principal value and not generating the full family across the given interval (Step 8.5).
 - **Sign errors from skipping the CAST diagram** — guessing a sign for a general angle instead of checking the quadrant.
 - **Confusing degrees and radians mid-question** — especially when a question gives the interval in one unit but the natural working feels like the other; fix the unit before starting and stay in it throughout.
-- **Not rejecting an impossible root when solving a hidden quadratic** — e.g. accepting $\cos\theta=-2$ or $\sin\theta=3$ as if they had real solutions.
-- **Losing solutions by dividing an equation by a trig function that could be zero** — e.g. dividing $\sin\theta\cos\theta=\sin\theta$ by $\sin\theta$ loses the solutions where $\sin\theta=0$; factorise instead ($\sin\theta(\cos\theta-1)=0$).
+- **Not rejecting an impossible root when solving a hidden quadratic.** For example, accepting $\cos\theta=-2$ or $\sin\theta=3$ as if they had real solutions.
+- **Losing solutions by dividing an equation by a trig function that could be zero.** For example, dividing $\sin\theta\cos\theta=\sin\theta$ by $\sin\theta$ loses the solutions where $\sin\theta=0$; factorise instead ($\sin\theta(\cos\theta-1)=0$).
 - **Giving the calculator's principal value as the *only* answer** when the question asks for all solutions in a range — the principal value is a starting point, not the final answer.
 
 ## From the examiner reports
@@ -757,7 +758,7 @@ What Cambridge examiners report, session after session, about this topic. These 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.
 
 **Q1 — Foundation.** Without a calculator, find the exact values of $\sin120°$, $\cos225°$, and $\tan300°$.
-*Why it matters:* fluent reference-angle-plus-CAST work underlies every later question. *Watch out for:* getting the reference angle right but the sign wrong (or vice versa).
+*Why it matters:* fluent reference-angle-plus-CAST work underlies every later question. *Watch out for:* getting the reference angle right but the sign wrong, or the sign right but the angle wrong.
 
 **Q2 — Foundation.** Find the exact value of $\tan^{-1}(1)$ and $\sin^{-1}\left(-\dfrac{1}{\sqrt2}\right)$, in radians.
 *Why it matters:* respecting the principal-value range (especially for negative inputs) is tested directly. *Watch out for:* giving an answer outside $\left[-\frac\pi2,\frac\pi2\right]$ for $\sin^{-1}$.
@@ -804,7 +805,7 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A7.** $2(1-\cos^2\theta)+3\cos\theta=0 \implies -2\cos^2\theta+3\cos\theta+2=0 \implies 2\cos^2\theta-3\cos\theta-2=0 \implies (2\cos\theta+1)(\cos\theta-2)=0$. $\cos\theta=2$ is impossible — reject. $\cos\theta=-\dfrac12$: principal value $120°$; second family $360°-120°=240°$. $$\theta=120° \text{ or } 240°$$
 
-**A8.** $(\tan x-3)(\tan x+1)=0 \implies \tan x=3 \text{ or } \tan x=-1$. No domain restriction to check (tan can be any real number). $\tan x=3$: principal value $\approx71.57°$; tan repeats every $180°$, so also $71.57°+180°=251.57°$. $\tan x=-1$: principal value $-45°$ (out of range, used for reference); solutions at $180°-45°=135°$ and $135°+180°=315°$. All four, in $[0°,360°]$: $$x\approx71.57°,\ 135°,\ 251.57°,\ 315°$$
+**A8.** $(\tan x-3)(\tan x+1)=0 \implies \tan x=3 \text{ or } \tan x=-1$. No domain restriction to check (tan can be any real number). $\tan x=3$: principal value $\approx71.565°$; tan repeats every $180°$, so also $71.565°+180°=251.565°$. $\tan x=-1$: principal value $-45°$ (out of range, used for reference); solutions at $180°-45°=135°$ and $135°+180°=315°$. All four, in $[0°,360°]$: $$x\approx71.6°,\ 135°,\ 251.6°,\ 315° \quad(1\text{ d.p.})$$
 
 **A9.** $2(1-\sin^2x)+\sin x=1 \implies -2\sin^2x+\sin x+1=0 \implies 2\sin^2x-\sin x-1=0 \implies (2\sin x+1)(\sin x-1)=0$. $\sin x=1$: $x=90°$ (within range). $\sin x=-\dfrac12$: principal value $-30°$; solutions at $-30°$ itself and at $180°-(-30°)=210°$, which is out of $[-180°,180°]$ — its equivalent inside the range is $210°-360°=-150°$. Checking both fit $-180°\leq x\leq180°$: $-30°$ ✓, $-150°$ ✓. $$x=-150°,\ -30°,\ 90°$$
 
@@ -816,7 +817,42 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 An end-of-chapter review set for this topic, taken from the textbook. Eight questions carry exact Cambridge past-paper citations. These are real finals-level questions, several multi-part — treat this as the "final boss" set for the topic, to attempt once the practice set above feels comfortable.
 
-**R1. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q1, June 2014.*** The diagram shows part of the graph of $y=a+b\sin x$. State the values of the constants $a$ and $b$.
+**R1. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q1, June 2014.*** The diagram shows part of the graph of $y=a+b\sin x$. State the values of the constants $a$ and $b$. *(Diagram in words: the curve passes through $(0,1)$ going upwards, rises to a maximum of $y=3$ and falls to a minimum of $y=-1$.)*
+
+<figure class="graph" id="fig-tr-rev-r1">
+<svg viewBox="0 0 480 300" width="100%" role="img" aria-label="Part of the graph of y = a + b sin x for x from 0 to 360 degrees. It starts at (0, 1) going up, reaches a maximum of 3 at x = 90 and a minimum of minus 1 at x = 270, and is back at 1 at x = 360.">
+<g class="panel" data-frame="-20 380 -2 4 50 20 400 240">
+<path class="axis" d="M50 180H450"/>
+<path class="axis" d="M70 260V20"/>
+<path class="axis-head" d="M457 180L447 175.5L447 184.5Z"/>
+<path class="axis-head" d="M70 13L65.5 23L74.5 23Z"/>
+<text class="label label-sm" x="454" y="200" text-anchor="end">x</text>
+<text class="label label-sm" x="80" y="24">y</text>
+<path class="tick" d="M160 176.5V183.5"/>
+<text class="tick-num" x="160" y="198" text-anchor="middle">90</text>
+<path class="tick" d="M250 176.5V183.5"/>
+<text class="tick-num" x="250" y="198" text-anchor="middle">180</text>
+<path class="tick" d="M340 176.5V183.5"/>
+<text class="tick-num" x="340" y="198" text-anchor="middle">270</text>
+<path class="tick" d="M430 176.5V183.5"/>
+<text class="tick-num" x="430" y="198" text-anchor="middle">360</text>
+<path class="tick" d="M66.5 220H73.5"/>
+<text class="tick-num" x="59" y="224" text-anchor="end">−1</text>
+<path class="tick" d="M66.5 140H73.5"/>
+<text class="tick-num" x="59" y="144" text-anchor="end">1</text>
+<path class="tick" d="M66.5 60H73.5"/>
+<text class="tick-num" x="59" y="64" text-anchor="end">3</text>
+<text class="tick-num" x="62" y="197" text-anchor="end">0</text>
+<path class="guide" d="M70 60L430 60"/>
+<path class="guide" d="M70 220L430 220"/>
+<path class="curve" data-fn="sin:2,1,0,1" d="M70 140L70.5 139.3L71 138.6L71.5 137.9L72 137.2L72.5 136.5L73 135.8L73.5 135.1L74 134.4L74.5 133.7L75 133L75.5 132.3L76 131.6L76.5 130.9L77 130.3L77.5 129.6L78 128.9L78.5 128.2L79 127.5L79.5 126.8L80 126.1L80.5 125.4L81 124.7L81.5 124.1L82 123.4L82.5 122.7L83 122L83.5 121.3L84 120.6L84.5 120L85 119.3L85.5 118.6L86 117.9L86.5 117.3L87 116.6L87.5 115.9L88 115.3L88.5 114.6L89 114L89.5 113.3L90 112.6L90.5 112L91 111.3L91.5 110.7L92 110L92.5 109.4L93 108.7L93.5 108.1L94 107.5L94.5 106.8L95 106.2L95.5 105.6L96 104.9L96.5 104.3L97 103.7L97.5 103.1L98 102.4L98.5 101.8L99 101.2L99.5 100.6L100 100L100.5 99.4L101 98.8L101.5 98.2L102 97.6L102.5 97L103 96.4L103.5 95.8L104 95.3L104.5 94.7L105 94.1L105.5 93.5L106 93L106.5 92.4L107 91.9L107.5 91.3L108 90.7L108.5 90.2L109 89.7L109.5 89.1L110 88.6L110.5 88L111 87.5L111.5 87L112 86.5L112.5 86L113 85.4L113.5 84.9L114 84.4L114.5 83.9L115 83.4L115.5 82.9L116 82.5L116.5 82L117 81.5L117.5 81L118 80.5L118.5 80.1L119 79.6L119.5 79.2L120 78.7L120.5 78.3L121 77.8L121.5 77.4L122 77L122.5 76.5L123 76.1L123.5 75.7L124 75.3L124.5 74.9L125 74.5L125.5 74.1L126 73.7L126.5 73.3L127 72.9L127.5 72.5L128 72.2L128.5 71.8L129 71.4L129.5 71.1L130 70.7L130.5 70.4L131 70L131.5 69.7L132 69.4L132.5 69L133 68.7L133.5 68.4L134 68.1L134.5 67.8L135 67.5L135.5 67.2L136 66.9L136.5 66.6L137 66.4L137.5 66.1L138 65.8L138.5 65.6L139 65.3L139.5 65.1L140 64.8L140.5 64.6L141 64.4L141.5 64.1L142 63.9L142.5 63.7L143 63.5L143.5 63.3L144 63.1L144.5 62.9L145 62.7L145.5 62.5L146 62.4L146.5 62.2L147 62.1L147.5 61.9L148 61.7L148.5 61.6L149 61.5L149.5 61.3L150 61.2L150.5 61.1L151 61L151.5 60.9L152 60.8L152.5 60.7L153 60.6L153.5 60.5L154 60.4L154.5 60.4L155 60.3L155.5 60.2L156 60.2L156.5 60.1L157 60.1L157.5 60.1L158 60L158.5 60L159 60L159.5 60L160 60L160.5 60L161 60L161.5 60L162 60L162.5 60.1L163 60.1L163.5 60.1L164 60.2L164.5 60.2L165 60.3L165.5 60.4L166 60.4L166.5 60.5L167 60.6L167.5 60.7L168 60.8L168.5 60.9L169 61L169.5 61.1L170 61.2L170.5 61.3L171 61.5L171.5 61.6L172 61.7L172.5 61.9L173 62.1L173.5 62.2L174 62.4L174.5 62.5L175 62.7L175.5 62.9L176 63.1L176.5 63.3L177 63.5L177.5 63.7L178 63.9L178.5 64.1L179 64.4L179.5 64.6L180 64.8L180.5 65.1L181 65.3L181.5 65.6L182 65.8L182.5 66.1L183 66.4L183.5 66.6L184 66.9L184.5 67.2L185 67.5L185.5 67.8L186 68.1L186.5 68.4L187 68.7L187.5 69L188 69.4L188.5 69.7L189 70L189.5 70.4L190 70.7L190.5 71.1L191 71.4L191.5 71.8L192 72.2L192.5 72.5L193 72.9L193.5 73.3L194 73.7L194.5 74.1L195 74.5L195.5 74.9L196 75.3L196.5 75.7L197 76.1L197.5 76.5L198 77L198.5 77.4L199 77.8L199.5 78.3L200 78.7L200.5 79.2L201 79.6L201.5 80.1L202 80.5L202.5 81L203 81.5L203.5 82L204 82.5L204.5 82.9L205 83.4L205.5 83.9L206 84.4L206.5 84.9L207 85.4L207.5 86L208 86.5L208.5 87L209 87.5L209.5 88L210 88.6L210.5 89.1L211 89.7L211.5 90.2L212 90.7L212.5 91.3L213 91.9L213.5 92.4L214 93L214.5 93.5L215 94.1L215.5 94.7L216 95.3L216.5 95.8L217 96.4L217.5 97L218 97.6L218.5 98.2L219 98.8L219.5 99.4L220 100L220.5 100.6L221 101.2L221.5 101.8L222 102.4L222.5 103.1L223 103.7L223.5 104.3L224 104.9L224.5 105.6L225 106.2L225.5 106.8L226 107.5L226.5 108.1L227 108.7L227.5 109.4L228 110L228.5 110.7L229 111.3L229.5 112L230 112.6L230.5 113.3L231 114L231.5 114.6L232 115.3L232.5 115.9L233 116.6L233.5 117.3L234 117.9L234.5 118.6L235 119.3L235.5 120L236 120.6L236.5 121.3L237 122L237.5 122.7L238 123.4L238.5 124.1L239 124.7L239.5 125.4L240 126.1L240.5 126.8L241 127.5L241.5 128.2L242 128.9L242.5 129.6L243 130.3L243.5 130.9L244 131.6L244.5 132.3L245 133L245.5 133.7L246 134.4L246.5 135.1L247 135.8L247.5 136.5L248 137.2L248.5 137.9L249 138.6L249.5 139.3L250 140L250.5 140.7L251 141.4L251.5 142.1L252 142.8L252.5 143.5L253 144.2L253.5 144.9L254 145.6L254.5 146.3L255 147L255.5 147.7L256 148.4L256.5 149.1L257 149.7L257.5 150.4L258 151.1L258.5 151.8L259 152.5L259.5 153.2L260 153.9L260.5 154.6L261 155.3L261.5 155.9L262 156.6L262.5 157.3L263 158L263.5 158.7L264 159.4L264.5 160L265 160.7L265.5 161.4L266 162.1L266.5 162.7L267 163.4L267.5 164.1L268 164.7L268.5 165.4L269 166L269.5 166.7L270 167.4L270.5 168L271 168.7L271.5 169.3L272 170L272.5 170.6L273 171.3L273.5 171.9L274 172.5L274.5 173.2L275 173.8L275.5 174.4L276 175.1L276.5 175.7L277 176.3L277.5 176.9L278 177.6L278.5 178.2L279 178.8L279.5 179.4L280 180L280.5 180.6L281 181.2L281.5 181.8L282 182.4L282.5 183L283 183.6L283.5 184.2L284 184.7L284.5 185.3L285 185.9L285.5 186.5L286 187L286.5 187.6L287 188.1L287.5 188.7L288 189.3L288.5 189.8L289 190.3L289.5 190.9L290 191.4L290.5 192L291 192.5L291.5 193L292 193.5L292.5 194L293 194.6L293.5 195.1L294 195.6L294.5 196.1L295 196.6L295.5 197.1L296 197.5L296.5 198L297 198.5L297.5 199L298 199.5L298.5 199.9L299 200.4L299.5 200.8L300 201.3L300.5 201.7L301 202.2L301.5 202.6L302 203L302.5 203.5L303 203.9L303.5 204.3L304 204.7L304.5 205.1L305 205.5L305.5 205.9L306 206.3L306.5 206.7L307 207.1L307.5 207.5L308 207.8L308.5 208.2L309 208.6L309.5 208.9L310 209.3L310.5 209.6L311 210L311.5 210.3L312 210.6L312.5 211L313 211.3L313.5 211.6L314 211.9L314.5 212.2L315 212.5L315.5 212.8L316 213.1L316.5 213.4L317 213.6L317.5 213.9L318 214.2L318.5 214.4L319 214.7L319.5 214.9L320 215.2L320.5 215.4L321 215.6L321.5 215.9L322 216.1L322.5 216.3L323 216.5L323.5 216.7L324 216.9L324.5 217.1L325 217.3L325.5 217.5L326 217.6L326.5 217.8L327 217.9L327.5 218.1L328 218.3L328.5 218.4L329 218.5L329.5 218.7L330 218.8L330.5 218.9L331 219L331.5 219.1L332 219.2L332.5 219.3L333 219.4L333.5 219.5L334 219.6L334.5 219.6L335 219.7L335.5 219.8L336 219.8L336.5 219.9L337 219.9L337.5 219.9L338 220L338.5 220L339 220L339.5 220L340 220L340.5 220L341 220L341.5 220L342 220L342.5 219.9L343 219.9L343.5 219.9L344 219.8L344.5 219.8L345 219.7L345.5 219.6L346 219.6L346.5 219.5L347 219.4L347.5 219.3L348 219.2L348.5 219.1L349 219L349.5 218.9L350 218.8L350.5 218.7L351 218.5L351.5 218.4L352 218.3L352.5 218.1L353 217.9L353.5 217.8L354 217.6L354.5 217.5L355 217.3L355.5 217.1L356 216.9L356.5 216.7L357 216.5L357.5 216.3L358 216.1L358.5 215.9L359 215.6L359.5 215.4L360 215.2L360.5 214.9L361 214.7L361.5 214.4L362 214.2L362.5 213.9L363 213.6L363.5 213.4L364 213.1L364.5 212.8L365 212.5L365.5 212.2L366 211.9L366.5 211.6L367 211.3L367.5 211L368 210.6L368.5 210.3L369 210L369.5 209.6L370 209.3L370.5 208.9L371 208.6L371.5 208.2L372 207.8L372.5 207.5L373 207.1L373.5 206.7L374 206.3L374.5 205.9L375 205.5L375.5 205.1L376 204.7L376.5 204.3L377 203.9L377.5 203.5L378 203L378.5 202.6L379 202.2L379.5 201.7L380 201.3L380.5 200.8L381 200.4L381.5 199.9L382 199.5L382.5 199L383 198.5L383.5 198L384 197.5L384.5 197.1L385 196.6L385.5 196.1L386 195.6L386.5 195.1L387 194.6L387.5 194L388 193.5L388.5 193L389 192.5L389.5 192L390 191.4L390.5 190.9L391 190.3L391.5 189.8L392 189.3L392.5 188.7L393 188.1L393.5 187.6L394 187L394.5 186.5L395 185.9L395.5 185.3L396 184.7L396.5 184.2L397 183.6L397.5 183L398 182.4L398.5 181.8L399 181.2L399.5 180.6L400 180L400.5 179.4L401 178.8L401.5 178.2L402 177.6L402.5 176.9L403 176.3L403.5 175.7L404 175.1L404.5 174.4L405 173.8L405.5 173.2L406 172.5L406.5 171.9L407 171.3L407.5 170.6L408 170L408.5 169.3L409 168.7L409.5 168L410 167.4L410.5 166.7L411 166L411.5 165.4L412 164.7L412.5 164.1L413 163.4L413.5 162.7L414 162.1L414.5 161.4L415 160.7L415.5 160L416 159.4L416.5 158.7L417 158L417.5 157.3L418 156.6L418.5 155.9L419 155.3L419.5 154.6L420 153.9L420.5 153.2L421 152.5L421.5 151.8L422 151.1L422.5 150.4L423 149.7L423.5 149.1L424 148.4L424.5 147.7L425 147L425.5 146.3L426 145.6L426.5 144.9L427 144.2L427.5 143.5L428 142.8L428.5 142.1L429 141.4L429.5 140.7L430 140"/>
+<circle class="point" data-id="start" cx="70" cy="140" r="4.6"/>
+<circle class="point" data-id="max" cx="160" cy="60" r="4.6"/>
+<circle class="point" data-id="min" cx="340" cy="220" r="4.6"/>
+</g>
+</svg>
+<figcaption><strong>Diagram for R1.</strong> Read the greatest and least values of y from the graph, then use max = a + b and min = a − b.</figcaption>
+</figure>
 
 **R2. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q2, November 2014.*** Find the value of $x$ satisfying the equation $\sin^{-1}(x-1)=\tan^{-1}(3)$.
 
@@ -851,19 +887,19 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 
 **Solution R1.** Reading the graph: maximum $\approx3$, minimum $\approx-1$. Since $y=a+b\sin x$ has max $=a+b$ and min $=a-b$ (taking $b>0$): $a+b=3$ and $a-b=-1$. Adding: $2a=2\implies a=1$; then $b=2$. So $a=1,\ b=2$.
 
-**Solution R2.** Let $\alpha=\tan^{-1}(3)$, so $\tan\alpha=3$ with $\alpha\in\left(0,\frac\pi2\right)$. In a right triangle with opposite $3$, adjacent $1$: hypotenuse $=\sqrt{10}$, so $\sin\alpha=\dfrac{3}{\sqrt{10}}$. Then $\sin^{-1}(x-1)=\alpha \implies x-1=\dfrac{3}{\sqrt{10}} \implies x=1+\dfrac{3}{\sqrt{10}}=1+\dfrac{3\sqrt{10}}{10}\approx1.949$. *(Check: $x-1\approx0.949\in[-1,1]$ ✓, valid for $\sin^{-1}$.)*
+**Solution R2.** Let $\alpha=\tan^{-1}(3)$, so $\tan\alpha=3$ with $\alpha\in\left(0,\frac\pi2\right)$. In a right triangle with opposite $3$, adjacent $1$: hypotenuse $=\sqrt{10}$, so $\sin\alpha=\dfrac{3}{\sqrt{10}}$. Then $\sin^{-1}(x-1)=\alpha \implies x-1=\dfrac{3}{\sqrt{10}} \implies x=1+\dfrac{3}{\sqrt{10}}=1+\dfrac{3\sqrt{10}}{10}\approx1.95$ (3 s.f.). *(Check: $x-1\approx0.949\in[-1,1]$ ✓, valid for $\sin^{-1}$.)*
 
 **Solution R3.** (a) $\sin\theta=\sqrt{1-k^2}$ (positive, since $\theta$ is acute). (b) $\tan\theta=\dfrac{\sin\theta}{\cos\theta}=\dfrac{\sqrt{1-k^2}}{k}$. (c) $\cos(\pi-\theta)=-\cos\theta=-k$ (quadrant 2 reference-angle result).
 
 **Solution R4.** $\cos^{-1}(y)=\pi \implies y=\cos\pi=-1$ (using the boundary-value shortcut, Tips above). So $8x^4+14x^2-16=-1 \implies 8x^4+14x^2-15=0$. Let $u=x^2$: $8u^2+14u-15=0$; $\Delta=196+480=676=26^2$; $u=\dfrac{-14\pm26}{16}=\dfrac34$ or $-\dfrac52$. Reject $u=-\dfrac52$ (impossible, $u=x^2\geq0$). $u=\dfrac34 \implies x=\pm\dfrac{\sqrt3}{2}$.
 
-**Solution R5.** $\cos2x\neq0$ here (if it were, $\sin2x$ would also have to be $0$, impossible simultaneously since $\sin^2+\cos^2=1$), so divide: $\tan2x=5$. Let $u=2x$; $x\in[0°,180°]\implies u\in[0°,360°]$. Principal value $\tan^{-1}5\approx78.69°$; tan repeats every $180°$: $u\approx78.69°$ or $258.69°$. $x=\dfrac u2\approx39.35°$ or $129.35°$.
+**Solution R5.** $\cos2x\neq0$ here (if it were, $\sin2x$ would also have to be $0$, impossible simultaneously since $\sin^2+\cos^2=1$), so divide: $\tan2x=5$. Let $u=2x$; $x\in[0°,180°]\implies u\in[0°,360°]$. Principal value $\tan^{-1}5\approx78.69°$; tan repeats every $180°$: $u\approx78.690°$ or $258.690°$. $x=\dfrac u2\approx39.3°$ or $129.3°$ (1 d.p.). Watch the double-rounding trap: $x=39.345\ldots°$, so rounding first to $39.35$ and then to $39.4$ would be wrong.
 
 **Solution R6.** Multiply by $(2+\cos\theta)$ (never zero, since $\cos\theta\geq-1$ makes $2+\cos\theta\geq1$): $13\sin^2\theta+\cos\theta(2+\cos\theta)=2(2+\cos\theta) \implies 13\sin^2\theta+2\cos\theta+\cos^2\theta=4+2\cos\theta \implies 13\sin^2\theta+\cos^2\theta=4$ (the $2\cos\theta$ cancels). Using $\sin^2\theta=1-\cos^2\theta$: $13(1-\cos^2\theta)+\cos^2\theta=4 \implies 13-12\cos^2\theta=4 \implies \cos^2\theta=\dfrac34 \implies \cos\theta=\pm\dfrac{\sqrt3}2$. In $[0°,180°]$: $\theta=30°$ or $150°$.
 
 **Solution R7.** Using $\cos^2x=1-\sin^2x$: $2(1-\sin^2x)=5\sin x-1 \implies 2\sin^2x+5\sin x-3=0 \implies (2\sin x-1)(\sin x+3)=0$. Reject $\sin x=-3$. $\sin x=\dfrac12$: $x=30°$ or $150°$.
 
-**Solution R8.** (a) $y=\cos2\theta$ completes two full oscillations between $-1$ and $1$ over $[0,2\pi]$ (period $\pi$); $y=\frac12$ is a horizontal line crossing it. (b) $\cos2\theta=\dfrac12$. Let $u=2\theta\in[0,4\pi]$. General solution $u=\pm\dfrac\pi3+2k\pi$, giving within $[0,4\pi]$: $\dfrac\pi3,\dfrac{5\pi}3,\dfrac{7\pi}3,\dfrac{11\pi}3$ — **4 roots**. (c) The equation has period $\pi$ in $\theta$ (since $\cos(2(\theta+\pi))=\cos(2\theta+2\pi)=\cos2\theta$), so every interval of length $2\pi$ contains exactly $4$ roots (by periodicity, same count as $[0,2\pi]$). The interval $[10\pi,20\pi]$ has length $10\pi$, i.e. $5$ times $2\pi$: **$5\times4=20$ roots**.
+**Solution R8.** (a) $y=\cos2\theta$ completes two full oscillations between $-1$ and $1$ over $[0,2\pi]$ (period $\pi$); $y=\frac12$ is a horizontal line crossing it. (b) $\cos2\theta=\dfrac12$. Let $u=2\theta\in[0,4\pi]$. General solution $u=\pm\dfrac\pi3+2k\pi$, giving within $[0,4\pi]$: $\dfrac\pi3,\dfrac{5\pi}3,\dfrac{7\pi}3,\dfrac{11\pi}3$ — **4 roots**. (c) The equation has period $\pi$ in $\theta$ (since $\cos(2(\theta+\pi))=\cos(2\theta+2\pi)=\cos2\theta$), so every interval of length $2\pi$ contains exactly $4$ roots (by periodicity, same count as $[0,2\pi]$). The interval $[10\pi,20\pi]$ has length $10\pi$, which is $5$ times $2\pi$: **$5\times4=20$ roots**.
 
 **Solution R9.** (a) $2\tan^2\theta\sin^2\theta=\dfrac{2\sin^2\theta}{\cos^2\theta}\cdot\sin^2\theta=\dfrac{2\sin^4\theta}{\cos^2\theta}$. Setting $=1$: $2\sin^4\theta=\cos^2\theta=1-\sin^2\theta \implies 2\sin^4\theta+\sin^2\theta-1=0$ ✓.
 (b) Let $u=\sin^2\theta$: $2u^2+u-1=0 \implies (2u-1)(u+1)=0 \implies u=\dfrac12$ (rejecting $u=-1$, impossible). $\sin^2\theta=\dfrac12 \implies \sin\theta=\pm\dfrac{1}{\sqrt2}$. $\sin\theta=\dfrac1{\sqrt2}$: $\theta=45°$ or $135°$. $\sin\theta=-\dfrac1{\sqrt2}$: $\theta=225°$ or $315°$. *(All four avoid $\theta=90°,270°$ where $\tan\theta$ is undefined, so all are valid.)* $$\theta=45°,\ 135°,\ 225°,\ 315°$$
@@ -874,7 +910,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 **Solution R11.** $\dfrac{\sin x\tan x}{1-\cos x}=\dfrac{\sin x\cdot\frac{\sin x}{\cos x}}{1-\cos x}=\dfrac{\sin^2x}{\cos x(1-\cos x)}$. Using $\sin^2x=1-\cos^2x=(1-\cos x)(1+\cos x)$: $=\dfrac{(1-\cos x)(1+\cos x)}{\cos x(1-\cos x)}=\dfrac{1+\cos x}{\cos x}=\dfrac{1}{\cos x}+1$, matching the right-hand side.
 
 **Solution R14.** (a) Using $\cos^2\theta=1-\sin^2\theta$: $2(1-\sin^2\theta)=3\sin\theta \implies 2\sin^2\theta+3\sin\theta-2=0 \implies (2\sin\theta-1)(\sin\theta+2)=0$. Reject $\sin\theta=-2$. $\sin\theta=\dfrac12$: $\theta=30°$ or $150°$.
-(b) The general solution set for $\phi=n\theta$ is $\phi=30°+360k$ or $\phi=150°+360k$ (from part (a), extended periodically) — sorted ascending positive values: $30°,150°,390°,510°,750°,870°,\dots$. The **smallest** positive value is $\phi=30°$; since the smallest positive $\theta=10°$, and $\phi=n\theta$: $30=10n \implies n=3$. For the **largest** solution with $\theta\leq360°$, need $\phi=3\theta\leq1080°$. Listing valid $\phi\leq1080°$ from both families: $\{30,150,390,510,750,870\}$ — the largest is $\phi=870°$, giving $\theta=\dfrac{870}{3}=290°$.
+(b) The general solution set for $\phi=n\theta$ is $\phi=30°+360k$ or $\phi=150°+360k$, from part (a) repeated every $360°$. The positive values in order are $30°,150°,390°,510°,750°,870°,\dots$. The **smallest** positive value is $\phi=30°$; since the smallest positive $\theta=10°$, and $\phi=n\theta$: $30=10n \implies n=3$. For the **largest** solution with $\theta\leq360°$, need $\phi=3\theta\leq1080°$. Listing valid $\phi\leq1080°$ from both families: $\{30,150,390,510,750,870\}$ — the largest is $\phi=870°$, giving $\theta=\dfrac{870}{3}=290°$.
 
 **Solution R15.** (a) Combine over the common denominator $(\sin\theta+\cos\theta)(\sin\theta-\cos\theta)=\sin^2\theta-\cos^2\theta$: numerator $=\sin\theta(\sin\theta-\cos\theta)+\cos\theta(\sin\theta+\cos\theta)=\sin^2\theta-\sin\theta\cos\theta+\sin\theta\cos\theta+\cos^2\theta=\sin^2\theta+\cos^2\theta=1$ — the cross-terms cancel, leaving $\dfrac{1}{\sin^2\theta-\cos^2\theta}$ ✓.
 (b) Using (a): $\dfrac{1}{\sin^2\theta-\cos^2\theta}=3 \implies \sin^2\theta-\cos^2\theta=\dfrac13$. Using $\sin^2\theta=1-\cos^2\theta$ (staying within the Pure 1 toolkit, without invoking the double-angle identity from later papers): $(1-\cos^2\theta)-\cos^2\theta=\dfrac13 \implies 1-2\cos^2\theta=\dfrac13 \implies \cos^2\theta=\dfrac13 \implies \cos\theta=\pm\dfrac{1}{\sqrt3}$. $\cos\theta=\dfrac1{\sqrt3}$: $\theta\approx54.7°$ or $305.3°$. $\cos\theta=-\dfrac1{\sqrt3}$: $\theta\approx125.3°$ or $234.7°$. *(None of these coincide with the excluded values $45°,135°,225°,315°$ where the original denominators vanish, so all four are valid.)* $$\theta\approx54.7°,\ 125.3°,\ 234.7°,\ 305.3°$$
@@ -887,7 +923,7 @@ An end-of-chapter review set for this topic, taken from the textbook. Eight ques
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q6, Q7, Q8, Q9, and R6/R10/R14 cold (the compound-argument interval expansion, three variations of the hidden-quadratic trig equation, clearing trig fractions before substituting identities, and a "hence" question that narrows rather than widens the interval — the question types most likely to reappear embedded inside Series, Differentiation, and Integration) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q6, Q7, Q8, Q9, and R6/R10/R14 cold, without looking at the solutions, before moving on. They cover changing the interval for an angle like $3x$, three kinds of hidden-quadratic trig equation, clearing fractions before using identities, and a "hence" question where the interval gets smaller. These types often reappear inside Series, Differentiation and Integration questions.
 
 ## Further reading / real past-paper practice
 

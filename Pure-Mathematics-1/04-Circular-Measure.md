@@ -46,11 +46,11 @@ By the end of this topic you should be able to:
 
 ## Why this matters
 
-This is a short topic — really just two formulas — but it's the one place in Pure 1 where circle geometry, radian measure, and basic triangle trigonometry (area $=\frac12ab\sin C$, the cosine rule) all meet in the same question. Real exam questions almost never test $s=r\theta$ or $A=\frac12r^2\theta$ in isolation — they build a composite shape (a segment, a kite made of two sectors, a triangle with a bite taken out) and expect you to break it into pieces you already know how to handle.
+This is a short topic, with just two main formulas. But it is the one place in Pure 1 where circle geometry, radians and triangle trigonometry (area $=\frac12ab\sin C$, the cosine rule) all meet in one question. Exam questions rarely test $s=r\theta$ or $A=\frac12r^2\theta$ on their own. Instead they build a shape from several pieces, such as a segment, two sectors, or a triangle with a sector cut out. Your job is to split it into pieces you already know how to handle.
 
 **Connections to other topics:**
 - **Trigonometry (next topic)** — Trigonometry itself does **not** re-derive the cosine rule or the $\frac12ab\sin C$ area formula; both are assumed prior knowledge (from IGCSE). Circular measure is where you'll actually *use* them, for chords and segments — make sure they're solid now.
-- **Quadratics** — occasionally a segment or composite-area question ends in an equation you solve exactly like a quadratic (e.g. solving for $r$ or $\theta$).
+- **Quadratics** — occasionally a segment or composite-area question ends in a quadratic equation, for example when you solve for $r$ or $\theta$.
 
 ---
 
@@ -105,7 +105,7 @@ $$2\pi \text{ radians} = 360° \implies \pi \text{ radians} = 180°$$
 |---|---|---|---|---|---|---|---|
 | Radians | $\dfrac{\pi}{6}$ | $\dfrac{\pi}{4}$ | $\dfrac{\pi}{3}$ | $\dfrac{\pi}{2}$ | $\pi$ | $\dfrac{3\pi}{2}$ | $2\pi$ |
 
-Radian values that *aren't* one of these "nice" multiples of $\pi$ are simply given and used as decimals (e.g. $\theta=1.2$).
+Radian values that *aren't* one of these "nice" multiples of $\pi$ are given and used as decimals, for example $\theta=1.2$.
 
 ### Step 3 — Arc length
 
@@ -200,7 +200,7 @@ Equivalently, splitting the isosceles triangle down the middle into two right-an
 
 ### Step 7 — Area and perimeter of a segment
 
-A **segment** is the region *between a chord and the arc it cuts off* — i.e. the sector with the triangle removed:
+A **segment** is the region *between a chord and the arc it cuts off*. It is the sector with the triangle taken away:
 $$\text{Area of segment} = \text{Area of sector} - \text{Area of triangle} = \frac12r^2\theta-\frac12r^2\sin\theta = \frac12r^2(\theta-\sin\theta)$$
 
 The segment's boundary is the **arc plus the chord** (not the two radii — those are inside the sector, not the segment):
@@ -244,7 +244,7 @@ Real questions dress this up as an irregular figure: two sectors sharing a centr
 2. Find each piece's area (or perimeter contribution) **separately**, using Steps 3–7.
 3. **Add or subtract** the pieces to match what the question asks for — read carefully whether it wants the shape made by *combining* pieces or the region *left over* after removing one from another.
 
-**A recurring real-exam construction worth recognising on sight:** a sector $OAB$ (radius $r$, angle $\theta$ at $O$) combined with a right-angled triangle built on one of its radii. If a perpendicular is dropped from $B$ onto the line through $O$ and $A$ (or a line through $O$ perpendicular to $OA$), meeting it at some point $C$, then $OB=r$ becomes the **hypotenuse** of right-angled triangle $OCB$, and whatever angle sits between $OB$ and that line — call it $\varphi$ — instantly gives both legs: $OC=r\cos\varphi$ and $CB=r\sin\varphi$. No extra construction needed once you spot it — see Verified questions R4–R5 below, where this exact pattern appears twice with two different figures.
+**A recurring real-exam construction worth recognising on sight:** a sector $OAB$ (radius $r$, angle $\theta$ at $O$) combined with a right-angled triangle built on one of its radii. Suppose a line from $B$ meets the line $OA$ (or a line through $O$ perpendicular to $OA$) at a right angle, at a point $C$. Then $OB=r$ is the **hypotenuse** of the right-angled triangle $OCB$. Call the angle between $OB$ and that line $\varphi$. Then the two shorter sides are $OC=r\cos\varphi$ and $CB=r\sin\varphi$. Once you spot this, no extra construction is needed. Verified questions R4 and R5 below both use it, with different figures.
 
 **Annular sectors (a piece of a ring).** Two arcs share a centre, radii $R>r$, angle $\theta$. Area = big sector − small sector $=\tfrac12\theta(R^2-r^2)$. The perimeter has **four** parts: both arcs $\theta R+\theta r$, and the two straight edges, each of length $R-r$ (not $R$). Example: $R=9$, $r=5$, $\theta=\dfrac\pi3$: area $=\tfrac12\times\dfrac\pi3\times56=\dfrac{28\pi}3\approx29.3$; perimeter $=\dfrac{14\pi}3+2\times4=\dfrac{14\pi}3+8\approx22.7$.
 
@@ -252,7 +252,7 @@ Real questions dress this up as an irregular figure: two sectors sharing a centr
 
 **A region bounded by two arcs.** Join the two intersection points: the region is two *equal* segments back to back (if the radii are equal), so find the angle at each centre first. Example: two circles of radius $5$ with centres $6$ apart meet at $P(3,4)$ and $Q(3,-4)$ (a 3–4–5 triangle). Half the angle at each centre is $\alpha$ with $\cos\alpha=\dfrac35$, so $\alpha=0.927$ and the angle at each centre is $2\alpha=1.855$. Area $=2\times\tfrac12r^2(2\alpha-\sin2\alpha)=25(1.855-0.96)\approx22.4$ (using $\sin2\alpha=\dfrac{24}{25}$); perimeter $=2\times r\times2\alpha\approx18.5$. For unequal radii, the two segments use different radii and different angles.
 
-**Reconstructing $r$ and $\theta$ from given measurements.** Write each given fact as an equation in $r$ and $\theta$, eliminate $\theta$ using $r\theta$ (the arc), and solve a quadratic in $r$. Example: a sector has perimeter $20$ cm and area $25$ cm². Then $2r+r\theta=20$ gives $r\theta=20-2r$, so $A=\tfrac12r(r\theta)=10r-r^2=25$, i.e. $(r-5)^2=0$: $r=5$, $\theta=2$ rad. (For area $24$ there are two sectors, $r=4,\ \theta=3$ and $r=6,\ \theta=\tfrac43$.) Always check that $\theta$ is positive and, for a sector inside a circle, below $2\pi$.
+**Reconstructing $r$ and $\theta$ from given measurements.** Write each given fact as an equation in $r$ and $\theta$, eliminate $\theta$ using $r\theta$ (the arc), and solve a quadratic in $r$. Example: a sector has perimeter $20$ cm and area $25$ cm². Then $2r+r\theta=20$ gives $r\theta=20-2r$, so $A=\tfrac12r(r\theta)=10r-r^2=25$, which gives $(r-5)^2=0$: $r=5$, $\theta=2$ rad. (For area $24$ there are two sectors, $r=4,\ \theta=3$ and $r=6,\ \theta=\tfrac43$.) Always check that $\theta$ is positive and, for a sector inside a circle, below $2\pi$.
 
 <figure class="graph" id="fig-cm-annular">
 <svg viewBox="0 0 460 400" width="100%" role="img" aria-label="A shaded piece of a ring between two arcs with the same centre O. The outer arc AB has radius 9, the inner arc CD has radius 5, and the angle at O is pi over 3. The two straight edges AC and BD are each 4 long.">
@@ -451,6 +451,8 @@ flowchart TD
 
 *Convert $75°$ to radians (exact form, in terms of $\pi$), and convert $2.5$ radians to degrees (to 1 decimal place).*
 
+Both conversions come from $\pi\text{ rad}=180°$.
+
 $75°$: multiply by $\dfrac{\pi}{180}$: $75\times\dfrac{\pi}{180}=\dfrac{5\pi}{12}$.
 
 $2.5$ radians: multiply by $\dfrac{180}{\pi}$: $2.5\times\dfrac{180}{\pi}\approx143.2°$.
@@ -458,6 +460,8 @@ $2.5$ radians: multiply by $\dfrac{180}{\pi}$: $2.5\times\dfrac{180}{\pi}\approx
 ### Example 2 — Arc length and sector area
 
 *A sector has radius $8$ cm and angle $1.2$ radians. Find the arc length and the sector area.*
+
+Both formulas need $\theta$ in **radians** (it already is here).
 
 Arc length: $s=r\theta=8\times1.2=9.6$ cm.
 
@@ -483,6 +487,8 @@ Perimeter $=2r+s=12+4\pi\approx24.6$ cm.
 
 *A sector $OAB$ has radius $7$ cm and angle $1.4$ radians. Find the length of chord $AB$ and the area of triangle $OAB$.*
 
+Why the chord formula works: the line from $O$ to the midpoint of $AB$ splits triangle $OAB$ into two right-angled triangles, each with hypotenuse $r$ and angle $\frac\theta2$ at $O$, so half the chord is $r\sin\frac\theta2$. Set your calculator to **radians**.
+
 Chord: $AB=2r\sin\left(\dfrac\theta2\right)=2\times7\times\sin(0.7)\approx14\times0.6442\approx9.02$ cm.
 
 Triangle area: $\dfrac12r^2\sin\theta=\dfrac12\times49\times\sin(1.4)\approx24.5\times0.9854\approx24.1$ cm².
@@ -493,7 +499,7 @@ Triangle area: $\dfrac12r^2\sin\theta=\dfrac12\times49\times\sin(1.4)\approx24.5
 
 Sector area: $\dfrac12\times49\times1.4=34.3$ cm².
 
-Segment area $=$ sector area $-$ triangle area $=34.3-24.1=10.2$ cm² (using the triangle area from Example 5).
+Segment area $=$ sector area $-$ triangle area $=34.3-24.14\ldots=10.2$ cm² (3 s.f.), using the triangle area from Example 5. Keep the unrounded triangle area in your calculator, so rounding errors don't build up.
 
 ### Example 7 — Perimeter of a segment
 
@@ -501,7 +507,7 @@ Segment area $=$ sector area $-$ triangle area $=34.3-24.1=10.2$ cm² (using the
 
 Arc length: $s=r\theta=7\times1.4=9.8$ cm.
 
-Perimeter of segment $=$ arc $+$ chord $=9.8+9.02=18.82$ cm (using the chord length from Example 5) — **not** $2r+r\theta$, since the segment's boundary doesn't include the two radii.
+Perimeter of segment $=$ arc $+$ chord $=9.8+9.019\ldots=18.8$ cm (3 s.f.) (using the chord length from Example 5) — **not** $2r+r\theta$, since the segment's boundary doesn't include the two radii.
 
 ### Example 8 — Composite shape
 
@@ -519,10 +525,10 @@ Total area $\approx40+23.97=63.97$ cm² $\approx64.0$ cm².
 
 ## Tips & tricks (exam speed)
 
-- **Recognise the shortcut angle values** ($\frac\pi6,\frac\pi4,\frac\pi3,\frac\pi2,\pi$, etc.) instantly, and know their exact sine/cosine values, so exact-form answers don't require a calculator at all.
+- **Recognise the shortcut angle values** ($\frac\pi6,\frac\pi4,\frac\pi3,\frac\pi2,\pi$ and their multiples) instantly, and know their exact sine/cosine values, so exact-form answers don't require a calculator at all.
 - **For composite shapes, sketch and label every piece before calculating anything.** Identifying whether the question wants pieces added or one subtracted from another is where marks are actually lost, not the arithmetic itself.
 - **"Greatest/least area" questions (see R6) are a direct rerun of Quadratics' completed-square vertex-finding** — write the area as $a-(r-b)^2$ and read off the maximum directly, no calculus needed.
-- **Spot the sector-plus-right-triangle construction (Step 8) on sight.** Recognising the hypotenuse-radius pattern immediately, rather than re-deriving it from scratch each time, is what separates a fast solution from a slow one on R4/R5-style questions.
+- **Spot the sector-plus-right-triangle construction (Step 8) on sight.** If you recognise the radius as the hypotenuse straight away, you save a lot of time on questions like R4 and R5.
 
 ## Common mistakes (from Cambridge examiner reports and marker feedback)
 
@@ -530,7 +536,7 @@ Total area $\approx40+23.97=63.97$ cm² $\approx64.0$ cm².
 - **Calculator left in degree mode** while computing $\sin\theta$ or $\cos\theta$ for a chord or segment, where $\theta$ is in radians.
 - **Forgetting the two radii when asked for a sector's perimeter** (giving just the arc length as the "perimeter").
 - **Including the two radii in a segment's perimeter** by mistake (they belong to the sector, not the segment — the segment's straight edge is the chord).
-- **Sign/order errors in the segment-area formula**, e.g. computing $\sin\theta-\theta$ or triangle-minus-sector instead of $\theta-\sin\theta$ / sector-minus-triangle.
+- **Sign or order errors in the segment-area formula**, for example computing $\sin\theta-\theta$ or triangle-minus-sector instead of $\theta-\sin\theta$ / sector-minus-triangle.
 - **Insufficient working shown** — writing only a final calculator value loses method marks even when the answer is correct.
 
 ## From the examiner reports
@@ -551,7 +557,7 @@ What Cambridge examiners report, session after session, about this topic. These 
 Work top to bottom — difficulty increases. Full solutions are in the Answer Key section below.
 
 **Q1 — Foundation.** Convert (a) $50°$ to radians (exact form), and (b) $\dfrac{5\pi}{9}$ radians to degrees.
-*Why it matters:* every later question in this topic depends on comfortable, error-free conversion. *Watch out for:* leaving an answer in degrees when radians were needed, or vice versa.
+*Why it matters:* every later question in this topic depends on comfortable, error-free conversion. *Watch out for:* giving an answer in degrees when radians were needed, or in radians when degrees were needed.
 
 **Q2 — Foundation.** A sector has radius $12$ cm and angle $0.9$ radians. Find its arc length and area.
 *Why it matters:* direct substitution into both core formulas — the fastest possible marks in this topic. *Watch out for:* forgetting to square $r$ in the **area** formula — an easy slip right after using the un-squared $r$ in the arc-length formula moments before.
@@ -592,15 +598,15 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A4.** Chord $=2\times9\times\sin(0.55)\approx18\times0.5227\approx9.41$ cm. Triangle area $=\dfrac12\times81\times\sin(1.1)\approx40.5\times0.8912\approx36.1$ cm².
 
-**A5.** Sector area $=\dfrac12\times81\times1.1=44.55$ cm². Segment area $=44.55-36.1\approx8.45$ cm² (using the triangle area from A4).
+**A5.** Sector area $=\dfrac12\times81\times1.1=44.55$ cm². Segment area $=44.55-36.093\ldots\approx8.46$ cm² (3 s.f.), using the unrounded triangle area from A4. (Subtracting the rounded $36.1$ gives $8.45$, which is wrong.)
 
-**A6.** Arc length $=9\times1.1=9.9$ cm. Perimeter $=9.9+9.41\approx19.31$ cm (using the chord length from A4).
+**A6.** Arc length $=9\times1.1=9.9$ cm. Perimeter $=9.9+9.408\ldots\approx19.3$ cm (3 s.f.) (using the chord length from A4).
 
 **A7.** $2r+r\theta=20$ and $\dfrac12r^2\theta=25 \implies r^2\theta=50 \implies r\theta=\dfrac{50}{r}$. Substitute into the perimeter equation: $2r+\dfrac{50}{r}=20$. Multiply by $r$: $2r^2-20r+50=0 \implies r^2-10r+25=0 \implies (r-5)^2=0 \implies r=5$ (a repeated root — exactly the [Quadratics](01-Quadratics.md) discriminant-zero case). Then $\theta=\dfrac{50}{r^2}=\dfrac{50}{25}=2$ radians.
 
-**A8.** Sector area $=\dfrac12\times36\times1.0=18$ cm². Triangle area $=\dfrac12\times36\times\sin(0.6)\approx18\times0.5646\approx10.16$ cm². Total $\approx18+10.16=28.16$ cm².
+**A8.** Sector area $=\dfrac12\times36\times1.0=18$ cm². Triangle area $=\dfrac12\times36\times\sin(0.6)\approx18\times0.5646\approx10.16$ cm². Total $\approx18+10.164\approx28.2$ cm² (3 s.f.).
 
-**A9.** $\dfrac12(5)^2(\theta-\sin\theta)=6 \implies \theta-\sin\theta=0.48$. This equation cannot be rearranged algebraically for $\theta$ (it mixes a polynomial term with a trig term), so solve numerically. Trying values (calculator in radian mode): $\theta=1.47 \implies 1.47-\sin(1.47)\approx1.47-0.9949=0.4751$ (target is $0.48$, so this is too small); $\theta=1.48 \implies 1.48-\sin(1.48)\approx1.48-0.9959=0.4841$ (too big). The root lies between $1.47$ and $1.48$, much closer to $1.48$ (interpolating: $\theta\approx1.47+0.01\times\frac{0.48-0.4751}{0.4841-0.4751}\approx1.475$). So $\theta\approx1.48$ radians (2 d.p.).
+**A9.** $\dfrac12(5)^2(\theta-\sin\theta)=6 \implies \theta-\sin\theta=0.48$. This equation cannot be rearranged algebraically for $\theta$ (it mixes a polynomial term with a trig term), so solve numerically. Trying values (calculator in radian mode): $\theta=1.47 \implies 1.47-\sin(1.47)\approx1.47-0.9949=0.4751$ (target is $0.48$, so this is too small); $\theta=1.48 \implies 1.48-\sin(1.48)\approx1.48-0.9959=0.4841$ (too big). The root lies between $1.47$ and $1.48$, much closer to $1.48$ (interpolating: $\theta\approx1.47+0.01\times\frac{0.48-0.4751}{0.4841-0.4751}\approx1.475$). To be sure of the second decimal place, test the halfway value: $1.475-\sin(1.475)\approx0.4796<0.48$, so the root is above $1.475$. So $\theta\approx1.48$ radians (2 d.p.).
 
 </details>
 
@@ -610,15 +616,101 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 An end-of-chapter review set for this topic, taken from the textbook. Four questions carry exact Cambridge past-paper citations. These are noticeably harder than the practice set above (composite figures with tangent arcs, dropped perpendiculars, and the sector-plus-right-triangle pattern flagged in Step 8) — work through them once the practice set above feels solid.
 
-**R1.** The diagram shows an equilateral triangle $PQR$ with side length $5$ cm. $M$ is the midpoint of $QR$. An arc of a circle, centre $P$, touches $QR$ at $M$ and meets $PQ$ at $X$ and $PR$ at $Y$. Find, in terms of $\pi$ and $\sqrt3$: (a) the total perimeter of the shaded region; (b) the total area of the shaded region.
+**R1.** The diagram shows an equilateral triangle $PQR$ with side length $5$ cm. $M$ is the midpoint of $QR$. An arc of a circle, centre $P$, touches $QR$ at $M$ and meets $PQ$ at $X$ and $PR$ at $Y$. *(Diagram in words: the shaded region is the part of the triangle outside the sector $PXY$, that is, the two corner pieces at $Q$ and $R$, which touch only at $M$.)* Find, in terms of $\pi$ and $\sqrt3$: (a) the total perimeter of the shaded region; (b) the total area of the shaded region.
+
+<figure class="graph" id="fig-cm-rev-r1">
+<svg viewBox="0 0 450 410" width="100%" role="img" aria-label="An equilateral triangle PQR with side 5 cm, P at the top and QR along the bottom. M is the midpoint of QR. An arc centred at P touches QR at M and cuts PQ at X and PR at Y. The two corner pieces near Q and R, outside the arc, are shaded.">
+<g class="panel" data-frame="-3.1 3.1 -5.13013 0.67 40 30 372 348">
+<polygon class="shade" points="76.0,330.0 226.0,330.0 226.0,330.0 224.9,330.0 223.7,330.0 222.6,330.0 221.5,330.0 220.3,329.9 219.2,329.9 218.1,329.9 216.9,329.8 215.8,329.8 214.7,329.8 213.5,329.7 212.4,329.6 211.3,329.6 210.1,329.5 209.0,329.4 207.9,329.4 206.7,329.3 205.6,329.2 204.5,329.1 203.4,329.0 202.2,328.9 201.1,328.8 200.0,328.7 198.8,328.6 197.7,328.5 196.6,328.3 195.5,328.2 194.3,328.1 193.2,327.9 192.1,327.8 191.0,327.6 189.8,327.5 188.7,327.3 187.6,327.1 186.5,327.0 185.4,326.8 184.2,326.6 183.1,326.4 182.0,326.2 180.9,326.1 179.8,325.9 178.7,325.7 177.5,325.4 176.4,325.2 175.3,325.0 174.2,324.8 173.1,324.6 172.0,324.3 170.9,324.1 169.8,323.8 168.7,323.6 167.6,323.3 166.5,323.1 165.3,322.8 164.2,322.6 163.1,322.3 162.0,322.0 160.9,321.7 159.9,321.4 158.8,321.1 157.7,320.9 156.6,320.6 155.5,320.2 154.4,319.9 153.3,319.6 152.2,319.3 151.1,319.0 150.0,318.6 149.0,318.3 147.9,318.0 146.8,317.6 145.7,317.3 144.6,316.9 143.6,316.6 142.5,316.2 141.4,315.8 140.3,315.5 139.3,315.1 138.2,314.7 137.1,314.3 136.1,313.9 135.0,313.5 134.0,313.1 132.9,312.7 131.8,312.3 130.8,311.9 129.7,311.5 128.7,311.1 127.6,310.7 126.6,310.2 125.5,309.8 124.5,309.3 123.4,308.9 122.4,308.5 121.4,308.0 120.3,307.5 119.3,307.1 118.3,306.6 117.2,306.1 116.2,305.7 115.2,305.2 114.1,304.7 113.1,304.2 112.1,303.7 111.1,303.2 110.1,302.7 109.1,302.2 108.0,301.7 107.0,301.2 106.0,300.6 105.0,300.1 104.0,299.6 103.0,299.1 102.0,298.5 101.0,298.0 100.0,297.4 99.1,296.9 98.1,296.3 97.1,295.8 96.1,295.2"/>
+<polygon class="shade" points="376.0,330.0 355.9,295.2 355.9,295.2 354.9,295.8 353.9,296.3 352.9,296.9 352.0,297.4 351.0,298.0 350.0,298.5 349.0,299.1 348.0,299.6 347.0,300.1 346.0,300.6 345.0,301.2 344.0,301.7 342.9,302.2 341.9,302.7 340.9,303.2 339.9,303.7 338.9,304.2 337.9,304.7 336.8,305.2 335.8,305.7 334.8,306.1 333.7,306.6 332.7,307.1 331.7,307.5 330.6,308.0 329.6,308.5 328.6,308.9 327.5,309.3 326.5,309.8 325.4,310.2 324.4,310.7 323.3,311.1 322.3,311.5 321.2,311.9 320.2,312.3 319.1,312.7 318.0,313.1 317.0,313.5 315.9,313.9 314.9,314.3 313.8,314.7 312.7,315.1 311.7,315.5 310.6,315.8 309.5,316.2 308.4,316.6 307.4,316.9 306.3,317.3 305.2,317.6 304.1,318.0 303.0,318.3 302.0,318.6 300.9,319.0 299.8,319.3 298.7,319.6 297.6,319.9 296.5,320.2 295.4,320.6 294.3,320.9 293.2,321.1 292.1,321.4 291.1,321.7 290.0,322.0 288.9,322.3 287.8,322.6 286.7,322.8 285.5,323.1 284.4,323.3 283.3,323.6 282.2,323.8 281.1,324.1 280.0,324.3 278.9,324.6 277.8,324.8 276.7,325.0 275.6,325.2 274.5,325.4 273.3,325.7 272.2,325.9 271.1,326.1 270.0,326.2 268.9,326.4 267.8,326.6 266.6,326.8 265.5,327.0 264.4,327.1 263.3,327.3 262.2,327.5 261.0,327.6 259.9,327.8 258.8,327.9 257.7,328.1 256.5,328.2 255.4,328.3 254.3,328.5 253.2,328.6 252.0,328.7 250.9,328.8 249.8,328.9 248.6,329.0 247.5,329.1 246.4,329.2 245.3,329.3 244.1,329.4 243.0,329.4 241.9,329.5 240.7,329.6 239.6,329.6 238.5,329.7 237.3,329.8 236.2,329.8 235.1,329.8 233.9,329.9 232.8,329.9 231.7,329.9 230.5,330.0 229.4,330.0 228.3,330.0 227.1,330.0 226.0,330.0"/>
+<path class="dim" d="M76 330L376 330"/>
+<path class="dim" d="M76 330L226 70.2"/>
+<path class="dim" d="M376 330L226 70.2"/>
+<path class="guide" d="M226 70.2L226 330"/>
+<path class="curve-2" data-fn="circ:0,0,18.75" d="M96.1 295.2L98.1 296.3L100 297.4L102 298.5L104 299.6L106 300.6L108 301.7L110.1 302.7L112.1 303.7L114.1 304.7L116.2 305.7L118.3 306.6L120.3 307.5L122.4 308.5L124.5 309.3L126.6 310.2L128.7 311.1L130.8 311.9L132.9 312.7L135 313.5L137.1 314.3L139.3 315.1L141.4 315.8L143.6 316.6L145.7 317.3L147.9 318L150 318.6L152.2 319.3L154.4 319.9L156.6 320.6L158.8 321.1L160.9 321.7L163.1 322.3L165.3 322.8L167.6 323.3L169.8 323.8L172 324.3L174.2 324.8L176.4 325.2L178.7 325.7L180.9 326.1L183.1 326.4L185.4 326.8L187.6 327.1L189.8 327.5L192.1 327.8L194.3 328.1L196.6 328.3L198.8 328.6L201.1 328.8L203.4 329L205.6 329.2L207.9 329.4L210.1 329.5L212.4 329.6L214.7 329.8L216.9 329.8L219.2 329.9L221.5 330L223.7 330L226 330L228.3 330L230.5 330L232.8 329.9L235.1 329.8L237.3 329.8L239.6 329.6L241.9 329.5L244.1 329.4L246.4 329.2L248.6 329L250.9 328.8L253.2 328.6L255.4 328.3L257.7 328.1L259.9 327.8L262.2 327.5L264.4 327.1L266.6 326.8L268.9 326.4L271.1 326.1L273.3 325.7L275.6 325.2L277.8 324.8L280 324.3L282.2 323.8L284.4 323.3L286.7 322.8L288.9 322.3L291.1 321.7L293.2 321.1L295.4 320.6L297.6 319.9L299.8 319.3L302 318.6L304.1 318L306.3 317.3L308.4 316.6L310.6 315.8L312.7 315.1L314.9 314.3L317 313.5L319.1 312.7L321.2 311.9L323.3 311.1L325.4 310.2L327.5 309.3L329.6 308.5L331.7 307.5L333.7 306.6L335.8 305.7L337.9 304.7L339.9 303.7L341.9 302.7L344 301.7L346 300.6L348 299.6L350 298.5L352 297.4L353.9 296.3L355.9 295.2"/>
+<circle class="point-key" data-id="P" cx="226" cy="70.2" r="4.6"/>
+<circle class="point" data-id="Q" cx="76" cy="330" r="4.6"/>
+<circle class="point" data-id="R" cx="376" cy="330" r="4.6"/>
+<circle class="point" data-id="M" cx="226" cy="330" r="4.6"/>
+<circle class="point" data-id="X" cx="96.1" cy="295.2" r="4.6"/>
+<circle class="point" data-id="Y" cx="355.9" cy="295.2" r="4.6"/>
+<text class="label label-sm" x="226" y="58.2" text-anchor="middle">P</text>
+<text class="label label-sm" x="68" y="346" text-anchor="end">Q</text>
+<text class="label label-sm" x="384" y="346" text-anchor="start">R</text>
+<text class="label label-sm" x="226" y="350" text-anchor="middle">M</text>
+<text class="label label-sm" x="88.1" y="295.2" text-anchor="end">X</text>
+<text class="label label-sm" x="363.9" y="295.2" text-anchor="start">Y</text>
+<text class="label label-sm" x="130" y="174" text-anchor="end">5 cm</text>
+<text class="label label-sm" x="322" y="174" text-anchor="start">5 cm</text>
+</g>
+</svg>
+<figcaption><strong>Diagram for R1.</strong> The shaded region is the two corner pieces at Q and R, outside the arc XMY. The arc touches QR at M, so its radius is the height PM.</figcaption>
+</figure>
 
 **R2.** $OAB$ is a sector of a circle with centre $O$ and radius $8$ cm. Angle $BOA$ is $\alpha$ radians. $OAC$ is a semicircle with diameter $OA$. The area of the semicircle $OAC$ is twice the area of the sector $OAB$. Find $\alpha$ in terms of $\pi$.
 
-**R3. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q6, June 2014.*** In triangle $ABC$, $AB$ is perpendicular to $BC$. $AB=4$ cm and angle $CAB$ is $\alpha$ radians. The arc $DE$, centre $A$ and radius $2$ cm, meets $AC$ at $D$ and $AB$ at $E$. Find, in terms of $\alpha$: (a) the area of the shaded region; (b) the perimeter of the shaded region.
+**R3. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q6, June 2014.*** In triangle $ABC$, $AB$ is perpendicular to $BC$. $AB=4$ cm and angle $CAB$ is $\alpha$ radians. The arc $DE$, centre $A$ and radius $2$ cm, meets $AC$ at $D$ and $AB$ at $E$. *(Diagram in words: the shaded region is the part of triangle $ABC$ outside the sector $ADE$. Its edges are $EB$, $BC$, $CD$ and the arc $DE$.)* Find, in terms of $\alpha$: (a) the area of the shaded region; (b) the perimeter of the shaded region.
+
+<figure class="graph" id="fig-cm-rev-r3">
+<svg viewBox="0 0 420 390" width="100%" role="img" aria-label="A right-angled triangle ABC with the right angle at B. AB is 4 cm along the bottom and the angle at A is alpha. An arc of radius 2 cm centred at A meets AB at E and AC at D. The part of the triangle outside the arc is shaded.">
+<g class="panel" data-frame="-0.6 4.8 -0.8 4.6 40 30 324 324">
+<polygon class="shade" points="196.0,306.0 316.0,306.0 316.0,58.9 159.6,219.9 159.6,219.9 160.2,220.5 160.7,221.0 161.3,221.6 161.9,222.2 162.4,222.8 163.0,223.3 163.5,223.9 164.1,224.5 164.6,225.1 165.2,225.7 165.7,226.3 166.2,226.9 166.7,227.5 167.3,228.1 167.8,228.7 168.3,229.3 168.8,229.9 169.3,230.5 169.8,231.2 170.3,231.8 170.8,232.4 171.3,233.1 171.8,233.7 172.3,234.3 172.7,235.0 173.2,235.6 173.7,236.3 174.1,236.9 174.6,237.6 175.0,238.2 175.5,238.9 175.9,239.6 176.4,240.2 176.8,240.9 177.2,241.6 177.7,242.3 178.1,242.9 178.5,243.6 178.9,244.3 179.3,245.0 179.7,245.7 180.1,246.4 180.5,247.1 180.9,247.8 181.3,248.5 181.7,249.2 182.1,249.9 182.4,250.6 182.8,251.3 183.2,252.0 183.5,252.7 183.9,253.4 184.2,254.2 184.6,254.9 184.9,255.6 185.2,256.3 185.6,257.1 185.9,257.8 186.2,258.5 186.5,259.3 186.8,260.0 187.1,260.7 187.4,261.5 187.7,262.2 188.0,263.0 188.3,263.7 188.6,264.5 188.9,265.2 189.1,266.0 189.4,266.7 189.7,267.5 189.9,268.3 190.2,269.0 190.4,269.8 190.6,270.5 190.9,271.3 191.1,272.1 191.3,272.8 191.5,273.6 191.8,274.4 192.0,275.2 192.2,275.9 192.4,276.7 192.6,277.5 192.7,278.3 192.9,279.0 193.1,279.8 193.3,280.6 193.4,281.4 193.6,282.2 193.8,282.9 193.9,283.7 194.1,284.5 194.2,285.3 194.3,286.1 194.5,286.9 194.6,287.7 194.7,288.5 194.8,289.3 194.9,290.0 195.0,290.8 195.1,291.6 195.2,292.4 195.3,293.2 195.4,294.0 195.5,294.8 195.5,295.6 195.6,296.4 195.7,297.2 195.7,298.0 195.8,298.8 195.8,299.6 195.9,300.4 195.9,301.2 195.9,302.0 196.0,302.8 196.0,303.6 196.0,304.4 196.0,305.2 196.0,306.0"/>
+<path class="dim" d="M76 306L316 306"/>
+<path class="dim" d="M316 306L316 58.9"/>
+<path class="dim" d="M76 306L316 58.9"/>
+<path class="guide" d="M301 306L301 291"/>
+<path class="guide" d="M301 291L316 291"/>
+<path class="curve-2" data-fn="circ:0,0,4" d="M196 306L196 305.2L196 304.4L196 303.6L196 302.8L195.9 302L195.9 301.2L195.9 300.4L195.8 299.6L195.8 298.8L195.7 298L195.7 297.2L195.6 296.4L195.5 295.6L195.5 294.8L195.4 294L195.3 293.2L195.2 292.4L195.1 291.6L195 290.8L194.9 290L194.8 289.3L194.7 288.5L194.6 287.7L194.5 286.9L194.3 286.1L194.2 285.3L194.1 284.5L193.9 283.7L193.8 282.9L193.6 282.2L193.4 281.4L193.3 280.6L193.1 279.8L192.9 279L192.7 278.3L192.6 277.5L192.4 276.7L192.2 275.9L192 275.2L191.8 274.4L191.5 273.6L191.3 272.8L191.1 272.1L190.9 271.3L190.6 270.5L190.4 269.8L190.2 269L189.9 268.3L189.7 267.5L189.4 266.7L189.1 266L188.9 265.2L188.6 264.5L188.3 263.7L188 263L187.7 262.2L187.4 261.5L187.1 260.7L186.8 260L186.5 259.3L186.2 258.5L185.9 257.8L185.6 257.1L185.2 256.3L184.9 255.6L184.6 254.9L184.2 254.2L183.9 253.4L183.5 252.7L183.2 252L182.8 251.3L182.4 250.6L182.1 249.9L181.7 249.2L181.3 248.5L180.9 247.8L180.5 247.1L180.1 246.4L179.7 245.7L179.3 245L178.9 244.3L178.5 243.6L178.1 242.9L177.7 242.3L177.2 241.6L176.8 240.9L176.4 240.2L175.9 239.6L175.5 238.9L175 238.2L174.6 237.6L174.1 236.9L173.7 236.3L173.2 235.6L172.7 235L172.3 234.3L171.8 233.7L171.3 233.1L170.8 232.4L170.3 231.8L169.8 231.2L169.3 230.5L168.8 229.9L168.3 229.3L167.8 228.7L167.3 228.1L166.7 227.5L166.2 226.9L165.7 226.3L165.2 225.7L164.6 225.1L164.1 224.5L163.5 223.9L163 223.3L162.4 222.8L161.9 222.2L161.3 221.6L160.7 221L160.2 220.5L159.6 219.9"/>
+<circle class="point-key" data-id="A" cx="76" cy="306" r="4.6"/>
+<circle class="point" data-id="B" cx="316" cy="306" r="4.6"/>
+<circle class="point" data-id="C" cx="316" cy="58.9" r="4.6"/>
+<circle class="point" data-id="E" cx="196" cy="306" r="4.6"/>
+<circle class="point" data-id="D" cx="159.6" cy="219.9" r="4.6"/>
+<text class="label label-sm" x="68" y="322" text-anchor="end">A</text>
+<text class="label label-sm" x="324" y="322" text-anchor="start">B</text>
+<text class="label label-sm" x="324" y="62.9" text-anchor="start">C</text>
+<text class="label label-sm" x="196" y="326" text-anchor="middle">E</text>
+<text class="label label-sm" x="151.6" y="215.9" text-anchor="end">D</text>
+<text class="label label-sm" x="109" y="294" text-anchor="start">α</text>
+<text class="label label-sm" x="256" y="326" text-anchor="middle">4 cm</text>
+<text class="label label-sm" x="136" y="282" text-anchor="middle">2 cm</text>
+</g>
+</svg>
+<figcaption><strong>Diagram for R3.</strong> The shaded region is triangle ABC minus the sector ADE. Its edges are EB, BC, CD and the arc DE.</figcaption>
+</figure>
 
 **R4. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, November 2011.*** The diagram represents a metal plate $OABC$, consisting of a sector $OAB$ of a circle with centre $O$ and radius $r$, together with a triangle $OCB$ which is right-angled at $C$. Angle $AOB=\theta$ radians and $OC$ is perpendicular to $OA$. (a) Find, in terms of $r$ and $\theta$, an expression for the perimeter of the plate. (b) For the case where $r=10$ and $\theta=\frac15\pi$, find the area of the plate.
 
-**R5. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q6, November 2012.*** The diagram shows a sector $OAB$ of a circle with centre $O$ and radius $r$. Angle $AOB$ is $\theta$ radians. The point $C$ on $OA$ is such that $BC$ is perpendicular to $OA$. The point $D$ is on $BC$ and the circular arc $AD$ has centre $C$. (a) Find $AC$ in terms of $r$ and $\theta$. (b) Find the perimeter of the shaded region $ABD$ when $\theta=\frac13\pi$ and $r=4$, giving your answer as an exact value.
+**R5. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q6, November 2012.*** The diagram shows a sector $OAB$ of a circle with centre $O$ and radius $r$. Angle $AOB$ is $\theta$ radians. The point $C$ on $OA$ is such that $BC$ is perpendicular to $OA$. The point $D$ is on $BC$ and the circular arc $AD$ has centre $C$. *(Diagram in words: the shaded region $ABD$ is bounded by the arc $AB$ (centre $O$), the straight piece $BD$, and the arc $DA$ (centre $C$).)* (a) Find $AC$ in terms of $r$ and $\theta$. (b) Find the perimeter of the shaded region $ABD$ when $\theta=\frac13\pi$ and $r=4$, giving your answer as an exact value.
+
+<figure class="graph" id="fig-cm-rev-r5">
+<svg viewBox="0 0 420 370" width="100%" role="img" aria-label="A sector OAB with centre O, OA along the bottom and angle AOB theta. C is on OA with BC perpendicular to OA. D is on BC, and a second arc from A to D is centred at C. The region ABD between the two arcs is shaded.">
+<g class="panel" data-frame="-0.6 4.8 -0.8 4.2 40 30 324 300">
+<polygon class="shade" points="316.0,282.0 316.0,279.9 316.0,277.8 315.9,275.7 315.9,273.6 315.8,271.5 315.7,269.4 315.6,267.3 315.4,265.3 315.3,263.2 315.1,261.1 314.9,259.0 314.7,256.9 314.5,254.8 314.2,252.8 313.9,250.7 313.7,248.6 313.4,246.5 313.0,244.5 312.7,242.4 312.4,240.3 312.0,238.3 311.6,236.2 311.2,234.2 310.8,232.1 310.3,230.1 309.8,228.0 309.4,226.0 308.9,223.9 308.4,221.9 307.8,219.9 307.3,217.9 306.7,215.8 306.1,213.8 305.5,211.8 304.9,209.8 304.3,207.8 303.6,205.8 302.9,203.9 302.2,201.9 301.5,199.9 300.8,198.0 300.1,196.0 299.3,194.0 298.5,192.1 297.7,190.2 296.9,188.2 296.1,186.3 295.3,184.4 294.4,182.5 293.5,180.6 292.6,178.7 291.7,176.8 290.8,174.9 289.8,173.0 288.9,171.2 287.9,169.3 286.9,167.5 285.9,165.6 284.9,163.8 283.8,162.0 282.8,160.2 281.7,158.4 280.6,156.6 279.5,154.8 278.4,153.0 277.3,151.3 276.1,149.5 275.0,147.8 273.8,146.1 272.6,144.3 271.4,142.6 270.2,140.9 268.9,139.2 267.7,137.6 266.4,135.9 265.1,134.2 263.8,132.6 262.5,131.0 261.2,129.3 259.9,127.7 258.5,126.1 257.1,124.5 255.7,123.0 254.4,121.4 252.9,119.9 251.5,118.3 250.1,116.8 248.6,115.3 247.2,113.8 245.7,112.3 244.2,110.8 242.7,109.4 241.2,107.9 239.7,106.5 238.1,105.1 236.6,103.6 235.0,102.3 233.5,100.9 231.9,99.5 230.3,98.1 228.7,96.8 227.0,95.5 225.4,94.2 223.8,92.9 222.1,91.6 220.4,90.3 218.8,89.1 217.1,87.8 215.4,86.6 213.7,85.4 211.9,84.2 210.2,83.0 208.5,81.9 206.7,80.7 205.0,79.6 203.2,78.5 201.4,77.4 199.6,76.3 197.8,75.2 196.0,74.2 196.0,162.0 196.0,162.0 197.6,162.0 199.1,162.0 200.7,162.1 202.3,162.2 203.8,162.3 205.4,162.4 207.0,162.5 208.5,162.7 210.1,162.8 211.7,163.0 213.2,163.2 214.8,163.5 216.3,163.7 217.9,164.0 219.4,164.3 220.9,164.6 222.5,165.0 224.0,165.3 225.5,165.7 227.1,166.1 228.6,166.5 230.1,166.9 231.6,167.4 233.1,167.9 234.6,168.4 236.1,168.9 237.5,169.4 239.0,170.0 240.5,170.5 241.9,171.1 243.4,171.7 244.8,172.4 246.2,173.0 247.7,173.7 249.1,174.4 250.5,175.1 251.9,175.8 253.3,176.5 254.6,177.3 256.0,178.1 257.4,178.9 258.7,179.7 260.0,180.5 261.4,181.4 262.7,182.2 264.0,183.1 265.3,184.0 266.5,184.9 267.8,185.8 269.1,186.8 270.3,187.8 271.5,188.7 272.7,189.7 273.9,190.8 275.1,191.8 276.3,192.8 277.5,193.9 278.6,195.0 279.7,196.0 280.9,197.1 282.0,198.3 283.0,199.4 284.1,200.5 285.2,201.7 286.2,202.9 287.2,204.1 288.3,205.3 289.3,206.5 290.2,207.7 291.2,208.9 292.2,210.2 293.1,211.5 294.0,212.7 294.9,214.0 295.8,215.3 296.6,216.6 297.5,218.0 298.3,219.3 299.1,220.6 299.9,222.0 300.7,223.4 301.5,224.7 302.2,226.1 302.9,227.5 303.6,228.9 304.3,230.3 305.0,231.8 305.6,233.2 306.3,234.6 306.9,236.1 307.5,237.5 308.0,239.0 308.6,240.5 309.1,241.9 309.6,243.4 310.1,244.9 310.6,246.4 311.1,247.9 311.5,249.4 311.9,250.9 312.3,252.5 312.7,254.0 313.0,255.5 313.4,257.1 313.7,258.6 314.0,260.1 314.3,261.7 314.5,263.2 314.8,264.8 315.0,266.3 315.2,267.9 315.3,269.5 315.5,271.0 315.6,272.6 315.7,274.2 315.8,275.7 315.9,277.3 316.0,278.9 316.0,280.4 316.0,282.0"/>
+<path class="dim" d="M76 282L316 282"/>
+<path class="dim" d="M76 282L196 74.2"/>
+<path class="dim" d="M196 282L196 74.2"/>
+<path class="guide" d="M196 282L211 282"/>
+<path class="guide" d="M196 267L211 267"/>
+<path class="guide" d="M211 282L211 267"/>
+<path class="curve" data-fn="circ:0,0,16" d="M316 282L316 279.9L316 277.8L315.9 275.7L315.9 273.6L315.8 271.5L315.7 269.4L315.6 267.3L315.4 265.3L315.3 263.2L315.1 261.1L314.9 259L314.7 256.9L314.5 254.8L314.2 252.8L313.9 250.7L313.7 248.6L313.4 246.5L313 244.5L312.7 242.4L312.4 240.3L312 238.3L311.6 236.2L311.2 234.2L310.8 232.1L310.3 230.1L309.8 228L309.4 226L308.9 223.9L308.4 221.9L307.8 219.9L307.3 217.9L306.7 215.8L306.1 213.8L305.5 211.8L304.9 209.8L304.3 207.8L303.6 205.8L302.9 203.9L302.2 201.9L301.5 199.9L300.8 198L300.1 196L299.3 194L298.5 192.1L297.7 190.2L296.9 188.2L296.1 186.3L295.3 184.4L294.4 182.5L293.5 180.6L292.6 178.7L291.7 176.8L290.8 174.9L289.8 173L288.9 171.2L287.9 169.3L286.9 167.5L285.9 165.6L284.9 163.8L283.8 162L282.8 160.2L281.7 158.4L280.6 156.6L279.5 154.8L278.4 153L277.3 151.3L276.1 149.5L275 147.8L273.8 146.1L272.6 144.3L271.4 142.6L270.2 140.9L268.9 139.2L267.7 137.6L266.4 135.9L265.1 134.2L263.8 132.6L262.5 131L261.2 129.3L259.9 127.7L258.5 126.1L257.1 124.5L255.7 123L254.4 121.4L252.9 119.9L251.5 118.3L250.1 116.8L248.6 115.3L247.2 113.8L245.7 112.3L244.2 110.8L242.7 109.4L241.2 107.9L239.7 106.5L238.1 105.1L236.6 103.6L235 102.3L233.5 100.9L231.9 99.5L230.3 98.1L228.7 96.8L227 95.5L225.4 94.2L223.8 92.9L222.1 91.6L220.4 90.3L218.8 89.1L217.1 87.8L215.4 86.6L213.7 85.4L211.9 84.2L210.2 83L208.5 81.9L206.7 80.7L205 79.6L203.2 78.5L201.4 77.4L199.6 76.3L197.8 75.2L196 74.2"/>
+<path class="curve-2" data-fn="circ:2,0,4" d="M316 282L316 280.4L316 278.9L315.9 277.3L315.8 275.7L315.7 274.2L315.6 272.6L315.5 271L315.3 269.5L315.2 267.9L315 266.3L314.8 264.8L314.5 263.2L314.3 261.7L314 260.1L313.7 258.6L313.4 257.1L313 255.5L312.7 254L312.3 252.5L311.9 250.9L311.5 249.4L311.1 247.9L310.6 246.4L310.1 244.9L309.6 243.4L309.1 241.9L308.6 240.5L308 239L307.5 237.5L306.9 236.1L306.3 234.6L305.6 233.2L305 231.8L304.3 230.3L303.6 228.9L302.9 227.5L302.2 226.1L301.5 224.7L300.7 223.4L299.9 222L299.1 220.6L298.3 219.3L297.5 218L296.6 216.6L295.8 215.3L294.9 214L294 212.7L293.1 211.5L292.2 210.2L291.2 208.9L290.2 207.7L289.3 206.5L288.3 205.3L287.2 204.1L286.2 202.9L285.2 201.7L284.1 200.5L283 199.4L282 198.3L280.9 197.1L279.7 196L278.6 195L277.5 193.9L276.3 192.8L275.1 191.8L273.9 190.8L272.7 189.7L271.5 188.7L270.3 187.8L269.1 186.8L267.8 185.8L266.5 184.9L265.3 184L264 183.1L262.7 182.2L261.4 181.4L260 180.5L258.7 179.7L257.4 178.9L256 178.1L254.6 177.3L253.3 176.5L251.9 175.8L250.5 175.1L249.1 174.4L247.7 173.7L246.2 173L244.8 172.4L243.4 171.7L241.9 171.1L240.5 170.5L239 170L237.5 169.4L236.1 168.9L234.6 168.4L233.1 167.9L231.6 167.4L230.1 166.9L228.6 166.5L227.1 166.1L225.5 165.7L224 165.3L222.5 165L220.9 164.6L219.4 164.3L217.9 164L216.3 163.7L214.8 163.5L213.2 163.2L211.7 163L210.1 162.8L208.5 162.7L207 162.5L205.4 162.4L203.8 162.3L202.3 162.2L200.7 162.1L199.1 162L197.6 162L196 162"/>
+<circle class="point-key" data-id="O" cx="76" cy="282" r="4.6"/>
+<circle class="point" data-id="A" cx="316" cy="282" r="4.6"/>
+<circle class="point" data-id="B" cx="196" cy="74.2" r="4.6"/>
+<circle class="point" data-id="C" cx="196" cy="282" r="4.6"/>
+<circle class="point" data-id="D" cx="196" cy="162" r="4.6"/>
+<text class="label label-sm" x="68" y="298" text-anchor="end">O</text>
+<text class="label label-sm" x="324" y="298" text-anchor="start">A</text>
+<text class="label label-sm" x="196" y="62.2" text-anchor="middle">B</text>
+<text class="label label-sm" x="196" y="302" text-anchor="middle">C</text>
+<text class="label label-sm" x="188" y="166" text-anchor="end">D</text>
+<text class="label label-sm" x="106" y="270" text-anchor="start">θ</text>
+<text class="label label-sm" x="130" y="178.2" text-anchor="end">r</text>
+</g>
+</svg>
+<figcaption><strong>Diagram for R5</strong> (drawn with θ = π/3, r = 4, as in part (b)). The shaded region ABD is bounded by the arc AB (centre O), the straight piece BD and the arc DA (centre C).</figcaption>
+</figure>
 
 **R6. — *Cambridge International AS & A Level Mathematics 9709 Paper 11 Q5, June 2015.*** A piece of wire of length $24$ cm is bent to form the perimeter of a sector of a circle of radius $r$ cm. (a) Show that the area of the sector, $A$ cm², is given by $A=12r-r^2$. (b) Express $A$ in the form $a-(r-b)^2$, where $a$ and $b$ are constants. (c) Given that $r$ can vary, state the greatest value of $A$ and find the corresponding angle of the sector.
 
@@ -651,7 +743,7 @@ $$\text{Total}=\frac{4\pi}3+(2\sqrt3-2)+\pi=\frac{7\pi}3+2\sqrt3-2$$
 
 **Solution R6.** (a) The wire forms the sector's perimeter: $2r+r\theta=24 \implies \theta=\dfrac{24-2r}{r}$. Area $=\dfrac12r^2\theta=\dfrac12r^2\cdot\dfrac{24-2r}{r}=\dfrac12r(24-2r)=12r-r^2$ ✓.
 (b) $12r-r^2=-(r^2-12r)=-[(r-6)^2-36]=36-(r-6)^2$: $a=36,\ b=6$.
-(c) Greatest $A$ occurs when $(r-6)^2=0$, i.e. $r=6$, giving $A=36$ cm². Then $\theta=\dfrac{24-2(6)}{6}=\dfrac{12}{6}=2$ radians.
+(c) Greatest $A$ occurs when $(r-6)^2=0$, that is, when $r=6$, giving $A=36$ cm². Then $\theta=\dfrac{24-2(6)}{6}=\dfrac{12}{6}=2$ radians.
 
 **Solution R7.** $C,D$ and $B,E$ are each endpoints of diameters through $A$, so $AB=AC=AD=r$ (all radii of the small circle), and since the two diameters are perpendicular, angle $BAC=\dfrac\pi2$. By Pythagoras in triangle $ABC$: $BC=\sqrt{AB^2+AC^2}=\sqrt{r^2+r^2}=r\sqrt2$. Since the larger circle is centred at $B$ and passes through $C$, its radius is $BC=r\sqrt2$ ✓. *(The same argument applies to $BD$, confirming the circle also passes through $D$ with the same radius.)*
 
@@ -661,7 +753,7 @@ $$\text{Total}=\frac{4\pi}3+(2\sqrt3-2)+\pi=\frac{7\pi}3+2\sqrt3-2$$
 
 ## Spaced recall
 
-Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q5, Q7, Q9, and R4/R5 cold (chord/triangle-area, segment area, the simultaneous-equations sector problem, recognising a non-algebraic equation, and the sector-plus-right-triangle construction — the question types most likely to reappear embedded inside Trigonometry) before moving on.
+Revisit this topic at **+1 day**, **+3 days**, and **+7 days**. On each return, re-do Q4, Q5, Q7, Q9, and R4/R5 cold, without looking at the solutions, before moving on. They cover chord length and triangle area, segment area, a sector problem with simultaneous equations, an equation that can't be solved with algebra, and the sector-plus-right-triangle pattern. These often reappear inside Trigonometry questions.
 
 ## Further reading / real past-paper practice
 
