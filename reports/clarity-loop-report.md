@@ -97,3 +97,4 @@ One line per chapter, written by the loop in `prompts/rounding-loop.md` (tracker
 One line per note, written by the loop in `prompts/wording-loop.md` (tracker: `reports/wording-progress.md`; scanner: `scripts/scan_wording.py`).
 
 - P1.2 Functions: 25 sentences reworded (27 edits), scanner 37 → 11. Example: "a strictly monotonic function can never repeat an output" → "a function that only goes down (or only goes up) can never repeat an output". Long sentences split; e.g./i.e./vice versa replaced with plain words; the x-direction golden rule restated with both directions spelled out.
+- P1.7 Differentiation: 24 sentences reworded, scanner 33 → 11 (the rest are quoted syllabus objectives and exam questions, left word for word). Example: "a degenerate box" → "so there would be no box at all"; the curve-sketching sentence became a 3-step list.

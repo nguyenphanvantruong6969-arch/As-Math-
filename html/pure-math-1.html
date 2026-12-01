@@ -6342,7 +6342,7 @@ Trying to differentiate $\sqrt x$ or $\dfrac1{x^2}$ &quot;as they are,&quot; wit
 $$\begin{aligned}\frac{d}{dx}[kf(x)] &amp;=k f'(x) \qquad\qquad \frac{d}{dx}[f(x)\pm g(x)] \\ &amp;=f'(x)\pm g'(x)\end{aligned}$$</p>
 </div></article>
 <article class="card card--step" id="topic-1-7-step-5--the-chain-rule-differentiating-composite-functions"><header class="card-head"><span class="badge">Step 5</span><h3>The chain rule (differentiating composite functions)</h3></header><div class="card-body">
-<p>If $y$ is a function of $u$, and $u$ is a function of $x$ (i.e. $y=f(g(x))$ — exactly <a href="#topic-1-2">Functions</a>'s composite function idea):
+<p>If $y$ is a function of $u$, and $u$ is a function of $x$ (that is, $y=f(g(x))$, a composite function as in <a href="#topic-1-2">Functions</a>):
 $$\frac{dy}{dx}=\frac{dy}{du}\times\frac{du}{dx}$$</p>
 <p><strong>Method:</strong></p>
 <ol>
@@ -6453,7 +6453,7 @@ $$\begin{aligned}\frac{dy}{dx} &amp;=\frac12u^{-1/2}\times6x^2 \\ &amp;=\frac{6x
 <ul>
 <li>negative $\to$ positive: <strong>minimum</strong></li>
 <li>positive $\to$ negative: <strong>maximum</strong></li>
-<li>same sign both sides: neither (a point where the curve flattens but doesn't turn — points of inflexion aren't required knowledge, so you won't be asked to name this, just to recognise it's not a max or min)</li>
+<li>same sign both sides: neither. The curve flattens but doesn't turn. (This is a point of inflexion. You won't be asked to name it, only to see that it is not a maximum or a minimum.)</li>
 </ul>
 <figure class="graph graph--wide" id="fig-di-stationary">
 <svg viewBox="0 0 740 400" width="100%" role="img" aria-label="Left: the graph of y equals x cubed minus 3x squared, with a local maximum at (0, 0) and a local minimum at (2, minus 4), and an open point at (1, minus 2) where the curve changes from bending down to bending up. Right: the gradient function 3x squared minus 6x, crossing the x-axis at 0 and 2, negative between them where the shaded region lies.">
@@ -6517,7 +6517,7 @@ $$\begin{aligned}\frac{dy}{dx} &amp;=\frac12u^{-1/2}\times6x^2 \\ &amp;=\frac{6x
 </figure>
 </div></article>
 <article class="card card--step" id="topic-1-7-step-9--connected-rates-of-change"><header class="card-head"><span class="badge">Step 9</span><h3>Connected rates of change</h3></header><div class="card-body">
-<p>Two quantities changing over time, linked by a formula (e.g. a circle's area and radius), are connected via the <strong>chain rule applied to rates</strong>:
+<p>Two quantities changing over time, linked by a formula (for example a circle's area and its radius), are connected via the <strong>chain rule applied to rates</strong>:
 $$\frac{dA}{dt}=\frac{dA}{dr}\times\frac{dr}{dt}$$
 <strong>Method:</strong> write down the formula linking the two quantities, differentiate it to get $\dfrac{dA}{dr}$, substitute the given rate $\dfrac{dr}{dt}$ and the specific value of $r$ needed, then multiply.</p>
 <figure class="graph" id="fig-di-rates">
@@ -6553,7 +6553,12 @@ $$\frac{dA}{dt}=\frac{dA}{dr}\times\frac{dr}{dt}$$
 </figure>
 </div></article>
 <article class="card card--step" id="topic-1-7-step-10--using-derivative-information-to-sketch-a-graph"><header class="card-head"><span class="badge">Step 10</span><h3>Using derivative information to sketch a graph</h3></header><div class="card-body">
-<p>Combine everything above into a sketch: find the stationary points and classify them (Step 8), find where the function increases/decreases (Step 7) to know the shape between stationary points, and find intercepts (setting $x=0$ and $y=0$, as in earlier topics) to anchor the sketch to the axes.</p>
+<p>Combine everything above into a sketch:</p>
+<ol>
+<li>Find the stationary points and classify them (Step 8).</li>
+<li>Find where the function increases and decreases (Step 7). This gives the shape between the stationary points.</li>
+<li>Find where the curve crosses the axes (put $x=0$, then $y=0$, as in earlier topics). This fixes the sketch in place.</li>
+</ol>
 <figure class="graph" id="fig-di-sketch">
 <svg viewBox="0 0 560 410" width="100%" role="img" aria-label="A sketch of y equals x(x minus 3) squared: it passes through the origin, rises to a maximum at (1, 4), falls to touch the x-axis at (3, 0), a minimum, and then rises again, passing through (4, 4).">
 <g class="panel" data-frame="-1 5 -3 6 60 40 440 320">
@@ -6597,7 +6602,7 @@ $$\frac{dA}{dt}=\frac{dA}{dr}\times\frac{dr}{dt}$$
 <li><strong>Differentiate, set $\dfrac{dQ}{dx}=0$, and solve</strong> — exactly Step 8's method.</li>
 <li><strong>Check the second derivative</strong> (or a sign check) to confirm maximum vs minimum, <strong>and</strong> check the value of $x$ actually makes sense in context (a length can't be negative, or bigger than the sheet you're cutting it from).</li>
 </ol>
-<p><strong>Important scope note:</strong> 9709 Pure 1 does <strong>not</strong> include the product or quotient rule (only the four rules in the Quick-reference box). So if step 2 gives you a <em>product</em> of two expressions in $x$ (e.g. $V=x(20-2x)^2$), <strong>expand it into a single polynomial first</strong>, then differentiate term by term (Step 4) — don't try to differentiate the product directly.</p>
+<p><strong>Important scope note:</strong> 9709 Pure 1 does <strong>not</strong> include the product or quotient rule (only the four rules in the Quick-reference box). So if step 2 gives you a <em>product</em> of two expressions in $x$, such as $V=x(20-2x)^2$, <strong>expand it into a single polynomial first</strong>. Then differentiate term by term (Step 4). Don't try to differentiate the product directly.</p>
 <figure class="graph graph--wide" id="fig-di-optimise">
 <svg viewBox="0 0 740 400" width="100%" role="img" aria-label="Left: a rectangle with its top corners on the parabola y equals 12 minus x squared and its base on the x-axis; the solid rectangle has x equals 2 and area 32, the dashed one x equals 1 and area 22. Right: the area A equals 24x minus 2x cubed against x, peaking at 32 when x equals 2.">
 <g class="panel" data-frame="-4 4 -1 13 40 56 300 240">
@@ -6664,9 +6669,9 @@ $$\frac{dA}{dt}=\frac{dA}{dr}\times\frac{dr}{dt}$$
 </figure>
 </div></article>
 <article class="card card--step" id="topic-1-7-step-12--connected-rates-of-change-with-a-constraint-between-two-variables"><header class="card-head"><span class="badge">Step 12</span><h3>Connected rates of change with a constraint between two variables</h3></header><div class="card-body">
-<p>The syllabus's own example (Step 9) has one variable as an <em>explicit</em> function of the other ($A=\pi r^2$). Sometimes two variables are linked by a constraint that isn't already solved for you (e.g. a right-angled triangle from Pythagoras, $x^2+y^2=\text{constant}$). The safe method, staying entirely within the explicit-function toolkit (implicit differentiation is not expected at this level):</p>
+<p>The syllabus's own example (Step 9) has one variable as an <em>explicit</em> function of the other ($A=\pi r^2$). Sometimes two variables are linked by an equation that is not yet solved for either one, for example Pythagoras in a right-angled triangle, $x^2+y^2=\text{constant}$. Here is a safe method that uses only the tools in this chapter:</p>
 <ol>
-<li><strong>Rearrange the constraint to make one variable the subject</strong> of the other (e.g. $y= \sqrt{\text{constant}-x^2}$).</li>
+<li><strong>Rearrange the constraint to make one variable the subject</strong> (for example $y= \sqrt{\text{constant}-x^2}$).</li>
 <li><strong>Differentiate to find $\dfrac{dy}{dx}$</strong> using the chain rule (Step 5) as usual.</li>
 <li><strong>Apply the chain rule for rates</strong>: $\dfrac{dy}{dt}=$ $\dfrac{dy}{dx}\times\dfrac{dx}{dt}$, substituting the given rate and the specific value needed — identical in structure to Step 9, just with an extra rearranging step first.</li>
 </ol>
@@ -6782,7 +6787,7 @@ $$\begin{aligned}\frac{27-5x}2=3-\frac{10}x &amp;\implies x(27-5x)=2x\left(3-\fr
 $$V=x(400-80x+4x^2)=400x-80x^2+4x^3$$
 $$\frac{dV}{dx}=400-160x+12x^2$$
 Set $=0$: $12x^2-160x+400=$ $0 \implies$ $3x^2-40x+100= 0$ (dividing by $4$). Formula: $x= \dfrac{40\pm\sqrt{1600-1200}}{6}=$ $\dfrac{40\pm20}{6}= 10$ or $\dfrac{10}3$.</p>
-<p>$x=10$ is rejected — it makes the base side $20-2(10)=0$, a degenerate box. So $x=\dfrac{10}3$.</p>
+<p>$x=10$ is rejected — it makes the base side $20-2(10)=0$, so there would be no box at all. So $x=\dfrac{10}3$.</p>
 <p>Check: $\dfrac{d^2V}{dx^2}=$ $-160+24x$; at $x=\frac{10}3$: $-160+80=-80&lt;0 \implies$ <strong>maximum</strong>.</p>
 <p>$$\begin{aligned}V &amp;=\frac{10}3\left(20-\frac{20}3\right)^2 \\ &amp;=\frac{10}3\left(\frac{40}3\right)^2 \\ &amp;=\frac{10}3\times\frac{1600}9 \\ &amp;=\frac{16000}{27}\approx592.6\text{ cm}^3\end{aligned}$$</p>
 </div></article>
@@ -6809,32 +6814,32 @@ $$\begin{aligned}\frac{dy}{dt} &amp;=\frac{dy}{dx}\times\frac{dx}{dt} \\ &amp;=\
 </section>
 <section class="blk blk--tips" id="topic-1-7-tips--tricks-exam-speed" aria-labelledby="topic-1-7-tips--tricks-exam-speed-h"><h2 id="topic-1-7-tips--tricks-exam-speed-h">Tips &amp; tricks (exam speed)</h2>
 <ul>
-<li><strong>Rewrite before you differentiate.</strong> Roots and reciprocals containing $x$ almost always need converting to $x^{1/2}$, $x^{-1}$, etc., <em>before</em> the power rule can be applied — do this as an automatic first step, every time.</li>
-<li><strong>The chain rule &quot;signal&quot;:</strong> whenever an expression is one thing raised to a power, rooted, or otherwise wrapped around an <em>entire bracket</em> rather than just $x$ itself, that's the chain rule, not the plain power rule.</li>
+<li><strong>Rewrite before you differentiate.</strong> Roots and reciprocals containing $x$ almost always need rewriting as powers, such as $x^{1/2}$ or $x^{-1}$, <em>before</em> you use the power rule. Make this your first step every time.</li>
+<li><strong>The chain rule &quot;signal&quot;:</strong> if a power or a root applies to a <em>whole bracket</em>, not just to $x$, use the chain rule, not the plain power rule.</li>
 <li><strong>Normal gradient = flip and negate</strong>, exactly as in <a href="#topic-1-3">Coordinate Geometry</a> — don't re-derive it, just apply the same rule to whatever $\dfrac{dy}{dx}$ gives you.</li>
 <li><strong>&quot;Where does the normal meet the curve again?&quot; always has a known root already.</strong> Substituting the normal's equation back into the curve gives a polynomial equation, and the point you started from is <em>automatically</em> one of its solutions (the normal was built to pass through it). Factor that known $x$-value out directly instead of solving from scratch — see Example 8.</li>
-<li><strong>For &quot;show the function is always increasing/decreasing&quot; (strictly),</strong> show the discriminant of $\dfrac{dy}{dx}$ (if it's a quadratic) is <strong>negative</strong>, combined with the correct sign of the leading coefficient. For the weaker &quot;never negative/never positive&quot; claim (allowing $\dfrac{dy}{dx}=0$ at isolated points, as in R3), a discriminant of <strong>zero</strong> — a repeated root, i.e. a perfect square — proves it just as well. Either way, this is a direct <a href="#topic-1-1">Quadratics</a> argument, not a new technique.</li>
+<li><strong>For &quot;show the function is always increasing/decreasing&quot; (strictly),</strong> show the discriminant of $\dfrac{dy}{dx}$ (if it's a quadratic) is <strong>negative</strong>, combined with the correct sign of the leading coefficient. For the weaker claim &quot;never negative&quot; (or &quot;never positive&quot;), $\dfrac{dy}{dx}$ may equal $0$ at single points, as in R3. Then a discriminant of <strong>zero</strong> also works: the quadratic is a perfect square. Either way, this is the <a href="#topic-1-1">Quadratics</a> discriminant argument, not a new technique.</li>
 <li><strong>In rates-of-change questions, write down all three rates/derivatives you have or need before doing any algebra</strong> ($\dfrac{dA}{dt}$, $\dfrac{dA}{dr}$, $\dfrac{dr}{dt}$, say) — this makes it obvious which one the chain rule is solving for.</li>
-<li><strong>Second derivative $=0$ is not an error — it's information.</strong> It tells you the test is inconclusive, not that you've made a mistake; switch immediately to the sign-check method rather than getting stuck.</li>
-<li><strong>No product or quotient rule at this level.</strong> If a practical problem gives you a quantity as a product of two expressions in $x$ (like $x(20-2x)^2$), expand it into a single polynomial before differentiating — don't try to apply a product rule you haven't been taught yet.</li>
+<li><strong>Second derivative $=0$ is not an error — it's information.</strong> It means this test cannot decide, not that you have made a mistake. Switch straight to the sign-check method.</li>
+<li><strong>No product or quotient rule at this level.</strong> If a practical problem gives a quantity as a product of two expressions in $x$, such as $x(20-2x)^2$, expand it into a single polynomial first. Then differentiate.</li>
 <li><strong>In optimisation problems, always write the constraint down explicitly</strong> before substituting — it's the step that turns a two-variable formula into a one-variable one, and skipping it in your head is where algebra errors creep in.</li>
 <li><strong>A valid-looking root can still be the wrong answer in context.</strong> Always reject values that don't make physical sense (negative lengths, a cut-out square bigger than the sheet it's cut from) even if they satisfy $\dfrac{dQ}{dx}=0$ perfectly.</li>
 <li><strong>Check whether the question actually requires the max/min verification.</strong> Some exam papers explicitly say <em>&quot;there is no need to verify...&quot;</em> — when they do, skip Step 11's step 5 and save the time; when they don't say this, always verify.</li>
-<li><strong>When a diagram divides land or material into several identical compartments</strong> (e.g. a grid of sheep pens), the fencing needed is <strong>not</strong> the shape's perimeter — count <strong>every internal dividing fence-line separately</strong> too: total fencing $=$ (number of horizontal fence-lines)$\times$(their length) $+$ (number of vertical fence-lines)$\times$(their length), which is more than just the outer boundary.</li>
-<li><strong>A connected-rates-of-change question can also require you to build the formula first</strong>, exactly like Step 11's method (define a variable, then express the changing quantity in terms of it from the diagram), <strong>before</strong> applying the chain rule for rates (Step 9/12). The two skills combine rather than replace each other.</li>
-<li><strong>When an optimisation question asks you to interpret the stationary result geometrically</strong> (e.g. &quot;show there are no straight sections in the track&quot;), substitute the stationary value back into the <strong>original</strong> variable the question is actually asking about, not just the one you differentiated with respect to.</li>
+<li><strong>When a diagram divides land or material into several identical compartments</strong> (for example a grid of sheep pens), the fencing needed is <strong>not</strong> just the outside edge. Count <strong>every inside fence-line</strong> too: total fencing $=$ (number of horizontal fence-lines)$\times$(their length) $+$ (number of vertical fence-lines)$\times$(their length), which is more than the outside edge alone.</li>
+<li><strong>A connected-rates-of-change question may ask you to build the formula first.</strong> Use Step 11's method: choose a variable, then use the diagram to write the changing quantity in terms of it. <strong>Then</strong> apply the chain rule for rates (Step 9 or 12). You need both skills in one question.</li>
+<li><strong>When an optimisation question asks you to interpret the stationary result geometrically</strong> (for example &quot;show there are no straight sections in the track&quot;), substitute the stationary value into the formula for the quantity the question asks about. This may not be the variable you differentiated with respect to.</li>
 </ul>
 </section>
 <section class="blk blk--mistakes" id="topic-1-7-common-mistakes-from-cambridge-examiner-reports-and-marker-feedback" aria-labelledby="topic-1-7-common-mistakes-from-cambridge-examiner-reports-and-marker-feedback-h"><h2 id="topic-1-7-common-mistakes-from-cambridge-examiner-reports-and-marker-feedback-h">Common mistakes (from Cambridge examiner reports and marker feedback)</h2>
 <ul>
 <li><strong>Trying to differentiate $\sqrt x$ or $\dfrac1{x^2}$ directly</strong> without first rewriting as $x^{1/2}$ or $x^{-2}$.</li>
-<li><strong>Forgetting the &quot;inner derivative&quot; in the chain rule</strong> — differentiating only the outer function and forgetting to multiply by $\dfrac{du}{dx}$ (e.g. giving $\dfrac{d}{dx}(2x+3)^4=$ $4(2x+3)^3$ instead of $8(2x+3)^3$).</li>
-<li><strong>Using the curve's gradient as the normal's gradient</strong>, or vice versa — always apply the negative-reciprocal step for the normal.</li>
+<li><strong>Forgetting the &quot;inner derivative&quot; in the chain rule</strong> — differentiating only the outer function and forgetting to multiply by $\dfrac{du}{dx}$ (for example giving $\dfrac{d}{dx}(2x+3)^4=$ $4(2x+3)^3$ instead of $8(2x+3)^3$).</li>
+<li><strong>Using the tangent's gradient for the normal.</strong> The normal's gradient is the negative reciprocal of the tangent's: $-\dfrac1m$.</li>
 <li><strong>Misreading the second-derivative sign convention</strong> — mixing up which sign means maximum and which means minimum.</li>
 <li><strong>Stopping at &quot;$\dfrac{d^2y}{dx^2}=0$, so no conclusion&quot; as a final answer</strong> instead of following up with the sign-check alternative.</li>
 <li><strong>Muddling which rate is given and which is required</strong> in connected-rates-of-change questions, leading to inverting the chain-rule multiplication.</li>
 <li><strong>Trying to differentiate a product like $x(20-2x)^2$ directly</strong> using an ad-hoc rule instead of expanding it into a polynomial first — this level's toolkit doesn't include the product rule.</li>
-<li><strong>Accepting a mathematically valid root that's physically impossible</strong> in a practical optimisation problem (e.g. a negative length, or a cut that removes more material than exists) without checking it against the problem's context.</li>
+<li><strong>Accepting a mathematically valid root that's physically impossible</strong> in a practical optimisation problem (for example a negative length, or a cut that removes more card than there is) without checking it against the problem's context.</li>
 <li><strong>Missing an internal fence-line or a shared edge</strong> when constructing the perimeter/area equation for a multi-compartment or composite diagram (sheep pens, L-shapes), giving a constraint equation that looks plausible but doesn't match the real geometry.</li>
 </ul>
 </section>
@@ -6876,7 +6881,7 @@ $$\begin{aligned}\frac{dy}{dt} &amp;=\frac{dy}{dx}\times\frac{dx}{dt} \\ &amp;=\
 <p class="ans"><span class="a-label">A7</span> $A= \pi r^2 \implies$ $\dfrac{dA}{dr}=$ $2\pi r$. $\dfrac{dA}{dt}=$ $\dfrac{dA}{dr}\times\dfrac{dr}{dt}=$ $2\pi r\times4=$ $8\pi r$. At $r=6$: $8\pi(6)=48\pi$ cm²/s.</p>
 <p class="ans"><span class="a-label">A8</span> $\dfrac{dy}{dx}=$ $12x^3=$ $0\implies x= 0$; $y=8$, point $(0,8)$. $\dfrac{d^2y}{dx^2}=$ $36x^2= 0$ at $x=0$ — inconclusive. Sign check: at $x=-1$, $\dfrac{dy}{dx}=-12&lt;0$; at $x=1$, $\dfrac{dy}{dx}=12&gt;0$. Negative $\to$ positive: <strong>minimum</strong> at $(0,8)$.</p>
 <p class="ans"><span class="a-label">A9</span> Line gradient $=4$. $\dfrac{dy}{dx}= 2x-6=$ $4 \implies x= 5$. $y=25-30+10=5$. Point $(5,5)$.</p>
-<p class="ans"><span class="a-label">A10</span> $V= x(12-2x)^2=$ $x(144-48x+4x^2)=$ $144x-48x^2+4x^3 \implies$ $\dfrac{dV}{dx}=$ $144-96x+12x^2=$ $12(x^2-8x+12)=$ $12(x-2)(x-6)$. $x=6$ rejected (degenerate box); $x=2$ valid. $\dfrac{d^2V}{dx^2}=$ $-96+24x$; at $x=2$: $-48&lt;0\implies$ maximum. $V=2(12-4)^2=2(64)=128$ cm³.</p>
+<p class="ans"><span class="a-label">A10</span> $V= x(12-2x)^2=$ $x(144-48x+4x^2)=$ $144x-48x^2+4x^3 \implies$ $\dfrac{dV}{dx}=$ $144-96x+12x^2=$ $12(x^2-8x+12)=$ $12(x-2)(x-6)$. $x=6$ is rejected (the base side $12-2(6)$ would be $0$, so no box); $x=2$ is valid. $\dfrac{d^2V}{dx^2}=$ $-96+24x$; at $x=2$: $-48&lt;0\implies$ maximum. $V=2(12-4)^2=2(64)=128$ cm³.</p>
 <p class="ans"><span class="a-label">A11</span> $V= \dfrac43\pi r^3 \implies$ $\dfrac{dV}{dr}=$ $4\pi r^2$. $\dfrac{dV}{dt}= 200=$ $4\pi r^2\dfrac{dr}{dt}$. At $r=5$: $4\pi(25)=100\pi$, so $\dfrac{dr}{dt}=$ $\dfrac{200}{100\pi}=$ $\dfrac2\pi$ cm/s.</p>
 <p class="ans"><span class="a-label">A12</span> Volume: $x^2h= 500 \implies h=$ $\dfrac{500}{x^2}$. Surface area (base $+$ 4 sides, no lid): $A= x^2+4xh=$ $x^2+4x\left(\dfrac{500}{x^2}\right)=$ $x^2+\dfrac{2000}x$ ✓. $\dfrac{dA}{dx}=$ $2x-\dfrac{2000}{x^2}$. Set $=0$: $2x^3= 2000 \implies x^3=$ $1000 \implies x= 10$. $\dfrac{d^2A}{dx^2}=$ $2+\dfrac{4000}{x^3}$; at $x=10$: $2+4=6&gt;0\implies$ minimum. $A= 100+\dfrac{2000}{10}=$ $100+200= 300$ cm².</p>
 <p class="ans"><span class="a-label">A13</span> $x^2+y^2=$ $100 \implies y=$ $\sqrt{100-x^2}$, $\dfrac{dy}{dx}=$ $\dfrac{-x}{\sqrt{100-x^2}}=$ $-\dfrac xy$. At $x=6$: $y=\sqrt{100-36}=8$, so $\dfrac{dy}{dx}=$ $-\dfrac68=$ $-\dfrac34$. $\dfrac{dy}{dt}=$ $\left(-\dfrac34\right)(0.5)=$ $-\dfrac38=$ $-0.375$ m/s — the top slides down at $0.375$ m/s.</p>
@@ -6931,7 +6936,7 @@ $$\begin{aligned}\frac{dy}{dt} &amp;=\frac{dy}{dx}\times\frac{dx}{dt} \\ &amp;=\
 </details>
 </section>
 <section class="blk blk--verified" id="topic-1-7-verified-real-exam-style-questions--chapter-8-practical-maximumminimum--connected-rates-of-change" aria-labelledby="topic-1-7-verified-real-exam-style-questions--chapter-8-practical-maximumminimum--connected-rates-of-change-h"><h2 id="topic-1-7-verified-real-exam-style-questions--chapter-8-practical-maximumminimum--connected-rates-of-change-h">Verified real exam-style questions — Chapter 8 (practical maximum/minimum &amp; connected rates of change)</h2>
-<p>The end-of-chapter review set for textbook Chapter 8: twelve questions, eight carrying exact Cambridge past-paper citations. This set leans heavily on <strong>connected rates of change</strong> and <strong>optimisation from a busy diagram</strong>, and exposed the exam-craft points now folded into the Tips and Common mistakes sections above (reading whether verification is required, counting every internal fence-line in a multi-compartment diagram, building a formula from a diagram before differentiating for a rate, and interpreting a stationary result back in the original variable).</p>
+<p>The end-of-chapter review set for textbook Chapter 8: twelve questions, eight carrying exact Cambridge past-paper citations. This set focuses on <strong>connected rates of change</strong> and <strong>optimisation from a detailed diagram</strong>. It showed four exam skills, now added to the Tips and Common mistakes above: checking whether the question asks you to verify a maximum, counting every inside fence-line, building a formula from a diagram before finding a rate, and interpreting a stationary result in the quantity the question asks about.</p>
 <div class="q-card q-card--exam"><div class="q-head"><span class="q-num">S1</span></div><div class="q-body"><p>The volume of a spherical balloon is increasing at a constant rate of $40\text{ cm}^3$ per second. Find the rate of increase of the radius of the balloon when the radius is $15$ cm. <em>(Volume of a sphere, radius $r$: $V=\dfrac43\pi r^3$.)</em></p></div></div>
 <div class="q-card q-card--exam"><div class="q-head"><span class="q-num">S2</span><span class="q-tag">Cambridge International AS &amp; A Level Mathematics 9709 Paper 11 Q3, November 2012</span></div><div class="q-body"><p>An oil pipeline under the sea is leaking oil, and a circular patch of oil has formed on the surface of the sea. At midday the radius of the patch of oil is $50$ m and is increasing at a rate of $3$ metres per hour. Find the rate at which the area of the oil patch is increasing at midday.</p></div></div>
 <div class="q-card q-card--exam"><div class="q-head"><span class="q-num">S3</span></div><div class="q-body"><p>A curve has equation $y=27x-\dfrac{4}{(x+2)^2}$. Show that the curve has a stationary point at $x=-\dfrac83$, and determine its nature.</p></div></div>
@@ -7010,7 +7015,7 @@ $$\begin{aligned}\frac{dy}{dt} &amp;=\frac{dy}{dx}\times\frac{dx}{dt} \\ &amp;=\
 <p class="ans"><span class="a-label">S6</span> (a) The land is $4$ pens wide by $2$ pens tall, so the fencing consists of $3$ horizontal lines each of length $4x$ and $5$ vertical lines each of length $2y$: $12x+10y=$ $480\implies y=$ $48-1.2x$. $A= 8xy=$ $8x(48-1.2x)=$ $384x-9.6x^2$ ✓.
 (b) $\dfrac{dA}{dx}=$ $384-19.2x=$ $0\implies x= 20$. $y=48-1.2(20)=24$. Each pen is <strong>$20$ m by $24$ m</strong>.</p>
 <p class="ans"><span class="a-label">S7</span> $y=\dfrac{600}x$ (from $xy=600$). $z= 3x+2y=$ $3x+2\left(\dfrac{600}x\right)=$ $3x+\dfrac{1200}x$ ✓.</p>
-<p class="ans"><span class="a-label">S8</span> (a) The garden decomposes into a base rectangle ($4x$ wide, $y$ tall) with a narrower tower ($x$ wide, $2y$ tall) sitting flush on its right end, leaving an exposed step of width $3x$ along the top of the base. Working round the boundary gives six sides — $4x$ (bottom), $3y$ (the full right edge: base $y$ + tower $2y$, drawn as one straight line), $x$ (top of tower), $2y$ (down the step), $3x$ (top of base), $y$ (left edge) — so the perimeter is $8x+6y=$ $48\implies y=$ $8-\dfrac43x$.
+<p class="ans"><span class="a-label">S8</span> (a) The garden decomposes into a base rectangle ($4x$ wide, $y$ tall) with a narrower tower ($x$ wide, $2y$ tall) sitting flush on its right end, leaving an exposed step of width $3x$ along the top of the base. Going round the edge gives six sides: $4x$ (bottom), $3y$ (the whole right edge, $y+2y$), $x$ (top of the tower), $2y$ (down the step), $3x$ (top of the base) and $y$ (left edge). So the perimeter is $8x+6y=$ $48\implies y=$ $8-\dfrac43x$.
 (b) The area is base $+$ tower: $A= 4xy+x(2y)= 6xy=$ $6x\left(8-\dfrac43x\right)=$ $48x-8x^2$ ✓.
 (c) $\dfrac{dA}{dx}=$ $48-16x=$ $0\implies x= 3$. $\dfrac{d^2A}{dx^2}=$ $-16&lt;0\implies $ <strong>maximum</strong>. $A= 48(3)-8(9)=$ $144-72=$ $\mathbf{72\text{ m}^2}$.</p>
 <p class="ans"><span class="a-label">S9</span> (a) $y= 8x^{-1}+2x\implies$ $\dfrac{dy}{dx}=$ $-8x^{-2}+2=$ $2-\dfrac8{x^2}$; $\dfrac{d^2y}{dx^2}=$ $16x^{-3}=$ $\dfrac{16}{x^3}$.
@@ -7026,7 +7031,7 @@ $$\begin{aligned}\frac{dy}{dt} &amp;=\frac{dy}{dx}\times\frac{dx}{dt} \\ &amp;=\
 </details>
 </section>
 <section class="blk blk--recall" id="topic-1-7-spaced-recall" aria-labelledby="topic-1-7-spaced-recall-h"><h2 id="topic-1-7-spaced-recall-h">Spaced recall</h2>
-<p>Revisit this topic at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q6, Q7, Q8, Q10, Q13, R9/R11, and S3, S6, S8, S10, S12 cold (the chain rule, stationary-point classification, connected rates of change, the second-derivative-inconclusive alternative, finding where two tangents meet, the &quot;known root&quot; trick for a normal meeting its curve again, and — from Chapter 8 — deriving a constraint/area formula from a busy diagram, optimisation with an explicit verification step, and interpreting a stationary result back in the original variable) before moving on.</p>
+<p>Revisit this topic at <strong>+1 day</strong>, <strong>+3 days</strong>, and <strong>+7 days</strong>. On each return, re-do Q3, Q6, Q7, Q8, Q10, Q13, R9/R11, and S3, S6, S8, S10, S12 cold, without looking at the solutions, before moving on. Together they cover the chain rule, classifying stationary points, connected rates of change, what to do when the second derivative is zero, where two tangents meet, the &quot;known root&quot; trick for a normal meeting its curve again, building a formula from a diagram, proving a value is a maximum, and interpreting a stationary result.</p>
 </section>
 <section class="blk blk--reading" id="topic-1-7-further-reading--real-past-paper-practice" aria-labelledby="topic-1-7-further-reading--real-past-paper-practice-h"><h2 id="topic-1-7-further-reading--real-past-paper-practice-h">Further reading / real past-paper practice</h2>
 <ul>
