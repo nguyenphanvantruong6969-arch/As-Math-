@@ -77,3 +77,4 @@ One line per chapter, written by the loop in `prompts/rounding-loop.md` (tracker
 
 - M3 Forces in two dimensions: 42 values checked (8 practice answers, 13 sample questions). 0 errors. 1 tidy: A3 intermediate 0.8394 → 0.8391 and 1.3054 (final tensions unchanged).
 - M4 Friction: 40 values checked (8 practice answers, 10 sample questions). 0 errors. 1 tidy: A3 intermediate 16.92 → 16.91 (final 3.65 unchanged).
+- M5 Connected particles: 24 values checked (8 practice answers, 5 sample questions). 0 errors. 2 tidies: A5 and A6 now multiply by the exact fraction instead of a rounded a; A6 bar force 993.2 → 993 N (3 s.f.).

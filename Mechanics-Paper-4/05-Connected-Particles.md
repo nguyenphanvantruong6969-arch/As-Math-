@@ -496,9 +496,9 @@ Work top to bottom — difficulty increases. Full solutions are in the Answer Ke
 
 **A4.** Whole system: $a=\dfrac{2200-250-50}{1250}=\dfrac{1900}{1250}=1.52\,\text{m}\,\text{s}^{-2}$. Trailer: $T-50=250(1.52) \implies T=50+380=430\,\text{N}$.
 
-**A5.** Whole system: $a=-\dfrac{700+150}{1550}=-\dfrac{850}{1550}\approx-0.548\,\text{m}\,\text{s}^{-2}$. Trailer: $-150+F=450(-0.548) \implies F\approx150-246.8\approx-96.8\,\text{N}$ — **thrust**, $\approx96.8\,\text{N}$.
+**A5.** Whole system: $a=-\dfrac{700+150}{1550}=-\dfrac{850}{1550}\approx-0.548\,\text{m}\,\text{s}^{-2}$. Trailer: $-150+F=450\left(-\dfrac{850}{1550}\right) \implies F\approx150-246.8\approx-96.8\,\text{N}$ — **thrust**, $\approx96.8\,\text{N}$.
 
-**A6.** Whole system: $a=\dfrac{3200-450-250}{1850}=\dfrac{2500}{1850}\approx1.35\,\text{m}\,\text{s}^{-2}$. Trailer: $-250+F=550(1.35) \implies F\approx250+743.2\approx993.2\,\text{N}$ — **tension**.
+**A6.** Whole system: $a=\dfrac{3200-450-250}{1850}=\dfrac{2500}{1850}\approx1.35\,\text{m}\,\text{s}^{-2}$. Trailer: $-250+F=550\left(\dfrac{2500}{1850}\right) \implies F\approx250+743.2\approx993\,\text{N}$ (3 s.f.) — **tension**.
 
 **A7.** $A$'s weight $=50\,\text{N}$; $B$'s along-plane weight $=7g\sin35°\approx40.15\,\text{N}$. Since $50>40.15$, $A$ descends.
 $50-T=5a$; $T-40.15=7a$. Adding: $9.85=12a \implies a\approx0.821\,\text{m}\,\text{s}^{-2}$; $T\approx40.15+7(0.821)\approx45.9\,\text{N}$.
