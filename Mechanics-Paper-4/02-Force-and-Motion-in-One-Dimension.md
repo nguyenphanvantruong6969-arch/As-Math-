@@ -415,12 +415,13 @@ The block's weight and the table's normal reaction both act on the **block**, so
 
 ### Example 2 — Mass and weight
 
-*Find the weight of a particle of mass $9\,\text{kg}$.* $\quad W=9\times10=90\,\text{N}$.
+*Find the weight of a particle of mass $9\,\text{kg}$.* $\quad W=mg=9\times10=90\,\text{N}$ (using $g=10$; weight is a force, so the unit is newtons, not kg).
 
 ### Example 3 — Basic equation of motion
 
 *A particle of mass $5\,\text{kg}$ is acted on by a resultant horizontal force of $12\,\text{N}$. Find its acceleration.*
 
+Newton's second law, $F=ma$, rearranged for $a$:
 $$a=\frac Fm=\frac{12}5=2.4\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 4 — Vertical motion: a lift, accelerating and decelerating
@@ -431,18 +432,20 @@ Taking "up" as positive:
 
 (a) $T-mg=ma \implies T=m(g+a)=650(10+1.8)=650(11.8)=7670\,\text{N}$.
 
-(b) Slowing down while moving up means the acceleration points down, so $a=-1.8\,\text{m}\,\text{s}^{-2}$. Then $T=650(10-1.8)=650(8.2)=5330\,\text{N}$.
+(b) Slowing down while moving up means the acceleration points down, so $a=-1.8\,\text{m}\,\text{s}^{-2}$. Then $T-650(10)=650(-1.8)$, so $T=650(10-1.8)=650(8.2)=5330\,\text{N}$.
 
 ### Example 5 — Vertical motion: falling against resistance
 
 *A particle of mass $2.5\,\text{kg}$ falls vertically from rest against a constant resistance of $5\,\text{N}$. Find its acceleration.*
 
+Take **down** as positive (the direction of motion). The weight acts down and the resistance acts up, against the motion:
 $$mg-\text{resistance}=ma \implies 2.5(10)-5=2.5a \implies 20=2.5a \implies a=8\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 6 — Horizontal motion: driving force and resistance together
 
 *A train of mass $4\times10^5\,\text{kg}$ travels along a straight horizontal track. Its engine provides a driving force of $150\,000\,\text{N}$, while resistance to motion totals $30\,000\,\text{N}$. Find its acceleration.*
 
+Resultant force $=$ driving force $-$ resistance (they act in opposite directions). Then $a=\dfrac{F}{m}$:
 $$a=\frac{150\,000-30\,000}{4\times10^5}=\frac{120\,000}{400\,000}=0.3\,\text{m}\,\text{s}^{-2}$$
 
 ### Example 7 — Horizontal motion: several forces along one line
